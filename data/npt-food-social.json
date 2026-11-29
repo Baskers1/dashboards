@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,7 +27,7 @@
  },
  "posts_fetched": {
   "oldest": "2026-11-19",
-  "newest": "2026-11-28"
+  "newest": "2026-11-29"
  },
  "counts": {
   "api_responses": 733,
@@ -35,7 +35,7 @@
   "comments_read": 611,
   "food_and_drink_posts": 1857,
   "listing_rows": 286,
-  "listing_rows_forward": 63,
+  "listing_rows_forward": 56,
   "recurring_fixtures": 11,
   "venues_ranked": 72,
   "closed_venues": 2,
@@ -43,125 +43,6 @@
   "facebook_pages": 107
  },
  "listings": [
-  {
-   "date": "2026-11-28",
-   "venue": "Cwmdu Inn, Shop and Post Office",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "7.00pm",
-   "price": "£16",
-   "detail": "🍲🥗🥘 Biddy is back in the Cwmdu Kitchen this Saturday! 🍲🥗🥘 Saturday 28th November 2026 7.00pm - 8.30pm 🍽️ 2 courses – £16 🍽️ 3 courses – £20 📞 To book a table, please call the shop or pub during opening hours on 01558 685",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/CwmduInn/posts/pfbid0HaVPHxgTi6fHbMqWBDiKAAi6SeAtiSpoavvymyKAJtX15pCvZWq4e6oe6bfi5Li6l",
-   "posted": "2026-11-25",
-   "date_inferred": false,
-   "date_text": "28th November",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-11-28",
-   "venue": "Portablo Coffi",
-   "towns": [
-    "Port Talbot"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "Looking back at Saturday’s book launch! 📖 What a day at Portablo Coffi. A local author, a local business and a full house. This is what community is all about. Diolch i bawb who came along to support Rick Mainwaring. Por",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/portablocoffi/posts/pfbid02Tr815KkDSoMvgTFW6BpBsMydnTnb6iDv6GrHKzWtrjCG2UZVLtR778B3rxSFY51ol",
-   "posted": "2026-11-25",
-   "date_inferred": true,
-   "date_text": "Saturday",
-   "recurring": false,
-   "needs_check": true
-  },
-  {
-   "date": "2026-11-28",
-   "venue": "Ruta Kitchen",
-   "towns": [
-    "Neath"
-   ],
-   "time": "8:30am",
-   "price": "£8.99",
-   "detail": "Lunch is sorted! 🍝 Chicken & Mushroom Pasta: linguine with pan-fried chicken breast, sautéed mushrooms and fresh spinach in a creamy sauce. Just £8.99. Freshly cooked to order at Ruta Kitchen. Eat in, take away or order ",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/photo.php?fbid=122202462008804239&set=a.122094090194804239&type=3",
-   "posted": "2026-11-25",
-   "date_inferred": true,
-   "date_text": "Saturday",
-   "recurring": false,
-   "needs_check": true
-  },
-  {
-   "date": "2026-11-28",
-   "venue": "Ruta Kitchen",
-   "towns": [
-    "Neath"
-   ],
-   "time": "8:30am",
-   "price": null,
-   "detail": "Come in and warm up this winter ❄️☕ Our little piece of Ukraine on Orchard Street is ready for Christmas: sunflowers, a traditional rushnyk, the Ukrainian and Welsh flags side by side, and plenty of cosy seats. Pop in fo",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid029WXK556vNpeiK5Y36gYdYfvKNM7BboJvUGoQxbUurzPv1CbXuZdfmtopu2jPtc2hl&id=61574127172402",
-   "posted": "2026-11-23",
-   "date_inferred": true,
-   "date_text": "Saturday",
-   "recurring": false,
-   "needs_check": true
-  },
-  {
-   "date": "2026-11-28",
-   "venue": "The Bryncoch Inn",
-   "towns": [
-    "Bryncoch"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "🎟️ LUCA RAFFLE – TICKETS ON SALE NOW! 🎟️ ​Lots of prizes to be won! Ask behind the bar or scan the QR code below to enter. Drawn this Sunday 28th November during our fundraising quiz event for Luca—come on down! 🍻🎉",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/thebryncochinn/posts/pfbid02PqWAGQXABPu48sqzixmfCT12cRhCQkawRJAP2iFPPUa5RVbbKZ6k7biT4QNWaizfl",
-   "posted": "2026-11-25",
-   "date_inferred": false,
-   "date_text": "28th November",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-11-28",
-   "venue": "The Castle Hotel",
-   "towns": [
-    "Neath"
-   ],
-   "time": "9PM",
-   "price": "FREE ENTRY",
-   "detail": "🎤✨ IT'S A WEEKEND OF LIVE MUSIC AT THE CASTLE HOTEL NEATH! ✨🎶 Who's ready for a fantastic weekend of entertainment? We've got TWO brilliant nights lined up for you! 🥳🍻 🎸 FRIDAY 27TH NOVEMBER – VICARI'S BAR 🔥 SUNSHINE CAB",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/groups/196453747792207/permalink/2365100774260816/",
-   "posted": "2026-11-23",
-   "date_inferred": false,
-   "date_text": "28TH NOVEMBER",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-11-28",
-   "venue": "The Somerset Arms",
-   "towns": [
-    "Port Talbot"
-   ],
-   "time": "5pm",
-   "price": null,
-   "detail": "Festive weekend This weekend at The Somerset Arms at Port Talbot Saturday Christmas tree switch on with dai and willow (family event) Sunday resident band Escapade go live at 5pm",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/groups/1048348985663965/permalink/2586605865171595/",
-   "posted": "2026-11-24",
-   "date_inferred": true,
-   "date_text": "Saturday",
-   "recurring": false,
-   "needs_check": true
-  },
   {
    "date": "2026-11-29",
    "venue": "Blancos Hotel, Bar & Restaurant",
@@ -1450,8 +1331,8 @@
    ]
   },
   {
-   "venue": "Le Bistro",
-   "total_mentions": 9,
+   "venue": "The Crown Skewen",
+   "total_mentions": 16,
    "independent_mentions": 7,
    "platforms": [
     "Facebook",
@@ -1460,8 +1341,8 @@
    ]
   },
   {
-   "venue": "The Crown Skewen",
-   "total_mentions": 16,
+   "venue": "Le Bistro",
+   "total_mentions": 9,
    "independent_mentions": 7,
    "platforms": [
     "Facebook",
@@ -1696,7 +1577,7 @@
    ]
   },
   {
-   "venue": "Dillwyn Arms",
+   "venue": "The Dillwyn Arms",
    "total_mentions": 13,
    "independent_mentions": 4,
    "platforms": [
@@ -1706,7 +1587,7 @@
    ]
   },
   {
-   "venue": "The Dillwyn Arms",
+   "venue": "Dillwyn Arms",
    "total_mentions": 13,
    "independent_mentions": 4,
    "platforms": [
@@ -1864,21 +1745,21 @@
    ]
   },
   {
+   "venue": "Fusion Pizza",
+   "total_mentions": 3,
+   "independent_mentions": 3,
+   "platforms": [
+    "Facebook",
+    "TikTok"
+   ]
+  },
+  {
    "venue": "Green Dragon",
    "total_mentions": 3,
    "independent_mentions": 3,
    "platforms": [
     "Facebook",
     "Google",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Fusion Pizza",
-   "total_mentions": 3,
-   "independent_mentions": 3,
-   "platforms": [
-    "Facebook",
     "TikTok"
    ]
   },
