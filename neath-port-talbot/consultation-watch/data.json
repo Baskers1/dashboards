@@ -7,13 +7,13 @@
    "sector": "central",
    "status": "closed",
    "deadline": "2026-11-13",
-   "time": "Closed 13 November 2026. No decision published by 23 November 2026.",
+   "time": "Closed 13 November 2026. No decision published by 30 November 2026.",
    "topics": [
     "energy",
     "nature"
    ],
    "plain": "Tata Steel is changing the steelworks permit as it moves from blast furnaces to an electric arc furnace. NRW is minded to approve this first stage and wants comments on the draft permit.",
-   "detail": "Names Port Talbot directly: the site is Port Talbot Steelworks, SA13 2NG, and NRW lists Aberavon, Baglan, Bryn and Cwmavon, Margam, Port Talbot, Sandfields East and West and Tai-bach among the areas covered. This variation (V019 of permit EPR/BL7108IM) removes blast furnace and basic oxygen steelmaking activities, mothballs others during the transformation and adds new steam boilers (medium combustion plant). NRW says it can only consider comments within its legal permitting remit. Later stages, including the electric arc furnace itself, will be consulted on separately. The consultation closed on 13 November 2026. No decision on the final permit had been published by 23 November 2026.",
+   "detail": "Names Port Talbot directly: the site is Port Talbot Steelworks, SA13 2NG, and NRW lists Aberavon, Baglan, Bryn and Cwmavon, Margam, Port Talbot, Sandfields East and West and Tai-bach among the areas covered. This variation (V019 of permit EPR/BL7108IM) removes blast furnace and basic oxygen steelmaking activities, mothballs others during the transformation and adds new steam boilers (medium combustion plant). NRW says it can only consider comments within its legal permitting remit. Later stages, including the electric arc furnace itself, will be consulted on separately. The consultation closed on 13 November 2026. No decision on the final permit had been published by 30 November 2026.",
    "how": "The consultation has closed. Watch NRW's consultation hub and public register for the decision.",
    "url": "https://ymgynghori.cyfoethnaturiol.cymru/permitting-caniatau/port-talbot-steelworks-draft-decision-pan-029148-1/",
    "urlLabel": "Read the consultation",
@@ -60,7 +60,7 @@
    "sector": "central",
    "status": "closed",
    "deadline": "2026-11-20",
-   "time": "Closed 20 November 2026. The Welsh Government consultations list shows it as closed, awaiting outcome (checked 23 November).",
+   "time": "Closed 20 November 2026. The Welsh Government consultations list shows it as closed, awaiting outcome (checked 30 November).",
    "topics": [
     "homes",
     "energy"
@@ -106,19 +106,19 @@
    "title": "Draft Taxi Licensing Policy",
    "body": "Neath Port Talbot Council",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-11-26",
    "closes": "12:00",
-   "time": "Closes at 12 noon on Thursday 26 November 2026, as stated on the council's consultations page.",
+   "time": "Closed at 12 noon on Thursday 26 November 2026.",
    "topics": [
     "travel",
     "services"
    ],
    "plain": "The council is updating the rules for taxi and private hire drivers, vehicles and operators. Changes are marked in red in the draft policy.",
-   "detail": "Neath Port Talbot Council licenses hackney carriage and private hire drivers, vehicles and operators across the county borough. The revised policy (August 2026) sets the standards and procedures the council uses when deciding licence applications. The council asks residents, the licensed trade and partner organisations for comments.",
-   "how": "Read the revised policy (PDF) and comment through the 'Have your say' link on the council's consultations page before 12 noon on 26 November 2026.",
+   "detail": "Neath Port Talbot Council licenses hackney carriage and private hire drivers, vehicles and operators across the county borough. The revised policy (August 2026) sets the standards and procedures the council uses when deciding licence applications. The council asks residents, the licensed trade and partner organisations for comments. The consultation closed at 12 noon on 26 November 2026 and no longer appears on the council's consultations page (checked 30 November). No revised policy or decision date had been published by 30 November 2026.",
+   "how": "The consultation has closed. The revised policy is expected to go to the council's licensing committee; no date has been published yet.",
    "url": "https://www.npt.gov.uk/consultations",
-   "urlLabel": "Read the consultation",
+   "urlLabel": "Council consultations page",
    "src": "https://www.npt.gov.uk/consultations",
    "a": {
     "people": [
@@ -157,12 +157,12 @@
    "sector": "central",
    "status": "open",
    "deadline": "2026-11-30",
-   "time": "closing time not published; the NRW consultation hub lists the Afan Forest Resource Plan as closing 30 November 2026 (checked 23 November).",
+   "time": "closing time not published; the NRW consultation hub lists the Afan Forest Resource Plan as closing today, 30 November 2026 (checked 30 November).",
    "topics": [
     "nature"
    ],
    "plain": "NRW sets out how it plans to manage Afan Forest for the next 10 years: timber, nature recovery, climate resilience and recreation, including the mountain bike trails.",
-   "detail": "Names Neath Port Talbot places: the plan covers the Afan, Pelenna, Corrwg and Drysiog catchments, with a drop-in at Afan Visitor Centre, Cynonville, Port Talbot. Proposals include more diverse woodland, better ecological connectivity, restoring peatland and ancient woodland, managing invasive species, improving river habitats and protecting water and soil. The NRW consultation hub confirms the 30 November 2026 close.",
+   "detail": "Names Neath Port Talbot places: the plan covers the Afan, Pelenna, Corrwg and Drysiog catchments, with a drop-in at Afan Visitor Centre, Cynonville, Port Talbot. Proposals include more diverse woodland, better ecological connectivity, restoring peatland and ancient woodland, managing invasive species, improving river habitats and protecting water and soil. On 30 November 2026 the NRW consultation hub still listed it under open activities, marked \"Closes today\".",
    "how": "View the documents and respond online (link in the NRW news release), go to the drop-in on 11 November, or email frp@cyfoethnaturiolcymru.gov.uk.",
    "url": "https://naturalresources.wales/about-us/news-and-blogs/news/public-invited-to-have-their-say-on-future-plans-for-afan-forest/?lang=en",
    "urlLabel": "Read the news release",
@@ -213,7 +213,7 @@
    "sector": "central",
    "status": "open",
    "deadline": "2026-12-13",
-   "time": "closing time not published; the Transport for Wales page still gives no closing date (checked 23 November). The 3 November to 13 December dates come from local news reports (Nation.Cymru and others, 3 November 2026). The Neath Railway Station drop-in was on 20 November; the last listed drop-ins are in Swansea on 25 and 26 November.",
+   "time": "closing time not published; the Transport for Wales survey page still gives no closing date and was still open on 30 November. The 3 November to 13 December dates come from local news reports (Nation.Cymru and others, 3 November 2026). All listed drop-in events (10 to 26 November) have now passed.",
    "topics": [
     "travel"
    ],
@@ -312,7 +312,7 @@
     "services"
    ],
    "plain": "A short anonymous survey about what you expect from your fire and rescue service and what it should prioritise.",
-   "detail": "Covers the whole Mid and West Wales fire service area, which includes Neath Port Talbot; the page does not name Neath Port Talbot specifically. On 23 November 2026 the service's campaigns page still linked to this survey ('Take our survey') and the survey page still invited people to fill it in, but neither page gives a closing date. The survey includes an optional prize draw.",
+   "detail": "Covers the whole Mid and West Wales fire service area, which includes Neath Port Talbot; the page does not name Neath Port Talbot specifically. On 30 November 2026 the service's campaigns page still linked to this survey ('Take our survey') and the survey page still invited people to fill it in, but neither page gives a closing date. The survey includes an optional prize draw.",
    "how": "Fill in the online survey from the service's page, or ring 0370 6060699 for another language or format.",
    "url": "https://www.mawwfire.gov.uk/eng/campaigns-and-consultations/shaping-mid-and-west-wales-fire-and-rescue-service-together/",
    "urlLabel": "Take the survey",
@@ -424,16 +424,16 @@
    "title": "Margam Connection community fund: help decide how £1.06 million is spent",
    "body": "National Grid",
    "sector": "private",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-11-26",
-   "time": "closing time not published; National Grid's press release of 4 November 2026 says the online survey is open until 26 November (checked 23 November).",
+   "time": "Closed 26 November 2026, according to National Grid's press release of 4 November.",
    "topics": [
     "energy",
     "services"
    ],
    "plain": "National Grid is putting £1.06 million into a community fund for Port Talbot alongside the new substations that will power the steelworks' electric arc furnace, and asks what the money should support.",
-   "detail": "Names Port Talbot and Margam: the fund accompanies the Margam Connection project, which extends a substation off Harbour Way, builds another inside the steelworks and links them by underground cable. Suggested priorities include skills and training, green spaces, community facilities, youth services, help with fuel bills and support for local firms, and people can propose their own. Drop-ins were held on 6 and 7 November. National Grid has not said who will decide between bids or when money will first be paid. Sources: National Grid press release and Swansea News, both 4 November 2026.",
-   "how": "Fill in the survey linked from National Grid's project page for the Margam Connection by 26 November 2026. It is open to residents, businesses, charities, community groups and councillors.",
+   "detail": "Names Port Talbot and Margam: the fund accompanies the Margam Connection project, which extends a substation off Harbour Way, builds another inside the steelworks and links them by underground cable. Suggested priorities include skills and training, green spaces, community facilities, youth services, help with fuel bills and support for local firms, and people can propose their own. Drop-ins were held on 6 and 7 November. National Grid has not said who will decide between bids or when money will first be paid. Sources: National Grid press release and Swansea News, both 4 November 2026. The survey closed on 26 November 2026. No results or decisions on bids had been found by 30 November 2026.",
+   "how": "The survey has closed. Watch National Grid's Margam Connection project page for how the fund will be run.",
    "url": "https://nationalgrid.com/national-grid-invites-local-people-help-shape-ps106-million-fund-port-talbot-communities",
    "urlLabel": "Read National Grid's announcement",
    "src": "https://nationalgrid.com/national-grid-invites-local-people-help-shape-ps106-million-fund-port-talbot-communities",
@@ -534,13 +534,13 @@
    "sector": "local",
    "status": "decision",
    "deadline": "2026-12-02",
-   "time": "Cabinet is due to make the final decision on 2 December 2026, according to the council's press release of 10 November 2026.",
+   "time": "Cabinet is due to make the final decision on 2 December 2026 (council press release of 10 November; Cabinet meets at 2pm on 2 December according to the council meetings calendar).",
    "topics": [
     "coast",
     "services"
    ],
    "plain": "After a public consultation with 2,191 responses, councillors are choosing new dog rules for Aberavon Beach and Promenade. Officers suggest a smaller dog-free area on the beach and dogs on leads on the promenade all year.",
-   "detail": "Names Aberavon Beach and Promenade. The current Public Spaces Protection Orders expire on 5 March 2027. Beach options: keep the existing dog exclusion area, reduce it while keeping the main bathing area dog-free (officers' preferred option, which they say keeps Blue Flag status possible), remove it, or allow dogs at set times. Promenade options: dogs on leads from 1 May to 30 September as now, or all year (officers' preferred option). 64% of respondents opposed reinstating the existing beach exclusion and 36% supported it; about 70% of respondents were dog owners. The Visible Services and Streetscene Scrutiny Committee considered the report on 13 November 2026; its outcome could not be checked because the council's committee papers site could not be read automatically.",
+   "detail": "Names Aberavon Beach and Promenade. The current Public Spaces Protection Orders expire on 5 March 2027. Beach options: keep the existing dog exclusion area, reduce it while keeping the main bathing area dog-free (officers' preferred option, which they say keeps Blue Flag status possible), remove it, or allow dogs at set times. Promenade options: dogs on leads from 1 May to 30 September as now, or all year (officers' preferred option). 64% of respondents opposed reinstating the existing beach exclusion and 36% supported it; about 70% of respondents were dog owners. The Visible Services and Streetscene Scrutiny Committee considered the report on 13 November 2026. Its draft minutes (read 30 November) record that officers amended the recommendation wording at the meeting, that a beachfront manager with enforcement training will monitor the beachfront monthly, and that a Blue Flag application is being prepared if Cabinet approves. Members asked for problems to be reported back sooner than 12 months. The minutes do not record a vote against the proposal.",
    "how": "The consultation has closed. You can contact your local councillor before Cabinet meets on 2 December 2026, and read the report on the council's committee papers site.",
    "url": "https://www.npt.gov.uk/council/newsroom/press-releases/article/?id=8206",
    "urlLabel": "Read the council's news release",
@@ -583,14 +583,14 @@
    "sector": "local",
    "status": "decision",
    "deadline": "2026-11-25",
-   "time": "Full council is due to consider the new timetable at 1pm on Wednesday 25 November 2026 (Swansea Bay News, 21 November; the council's meetings feed lists the 25 November Council agenda).",
+   "time": "Full council considered the Replacement Local Development Plan Delivery Agreement (item 9) at 1pm on 25 November 2026. No decision had been published by 30 November 2026.",
    "topics": [
     "homes",
     "nature"
    ],
-   "plain": "The council's plan for where new homes and businesses can go runs out on 31 December. Councillors are asked to agree that the public consultation on its replacement moves to November and December 2027, after the May 2027 council elections.",
-   "detail": "Covers the whole county borough. Under the proposed timetable, consultation on the draft (deposit) plan would run in November and December 2027, an independent examination from May to September 2028 and adoption in December 2028; the council says the later dates are a guide only. Reasons given include working out how protected marine conservation areas limit where building can go, newer population and household projections, checking that earmarked sites can still be built, and rising building costs. The draft strategy names Pontardawe and Glynneath as valley hubs for growth and earmarks up to 900 more homes at Coed Hirwaun. If councillors agree, the timetable goes to the Welsh Government for approval. All details are from a Swansea Bay News report of 21 November 2026; the council report itself was not opened because the committee papers site could not be read automatically.",
-   "how": "No consultation is open yet. Watch the council's environment and planning consultations portal; the main public consultation is now proposed for November and December 2027.",
+   "plain": "The council's plan for where new homes and businesses can go runs out on 31 December. Councillors were asked on 25 November to agree that the public consultation on its replacement moves to November and December 2027, after the May 2027 council elections.",
+   "detail": "Covers the whole county borough. Under the proposed timetable, consultation on the draft (deposit) plan would run in November and December 2027, an independent examination from May to September 2028 and adoption in December 2028; the council says the later dates are a guide only. Reasons given include working out how protected marine conservation areas limit where building can go, newer population and household projections, checking that earmarked sites can still be built, and rising building costs. The draft strategy names Pontardawe and Glynneath as valley hubs for growth and earmarks up to 900 more homes at Coed Hirwaun. If councillors agree, the timetable goes to the Welsh Government for approval. All details are from a Swansea Bay News report of 21 November 2026; the council report itself was not opened. The 25 November Council agenda (read 30 November) lists the item, but no decisions or minutes had been published yet.",
+   "how": "No consultation is open yet. Watch the council's environment and planning consultations portal; the main public consultation is proposed for November and December 2027, subject to the council's decision and Welsh Government approval.",
    "url": "https://swanseabaynews.com/neath-port-talbot-council-delays-new-planning-blueprint-until-2028/",
    "urlLabel": "Read the news report",
    "src": "https://swanseabaynews.com/neath-port-talbot-council-delays-new-planning-blueprint-until-2028/",
@@ -628,6 +628,101 @@
      ],
      [
       "Green spaces and land use across the borough",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "wg-public-health-strategy",
+   "title": "Public Health Strategy for Wales: call for evidence",
+   "body": "Welsh Government",
+   "sector": "central",
+   "status": "open",
+   "deadline": "2027-02-26",
+   "time": "closing time not published; the page says submit comments by 26 February 2027.",
+   "topics": [
+    "services"
+   ],
+   "plain": "The Welsh Government is writing a new public health strategy for Wales and asks people and communities what matters most for preventing illness and keeping people healthy.",
+   "detail": "Applies to all of Wales; it does not name a Neath Port Talbot place. Kept because the strategy will shape public health services and prevention work for everyone in the county borough, including through Swansea Bay University Health Board (my reading; the page talks about Wales generally). Reference WG55335. Launched 26 November 2026.",
+   "how": "Respond online through the Welsh Government page, or email WalesPublicHealthStrategy@gov.wales with WG55335 in the subject, or post to Healthy Futures Division, Public Health Directorate, Welsh Government, Cathays Park, Cardiff CF10 3NQ, by 26 February 2027.",
+   "url": "https://www.gov.wales/public-health-strategy-wales-call-evidence",
+   "urlLabel": "Read the call for evidence",
+   "src": "https://www.gov.wales/public-health-strategy-wales-call-evidence",
+   "a": {
+    "people": [
+     [
+      "People and communities across Wales",
+      1
+     ],
+     [
+      "Every resident in the county borough",
+      0
+     ],
+     [
+      "Older and disabled people with long-term conditions",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Health, care and voluntary organisations",
+      0
+     ]
+    ],
+    "wildlife": [],
+    "systems": [
+     [
+      "Local health services and prevention",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pip-upper-afan-plan",
+   "title": "Upper Afan Valley Pride in Place draft plan (up to £20m)",
+   "body": "Upper Afan Valley Pride in Place Neighbourhood Board (UK Government funding)",
+   "sector": "central",
+   "status": "decision",
+   "deadline": "2026-12-05",
+   "time": "The draft plan launches at 10am on Saturday 5 December 2026 at Croeserw Enterprise Centre (council newsroom and Swansea Bay News, 25 and 26 November). No closing date for comments has been published.",
+   "topics": [
+    "services",
+    "homes"
+   ],
+   "plain": "A local board of residents, councillors and the MP has drafted a plan for spending up to £20 million over ten years in the Upper Afan Valley. It launches on 5 December, and people can comment before it goes to the UK Government in February 2027.",
+   "detail": "Names Upper Afan Valley communities in the county borough: Cymmer, Croeserw, Glyncorrwg, Abergwynfi, Blaengwynfi, Abercregan, Cynonville and Dyffryn Rhondda. The council calls the launch the final opportunity to shape the plan's initial priorities. The board has 16 residents, two councillors and the local MP. The money comes from the UK Government's Pride in Place programme, paid over ten years. The launch will also open the board's first funding round. Swansea Bay News says comments are wanted before the plan goes to the UK Government in February 2027, but no exact closing date has been published, so check before you rely on one.",
+   "how": "Go to the launch at Croeserw Enterprise Centre at 10am on Saturday 5 December 2026, or watch the council newsroom for how to comment on the draft plan.",
+   "url": "https://swanseabaynews.com/afan-valley-first-look-at-20m-plan-set-for-croeserw-on-5-december",
+   "urlLabel": "Read about the launch",
+   "src": "https://www.npt.gov.uk/council/newsroom/",
+   "a": {
+    "people": [
+     [
+      "Upper Afan Valley residents",
+      1
+     ],
+     [
+      "Local businesses",
+      1
+     ]
+    ],
+    "groups": [
+     [
+      "Voluntary and community groups",
+      1
+     ],
+     [
+      "Local councillors",
+      1
+     ]
+    ],
+    "wildlife": [],
+    "systems": [
+     [
+      "Community buildings, green spaces and parks",
       0
      ]
     ]
@@ -675,14 +770,19 @@
   [
    "Neath Port Talbot CVS (charities and voluntary groups)",
    "https://www.nptcvs.wales/"
+  ],
+  [
+   "Upper Afan Valley Pride in Place (council newsroom)",
+   "https://www.npt.gov.uk/council/newsroom/"
   ]
  ],
  "status": {
   "npt-aberavon-dog-pspo": "Cabinet decides 2 Dec",
-  "npt-ldp-timetable": "Council decides 25 Nov"
+  "npt-ldp-timetable": "Council met 25 Nov, decision not yet published",
+  "pip-upper-afan-plan": "Draft plan launches 5 Dec"
  },
- "collected": "23 November 2026",
- "watch_note": "Checked on 23 November 2026. The council's committee papers site could not be read automatically this week, so recent committee decisions (including the Aberavon dog rules scrutiny meeting) were not checked.",
- "empty_charity": "No charity or non-profit consultation was found open on 23 November 2026. Try the places to watch.",
- "generated_at": "2026-11-23T08:38:54Z"
+ "collected": "30 November 2026",
+ "watch_note": "Checked on 30 November 2026. Council committee papers were read where they were published; the 25 November Council decisions were not yet out.",
+ "empty_charity": "No charity or non-profit consultation was found open on 30 November 2026. Try the places to watch.",
+ "generated_at": "2026-11-30T08:39:20Z"
 }
