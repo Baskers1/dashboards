@@ -1,6 +1,4 @@
 {
- "generated_at": "2026-11-23T09:25:23Z",
- "collected": "23 November 2026",
  "items": [
   {
    "id": "angus-sds-rates",
@@ -64,7 +62,7 @@
    "sector": "central",
    "status": "open",
    "deadline": "2026-12-11",
-   "time": "closes Friday 11 December 2026; closing time not stated (questionnaire launched 13 November 2026)",
+   "time": "closes Friday 11 December 2026 (date from the Scottish Government announcement; the Comhairle page checked on 30 November shows it as open but states no closing date or time)",
    "topics": [
     "services"
    ],
@@ -722,17 +720,17 @@
    "title": "Dundee visitor levy: have your say",
    "body": "Dundee City Council",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-11-27",
-   "time": "closing time not stated on the page",
+   "time": "closed 27 November 2026; no outcome published yet",
    "topics": [
     "visitors"
    ],
    "plain": "A small charge on overnight stays in Dundee. Two options: 5% of the nightly room rate, or a flat £5 per room per night, both capped at seven nights.",
-   "detail": "Opened 31 August 2026 under the Visitor Levy (Scotland) Act 2024. Applies to hotels, guesthouses, B&Bs, hostels, self-catering and short-term lets. Money must be held separately, reported each year and spent only on visitor facilities and services. Dundee had over 1.4 million visitors in 2024, with more than 600,000 overnight stays. Councillors decide after the consultation. If approved, Scottish law needs at least 18 months' notice, so the earliest start is 2028/29. Paper copies are at The McManus and the Central Library; events are listed on Eventbrite, and a council social media post lists a session at the Central Library on Tuesday 20 October, 10.30am to 12.30pm. An Eventbrite listing also shows an online session on Wednesday 21 October (10am to 11.30am UK time, converted from the time zone the listing showed me). Business sessions run through Dundee and Angus Chamber of Commerce.",
+   "detail": "Opened 31 August 2026 under the Visitor Levy (Scotland) Act 2024. Applies to hotels, guesthouses, B&Bs, hostels, self-catering and short-term lets. Money must be held separately, reported each year and spent only on visitor facilities and services. Dundee had over 1.4 million visitors in 2024, with more than 600,000 overnight stays. Councillors decide after the consultation. If approved, Scottish law needs at least 18 months' notice, so the earliest start is 2028/29. Paper copies are at The McManus and the Central Library; events are listed on Eventbrite, and a council social media post lists a session at the Central Library on Tuesday 20 October, 10.30am to 12.30pm. An Eventbrite listing also shows an online session on Wednesday 21 October (10am to 11.30am UK time, converted from the time zone the listing showed me). Business sessions run through Dundee and Angus Chamber of Commerce. The consultation closed on 27 November 2026. When checked on 30 November 2026 the page said views will be reported to elected members, who will decide whether to go ahead and how; no outcome had been published.",
    "how": "Take the roughly 10-minute online survey, use a paper copy, or phone 01382 549946.",
    "url": "https://www.dundeecity.gov.uk/consultations-and-surveys/visitor-levy-have-your-say",
-   "urlLabel": "Have your say",
+   "urlLabel": "Read the consultation page",
    "src": "https://www.dundeecity.gov.uk/consultations-and-surveys/visitor-levy-have-your-say",
    "a": {
     "people": [
@@ -822,17 +820,17 @@
    "title": "Price controls on essential food items: draft legislation",
    "body": "Scottish Government",
    "sector": "central",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-11-24",
-   "time": "closing time not checked; confirm on the consultation page",
+   "time": "closed 24 November 2026; no response analysis published yet",
    "topics": [
     "services"
    ],
    "plain": "Draft legal provisions for controlling the price of essential food items in Scotland.",
-   "detail": "Listed on the Scottish Government consultation hub with a closing date of 24 November 2026. I did not open the consultation paper, so the details are not summarised here.",
+   "detail": "Listed on the Scottish Government consultation hub with a closing date of 24 November 2026. I did not open the consultation paper, so the details are not summarised here. The consultation closed on 24 November 2026. The hub says an analysis of responses will be published in due course.",
    "how": "Respond online through the Scottish Government consultation hub.",
    "url": "https://consult.gov.scot/business-and-better-regulation/price-controls-on-essential-food-items-draft-legis/",
-   "urlLabel": "Have your say",
+   "urlLabel": "Read the consultation page",
    "src": "https://consult.gov.scot/business-and-better-regulation/price-controls-on-essential-food-items-draft-legis/",
    "a": {
     "people": [
@@ -1660,17 +1658,17 @@
    "title": "Sustainable transport corridors: Arbroath Road and Lochee Road",
    "body": "Dundee City Council and Tactran (designs by Sweco)",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-11-29",
-   "time": "closing date of 29 November 2026 from a Cycling Scotland social media post seen only in search results; the council's event pages and the project hub I could read do not state a closing date or time, so check the hub before you rely on it",
+   "time": "closed 29 November 2026 (date from a social media post; not confirmed on an official page); no outcome published yet",
    "topics": [
     "travel"
    ],
    "plain": "Dundee is drawing up plans to make travel along Arbroath Road (towards Broughty Ferry) and Lochee Road easier, safer and more sustainable, looking at bus services, walking, wheeling and cycling. It wants local people, businesses and visitors to share their views and experiences.",
-   "detail": "Dundee City Council and Tactran, working with the engineering consultancy Sweco, are exploring improvements along the Lochee Road and Arbroath Road corridors. The council says the plans will look at potential improvements to bus services, walking, wheeling and cycling, and that feedback will help inform the development of the plans. Sustainable Dundee says the project is at its third stage and is asking for feedback on concept design proposals, with drop-in events at Ancrum Primary School (3 November), Glebelands Primary School (5 November), Westgait Church of Scotland, Lochee (10 November), Claypotts Primary School (14 November) and the Wellgate Shopping Centre (Saturday 21 November, 11am to 2pm). Council social media says more information and an online survey are on the project hub site. The hub is a JavaScript page I could not read, so I have not seen the survey questions, the exact streets covered or the proposals themselves. What the changes would mean for parking, traffic lanes or bus stops is not stated in anything I read.",
-   "how": "Open the project hub, read the proposals and complete the online survey for the corridor you use (Lochee Road or Arbroath Road). The last drop-in event, at the Wellgate Shopping Centre, was on Saturday 21 November.",
+   "detail": "Dundee City Council and Tactran, working with the engineering consultancy Sweco, are exploring improvements along the Lochee Road and Arbroath Road corridors. The council says the plans will look at potential improvements to bus services, walking, wheeling and cycling, and that feedback will help inform the development of the plans. Sustainable Dundee says the project is at its third stage and is asking for feedback on concept design proposals, with drop-in events at Ancrum Primary School (3 November), Glebelands Primary School (5 November), Westgait Church of Scotland, Lochee (10 November), Claypotts Primary School (14 November) and the Wellgate Shopping Centre (Saturday 21 November, 11am to 2pm). Council social media says more information and an online survey are on the project hub site. The hub is a JavaScript page I could not read, so I have not seen the survey questions, the exact streets covered or the proposals themselves. What the changes would mean for parking, traffic lanes or bus stops is not stated in anything I read. The recorded closing date of 29 November 2026 has passed. No report on the feedback had been published when checked on 30 November 2026.",
+   "how": "This consultation has closed. Check the project hub or Dundee City Council for the feedback report and next stage.",
    "url": "https://dundee-sustainable-transport-corridors-swecouk.hub.arcgis.com/",
-   "urlLabel": "Have your say",
+   "urlLabel": "Read the project hub",
    "src": "https://www.dundeecity.gov.uk/events/event/35677",
    "a": {
     "people": [
@@ -1872,6 +1870,102 @@
      ]
     ]
    }
+  },
+  {
+   "id": "dundee-rent",
+   "title": "Dundee council rent and sheltered service charge consultation 2027/28",
+   "body": "Dundee City Council",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2026-12-23",
+   "time": "open 2 November to 23 December 2026; closing time not stated",
+   "topics": [
+    "homes"
+   ],
+   "plain": "Dundee City Council tenants, including in Broughty Ferry, are asked to choose next year's rent rise from three options: 7%, 8% or 9%. The council also asks about the sheltered housing service charge and other housing charges.",
+   "detail": "The council's news release of 22 October 2026 says the three options would mean average increases of between £6.89 and £8.85 a week. It says a 7% rise would keep existing service levels, while 8% or 9% would let the council borrow more to improve energy efficiency and modernise kitchens and bathrooms. The consultation runs for about two months, from 2 November to 23 December 2026, and a report is due to councillors in January 2027. Staff at the budget consultation drop-in sessions in December, including at Broughty Ferry Library on 8 and 14 December, can also help with this survey. The consultation page does not set out the sheltered service charge proposal; read the council's rent consultation information before you respond.",
+   "how": "Complete the online survey linked from the council's consultation page, or get help at one of the council's budget consultation drop-in sessions between 2 and 17 December 2026.",
+   "url": "https://www.surveymonkey.com/r/MC-RENTC-2026",
+   "urlLabel": "Have your say",
+   "src": "https://www.dundeecity.gov.uk/consultations-and-surveys/rent-%26-sheltered-service-charge-consultation-20272028",
+   "a": {
+    "people": [
+     [
+      "Dundee City Council tenants, including in Broughty Ferry",
+      1
+     ],
+     [
+      "Sheltered housing tenants",
+      1
+     ],
+     [
+      "Tenants on low incomes worried about rent affordability",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Tenant participation groups and registered tenant organisations",
+      0
+     ]
+    ],
+    "systems": [
+     [
+      "Rents and housing investment from April 2027",
+      1
+     ],
+     [
+      "Energy efficiency, kitchens and bathrooms in council homes",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "angus-term-dates",
+   "title": "Angus school term and holiday dates 2028-29 to 2030-31",
+   "body": "Angus Council (Family, Education and Justice Committee)",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2026-12-14",
+   "time": "open 23 November to 14 December 2026; closing time not stated",
+   "topics": [
+    "schools"
+   ],
+   "plain": "Angus Council is asking parents, carers, school staff and young people, including in Carnoustie and Monifieth, for views on proposed school term and holiday dates for the three school years from August 2028 to summer 2031.",
+   "detail": "The Family, Education and Justice Committee approved the consultation. The proposed dates are in Committee Report 292/26 and its Appendix 1, linked from the Engage Angus page. Feedback will go to the Family, Education and Justice Committee on 16 February 2027. The page does not say what changes, if any, the proposed dates make to the current pattern of holidays.",
+   "how": "Read the proposed dates and complete the survey on Engage Angus by 14 December 2026.",
+   "url": "https://engage.angus.gov.uk/school-term-and-holiday-dates",
+   "urlLabel": "Have your say",
+   "src": "https://engage.angus.gov.uk/school-term-and-holiday-dates",
+   "a": {
+    "people": [
+     [
+      "Parents and carers of Angus pupils, including in Carnoustie and Monifieth",
+      1
+     ],
+     [
+      "Children and young people at Angus schools",
+      1
+     ]
+    ],
+    "groups": [
+     [
+      "Teachers and school staff",
+      1
+     ],
+     [
+      "Employers and childcare providers planning around school holidays",
+      0
+     ]
+    ],
+    "systems": [
+     [
+      "School term and holiday dates from August 2028",
+      1
+     ]
+    ]
+   }
   }
  ],
  "watch": [
@@ -1907,5 +2001,7 @@
    "NHS Tayside Board",
    "https://www.nhstayside.scot.nhs.uk/YourHealthBoard/TheBoardanditsCommittees/TaysideNHSBoard/index.htm"
   ]
- ]
+ ],
+ "collected": "30 November 2026",
+ "generated_at": "2026-11-30T09:27:01Z"
 }

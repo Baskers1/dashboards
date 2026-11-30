@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-23T08:55:05Z",
+ "generated_at": "2026-11-30T08:54:48Z",
  "items": [
   {
    "id": "carms-spg-trees",
@@ -557,8 +557,8 @@
    "body": "Carmarthenshire County Council",
    "sector": "local",
    "status": "open",
-   "deadline": "2027-11-02",
-   "time": "Council page still shows 2 November 2027 at 11:59pm (checked 26 October 2026). This may be a typing error for 2026; not confirmed.",
+   "deadline": "2026-11-30",
+   "time": "Closes 30 November 2026 (council consultation list, checked 30 November 2026; the earlier 2027 date was a typing error). The item page earlier gave 11:59pm.",
    "topics": [
     "services",
     "schools"
@@ -602,7 +602,7 @@
    "cy": {
     "title": "Asesiad Digonolrwydd Gofal Plant 2027 i 2032",
     "body": "Cyngor Sir Gâr",
-    "time": "Mae tudalen y cyngor yn dal i ddangos 2 Tachwedd 2027 am 11:59pm (gwiriwyd 26 Hydref 2026). Efallai mai camgymeriad teipio am 2026 yw hyn; heb ei gadarnhau.",
+    "time": "Yn cau 30 Tachwedd 2026 (rhestr ymgynghoriadau'r cyngor, gwiriwyd 30 Tachwedd 2026; camgymeriad teipio oedd y dyddiad 2027 cynt). Roedd tudalen yr eitem yn nodi 11:59pm yn gynharach.",
     "plain": "Mae'r cyngor yn gwirio a oes digon o ofal plant ar draws y sir, nawr ac yn y dyfodol.",
     "detail": "Agorodd 21 Awst 2026. Asesiad statudol o dan Ddeddf Gofal Plant 2006. Mae'n edrych ar fylchau mewn gofal plant, recriwtio staff, lleoedd cyfrwng Cymraeg a gofal i blant ag anghenion dysgu ychwanegol. Cyfweliadau a grwpiau ffocws drwy wahoddiad yn bennaf, gyda Place Group; arolygon ar-lein i gyflogwyr a phobl ifanc.",
     "how": "Defnyddiwch y ffurflen ar-lein, neu cymerwch ran os cewch wahoddiad i gyfweliad neu grŵp ffocws.",
@@ -835,9 +835,9 @@
    "title": "Proposed merger of Meddygfa'r Sarn, Pontyates, with Meddygfa Minafon, Kidwelly",
    "body": "Hywel Dda University Health Board",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-11-29",
-   "time": "Opened Monday 2 November 2026; closes Sunday 29 November 2026 (closing time not stated)",
+   "time": "closed Sunday 29 November 2026; outcome not yet published",
    "topics": [
     "services"
    ],
@@ -880,7 +880,7 @@
    "cy": {
     "title": "Cynnig i uno Meddygfa'r Sarn, Pontiets, â Meddygfa Minafon, Cydweli",
     "body": "Bwrdd Iechyd Prifysgol Hywel Dda",
-    "time": "Agorodd ddydd Llun 2 Tachwedd 2026; yn cau ddydd Sul 29 Tachwedd 2026 (amser cau heb ei nodi)",
+    "time": "daeth i ben ddydd Sul 29 Tachwedd 2026; canlyniad heb ei gyhoeddi eto",
     "plain": "Mae'r bwrdd iechyd eisiau i feddygfa Pontiets ymuno â'r practis yng Nghydweli. Byddai Pontiets yn aros ar agor bob diwrnod o'r wythnos waith o 9am tan 3pm. Gallwch roi eich barn nawr.",
     "detail": "Mae Panel Practisau Gwag y bwrdd iechyd yn argymell bod Meddygfa'r Sarn yn uno ei rhestr cleifion â Meddygfa Minafon, practis a reolir gan y bwrdd iechyd yng Nghydweli. O dan y cynnig, byddai Meddygfa'r Sarn ar agor bob diwrnod o'r wythnos waith o 9am tan 3pm gyda chlinigau meddyg teulu a nyrs bob dydd; byddai apwyntiadau brys ar ôl 3pm yng Nghydweli. Byddai Meddygfa Minafon yn aros ar agor 8am tan 6.30pm a changen Trimsaran 9am tan 4pm. Digwyddiad galw heibio: dydd Gwener 20 Tachwedd 2026, 1.30pm tan 6.30pm, Neuadd Les Pontiets, Heol y Meinciau, SA15 5TR. Digwyddiad ar-lein: dydd Mawrth 24 Tachwedd 2026 am 6.30pm (e-bostiwch hyweldda.engagement@wales.nhs.uk am ddolen). Nid oes penderfyniad terfynol wedi'i wneud; disgwylir i adroddiad fynd i'r Bwrdd ym mis Ionawr 2027.",
     "how": "Llenwch yr holiadur ar wefan Dweud eich Dweud y bwrdd iechyd, e-bostiwch ask.hdd@wales.nhs.uk, ffoniwch 0300 303 8322 (opsiwn 5), defnyddiwch y ffurflenni papur ym Meddygfa'r Sarn, Meddygfa Minafon neu Feddygfa Trimsaran, neu dywedwch wrth Llais.",
@@ -1062,18 +1062,18 @@
    "title": "Future of stroke services: acute stroke unit at Glangwili only",
    "body": "Hywel Dda University Health Board",
    "sector": "local",
-   "status": "decision",
+   "status": "closed",
    "deadline": "2026-11-26",
-   "time": "Consultation closed 26 July 2026; board decision expected 26 November 2026",
+   "time": "Board approved the plan on Thursday 26 November 2026; changes will take several years",
    "topics": [
     "services"
    ],
-   "plain": "The health board wants one 24-hour stroke unit at Glangwili, Carmarthen. Prince Philip Hospital in Llanelli would assess and treat, then transfer patients.",
-   "detail": "Second-phase consultation ran 28 May to 26 July 2026. Preferred option: 24-hour acute stroke and rehabilitation unit at Glangwili; rehab unit at Bronglais; treat-and-transfer at Bronglais, Prince Philip and Withybush. Board says over 700 questionnaires and over 3,000 people engaged. Board papers said take-up was lower in Carmarthenshire. Ambulances still go to the nearest suitable hospital. Swansea Bay News reports the decision is due at the 26 November board meeting. Llanelli Town Council called for Prince Philip's unit to be strengthened instead. Findings published 16 November 2026: more than 3,000 people took part in the second phase, and of 745 who answered whether the preferred plan would improve standards and safety, 517 disagreed and 176 agreed (Herald.Wales).",
-   "how": "Consultation closed. You can watch the November board meeting or join Siarad Iechyd / Talking Health (hyweldda.engagement@wales.nhs.uk, 0300 303 8322 option 5) for the final report.",
+   "plain": "The health board has agreed one 24-hour specialist stroke unit at Glangwili, Carmarthen. Prince Philip Hospital in Llanelli will assess and treat stroke patients, then transfer those who need specialist in-patient care.",
+   "detail": "Second-phase consultation ran 28 May to 26 July 2026. Preferred option: 24-hour acute stroke and rehabilitation unit at Glangwili; rehab unit at Bronglais; treat-and-transfer at Bronglais, Prince Philip and Withybush. Board says over 700 questionnaires and over 3,000 people engaged. Board papers said take-up was lower in Carmarthenshire. Ambulances still go to the nearest suitable hospital. Swansea Bay News reports the decision is due at the 26 November board meeting. Llanelli Town Council called for Prince Philip's unit to be strengthened instead. Findings published 16 November 2026: more than 3,000 people took part in the second phase, and of 745 who answered whether the preferred plan would improve standards and safety, 517 disagreed and 176 agreed (Herald.Wales). Outcome: on 26 November 2026 a majority of board members backed the preferred model (BBC Wales; one independent member, Rhodri Evans, did not support it). Bronglais, Prince Philip and Withybush become treat-and-transfer units; Bronglais keeps a rehabilitation role. Reports say nothing changes yet and implementation is expected to take several years. Swansea Bay News reports the Carmarthenshire Council leader is taking the fight over Llanelli's stroke unit to the Health Minister.",
+   "how": "Consultation closed and the decision is made. Questions to Siarad Iechyd / Talking Health (hyweldda.engagement@wales.nhs.uk, 0300 303 8322 option 5), or contact your Member of the Senedd.",
    "url": "https://hduhb.nhs.wales/stroke-consultation/",
    "urlLabel": "See the consultation page",
-   "src": "https://swanseabaynews.com/llanelli-prince-philips-stroke-beds-are-now-four-months-from-a-decision/",
+   "src": "https://swanseabaynews.com/llanelli-stroke-patients-to-go-to-glangwili-as-board-backs-plan",
    "a": {
     "people": [
      [
@@ -1107,10 +1107,10 @@
    "cy": {
     "title": "Dyfodol gwasanaethau strôc: uned strôc acíwt yng Nglangwili yn unig",
     "body": "Bwrdd Iechyd Prifysgol Hywel Dda",
-    "time": "Daeth yr ymgynghoriad i ben 26 Gorffennaf 2026; disgwylir penderfyniad y bwrdd ar 26 Tachwedd 2026",
-    "plain": "Mae'r bwrdd iechyd eisiau un uned strôc 24 awr yng Nglangwili, Caerfyrddin. Byddai Ysbyty Tywysog Philip yn Llanelli yn asesu a thrin cleifion, ac yna'n eu trosglwyddo.",
-    "detail": "Cynhaliwyd ail gam yr ymgynghoriad o 28 Mai i 26 Gorffennaf 2026. Yr opsiwn a ffefrir: uned strôc acíwt ac adsefydlu 24 awr yng Nglangwili; uned adsefydlu ym Mronglais; trin a throsglwyddo ym Mronglais, Ysbyty Tywysog Philip a Llwynhelyg. Mae'r bwrdd yn dweud bod dros 700 o holiaduron wedi dod i law a bod dros 3,000 o bobl wedi cymryd rhan. Dywedodd papurau'r bwrdd fod llai wedi ymateb yn Sir Gâr. Bydd ambiwlansys yn dal i fynd i'r ysbyty addas agosaf. Mae Swansea Bay News yn adrodd y bydd y penderfyniad yng nghyfarfod y bwrdd ar 26 Tachwedd. Galwodd Cyngor Tref Llanelli am gryfhau'r uned yn Ysbyty Tywysog Philip yn lle hynny. Cyhoeddwyd y canfyddiadau ar 16 Tachwedd 2026: cymerodd mwy na 3,000 o bobl ran yn yr ail gam, ac o'r 745 a atebodd a fyddai'r cynllun a ffefrir yn gwella safonau a diogelwch, roedd 517 yn anghytuno a 176 yn cytuno (Herald.Wales).",
-    "how": "Mae'r ymgynghoriad ar gau. Gallwch wylio cyfarfod y bwrdd ym mis Tachwedd neu ymuno â Siarad Iechyd / Talking Health (hyweldda.engagement@wales.nhs.uk, 0300 303 8322 opsiwn 5) i gael yr adroddiad terfynol.",
+    "time": "Cymeradwyodd y bwrdd y cynllun ddydd Iau 26 Tachwedd 2026; bydd y newidiadau'n cymryd sawl blwyddyn",
+    "plain": "Mae'r bwrdd iechyd wedi cytuno ar un uned strôc arbenigol 24 awr yng Nglangwili, Caerfyrddin. Bydd Ysbyty Tywysog Philip yn Llanelli yn asesu a thrin cleifion strôc, ac yna'n trosglwyddo'r rhai sydd angen gofal arbenigol fel cleifion mewnol.",
+    "detail": "Cynhaliwyd ail gam yr ymgynghoriad o 28 Mai i 26 Gorffennaf 2026. Yr opsiwn a ffefrir: uned strôc acíwt ac adsefydlu 24 awr yng Nglangwili; uned adsefydlu ym Mronglais; trin a throsglwyddo ym Mronglais, Ysbyty Tywysog Philip a Llwynhelyg. Mae'r bwrdd yn dweud bod dros 700 o holiaduron wedi dod i law a bod dros 3,000 o bobl wedi cymryd rhan. Dywedodd papurau'r bwrdd fod llai wedi ymateb yn Sir Gâr. Bydd ambiwlansys yn dal i fynd i'r ysbyty addas agosaf. Mae Swansea Bay News yn adrodd y bydd y penderfyniad yng nghyfarfod y bwrdd ar 26 Tachwedd. Galwodd Cyngor Tref Llanelli am gryfhau'r uned yn Ysbyty Tywysog Philip yn lle hynny. Cyhoeddwyd y canfyddiadau ar 16 Tachwedd 2026: cymerodd mwy na 3,000 o bobl ran yn yr ail gam, ac o'r 745 a atebodd a fyddai'r cynllun a ffefrir yn gwella safonau a diogelwch, roedd 517 yn anghytuno a 176 yn cytuno (Herald.Wales). Canlyniad: ar 26 Tachwedd 2026 cefnogodd y rhan fwyaf o aelodau'r bwrdd y model a ffefrir (BBC Cymru; nid oedd un aelod annibynnol, Rhodri Evans, yn ei gefnogi). Bydd Bronglais, Ysbyty Tywysog Philip a Llwynhelyg yn dod yn unedau trin a throsglwyddo; bydd Bronglais yn cadw rôl adsefydlu. Mae adroddiadau'n dweud nad oes dim yn newid eto a bod disgwyl i'r gwaith gymryd sawl blwyddyn. Mae Swansea Bay News yn adrodd bod arweinydd Cyngor Sir Gâr yn mynd â'r frwydr dros uned strôc Llanelli at y Gweinidog Iechyd.",
+    "how": "Mae'r ymgynghoriad ar gau ac mae'r penderfyniad wedi'i wneud. Cwestiynau i Siarad Iechyd / Talking Health (hyweldda.engagement@wales.nhs.uk, 0300 303 8322 opsiwn 5), neu cysylltwch â'ch Aelod o'r Senedd.",
     "urlLabel": "Gweld tudalen yr ymgynghoriad",
     "a": {
      "people": [
@@ -2239,18 +2239,18 @@
    "title": "Gorseinon Hospital: make the move of 30 beds to Singleton permanent",
    "body": "Swansea Bay University Health Board",
    "sector": "local",
-   "status": "decision",
+   "status": "closed",
    "deadline": "2026-11-26",
-   "time": "Engagement closed 26 October 2026. Board asked to decide on Thursday 26 November 2026 (item due 11.30am)",
+   "time": "Board made the move permanent on Thursday 26 November 2026",
    "topics": [
     "services"
    ],
-   "plain": "The health board wants to keep Gorseinon Hospital's 30 in-patient beds at Singleton for good. Most people who responded opposed this; the board decides on 26 November 2026.",
-   "detail": "Public engagement ran 7 September to 26 October 2026. Board papers for 26 November 2026, as reported by Swansea Bay News, say more than four in five survey respondents opposed the permanent move and around one in eight backed it; a Save our Hospital petition with 1,151 verified signatures was handed in. The board argues about 95% of patients in the beds came from elsewhere and that Singleton offers round-the-clock doctors. Gorseinon would stay open as a community health hub. If the board agrees, affected staff go through formal consultation.",
-   "how": "Engagement closed. You can watch the public board meeting on 26 November 2026; papers are on the health board website.",
+   "plain": "The health board has made the move of Gorseinon Hospital's 30 in-patient beds to Singleton permanent. It says the total number of beds is not cut and Gorseinon will develop more community health services.",
+   "detail": "Public engagement ran 7 September to 26 October 2026. Board papers for 26 November 2026, as reported by Swansea Bay News, say more than four in five survey respondents opposed the permanent move and around one in eight backed it; a Save our Hospital petition with 1,151 verified signatures was handed in. The board argues about 95% of patients in the beds came from elsewhere and that Singleton offers round-the-clock doctors. Gorseinon would stay open as a community health hub. If the board agrees, affected staff go through formal consultation. Outcome: on 26 November 2026 the board made the temporary transfer permanent 'for patient safety reasons outlined by senior clinicians'. It says the overall number of beds is not reduced and it will work with the local community on proposals to build on the services already at Gorseinon Hospital (health board news release).",
+   "how": "Engagement closed and the decision is made. A recording of the board meeting is to be published on the health board website.",
    "url": "https://sbuhb.nhs.wales/about-us/our-health-board/engaging-with-us/engagement-consultation/have-your-say-on-gorseinon-hospitals-future-role/",
    "urlLabel": "Engagement page",
-   "src": "https://swanseabaynews.com/gorseinon-hospital-temporary-30-bed-loss-could-be-made-permanent/",
+   "src": "https://sbuhb.nhs.wales/news/swansea-bay-health-news/health-board-approves-the-transfer-of-beds-from-gorseinon-to-singleton/",
    "a": {
     "people": [
      [
@@ -2284,10 +2284,10 @@
    "cy": {
     "title": "Ysbyty Gorseinon: gwneud symud 30 gwely i Singleton yn barhaol",
     "body": "Bwrdd Iechyd Prifysgol Bae Abertawe",
-    "time": "Daeth yr ymgysylltu i ben 26 Hydref 2026. Gofynnir i'r bwrdd benderfynu ddydd Iau 26 Tachwedd 2026 (yr eitem am 11.30am)",
-    "plain": "Mae'r bwrdd iechyd am gadw 30 gwely cleifion mewnol Ysbyty Gorseinon yn Singleton yn barhaol. Roedd y rhan fwyaf o'r rhai a ymatebodd yn erbyn hyn; mae'r bwrdd yn penderfynu ar 26 Tachwedd 2026.",
-    "detail": "Cynhaliwyd ymgysylltu cyhoeddus o 7 Medi i 26 Hydref 2026. Mae papurau'r bwrdd ar gyfer 26 Tachwedd 2026, fel yr adroddwyd gan Swansea Bay News, yn dweud bod mwy na phedwar o bob pump o ymatebwyr yr arolwg yn erbyn y symud parhaol a thua un o bob wyth o'i blaid; cyflwynwyd deiseb Save our Hospital gyda 1,151 o lofnodion wedi'u dilysu. Mae'r bwrdd yn dadlau bod tua 95% o'r cleifion yn y gwelyau yn dod o rywle arall a bod meddygon ar gael bob awr yn Singleton. Byddai Gorseinon yn aros ar agor fel canolfan iechyd gymunedol. Os bydd y bwrdd yn cytuno, bydd staff yr effeithir arnynt yn mynd drwy ymgynghoriad ffurfiol.",
-    "how": "Mae'r ymgysylltu wedi cau. Gallwch wylio cyfarfod cyhoeddus y bwrdd ar 26 Tachwedd 2026; mae'r papurau ar wefan y bwrdd iechyd.",
+    "time": "Gwnaeth y bwrdd y symud yn barhaol ddydd Iau 26 Tachwedd 2026",
+    "plain": "Mae'r bwrdd iechyd wedi gwneud symud 30 gwely cleifion mewnol Ysbyty Gorseinon i Singleton yn barhaol. Mae'n dweud nad yw cyfanswm y gwelyau'n cael ei dorri ac y bydd Gorseinon yn datblygu mwy o wasanaethau iechyd cymunedol.",
+    "detail": "Cynhaliwyd ymgysylltu cyhoeddus o 7 Medi i 26 Hydref 2026. Mae papurau'r bwrdd ar gyfer 26 Tachwedd 2026, fel yr adroddwyd gan Swansea Bay News, yn dweud bod mwy na phedwar o bob pump o ymatebwyr yr arolwg yn erbyn y symud parhaol a thua un o bob wyth o'i blaid; cyflwynwyd deiseb Save our Hospital gyda 1,151 o lofnodion wedi'u dilysu. Mae'r bwrdd yn dadlau bod tua 95% o'r cleifion yn y gwelyau yn dod o rywle arall a bod meddygon ar gael bob awr yn Singleton. Byddai Gorseinon yn aros ar agor fel canolfan iechyd gymunedol. Os bydd y bwrdd yn cytuno, bydd staff yr effeithir arnynt yn mynd drwy ymgynghoriad ffurfiol. Canlyniad: ar 26 Tachwedd 2026 gwnaeth y bwrdd y trosglwyddiad dros dro yn barhaol 'am resymau diogelwch cleifion a amlinellwyd gan uwch glinigwyr'. Mae'n dweud nad yw cyfanswm y gwelyau'n lleihau ac y bydd yn gweithio gyda'r gymuned leol ar gynigion i adeiladu ar y gwasanaethau sydd eisoes yn Ysbyty Gorseinon (datganiad newyddion y bwrdd iechyd).",
+    "how": "Mae'r ymgysylltu wedi cau ac mae'r penderfyniad wedi'i wneud. Bydd recordiad o gyfarfod y bwrdd yn cael ei gyhoeddi ar wefan y bwrdd iechyd.",
     "urlLabel": "Tudalen yr ymgysylltu",
     "a": {
      "people": [
@@ -2985,9 +2985,9 @@
    "title": "Draft taxi and private hire licensing policy",
    "body": "Neath Port Talbot Council",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-11-26",
-   "time": "12 noon",
+   "time": "closed 26 November 2026 at 12 noon; outcome not yet published",
    "topics": [
     "travel",
     "services"
@@ -2996,7 +2996,7 @@
    "detail": "Listed on the council's consultations page; closes 12 noon on Thursday 26 November 2026. The draft policy document is dated August 2026. The opening date is not published, and the specific changes have not been checked here, so read the draft policy before responding.",
    "how": "Fill in the online survey.",
    "url": "https://online1.snapsurveys.com/Interview/7beebb3b-1634-4074-9eff-5e01b159a18b",
-   "urlLabel": "Have your say",
+   "urlLabel": "See the consultation page",
    "src": "https://www.npt.gov.uk/council/have-your-say/consultations/",
    "a": {
     "people": [
@@ -3027,11 +3027,11 @@
    "cy": {
     "title": "Polisi trwyddedu tacsis a cherbydau hurio preifat drafft",
     "body": "Cyngor Castell-nedd Port Talbot",
-    "time": "12 hanner dydd",
+    "time": "daeth i ben 26 Tachwedd 2026 am 12 hanner dydd; canlyniad heb ei gyhoeddi eto",
     "plain": "Mae'r cyngor yn gofyn am farn ar ei reolau drafft diwygiedig ar gyfer trwyddedu tacsis a cherbydau hurio preifat.",
     "detail": "Wedi'i restru ar dudalen ymgynghoriadau'r cyngor; yn cau am 12 hanner dydd ddydd Iau 26 Tachwedd 2026. Mae'r ddogfen bolisi ddrafft wedi'i dyddio Awst 2026. Nid yw'r dyddiad agor wedi'i gyhoeddi, ac nid yw'r newidiadau penodol wedi'u gwirio yma, felly darllenwch y polisi drafft cyn ymateb.",
     "how": "Llenwch yr arolwg ar-lein.",
-    "urlLabel": "Dweud eich dweud",
+    "urlLabel": "Gweld tudalen yr ymgynghoriad",
     "a": {
      "people": [
       "Teithwyr tacsis a cherbydau hurio preifat"
@@ -3189,7 +3189,7 @@
    "sector": "local",
    "status": "decision",
    "deadline": "2027-11-30",
-   "time": "Full Council to vote on 25 November 2026 on a new timetable; Deposit Plan consultation now proposed for November to December 2027. The date used to sort this card is a placeholder, not a deadline.",
+   "time": "Full Council was due to vote on 25 November 2026 on a new timetable that would push the Deposit Plan past the May 2027 elections; the result was not confirmed in sources checked on 30 November. The date used to sort this card is a placeholder, not a deadline.",
    "topics": [
     "homes",
     "nature"
@@ -3229,7 +3229,7 @@
    "cy": {
     "title": "Oedi i Gynllun Datblygu Lleol Newydd Castell-nedd Port Talbot",
     "body": "Cyngor Castell-nedd Port Talbot",
-    "time": "Y Cyngor llawn i bleidleisio ar 25 Tachwedd 2026 ar amserlen newydd; cynigir ymgynghori ar y Cynllun Adneuo rhwng Tachwedd a Rhagfyr 2027. Dyddiad dros dro yw'r dyddiad a ddefnyddir i drefnu'r cerdyn hwn, nid dyddiad cau.",
+    "time": "Roedd y Cyngor llawn i fod i bleidleisio ar 25 Tachwedd 2026 ar amserlen newydd a fyddai'n gohirio'r Cynllun Adneuo tan ar ôl etholiadau Mai 2027; ni chadarnhawyd y canlyniad yn y ffynonellau a wiriwyd ar 30 Tachwedd. Dyddiad dros dro yw'r dyddiad a ddefnyddir i drefnu'r cerdyn hwn, nid dyddiad cau.",
     "plain": "Mae cynllun newydd Castell-nedd Port Talbot ar gyfer cartrefi a defnydd tir wedi llithro eto. Mae'r cyngor bellach yn cynnig ymgynghori ar y drafft llawn ym mis Tachwedd a Rhagfyr 2027, ar ôl etholiadau'r cyngor ym mis Mai 2027, a'i fabwysiadu ym mis Rhagfyr 2028.",
     "detail": "Roedd disgwyl i'r ymgynghoriad ar y Cynllun Adneuo fod rhwng Tachwedd a Rhagfyr 2025, yna fe'i symudwyd i aeaf 2026. Ar 21 Hydref 2026 cymeradwyodd y Cabinet amserlen ddiwygiedig i'r Cyngor llawn: ymgynghoriad Adneuo Tachwedd i Ragfyr 2027, archwiliad Mai i Fedi 2028, mabwysiadu Rhagfyr 2028 (mae'r cyngor yn dweud mai canllaw yw'r dyddiadau diweddarach). Mae'r cynllun presennol yn dod i ben ar 31 Rhagfyr 2026, yn ôl Swansea Bay News. Ymhlith y rhesymau mae ardaloedd cadwraeth morol, amcanestyniadau aelwydydd mwy diweddar a chostau adeiladu. Mae'r Cyngor llawn yn cyfarfod ar 25 Tachwedd 2026; os cytunir, bydd yr amserlen yn mynd at Lywodraeth Cymru i'w chymeradwyo.",
     "how": "Dim ar agor. Dilynwch dudalen newyddion diweddaraf y CDLlN.",
@@ -3255,9 +3255,9 @@
    "title": "Towy Usk grid connection: updated route and new monopole design",
    "body": "Green GEN Cymru",
    "sector": "private",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-11-24",
-   "time": "Closes 11.59pm on Tuesday 24 November 2026 (non-statutory consultation, opened 6 October)",
+   "time": "closed 24 November 2026 at 11.59pm; Green GEN Cymru plans a statutory consultation before applying (no date published)",
    "topics": [
     "energy",
     "nature"
@@ -3266,7 +3266,7 @@
    "detail": "Green GEN Cymru (sister company of Bute Energy) opened its third non-statutory consultation on 6 October 2026. Changes since spring 2024 include an updated route alignment, a new monopole design (around 22m tall, per Swansea Bay News) across Sections 2 to 5, revised construction compounds and access, a switching station moved from Section 1 to Section 4, and a longer underground cable in Section 5 through the Llanarthne area. Drop-in events include Llanarthney Community Hall (Wed 21 Oct, 12:30 to 5:30pm) and Llandeilo Fawr Civic Hall (Thu 22 Oct, 9:30am to 2:30pm). The project is expected to go to Planning and Environment Decisions Wales as a Development of National Significance later; no application has been made yet as far as we could find. CPRW and Llandovery campaigners oppose overhead lines and want undergrounding.",
    "how": "Use the online feedback form or interactive map on the project website, email info@greengentowyusk.com, call freephone 0800 3777 339, or go to a drop-in event. Quote pole or monopole reference numbers for location-specific comments.",
    "url": "https://greengencymru.com/towy_usk/overview/",
-   "urlLabel": "Have your say",
+   "urlLabel": "See the consultation page",
    "src": "https://www.greengentowyusk.com/",
    "a": {
     "people": [
@@ -3305,11 +3305,11 @@
    "cy": {
     "title": "Cysylltiad grid Towy Usk: llwybr wedi'i ddiweddaru a dyluniad polyn sengl newydd",
     "body": "Green GEN Cymru",
-    "time": "Yn cau am 11.59pm ddydd Mawrth 24 Tachwedd 2026 (ymgynghoriad anstatudol, agorodd 6 Hydref)",
+    "time": "daeth i ben 24 Tachwedd 2026 am 11.59pm; mae Green GEN Cymru yn bwriadu cynnal ymgynghoriad statudol cyn gwneud cais (dim dyddiad wedi'i gyhoeddi)",
     "plain": "Mae cwmni eisiau adeiladu llinell bŵer 132kV tua 98km o hyd o fferm wynt arfaethedig ym Mhowys i lawr Dyffryn Tywi i is-orsaf newydd ger Llandyfaelog. Mae'n gofyn am farn ar lwybr wedi'i newid, gyda pholion dur sengl tal ar ran helaeth ohono a darn hirach o dan y ddaear ger Llanarthne.",
     "detail": "Agorodd Green GEN Cymru (chwaer-gwmni Bute Energy) ei drydydd ymgynghoriad anstatudol ar 6 Hydref 2026. Ymhlith y newidiadau ers gwanwyn 2024 mae llwybr wedi'i ddiweddaru, dyluniad polyn sengl newydd (tua 22m o uchder, yn ôl Swansea Bay News) ar draws Adrannau 2 i 5, compowndiau adeiladu a mynediad diwygiedig, gorsaf newid wedi'i symud o Adran 1 i Adran 4, a chebl tanddaearol hirach yn Adran 5 drwy ardal Llanarthne. Mae'r digwyddiadau galw heibio yn cynnwys Neuadd Gymuned Llanarthne (dydd Mercher 21 Hydref, 12:30 i 5:30pm) a Neuadd Ddinesig Llandeilo Fawr (dydd Iau 22 Hydref, 9:30am i 2:30pm). Disgwylir i'r prosiect fynd i Benderfyniadau Cynllunio ac Amgylchedd Cymru fel Datblygiad o Arwyddocâd Cenedlaethol yn nes ymlaen; hyd y gwyddom, does dim cais wedi'i wneud eto. Mae CPRW ac ymgyrchwyr Llanymddyfri yn gwrthwynebu llinellau uwchben ac eisiau i'r cyfan fynd o dan y ddaear.",
     "how": "Defnyddiwch y ffurflen adborth ar-lein neu'r map rhyngweithiol ar wefan y prosiect, e-bostiwch info@greengentowyusk.com, ffoniwch 0800 3777 339 (am ddim), neu ewch i ddigwyddiad galw heibio. Dyfynnwch rifau cyfeirnod y polion ar gyfer sylwadau am leoliad penodol.",
-    "urlLabel": "Dweud eich dweud",
+    "urlLabel": "Gweld tudalen yr ymgynghoriad",
     "a": {
      "people": [
       "Effaith weledol polion 22m ar gartrefi a golygfeydd yn Nyffryn Tywi (ymgyrchwyr)",
@@ -4673,6 +4673,78 @@
      ]
     }
    }
+  },
+  {
+   "id": "gowerton-school-rebuild-pac",
+   "title": "Rebuild of Gowerton School: plans out for comment before a planning application",
+   "body": "Swansea Council (pre-application consultation run by Asbri Planning)",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2026-12-22",
+   "time": "Comments by 22 December 2026 (from Swansea Bay News; closing time not stated). Drop-in sessions on Wednesday 2 December 2026",
+   "topics": [
+    "schools"
+   ],
+   "plain": "Swansea Council plans a new three-storey building for Gowerton School, costing more than £47m, and wants comments before it applies for planning permission. The school would stay at 1,200 pupils.",
+   "detail": "Swansea Bay News (25 November 2026) reports a three-storey block at the back of the site, 38m from the nearest Park Road homes. Blocks A, B and D would be demolished, including the 1940 former grammar school building. Four bat species roost in Block A, so Natural Resources Wales permission is needed. Staff parking off Cecil Road (95 spaces); Park Road widened to 5.5m with 18 visitor spaces. Work would start in January 2028, with the new building in use from September 2029. No change to staffing. Swansea Council's website blocks automated reading, so this card relies on the news report.",
+   "how": "Visit a drop-in on Wednesday 2 December 2026 (Gowerton Library, Mansel Street, 10am to 1pm; or the school, 3.30pm to 7pm). Email mail@asbriplanning.co.uk or write to Asbri Planning, Suite D, 1st Floor, 220 High Street, Swansea SA1 1NW by 22 December 2026.",
+   "url": "https://swanseabaynews.com/gowerton-first-look-at-47m-school-rebuild-as-plans-go-on-show",
+   "urlLabel": "Read the news report and how to comment",
+   "src": "https://swanseabaynews.com/gowerton-first-look-at-47m-school-rebuild-as-plans-go-on-show",
+   "a": {
+    "people": [
+     [
+      "Pupils, parents and school staff",
+      1
+     ],
+     [
+      "Neighbours on Park Road and Cecil Road",
+      1
+     ]
+    ],
+    "groups": [
+     [
+      "Swansea Council planners",
+      0
+     ]
+    ],
+    "wildlife": [
+     [
+      "Four bat species roosting in a building to be demolished",
+      1
+     ]
+    ],
+    "systems": [
+     [
+      "New school building and parking changes",
+      1
+     ]
+    ]
+   },
+   "cy": {
+    "title": "Ailadeiladu Ysgol Gyfun Tre-gŵyr: cynlluniau ar gael i roi sylwadau cyn cais cynllunio",
+    "body": "Cyngor Abertawe (ymgynghoriad cyn ymgeisio a gynhelir gan Asbri Planning)",
+    "time": "Sylwadau erbyn 22 Rhagfyr 2026 (o Swansea Bay News; amser cau heb ei nodi). Sesiynau galw heibio ddydd Mercher 2 Rhagfyr 2026",
+    "plain": "Mae Cyngor Abertawe yn bwriadu codi adeilad tri llawr newydd i Ysgol Gyfun Tre-gŵyr, a fydd yn costio mwy na £47m, ac mae am gael sylwadau cyn gwneud cais am ganiatâd cynllunio. Byddai'r ysgol yn aros yn 1,200 o ddisgyblion.",
+    "detail": "Mae Swansea Bay News (25 Tachwedd 2026) yn adrodd am floc tri llawr yng nghefn y safle, 38m o'r tai agosaf ar Park Road. Byddai blociau A, B a D yn cael eu dymchwel, gan gynnwys adeilad yr hen ysgol ramadeg o 1940. Mae pedair rhywogaeth o ystlumod yn clwydo ym mloc A, felly mae angen caniatâd Cyfoeth Naturiol Cymru. Parcio i staff oddi ar Cecil Road (95 lle); lledu Park Road i 5.5m gyda 18 lle i ymwelwyr. Byddai'r gwaith yn dechrau ym mis Ionawr 2028, a'r adeilad newydd yn cael ei ddefnyddio o fis Medi 2029. Dim newid i nifer y staff. Mae gwefan Cyngor Abertawe yn rhwystro darllen awtomatig, felly mae'r cerdyn hwn yn dibynnu ar yr adroddiad newyddion.",
+    "how": "Ewch i sesiwn galw heibio ddydd Mercher 2 Rhagfyr 2026 (Llyfrgell Tre-gŵyr, Mansel Street, 10am i 1pm; neu'r ysgol, 3.30pm i 7pm). E-bostiwch mail@asbriplanning.co.uk neu ysgrifennwch at Asbri Planning, Suite D, 1st Floor, 220 High Street, Swansea SA1 1NW erbyn 22 Rhagfyr 2026.",
+    "urlLabel": "Darllen yr adroddiad newyddion a sut i roi sylwadau",
+    "a": {
+     "people": [
+      "Disgyblion, rhieni a staff yr ysgol",
+      "Cymdogion ar Park Road a Cecil Road"
+     ],
+     "groups": [
+      "Swyddogion cynllunio Cyngor Abertawe"
+     ],
+     "wildlife": [
+      "Pedair rhywogaeth o ystlumod yn clwydo mewn adeilad i'w ddymchwel"
+     ],
+     "systems": [
+      "Adeilad ysgol newydd a newidiadau parcio"
+     ]
+    }
+   }
   }
  ],
  "petitions": [
@@ -4944,21 +5016,19 @@
   "https://democracy.carmarthenshire.gov.wales/mgEPetitionListDisplay.aspx?bcr=1": "E-ddeisebau Cyngor Sir Gâr",
   "https://npt.moderngov.co.uk/": "Cyfarfodydd Cyngor Castell-nedd Port Talbot (Cabinet 21 Hydref: Ystalyfera Bro Dur)"
  },
- "collected": "23 November 2026",
- "collected_cy": "23 Tachwedd 2026",
- "watch_note": "No charity or non-profit consultation was found open on 23 November 2026. The National Botanic Garden of Wales, National Trust Dinefwr and the Wildlife Trust of South and West Wales were not checked in depth.",
- "watch_note_cy": "Ni chafwyd hyd i ymgynghoriad gan elusen neu gorff dielw ar agor ar 23 Tachwedd 2026. Ni chafodd Gardd Fotaneg Genedlaethol Cymru, Dinefwr (yr Ymddiriedolaeth Genedlaethol) nac Ymddiriedolaeth Natur De a Gorllewin Cymru eu gwirio'n fanwl.",
- "empty_charity": "No charity or non-profit consultation was found open on 23 November 2026. Try the places to watch.",
- "empty_charity_cy": "Ni chafwyd hyd i ymgynghoriad gan elusen neu gorff dielw ar agor ar 23 Tachwedd 2026. Rhowch gynnig ar y lleoedd i'w gwylio.",
+ "collected": "30 November 2026",
+ "collected_cy": "30 Tachwedd 2026",
+ "watch_note": "No charity or non-profit consultation was found open on 30 November 2026. The National Botanic Garden of Wales, National Trust Dinefwr and the Wildlife Trust of South and West Wales were not checked in depth.",
+ "watch_note_cy": "Ni chafwyd hyd i ymgynghoriad gan elusen neu gorff dielw ar agor ar 30 Tachwedd 2026. Ni chafodd Gardd Fotaneg Genedlaethol Cymru, Dinefwr (yr Ymddiriedolaeth Genedlaethol) nac Ymddiriedolaeth Natur De a Gorllewin Cymru eu gwirio'n fanwl.",
+ "empty_charity": "No charity or non-profit consultation was found open on 30 November 2026. Try the places to watch.",
+ "empty_charity_cy": "Ni chafwyd hyd i ymgynghoriad gan elusen neu gorff dielw ar agor ar 30 Tachwedd 2026. Rhowch gynnig ar y lleoedd i'w gwylio.",
  "status": {
-  "hduhb-stroke-services": "Board decides 26 November",
   "a48-cross-hands-pensarn-safety": "Measures to be announced",
   "carms-car-park-charges": "Parking orders to come",
   "ammanford-poundstretcher-demolition": "Demolition check pending",
   "swansea-ldp2-deposit": "Not open yet",
   "npt-rldp-delay": "Timetable delayed",
-  "pencoed-ganol-solar-dns": "Awaiting Welsh Ministers",
-  "sbuhb-gorseinon-hospital": "Board decides 26 November"
+  "pencoed-ganol-solar-dns": "Awaiting Welsh Ministers"
  },
  "place": {
   "carms-four-village-schools-closure": [
@@ -5154,6 +5224,7 @@
    "llandeilo",
    "llanelli"
   ],
-  "gorseinon-old-school-homes-pac": "swansea"
+  "gorseinon-old-school-homes-pac": "swansea",
+  "gowerton-school-rebuild-pac": "swansea"
  }
 }
