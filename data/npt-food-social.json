@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,7 +27,7 @@
  },
  "posts_fetched": {
   "oldest": "2026-11-19",
-  "newest": "2026-11-30"
+  "newest": "2026-12-01"
  },
  "counts": {
   "api_responses": 733,
@@ -35,7 +35,7 @@
   "comments_read": 611,
   "food_and_drink_posts": 1857,
   "listing_rows": 286,
-  "listing_rows_forward": 47,
+  "listing_rows_forward": 44,
   "recurring_fixtures": 11,
   "venues_ranked": 72,
   "closed_venues": 2,
@@ -43,57 +43,6 @@
   "facebook_pages": 107
  },
  "listings": [
-  {
-   "date": "2026-11-30",
-   "venue": "Cadno Lounge",
-   "towns": [
-    "Neath"
-   ],
-   "time": "6pm",
-   "price": null,
-   "detail": "🎄✨ CHRISTMAS WREATH MAKING AT CADNO! ✨🎄 Get into the festive spirit and join us for a lovely evening of Christmas creativity! ❤️ Come along on Monday 30th November at 6pm and create your very own Christmas wreath to take",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/cadnolounge/posts/pfbid02N72jXBobvJWyDzAznSfWWzMu4JosvCkeiaXDTZ1dYrnoXvLKFWHGAV3hLMSepLm7l",
-   "posted": "2026-11-08",
-   "date_inferred": false,
-   "date_text": "30th November",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-11-30",
-   "venue": "Ruta Kitchen",
-   "towns": [
-    "Neath"
-   ],
-   "time": "8:30am",
-   "price": "£8.99",
-   "detail": "Lunch is sorted! 🍝 Chicken & Mushroom Pasta: linguine with pan-fried chicken breast, sautéed mushrooms and fresh spinach in a creamy sauce. Just £8.99. Freshly cooked to order at Ruta Kitchen. Eat in, take away or order ",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/photo.php?fbid=122202462008804239&set=a.122094090194804239&type=3",
-   "posted": "2026-11-25",
-   "date_inferred": true,
-   "date_text": "Monday",
-   "recurring": false,
-   "needs_check": true
-  },
-  {
-   "date": "2026-11-30",
-   "venue": "The Crown and Sceptre Inn Cadoxton",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "And our festive menu is finally here🎄🎉 Come and join us between the 30th of November and the 22nd of December to try our lovely Christmas Fayre menu at 🎄The Crown and Sceptre Inn Cadoxton 🎄 💥 please note that bookings, d",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02MAkcqE4WgLwJCrDnF1QkYgDDR2xKYnTDAVmA3spocoBCMjFyRiUmyehzNDTSqHUUl&id=61557396391147",
-   "posted": "2026-11-18",
-   "date_inferred": false,
-   "date_text": "30th of November",
-   "recurring": false,
-   "needs_check": false
-  },
   {
    "date": "2026-12-01",
    "venue": "Cwmdu Inn, Shop and Post Office",
@@ -1176,8 +1125,8 @@
    ]
   },
   {
-   "venue": "The Crown Skewen",
-   "total_mentions": 16,
+   "venue": "Le Bistro",
+   "total_mentions": 9,
    "independent_mentions": 7,
    "platforms": [
     "Facebook",
@@ -1186,8 +1135,8 @@
    ]
   },
   {
-   "venue": "Le Bistro",
-   "total_mentions": 9,
+   "venue": "The Crown Skewen",
+   "total_mentions": 16,
    "independent_mentions": 7,
    "platforms": [
     "Facebook",
@@ -1422,7 +1371,7 @@
    ]
   },
   {
-   "venue": "Dillwyn Arms",
+   "venue": "The Dillwyn Arms",
    "total_mentions": 13,
    "independent_mentions": 4,
    "platforms": [
@@ -1432,7 +1381,7 @@
    ]
   },
   {
-   "venue": "The Dillwyn Arms",
+   "venue": "Dillwyn Arms",
    "total_mentions": 13,
    "independent_mentions": 4,
    "platforms": [
@@ -1590,15 +1539,6 @@
    ]
   },
   {
-   "venue": "Fusion Pizza",
-   "total_mentions": 3,
-   "independent_mentions": 3,
-   "platforms": [
-    "Facebook",
-    "TikTok"
-   ]
-  },
-  {
    "venue": "Green Dragon",
    "total_mentions": 3,
    "independent_mentions": 3,
@@ -1609,7 +1549,16 @@
    ]
   },
   {
-   "venue": "Rolling Mill",
+   "venue": "Fusion Pizza",
+   "total_mentions": 3,
+   "independent_mentions": 3,
+   "platforms": [
+    "Facebook",
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "The Rolling Mill",
    "total_mentions": 4,
    "independent_mentions": 3,
    "platforms": [
@@ -1619,7 +1568,7 @@
    ]
   },
   {
-   "venue": "The Rolling Mill",
+   "venue": "Rolling Mill",
    "total_mentions": 4,
    "independent_mentions": 3,
    "platforms": [
@@ -1665,7 +1614,7 @@
    ]
   },
   {
-   "venue": "The Bryncoch Inn",
+   "venue": "Bryncoch Inn",
    "total_mentions": 6,
    "independent_mentions": 3,
    "platforms": [
@@ -1674,7 +1623,7 @@
    ]
   },
   {
-   "venue": "Bryncoch Inn",
+   "venue": "The Bryncoch Inn",
    "total_mentions": 6,
    "independent_mentions": 3,
    "platforms": [
