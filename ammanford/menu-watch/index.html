@@ -1,4 +1,4 @@
-<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-MhcnkKqZOhFAB1Kxf+RmnP2QTWUP+PsXzXqQTk903Wg=' 'sha256-S51jqP6zfJPh1fGHN/TRJj9NR9yrReAMBnYLV1xHbjo=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-hn5XXooBChi8hkaBuLjr+K/PBobEviHbjlralNK4bKo=' 'sha256-yT0mm7qbFwCSs6sJ+AUvuNTkXczl05kCCDQbvkOnKE4=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
+<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-MhcnkKqZOhFAB1Kxf+RmnP2QTWUP+PsXzXqQTk903Wg=' 'sha256-S51jqP6zfJPh1fGHN/TRJj9NR9yrReAMBnYLV1xHbjo=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-aZbcopr4fLu9Ipu0tkr9oc5EovmcmUXyz5U6vxRncbI=' 'sha256-yT0mm7qbFwCSs6sJ+AUvuNTkXczl05kCCDQbvkOnKE4=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
 var SCHEME=/^\s*([a-z][a-z0-9+.\-]*):/i,HREF={http:1,https:1,mailto:1,tel:1},SRC={http:1,https:1,blob:1};
 function okUrl(v,isSrc){var c=String(v).replace(/[\u0000- ]/g,""),m=SCHEME.exec(c);if(!m)return true;var s=m[1].toLowerCase();
 if(isSrc&&s==="data")return /^data:image\//i.test(c);return !!(isSrc?SRC:HREF)[s];}
@@ -46,7 +46,7 @@ New menus > Places > What people say > Complaints > Most-shared posts. Large typ
 html{-webkit-text-size-adjust:100%;scroll-padding-top:150px}
 body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.6 var(--body);padding-inline:16px}
 :root.big{font-size:122.2%}
-.wrap{max-width:1040px;margin-inline:auto;padding-block:20px 64px;display:flex;flex-direction:column;gap:40px}
+.wrap{max-width:1240px;margin-inline:auto;padding-block:20px 64px;display:flex;flex-direction:column;gap:40px}
 .wrap>*{min-width:0}
 a{color:var(--accent);text-underline-offset:3px}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
@@ -99,7 +99,6 @@ border:2px solid var(--accent);background:var(--surface);color:var(--accent);fon
 .mini .l{font-weight:700}
 .mini .d{color:var(--ink-2);font-size:.95rem}
 
-@media (max-width:760px){.filters{position:static}}
 .filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);padding-block:12px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
 .towns{display:flex;flex-wrap:wrap;gap:8px;padding:2px}
 .tbtn{flex:none;min-height:52px;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:var(--surface);font-weight:700;cursor:pointer;max-width:100%}
@@ -120,8 +119,80 @@ border:2px solid var(--accent);background:var(--surface);color:var(--accent);fon
 .more .whenpick input{flex:0 1 auto}
 .hrs{margin:0;padding:0;list-style:none;font-size:.95rem}
 .hrs li[aria-current]{font-weight:700}
-@media (max-width:640px){.filters{position:static}.more select{flex:1 1 45%}}
+@media (max-width:640px){.more select{flex:1 1 45%}}
 
+section[hidden]{display:none}
+.qrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.qrow>input{flex:1 1 200px;min-width:0;min-height:52px;padding:8px 14px;border-radius:12px;border:2px solid var(--line);background:var(--surface)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.fmore>summary{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:8px 16px;border:2px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;cursor:pointer;list-style:none}
+.fmore>summary::-webkit-details-marker{display:none}
+.fmore[open]>summary{border-color:var(--accent)}
+.fmore>.fbody{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.fmore[open]{flex-basis:100%}
+.factions{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+.fstate{display:flex;flex-direction:column;gap:8px}
+@media (max-width:760px){.filters:has(.fmore[open]){position:static}}
+@media (min-width:761px){.fmore>summary{display:none}.fmore>.fbody{margin-top:0}.fmore{flex-basis:100%}}
+.layout{display:flex;flex-direction:column;gap:40px}
+.colmain{display:flex;flex-direction:column;gap:24px;min-width:0}
+.colmain .headline{grid-template-columns:minmax(0,1fr)}
+.colmain .minis{grid-template-rows:none;grid-template-columns:1fr 1fr}
+.colmain .glance{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.feature{background:var(--surface);border:2px solid var(--new);border-radius:var(--r);padding:20px 22px}
+.feature .bignew{border:0;padding:0;background:none}
+.feature .cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
+.feature .mcard{background:var(--bg)}
+@media (min-width:1000px){
+.layout{display:grid;grid-template-columns:minmax(320px,380px) minmax(0,1fr);gap:28px;align-items:start}
+.feature{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow-y:auto}
+.feature .bignew{grid-template-columns:minmax(0,1fr)}
+.feature .cards{grid-template-columns:minmax(0,1fr)}
+.headline{grid-template-columns:minmax(0,1fr)}
+.minis{grid-template-rows:none;grid-template-columns:1fr 1fr}
+}
+@media (max-height:600px){.filters{position:static}.feature{position:static;max-height:none;overflow:visible}}
+.plist.pcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px;background:none;border:0}
+article.place{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+article.place h3.pname{font-size:1.2rem;scroll-margin-top:170px}
+article.place h3.pname:focus{outline:3px solid var(--accent);outline-offset:3px}
+.ptoday{font-weight:700}
+.ptoday.shut{color:var(--ink-2);font-weight:600}
+.psay{font-size:1rem}
+.psay b{font-weight:700}
+.pfold>summary{display:inline-flex;align-items:center;gap:8px;min-height:48px;color:var(--accent);font-weight:700;cursor:pointer;list-style:none}
+.pfold>summary::-webkit-details-marker{display:none}
+.pfold>summary .chev{width:22px;height:22px}
+.pfold[open]>summary .chev{transform:rotate(180deg)}
+.pfold ul{margin:4px 0 0;padding-left:1.1em;display:flex;flex-direction:column;gap:6px}
+.pfold li{overflow-wrap:anywhere}
+.pfold li a{display:inline-flex;align-items:center;min-height:44px}
+.pfold>div{display:flex;flex-direction:column;gap:8px;padding-top:4px}
+.viewbtn{min-height:44px;margin-left:8px;padding:4px 12px;border-radius:999px;border:2px solid var(--accent);background:var(--surface);color:var(--accent);font-weight:700;cursor:pointer}
+.mcard .viewbtn{margin:0;align-self:flex-start;min-height:52px;padding:10px 20px}
+.rate small.old{font-weight:700}
+dialog.viewer{max-width:min(960px,96vw);width:100%;max-height:94vh;border:0;border-radius:var(--r);padding:16px;background:var(--surface);color:var(--ink)}
+dialog.viewer::backdrop{background:rgba(0,0,0,.7)}
+.viewer .vbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
+.viewer h2{font-size:1.2rem}
+.viewer img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px;background:var(--sunk)}
+.viewer p{margin-top:10px}
+.mixfold>summary{display:flex;align-items:center;gap:10px;min-height:52px;cursor:pointer;list-style:none}
+.mixfold>summary::-webkit-details-marker{display:none}
+.mixfold[open] .chev{transform:rotate(180deg)}
+.mixrows{display:flex;flex-direction:column;gap:10px;margin:12px 0}
+.mixrow{display:grid;grid-template-columns:9em minmax(0,1fr) 3em;gap:10px;align-items:center}
+.mixbar{display:flex;height:26px;border-radius:6px;overflow:hidden;background:var(--sunk)}
+.mixbar i{display:block;height:100%}
+.mixrow .n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.mixkey{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:1rem;color:var(--ink-2);margin:0;padding:0;list-style:none}
+.mixkey li{display:inline-flex;align-items:center;gap:6px}
+.mixkey i{display:inline-block;width:16px;height:16px;border-radius:4px}
+.k0{background:var(--new)}.k1{background:var(--accent)}.k2{background:var(--good)}.k3{background:var(--ink-2)}
+.mixtable{border-collapse:collapse;font-size:1rem;margin-top:8px}
+.mixtable th,.mixtable td{text-align:left;padding:6px 12px 6px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.mixtable td.num,.mixtable th.num{text-align:right;font-variant-numeric:tabular-nums}
+.mixwrap{overflow-x:auto}
 section{display:flex;flex-direction:column;gap:16px;scroll-margin-top:150px}
 .gfold{margin:12px 0 18px}.gfold>summary{display:flex;align-items:center;min-height:48px;padding:8px 16px;border:2px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;cursor:pointer}
 .gfold[open]>summary{margin-bottom:12px}
@@ -282,12 +353,19 @@ body{padding-bottom:88px}
 
 <figure class="hero" id="hero" aria-labelledby="htown"><span class="htown" id="htown">All of the Ammanford area</span><span id="hcred"></span></figure>
 
-<div class="headline" aria-label="This week in numbers">
+<div class="layout">
+<section id="new" class="feature" aria-labelledby="h-new">
+<div class="shead"><h2 id="h-new">New menus this week</h2><span class="count" id="c-new"></span></div>
 <div class="bignew">
 <div><div class="n" id="k-new">0</div><div class="l" id="k-new-l">new menus this week</div><div class="d" id="k-new-d"></div></div>
 <div><svg class="weeks" id="weeks" role="img" aria-labelledby="weeks-t"><title id="weeks-t">New menus each week</title></svg><details class="weekstable"><summary>Show the numbers</summary><table><thead><tr><th scope="col">Week starting</th><th scope="col">New menus</th></tr></thead><tbody id="weeks-rows"></tbody></table></details></div>
-<a class="btn" href="#new">See the new menus</a>
 </div>
+<div class="cards" id="newcards"></div>
+<button type="button" class="btn moreBtn" id="more-new" hidden></button>
+</section>
+
+<div class="colmain">
+<div class="headline" aria-label="This week in numbers">
 <div class="minis">
 <div class="mini"><div class="n" id="k-places">0</div><div><div class="l">places serving food</div><div class="d" id="k-places-d"></div></div></div>
 <div class="mini"><div class="n" id="k-menus">0</div><div><div class="l">menus you can open</div><div class="d">links to each venue's own menu</div></div></div>
@@ -296,6 +374,11 @@ body{padding-bottom:88px}
 
 <details class="gfold" id="gfold"><summary>At a glance: narrow the list by type, town, hygiene or rating</summary><div class="glance" id="glance" role="group" aria-label="Press a bar to show only those places"></div></details>
 <div class="filters" role="region" aria-label="Choose what to show">
+<div class="qrow">
+<label for="q" class="vh">Search places and menus</label>
+<input type="search" id="q" placeholder="Search names, food and menus" autocomplete="off">
+<details class="fmore" id="fmore"><summary><span>Town and filters</span><span id="fmore-n"></span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+<div class="fbody">
 <div class="towns" role="group" aria-label="Town" id="towns"></div>
 <div class="more">
 <label for="f-type">Type of place</label>
@@ -305,30 +388,30 @@ body{padding-bottom:88px}
 <label for="f-when">When</label>
 <select id="f-when"><option value="any">Any time</option><option value="now">Open now</option><option value="pick">Open on a day and time…</option></select>
 <span class="whenpick" id="whenpick" hidden><label for="f-day">Day</label><select id="f-day"><option value="0">Monday</option><option value="1">Tuesday</option><option value="2">Wednesday</option><option value="3">Thursday</option><option value="4">Friday</option><option value="5">Saturday</option><option value="6">Sunday</option></select><label for="f-time">Time</label><input type="time" id="f-time" value="19:00" step="900"></span>
-<label for="q">Search places and menus</label>
-<input type="search" id="q" placeholder="Search names, food and menus" autocomplete="off">
+</div>
+<div class="factions">
 <button type="button" class="reset" id="reset" hidden>Show everything</button>
 <button type="button" class="reset" id="copylink">Copy a link to this view</button>
 <input type="text" id="linkbox" readonly hidden aria-label="Link to this view">
 </div>
+</div>
+</details>
+</div>
+</div>
+<div class="fstate">
 <div class="showing" id="showing" aria-live="polite"></div>
 <div class="fchips" id="fchips" role="group" aria-label="Filters in use. Press one to remove it"></div>
 </div>
-
-<section id="new" aria-labelledby="h-new">
-<div class="shead"><h2 id="h-new">New menus this week</h2><span class="count" id="c-new"></span></div>
-<div class="cards" id="newcards"></div>
-<button type="button" class="btn moreBtn" id="more-new" hidden></button>
-</section>
 
 <section id="places" aria-labelledby="h-places">
 <div class="shead"><h2 id="h-places">Places and their ratings</h2><span class="count" id="c-places"></span></div>
 <div class="sortrow"><label for="sort">Order by</label>
 <select id="sort"><option value="ta">Best reviewed first</option><option value="name">Name, A to Z</option><option value="menus">Most menus first</option></select></div>
-<p class="sub">Tap a place to see its food hygiene rating, review scores, what people say about it, and its menus.</p>
-<div class="plist" id="plist"></div>
+<div class="plist pcards" id="plist"></div>
 <button type="button" class="btn moreBtn" id="more-places" hidden></button>
 </section>
+</div>
+</div>
 
 <section id="buzz" aria-labelledby="h-buzz">
 <div class="shead"><h2 id="h-buzz">What people are saying</h2><span class="count" id="c-buzz"></span></div>
@@ -361,6 +444,12 @@ body{padding-bottom:88px}
 <div class="posts" id="ek-posts"></div>
 </section>
 
+<section id="mixs" aria-labelledby="h-mix">
+<details class="mixfold" id="mixfold"><summary><h2 id="h-mix">Menu mix by month</h2><svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+<div id="mix"></div>
+</details>
+</section>
+
 </main>
 <footer class="notes">
 <h2>How this is put together</h2>
@@ -372,6 +461,13 @@ body{padding-bottom:88px}
 <p id="buzznote"></p>
 </footer>
 </div>
+
+<dialog class="viewer" id="viewer" aria-labelledby="viewer-t">
+<div class="vbar"><h2 id="viewer-t">Menu</h2><button type="button" class="btn" id="viewer-x">Close</button></div>
+<img id="viewer-img" alt="">
+<p id="viewer-err" hidden>The picture could not be shown here.</p>
+<p><a id="viewer-a" href="#" target="_blank" rel="noopener">Open the original</a></p>
+</dialog>
 
 <button type="button" class="totop" id="totop" hidden><svg class="ic" aria-hidden="true"><use href="#i-up"/></svg>Back to top</button>
 <script>
@@ -587,6 +683,7 @@ const LX = {
 "Not classified": "Heb ei ddosbarthu",
 "Hygiene {n} out of 5": "Hylendid {n} allan o 5",
 "Hygiene: awaiting inspection": "Hylendid: aros am arolygiad",
+"inspected {t}, over a year ago": "arolygwyd {t}, dros flwyddyn yn ôl",
 "inspected {t}": "arolygwyd {t}",
 "Food Standards Agency hygiene rating": "Sgôr hylendid bwyd yr Asiantaeth Safonau Bwyd",
 "Food Standards Agency hygiene rating, inspected {t}": "Sgôr hylendid bwyd yr Asiantaeth Safonau Bwyd, arolygwyd {t}",
@@ -691,7 +788,27 @@ const LX = {
 "Japanese": "Japaneaidd",
 "Mexican & Tex-Mex": "Mecsicanaidd a Tex-Mex",
 "Open {t} {n}:{n}": "Ar agor {t} {n}:{n}",
-"Open {t} {n}:{n} (places with unknown hours still shown)": "Ar agor {t} {n}:{n} (dangosir lleoedd heb oriau hysbys hefyd)"
+"Open {t} {n}:{n} (places with unknown hours still shown)": "Ar agor {t} {n}:{n} (dangosir lleoedd heb oriau hysbys hefyd)",
+"Town and filters": "Ardal a hidlyddion",
+"({n} on)": "({n} wedi’u dewis)",
+"Open today {t}": "Ar agor heddiw {t}",
+"Closed today": "Ar gau heddiw",
+"Menus ({n})": "Bwydlenni ({n})",
+"Hours, address and news": "Oriau, cyfeiriad a newyddion",
+"Report a wrong detail": "Rhoi gwybod am fanylyn anghywir",
+"View the menu": "Gweld y fwydlen",
+"Menu": "Bwydlen",
+"Close": "Cau",
+"Open the original": "Agor y gwreiddiol",
+"The picture could not be shown here.": "Nid oedd modd dangos y llun yma.",
+"Menu mix by month": "Cymysgedd bwydlenni fesul mis",
+"Main and specials": "Prif fwydlenni a phrydau arbennig",
+"Set menus, events and other": "Bwydlenni gosod, digwyddiadau ac eraill",
+"Month": "Mis",
+"All new menus": "Pob bwydlen newydd",
+"Change from the month before": "Newid ers y mis cynt",
+"The change from one month to the next starts once there are two months of weekly checks (from {t}).": "Bydd y newid o un mis i’r llall yn dechrau pan fydd dau fis o wiriadau wythnosol (o {t} ymlaen).",
+"The monthly mix starts with the next weekly check.": "Bydd y cymysgedd misol yn dechrau gyda’r gwiriad wythnosol nesaf."
 }
 };
 let LANG = "en";
@@ -763,7 +880,8 @@ const k=COMPK.find(([r])=>r.test(c.title+" "+c.text));
 return k?{i:k[1],l:k[2]}:{i:"c-plate",l:"Restaurant"};
 }
 const mini = id => `<svg class="ic" aria-hidden="true"><use href="#${id}"/></svg>`;
-const st = {town:"all", type:"all", hyg:"all", tab:"all", cuisine:"all", when:"any", day:"5", time:"19:00", q:"", sort:"ta", nNew:6, nPlaces:12, nPosts:6};
+const st = {town:"all", type:"all", hyg:"all", tab:"all", cuisine:"all", when:"any", day:"5", time:"19:00", q:"", sort:"ta", nNew:0, nPlaces:12, nPosts:6};
+const NNEW = matchMedia("(min-width:761px)").matches ? 6 : 3; st.nNew = NNEW;
 const DEF = {...st};
 try{ const t=localStorage.getItem("amw-town"); if(TOWNS.some(x=>x[0]===t)) st.town=t; }catch(e){}
 
@@ -816,11 +934,12 @@ return true;
 }
 const townLabel = () => TOWNS.find(t=>t[0]===st.town)[1];
 
+const oldInsp = v => !!(v.fsa && v.fsa.d && (new Date(DATA.generated+"T12:00:00") - new Date(v.fsa.d+"T12:00:00")) > 365*864e5);
 function rates(v, big, plain){
 const out=[];
 if(v.fsa){ const r=v.fsa.r, n=+r;
 const cls = hygCls(r);
-out.push(`<a class="rate ${cls}" href="https://ratings.food.gov.uk/business/${+v.fsa.id}" target="_blank" rel="noopener" title="Food Standards Agency hygiene rating${v.fsa.d?", inspected "+new Date(v.fsa.d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}):""}">${isAwait(r)?"Hygiene: awaiting inspection":isFHIS(r)?"Hygiene: "+esc(r):"Hygiene "+esc(r)+" out of 5"}${v.fsa.d?` <small>inspected ${new Date(v.fsa.d+"T12:00:00").toLocaleDateString("en-GB",{month:"short",year:"numeric"})}</small>`:""}</a>`); }
+out.push(`<a class="rate ${cls}" href="https://ratings.food.gov.uk/business/${+v.fsa.id}" target="_blank" rel="noopener" title="Food Standards Agency hygiene rating${v.fsa.d?", inspected "+new Date(v.fsa.d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}):""}">${isAwait(r)?"Hygiene: awaiting inspection":isFHIS(r)?"Hygiene: "+esc(r):"Hygiene "+esc(r)+" out of 5"}${v.fsa.d?` <small${oldInsp(v)?' class="old"':""}>inspected ${new Date(v.fsa.d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}${oldInsp(v)?", over a year ago":""}</small>`:""}</a>`); }
 if(v.ta && !v.ta.closed && v.ta.r){ const a=v.ta;
 out.push(`<a class="rate${a.r>=4.5&&a.n>=10?" good":""}" href="${esc(taUrl(a)||"#")}" target="_blank" rel="noopener">TripAdvisor ${a.r.toFixed(1)}${a.n!=null?` <small>(${a.n.toLocaleString("en-GB")} reviews)</small>`:""}</a>`); }
 if(v.ta && v.ta.closed) out.push(`<span class="rate bad">TripAdvisor says closed</span>`);
@@ -831,7 +950,7 @@ return out.length ? `<div class="rates">${h}</div>` : (big?`<div class="rates"><
 
 function towns(){
 $("towns").innerHTML = TOWNS.map(([k,l])=>`<button type="button" class="tbtn" data-t="${k}" aria-pressed="${st.town===k}">${esc(l)}</button>`).join("");
-$("towns").querySelectorAll("button").forEach(b=>b.onclick=()=>{ st.town=b.dataset.t; st.q=""; $("q").value=""; st.nNew=6; st.nPlaces=12; st.nPosts=6; try{localStorage.setItem("amw-town",st.town)}catch(e){} render(); });
+$("towns").querySelectorAll("button").forEach(b=>b.onclick=()=>{ st.town=b.dataset.t; st.q=""; $("q").value=""; st.nNew=NNEW; st.nPlaces=12; st.nPosts=6; try{localStorage.setItem("amw-town",st.town)}catch(e){} render(); });
 }
 
 function weeks(){
@@ -886,24 +1005,31 @@ $("newcards").innerHTML = rows.length ? rows.slice(0,st.nNew).map(({m,v})=>`<art
 <div class="where">${esc(v.town)} · ${esc(TYPE[v.type]||v.type)} · ${esc(v.cuisine||"")}</div>
 ${m.valid_dates?`<div class="when">${esc(m.valid_dates)}</div>`:""}
 ${rates(v)}
-${safe(m.url)?ext(m.url,`Open the menu <svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg>`,"btn solid"):""}
+${m.format==="image"&&safe(m.url)?viewBtn(m):safe(m.url)?ext(m.url,`Open the menu <svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg>`,"btn solid"):""}
 </article>`).join("") : `<div class="empty">No new menus in ${esc(townLabel())} this week${(st.type!=="all"||st.hyg!=="all"||st.tab!=="all"||st.cuisine!=="all"||st.when!=="any"||st.q)?" with these choices":""}. Try “All of the Ammanford area” or “Show everything”.</div>`;
 const b=$("more-new"); b.hidden = rows.length<=st.nNew; b.textContent=`Show all ${rows.length} new menus`;
 }
 
+const viewBtn = m => `<button type="button" class="viewbtn" data-img="${esc(m.url)}" data-title="${esc(m.title)}">View the menu</button>`;
+function todayLine(v){
+if(!v.hours) return "";
+const d=nowLondon().d, s=v.hours[DAYS[d]]||[];
+return s.length ? `<p class="ptoday">Open today ${s.map(x=>esc(x[0])+"–"+esc(x[1])).join(", ")}</p>` : `<p class="ptoday shut">Closed today</p>`;
+}
+const reportUrl = v => "mailto:support@baskers.net?subject="+encodeURIComponent(`Menu Watch: wrong detail, ${v.name} (${v.town})`);
 function placeRow(v){
 const say=SAY[v.id], menus=v.menus;
-const ml = menus.map(m=>`<li>${ext(m.url,esc(m.title))}${m.is_new_this_week?` <span class="tag new">New</span>`:""}${m.valid_dates?`<br><span class="pmeta">${esc(m.valid_dates)}</span>`:""}</li>`).join("");
-const fsa = v.fsa ? (isAwait(v.fsa.r) ? "Awaiting first inspection" : `${esc(v.fsa.r)}${isFHIS(v.fsa.r)?"":" out of 5"}${v.fsa.d?", inspected "+new Date(v.fsa.d+"T12:00:00").toLocaleDateString("en-GB",{month:"long",year:"numeric"}):""}`) : "Not found";
-const ta = v.ta ? (v.ta.closed ? "Marked closed" : v.ta.r ? `${v.ta.r.toFixed(1)} out of 5${v.ta.n!=null?` from ${v.ta.n.toLocaleString("en-GB")} reviews`:""}` : "Listed, no reviews yet") : "Not found";
+const ml = menus.map(m=>`<li>${ext(m.url,esc(m.title))}${m.format==="image"&&safe(m.url)?viewBtn(m):""}${m.is_new_this_week?` <span class="tag new">New</span>`:""}${m.valid_dates?`<br><span class="pmeta">${esc(m.valid_dates)}</span>`:""}</li>`).join("");
 const notes = (v.notices||[]).map(n=>`<li>${ext(n.url, esc(n.text||n.note||""))}</li>`).join("");
-return `<details class="place" data-v="${esc(v.id)}"><summary><div class="pwho">${vIcon(v,"sm")}<div><div class="pname">${esc(v.name)}</div><div class="pmeta">${esc(v.town)} · ${esc(TYPE[v.type]||v.type)} · ${esc(v.cuisine||"Not classified")} · ${menus.length} menu${menus.length===1?"":"s"}${v.trading!=="confirmed"?" · check it's open":""}${W&&!v.hours?" · Hours not known":""}</div></div></div><svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg><div class="summ-r">${rates(v,false,true)}</div></summary>
-<div class="pbody">
-<div class="pbox"><h4>${mini("t-star")}Ratings</h4><dl class="dl"><dt>Hygiene</dt><dd>${v.fsa&&v.fsa.id?ext(`https://ratings.food.gov.uk/business/${+v.fsa.id}`,fsa):fsa}</dd><dt>TripAdvisor</dt><dd>${v.ta&&!v.ta.closed&&taUrl(v.ta)?ext(taUrl(v.ta),ta):ta}</dd><dt>OpenTable</dt><dd>${v.ot?ext(v.ot.u,"Bookable online"):"Not listed"}</dd></dl></div>
-<div class="pbox"><h4>${mini("t-clock")}Opening hours</h4>${hoursBox(v)}</div>
-<div class="pbox"><h4>${mini("i-chat")}What people say</h4>${say?`<p class="say">${esc(say.why)}.</p><p class="pmeta">${esc(say.kind)}</p>`:`<p class="pmeta">${hasBuzz?"No social media comments found about this place yet.":"Social media research has not been gathered for this area yet."}</p>`}<div class="links">${ext(v.website,"Website")}${ext(v.social,"Social page")}</div><p class="pmeta">${esc(v.address)}</p></div>
-<div class="pbox"><h4>${mini("t-menu")}Menus</h4>${ml?`<ul>${ml}</ul>`:`<p class="pmeta">No menu found on its own pages.</p>`}${notes?`<h4>News</h4><ul>${notes}</ul>`:""}</div>
-</div></details>`;
+return `<article class="place" data-v="${esc(v.id)}">
+<div class="pwho">${vIcon(v,"sm")}<div><h3 class="pname" tabindex="-1">${esc(v.name)}</h3><div class="pmeta">${esc(v.town)} · ${esc(TYPE[v.type]||v.type)} · ${esc(v.cuisine||"Not classified")} · ${menus.length} menu${menus.length===1?"":"s"}${v.trading!=="confirmed"?" · check it's open":""}${W&&!v.hours?" · Hours not known":""}</div></div></div>
+${todayLine(v)}
+${rates(v,true)}
+${say?`<p class="psay"><b>What people say:</b> ${esc(say.why)}.</p>`:""}
+${ml?`<details class="pfold"><summary>Menus (${menus.length})<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><ul>${ml}</ul></details>`:`<p class="pmeta">No menu found on its own pages.</p>`}
+<details class="pfold"><summary>Hours, address and news<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div>${hoursBox(v)}<p class="pmeta">${esc(v.address)}</p>${notes?`<ul>${notes}</ul>`:""}</div></details>
+<div class="links">${safe(v.website)?ext(v.website,"Website"):""}${safe(v.social)?ext(v.social,"Social page"):""}<a href="${reportUrl(v)}">Report a wrong detail</a></div>
+</article>`;
 }
 function places(){
 const rows=V.filter(v=>v.serves_food!=="no" && inScope(v));
@@ -956,7 +1082,7 @@ const v=BYID[id]; if(!v) return;
 Object.assign(st,{town:townKey(v.town),type:"all",hyg:"all",tab:"all",cuisine:"all",when:"any",q:v.name,nPlaces:1e4});
 syncControls();
 render();
-const d=$("plist").querySelector(`details[data-v="${CSS.escape(id)}"]`)||$("plist").querySelector("details"); if(d){ d.open=true; d.scrollIntoView({block:"start"}); d.querySelector("summary").focus(); }
+const a=$("plist").querySelector(`article[data-v="${CSS.escape(id)}"]`)||$("plist").querySelector("article.place"); if(a){ const h=a.querySelector("h3"); a.scrollIntoView({block:"start"}); h.focus({preventScroll:true}); }
 }
 
 const HERO = {"all": {"f": "https://images.unsplash.com/photo-1516823827591-d59ad9c3ef98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600", "alt": "The Loughor estuary between Llanelli and Swansea, with the hills beyond", "n": "Sean Alabaster", "u": "seanalf"}};
@@ -981,7 +1107,7 @@ $("glance").querySelectorAll(".gbar").forEach(b=>b.onclick=()=>{
 const g=b.dataset.g, k=b.dataset.k; st[g] = st[g]===k ? "all" : k;
 if(g==="type") $("f-type").value = [...$("f-type").options].some(o=>o.value===st.type) ? st.type : "all";
 if(g==="town") try{localStorage.setItem("amw-town",st.town)}catch(e){}
-st.nNew=6; st.nPlaces=12; render();
+st.nNew=NNEW; st.nPlaces=12; render();
 const again = $("glance").querySelector(`.gbar[data-g="${g}"][data-k="${CSS.escape(k)}"]`); if(again) again.focus({preventScroll:true});
 });
 }
@@ -993,7 +1119,7 @@ const got={};
 for(const s of location.hash.slice(1).split("&")){ const i=s.indexOf("="); if(i<1) continue; const k=s.slice(0,i); if(!LINKK.includes(k)) continue;
 let v; try{ v=decodeURIComponent(s.slice(i+1)); }catch(e){ continue; } if(LINKOK[k](v)) got[k]=v; }
 if(!Object.keys(got).length) return false;
-LINKK.forEach(k=>{ st[k]=DEF[k]; }); Object.assign(st, got); st.nNew=6; st.nPlaces=12;
+LINKK.forEach(k=>{ st[k]=DEF[k]; }); Object.assign(st, got); st.nNew=NNEW; st.nPlaces=12;
 return true;
 }
 function toHash(){
@@ -1023,15 +1149,41 @@ const chips=[]; if(st.type!=="all") chips.push(["type",(TYPE[st.type]||st.type)+
 if(st.tab!=="all") chips.push(["tab","TripAdvisor: "+TAB.find(x=>x[0]===st.tab)[1]]); if(st.cuisine!=="all") chips.push(["cuisine",st.cuisine]);
 if(W) chips.push(["when",whenLabel()]); if(st.q) chips.push(["q",`“${st.q}”`]);
 $("fchips").innerHTML = chips.map(([k,l])=>`<button type="button" class="fchip" data-f="${k}" aria-label="Remove filter: ${esc(l)}">${esc(l)} <span aria-hidden="true">✕</span></button>`).join("");
-$("fchips").querySelectorAll("button").forEach((b,i)=>b.onclick=()=>{ st[b.dataset.f]=DEF[b.dataset.f]; st.nNew=6; st.nPlaces=12; syncControls(); render();
+$("fchips").querySelectorAll("button").forEach((b,i)=>b.onclick=()=>{ st[b.dataset.f]=DEF[b.dataset.f]; st.nNew=NNEW; st.nPlaces=12; syncControls(); render();
 const nb=$("fchips").querySelectorAll("button"); (nb[Math.min(i,nb.length-1)]||$("q")).focus(); });
+const non=[st.town!=="all",st.type!=="all",st.cuisine!=="all",!!W].filter(Boolean).length; $("fmore-n").textContent = non ? `(${non} on)` : "";
 newCards(); places(); glance(); buzz();
 toHash();
 }
 
 if(V.filter(v=>v.hours).length < V.length/4){ const w=$("f-when"); w.hidden=true; const l=document.querySelector('label[for="f-when"]'); if(l) l.hidden=true; }
 if(matchMedia("(min-width:761px)").matches) $("gfold").open=true;
-headline(); cuisines(); if(fromHash()) syncControls(); render(); eastKent();
+{ const mq=matchMedia("(min-width:761px)"), f=()=>{ if(mq.matches) $("fmore").open=true; }; f(); mq.addEventListener("change",f); }
+const MIXK = [["Christmas & festive",["festive"]],["Main and specials",["main","specials","weekly","monthly","seasonal"]],["Sunday roast",["sunday-roast"]],["Set menus, events and other",null]];
+function mix(){
+const by={};
+(DATA.history||[]).forEach(h=>{ if(h.kind!=="weekly"||!h.new_by_type) return; const k=h.date.slice(0,7); const m=by[k]=by[k]||[0,0,0,0];
+Object.entries(h.new_by_type).forEach(([t,n])=>{ const i=MIXK.findIndex(x=>x[1]&&x[1].includes(t)); m[i<0?3:i]+=+n||0; }); });
+const ks=Object.keys(by).sort().slice(-12).reverse();
+const mon = k => new Date(k+"-15T12:00:00").toLocaleDateString("en-GB",{month:"long",year:"numeric"});
+if(!ks.length){ $("mix").innerHTML=`<p class="pmeta">The monthly mix starts with the next weekly check.</p>`; return; }
+const max=Math.max(1,...ks.map(k=>by[k].reduce((a,b)=>a+b,0)));
+const next=new Date(ks[0]+"-15T12:00:00"); next.setMonth(next.getMonth()+1);
+$("mix").innerHTML = `<ul class="mixkey">${MIXK.map((x,i)=>`<li><i class="k${i}" aria-hidden="true"></i>${esc(x[0])}</li>`).join("")}</ul>
+<div class="mixrows" aria-hidden="true">${ks.map(k=>{ const m=by[k], t=m.reduce((a,b)=>a+b,0); return `<div class="mixrow"><span>${esc(mon(k))}</span><span class="mixbar" style="width:${Math.max(2,Math.round(t/max*100))}%">${m.map((n,i)=>n?`<i class="k${i}" style="width:${n/(t||1)*100}%"></i>`:"").join("")}</span><span class="n">${t}</span></div>`; }).join("")}</div>
+${ks.length<2?`<p class="pmeta">The change from one month to the next starts once there are two months of weekly checks (from ${esc(mon(next.toISOString().slice(0,7)))}).</p>`:""}
+<div class="mixwrap"><table class="mixtable"><thead><tr><th scope="col">Month</th>${MIXK.map(x=>`<th scope="col" class="num">${esc(x[0])}</th>`).join("")}<th scope="col" class="num">All new menus</th><th scope="col" class="num">Change from the month before</th></tr></thead><tbody>${ks.map((k,i)=>{ const m=by[k], t=m.reduce((a,b)=>a+b,0), p=ks[i+1]?by[ks[i+1]].reduce((a,b)=>a+b,0):null;
+return `<tr><th scope="row">${esc(mon(k))}</th>${m.map(n=>`<td class="num">${n}</td>`).join("")}<td class="num">${t}</td><td class="num">${p==null?"–":(t-p>0?"+":"")+(t-p)}</td></tr>`; }).join("")}</tbody></table></div>`;
+}
+{ const dlg=$("viewer"), img=$("viewer-img"), err=$("viewer-err");
+img.addEventListener("error",()=>{ img.hidden=true; err.hidden=false; });
+document.addEventListener("click",e=>{ const b=e.target.closest("[data-img]"); if(!b) return; const u=safe(b.dataset.img); if(!u) return;
+err.hidden=true; img.hidden=false; img.src=u; img.alt=b.dataset.title||""; $("viewer-t").textContent=b.dataset.title||"Menu"; $("viewer-a").href=u;
+if(typeof dlg.showModal==="function") dlg.showModal(); else window.open(u,"_blank","noopener"); });
+$("viewer-x").onclick=()=>dlg.close();
+dlg.addEventListener("click",e=>{ if(e.target===dlg) dlg.close(); });
+dlg.addEventListener("close",()=>{ img.removeAttribute("src"); }); }
+headline(); cuisines(); if(fromHash()) syncControls(); render(); eastKent(); mix();
 function setLang(l){
 LANG = LX && l===LX.code ? l : "en";
 try{ localStorage.setItem(LX.store, LANG); }catch(e){}

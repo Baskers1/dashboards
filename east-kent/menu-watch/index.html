@@ -1,4 +1,4 @@
-<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-4Nto6LAyUvJsfAnUoSMGkdNmRcAYQb78/mELeGsnCBg=' 'sha256-OOuKNCT32WMX/80Iku11G1HKsELCRLbwILoebShL7zU=' 'sha256-Y+4Il/KMv6v+rZALT7CDGxmQ1FTk60pqOzUevPRDVkE=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-yT0mm7qbFwCSs6sJ+AUvuNTkXczl05kCCDQbvkOnKE4=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
+<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-MhcnkKqZOhFAB1Kxf+RmnP2QTWUP+PsXzXqQTk903Wg=' 'sha256-PqzfKeL1w6DnzwuSzoTKSzjU/Z6zaJzox0NWWAKAWEM=' 'sha256-S51jqP6zfJPh1fGHN/TRJj9NR9yrReAMBnYLV1xHbjo=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-yT0mm7qbFwCSs6sJ+AUvuNTkXczl05kCCDQbvkOnKE4=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
 var SCHEME=/^\s*([a-z][a-z0-9+.\-]*):/i,HREF={http:1,https:1,mailto:1,tel:1},SRC={http:1,https:1,blob:1};
 function okUrl(v,isSrc){var c=String(v).replace(/[\u0000- ]/g,""),m=SCHEME.exec(c);if(!m)return true;var s=m[1].toLowerCase();
 if(isSrc&&s==="data")return /^data:image\//i.test(c);return !!(isSrc?SRC:HREF)[s];}
@@ -19,7 +19,7 @@ else for(var j=0;j<m.addedNodes.length;j++)fixTree(m.addedNodes[j]);}}).observe(
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
 <script>document.documentElement.lang="en";</script>
-<script>try{if(location.hash==="#big"||(location.hash!=="#std"&&localStorage.getItem("lt-bigtext")==="1"))document.documentElement.classList.add("big")}catch(e){}</script>
+<script>try{(function(){var p=location.hash.slice(1).split("&");if(p.indexOf("big")>=0||(p.indexOf("std")<0&&localStorage.getItem("lt-bigtext")==="1"))document.documentElement.classList.add("big")})()}catch(e){}</script>
 <style>
 /* Layout: one calm reading column (max 1040px). Headline number first, one sticky town switch, then
 New menus > Places > What people say > Complaints > Most-shared posts. Large type for readers over 60. */
@@ -46,7 +46,7 @@ New menus > Places > What people say > Complaints > Most-shared posts. Large typ
 html{-webkit-text-size-adjust:100%;scroll-padding-top:150px}
 body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.6 var(--body);padding-inline:16px}
 :root.big{font-size:122.2%}
-.wrap{max-width:1040px;margin-inline:auto;padding-block:20px 64px;display:flex;flex-direction:column;gap:40px}
+.wrap{max-width:1240px;margin-inline:auto;padding-block:20px 64px;display:flex;flex-direction:column;gap:40px}
 .wrap>*{min-width:0}
 a{color:var(--accent);text-underline-offset:3px}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
@@ -66,6 +66,7 @@ border:2px solid var(--accent);background:var(--surface);color:var(--accent);fon
 
 .top{display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:space-between;align-items:flex-start}
 .top>div{min-width:0}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.langs{display:inline-flex;gap:6px}.btn.lang{min-width:6.5em}.btn.lang[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
 .eyebrow{font-weight:700;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
 .stamp{margin-top:8px;color:var(--ink-2)}
 .stamp b{color:var(--ink)}
@@ -98,10 +99,9 @@ border:2px solid var(--accent);background:var(--surface);color:var(--accent);fon
 .mini .l{font-weight:700}
 .mini .d{color:var(--ink-2);font-size:.95rem}
 
-@media (max-width:760px){.filters{position:static}}
 .filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);padding-block:12px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
 .towns{display:flex;flex-wrap:wrap;gap:8px;padding:2px}
-.tbtn{flex:none;min-height:52px;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:var(--surface);font-weight:700;cursor:pointer;white-space:nowrap}
+.tbtn{flex:none;min-height:52px;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:var(--surface);font-weight:700;cursor:pointer;max-width:100%}
 .tbtn:hover{border-color:var(--accent)}
 .tbtn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .more{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
@@ -111,13 +111,88 @@ border:2px solid var(--accent);background:var(--surface);color:var(--accent);fon
 .more select{flex:0 1 auto}
 .reset{background:none;border:0;color:var(--accent);font-weight:700;text-decoration:underline;text-underline-offset:3px;min-height:48px;padding:0 6px;cursor:pointer}
 .showing{color:var(--ink-2);font-size:1rem}
+.fchips{display:flex;flex-wrap:wrap;gap:8px}.fchips:empty{display:none}
+.fchip{min-height:48px;padding:6px 14px;border-radius:999px;border:2px solid var(--accent);background:var(--surface);color:var(--ink);font:inherit;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.fchip:hover{background:var(--line)}
 .whenpick{display:flex;flex-wrap:wrap;gap:10px}
 .whenpick[hidden]{display:none}
 .more .whenpick input{flex:0 1 auto}
 .hrs{margin:0;padding:0;list-style:none;font-size:.95rem}
 .hrs li[aria-current]{font-weight:700}
-@media (max-width:640px){.filters{position:static}.more select{flex:1 1 45%}}
+@media (max-width:640px){.more select{flex:1 1 45%}}
 
+section[hidden]{display:none}
+.qrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.qrow>input{flex:1 1 200px;min-width:0;min-height:52px;padding:8px 14px;border-radius:12px;border:2px solid var(--line);background:var(--surface)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.fmore>summary{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:8px 16px;border:2px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;cursor:pointer;list-style:none}
+.fmore>summary::-webkit-details-marker{display:none}
+.fmore[open]>summary{border-color:var(--accent)}
+.fmore>.fbody{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.fmore[open]{flex-basis:100%}
+.factions{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+.fstate{display:flex;flex-direction:column;gap:8px}
+@media (max-width:760px){.filters:has(.fmore[open]){position:static}}
+@media (min-width:761px){.fmore>summary{display:none}.fmore>.fbody{margin-top:0}.fmore{flex-basis:100%}}
+.layout{display:flex;flex-direction:column;gap:40px}
+.colmain{display:flex;flex-direction:column;gap:24px;min-width:0}
+.colmain .headline{grid-template-columns:minmax(0,1fr)}
+.colmain .minis{grid-template-rows:none;grid-template-columns:1fr 1fr}
+.colmain .glance{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.feature{background:var(--surface);border:2px solid var(--new);border-radius:var(--r);padding:20px 22px}
+.feature .bignew{border:0;padding:0;background:none}
+.feature .cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
+.feature .mcard{background:var(--bg)}
+@media (min-width:1000px){
+.layout{display:grid;grid-template-columns:minmax(320px,380px) minmax(0,1fr);gap:28px;align-items:start}
+.feature{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow-y:auto}
+.feature .bignew{grid-template-columns:minmax(0,1fr)}
+.feature .cards{grid-template-columns:minmax(0,1fr)}
+.headline{grid-template-columns:minmax(0,1fr)}
+.minis{grid-template-rows:none;grid-template-columns:1fr 1fr}
+}
+@media (max-height:600px){.filters{position:static}.feature{position:static;max-height:none;overflow:visible}}
+.plist.pcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px;background:none;border:0}
+article.place{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+article.place h3.pname{font-size:1.2rem;scroll-margin-top:170px}
+article.place h3.pname:focus{outline:3px solid var(--accent);outline-offset:3px}
+.ptoday{font-weight:700}
+.ptoday.shut{color:var(--ink-2);font-weight:600}
+.psay{font-size:1rem}
+.psay b{font-weight:700}
+.pfold>summary{display:inline-flex;align-items:center;gap:8px;min-height:48px;color:var(--accent);font-weight:700;cursor:pointer;list-style:none}
+.pfold>summary::-webkit-details-marker{display:none}
+.pfold>summary .chev{width:22px;height:22px}
+.pfold[open]>summary .chev{transform:rotate(180deg)}
+.pfold ul{margin:4px 0 0;padding-left:1.1em;display:flex;flex-direction:column;gap:6px}
+.pfold li{overflow-wrap:anywhere}
+.pfold li a{display:inline-flex;align-items:center;min-height:44px}
+.pfold>div{display:flex;flex-direction:column;gap:8px;padding-top:4px}
+.viewbtn{min-height:44px;margin-left:8px;padding:4px 12px;border-radius:999px;border:2px solid var(--accent);background:var(--surface);color:var(--accent);font-weight:700;cursor:pointer}
+.mcard .viewbtn{margin:0;align-self:flex-start;min-height:52px;padding:10px 20px}
+.rate small.old{font-weight:700}
+dialog.viewer{max-width:min(960px,96vw);width:100%;max-height:94vh;border:0;border-radius:var(--r);padding:16px;background:var(--surface);color:var(--ink)}
+dialog.viewer::backdrop{background:rgba(0,0,0,.7)}
+.viewer .vbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
+.viewer h2{font-size:1.2rem}
+.viewer img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px;background:var(--sunk)}
+.viewer p{margin-top:10px}
+.mixfold>summary{display:flex;align-items:center;gap:10px;min-height:52px;cursor:pointer;list-style:none}
+.mixfold>summary::-webkit-details-marker{display:none}
+.mixfold[open] .chev{transform:rotate(180deg)}
+.mixrows{display:flex;flex-direction:column;gap:10px;margin:12px 0}
+.mixrow{display:grid;grid-template-columns:9em minmax(0,1fr) 3em;gap:10px;align-items:center}
+.mixbar{display:flex;height:26px;border-radius:6px;overflow:hidden;background:var(--sunk)}
+.mixbar i{display:block;height:100%}
+.mixrow .n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.mixkey{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:1rem;color:var(--ink-2);margin:0;padding:0;list-style:none}
+.mixkey li{display:inline-flex;align-items:center;gap:6px}
+.mixkey i{display:inline-block;width:16px;height:16px;border-radius:4px}
+.k0{background:var(--new)}.k1{background:var(--accent)}.k2{background:var(--good)}.k3{background:var(--ink-2)}
+.mixtable{border-collapse:collapse;font-size:1rem;margin-top:8px}
+.mixtable th,.mixtable td{text-align:left;padding:6px 12px 6px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.mixtable td.num,.mixtable th.num{text-align:right;font-variant-numeric:tabular-nums}
+.mixwrap{overflow-x:auto}
 section{display:flex;flex-direction:column;gap:16px;scroll-margin-top:150px}
 .gfold{margin:12px 0 18px}.gfold>summary{display:flex;align-items:center;min-height:48px;padding:8px 16px;border:2px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;cursor:pointer}
 .gfold[open]>summary{margin-bottom:12px}
@@ -278,12 +353,19 @@ body{padding-bottom:88px}
 
 <figure class="hero" id="hero" aria-labelledby="htown"><span class="htown" id="htown">All of Thanet</span><span id="hcred"></span></figure>
 
-<div class="headline" aria-label="This week in numbers">
+<div class="layout">
+<section id="new" class="feature" aria-labelledby="h-new">
+<div class="shead"><h2 id="h-new">New menus this week</h2><span class="count" id="c-new"></span></div>
 <div class="bignew">
 <div><div class="n" id="k-new">0</div><div class="l" id="k-new-l">new menus this week</div><div class="d" id="k-new-d"></div></div>
 <div><svg class="weeks" id="weeks" role="img" aria-labelledby="weeks-t"><title id="weeks-t">New menus each week</title></svg><details class="weekstable"><summary>Show the numbers</summary><table><thead><tr><th scope="col">Week starting</th><th scope="col">New menus</th></tr></thead><tbody id="weeks-rows"></tbody></table></details></div>
-<a class="btn" href="#new">See the new menus</a>
 </div>
+<div class="cards" id="newcards"></div>
+<button type="button" class="btn moreBtn" id="more-new" hidden></button>
+</section>
+
+<div class="colmain">
+<div class="headline" aria-label="This week in numbers">
 <div class="minis">
 <div class="mini"><div class="n" id="k-places">0</div><div><div class="l">places serving food</div><div class="d" id="k-places-d"></div></div></div>
 <div class="mini"><div class="n" id="k-menus">0</div><div><div class="l">menus you can open</div><div class="d">links to each venue's own menu</div></div></div>
@@ -292,6 +374,11 @@ body{padding-bottom:88px}
 
 <details class="gfold" id="gfold"><summary>At a glance: narrow the list by type, town, hygiene or rating</summary><div class="glance" id="glance" role="group" aria-label="Press a bar to show only those places"></div></details>
 <div class="filters" role="region" aria-label="Choose what to show">
+<div class="qrow">
+<label for="q" class="vh">Search places and menus</label>
+<input type="search" id="q" placeholder="Search names, food and menus" autocomplete="off">
+<details class="fmore" id="fmore"><summary><span>Town and filters</span><span id="fmore-n"></span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+<div class="fbody">
 <div class="towns" role="group" aria-label="Town" id="towns"></div>
 <div class="more">
 <label for="f-type">Type of place</label>
@@ -301,27 +388,30 @@ body{padding-bottom:88px}
 <label for="f-when">When</label>
 <select id="f-when"><option value="any">Any time</option><option value="now">Open now</option><option value="pick">Open on a day and time…</option></select>
 <span class="whenpick" id="whenpick" hidden><label for="f-day">Day</label><select id="f-day"><option value="0">Monday</option><option value="1">Tuesday</option><option value="2">Wednesday</option><option value="3">Thursday</option><option value="4">Friday</option><option value="5">Saturday</option><option value="6">Sunday</option></select><label for="f-time">Time</label><input type="time" id="f-time" value="19:00" step="900"></span>
-<label for="q">Find a place</label>
-<input type="search" id="q" placeholder="Find a place by name" autocomplete="off">
+</div>
+<div class="factions">
 <button type="button" class="reset" id="reset" hidden>Show everything</button>
+<button type="button" class="reset" id="copylink">Copy a link to this view</button>
+<input type="text" id="linkbox" readonly hidden aria-label="Link to this view">
 </div>
+</div>
+</details>
+</div>
+</div>
+<div class="fstate">
 <div class="showing" id="showing" aria-live="polite"></div>
+<div class="fchips" id="fchips" role="group" aria-label="Filters in use. Press one to remove it"></div>
 </div>
-
-<section id="new" aria-labelledby="h-new">
-<div class="shead"><h2 id="h-new">New menus this week</h2><span class="count" id="c-new"></span></div>
-<div class="cards" id="newcards"></div>
-<button type="button" class="btn moreBtn" id="more-new" hidden></button>
-</section>
 
 <section id="places" aria-labelledby="h-places">
 <div class="shead"><h2 id="h-places">Places and their ratings</h2><span class="count" id="c-places"></span></div>
 <div class="sortrow"><label for="sort">Order by</label>
 <select id="sort"><option value="ta">Best reviewed first</option><option value="name">Name, A to Z</option><option value="menus">Most menus first</option></select></div>
-<p class="sub">Tap a place to see its food hygiene rating, review scores, what people say about it, and its menus.</p>
-<div class="plist" id="plist"></div>
+<div class="plist pcards" id="plist"></div>
 <button type="button" class="btn moreBtn" id="more-places" hidden></button>
 </section>
+</div>
+</div>
 
 <section id="buzz" aria-labelledby="h-buzz">
 <div class="shead"><h2 id="h-buzz">What people are saying</h2><span class="count" id="c-buzz"></span></div>
@@ -354,6 +444,12 @@ body{padding-bottom:88px}
 <div class="posts" id="ek-posts"></div>
 </section>
 
+<section id="mixs" aria-labelledby="h-mix">
+<details class="mixfold" id="mixfold"><summary><h2 id="h-mix">Menu mix by month</h2><svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+<div id="mix"></div>
+</details>
+</section>
+
 </main>
 <footer class="notes">
 <h2>How this is put together</h2>
@@ -364,6 +460,13 @@ body{padding-bottom:88px}
 </footer>
 </div>
 
+<dialog class="viewer" id="viewer" aria-labelledby="viewer-t">
+<div class="vbar"><h2 id="viewer-t">Menu</h2><button type="button" class="btn" id="viewer-x">Close</button></div>
+<img id="viewer-img" alt="">
+<p id="viewer-err" hidden>The picture could not be shown here.</p>
+<p><a id="viewer-a" href="#" target="_blank" rel="noopener">Open the original</a></p>
+</dialog>
+
 <button type="button" class="totop" id="totop" hidden><svg class="ic" aria-hidden="true"><use href="#i-up"/></svg>Back to top</button>
 <script>
 (function(){
@@ -372,17 +475,17 @@ function put(v){try{localStorage.setItem(K,v?"1":"0")}catch(e){}}
 function apply(on){h.classList.toggle("big",on);b.setAttribute("aria-pressed",String(on));document.getElementById("aa-l").textContent=on?"Standard text":"Larger text";}
 apply(h.classList.contains("big"));
 b.addEventListener("click",function(){var on=!h.classList.contains("big");apply(on);put(on);});
-addEventListener("hashchange",function(){if(location.hash==="#big"){apply(true);put(true);}else if(location.hash==="#std"){apply(false);put(false);}});
+addEventListener("hashchange",function(){var p=location.hash.slice(1).split("&");if(p.indexOf("big")>=0){apply(true);put(true);}else if(p.indexOf("std")>=0){apply(false);put(false);}});
 })();
 </script>
 <script type="module">
-let DATA, BUZZ;
+let DATA, BUZZ, RAW;
 try {
 const r = await fetch("data.json", {cache: "no-cache"});
 if (!r.ok) throw new Error("data.json returned HTTP " + r.status);
 const j = await r.json();
 if (!j || !j.data || !Array.isArray(j.data.venues) || !j.buzz) throw new Error("data.json is missing its venues or buzz");
-DATA = j.data; BUZZ = j.buzz;
+DATA = j.data; BUZZ = j.buzz; RAW = j;
 } catch (e) {
 const box = document.createElement("div");
 box.setAttribute("role", "alert");
@@ -400,13 +503,54 @@ const fmtDate = iso => new Date(iso+"T12:00:00").toLocaleDateString("en-GB",{wee
 const fmtLong = iso => new Date(iso+"T12:00:00").toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"});
 function nextMonday(iso){ const d=new Date(iso+"T12:00:00"); d.setDate(d.getDate()+(((8-d.getDay())%7)||7)); return d.toISOString().slice(0,10); }
 
+const LX = null;
+let LANG = "en";
+if(LX){ let w="en"; try{ w=localStorage.getItem(LX.store)||"en"; }catch(e){} const hp=location.hash.slice(1).split("&");
+if(hp.includes(LX.code)) w=LX.code; else if(hp.includes("en")) w="en"; LANG = w===LX.code ? w : "en"; }
+const LMAP = LX ? (RAW[LX.code]||{}) : {};
+const LESC = s => s.replace(/[.*+?^$()|[\]\\]/g,"\\$&");
+const LPAT = LX ? Object.keys(LX.ui).filter(k=>/\{[nt]\}/.test(k)).map(k=>[new RegExp("^"+LESC(k).replace(/\{n\}/g,"(\\d[\\d,.]*)").replace(/\{t\}/g,"(.+?)")+"$"), LX.ui[k]]) : [];
+const EN_D=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], EN_M=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const LDATE = new RegExp("^(?:("+EN_D.join("|")+"|"+EN_D.map(d=>d.slice(0,3)).join("|")+") )?(?:(\\d{1,2}) )?("+EN_M.join("|")+"|"+EN_M.map(m=>m.slice(0,3)).join("|")+"|Sept)(?: (\\d{4}))?$");
+const LDAY = new RegExp("^("+EN_D.map(d=>d.slice(0,3)).join("|")+"): (.+)$");
+function trDate(s){
+const m=LDATE.exec(s); if(!m||!(m[2]||m[4])) return null; const D=LX.dates;
+const di=m[1]?EN_D.findIndex(d=>d.startsWith(m[1])):-1, mi=EN_M.findIndex(x=>x.startsWith(m[3].slice(0,3)));
+const long=EN_M.includes(m[3]);
+return [di<0?"":(m[1].length>3?D.dayLong.replace("{d}",D.days[di]):D.daysShort[di]), m[2]||"", long?D.months[mi]:D.monthsShort[mi], m[4]||""].filter(String).join(" ");
+}
+function tr(s, d=0){
+if(!s || d>3) return null;
+const x = Object.prototype.hasOwnProperty.call(LX.ui,s) ? LX.ui[s] : Object.prototype.hasOwnProperty.call(LMAP,s) ? LMAP[s] : null;
+if(x!=null) return x;
+const pm=/^(.+?)([,.;:])$/.exec(s); if(pm){ const y=tr(pm[1],d+1); if(y!=null) return y+pm[2]; }
+if(s.includes(" · ")){ const p=s.split(" · "), q=p.map(y=>tr(y,d+1)); return q.some(v=>v!=null) ? p.map((y,i)=>q[i]??y).join(" · ") : null; }
+const dt=trDate(s); if(dt) return dt;
+const hd=LDAY.exec(s); if(hd){ const i=EN_D.findIndex(z=>z.startsWith(hd[1])); return LX.dates.days[i]+": "+(tr(hd[2],d+1)??hd[2]); }
+for(const [re,w] of LPAT){ const m=re.exec(s); if(m){ const v=m.slice(1).map(y=>/^\d[\d,.]*$/.test(y)?y:(tr(y,d+1)??y)); let i=0; return w.replace(/\{(?:n|t|(\d))\}/g,(_,k)=>v[k!=null?+k:i++]); } }
+return null;
+}
+const LORIG = new WeakMap(), LOATT = new WeakMap(), LATTS = ["aria-label","title","placeholder"];
+function trAll(){
+if(!LX || LANG==="en") return;
+const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT); let n;
+while((n=w.nextNode())){ const p=n.parentNode; if(!p||p.nodeName==="SCRIPT"||p.nodeName==="STYLE"||p.closest(".langs")) continue;
+const v=n.nodeValue, t=v.trim(); if(!t) continue; const x=tr(t); if(x!=null && x!==t){ LORIG.set(n,v); n.nodeValue=v.replace(t,x); } }
+document.body.querySelectorAll("[aria-label],[title],[placeholder]").forEach(e=>{ if(e.closest(".langs")) return; LATTS.forEach(a=>{ const v=e.getAttribute(a); if(!v) return;
+const x=tr(v.trim()); if(x!=null && x!==v){ const o=LOATT.get(e)||{}; o[a]=v; LOATT.set(e,o); e.setAttribute(a,x); } }); });
+}
+function untrAll(){
+const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT); let n;
+while((n=w.nextNode())){ if(LORIG.has(n)){ n.nodeValue=LORIG.get(n); LORIG.delete(n); } }
+document.body.querySelectorAll("[aria-label],[title],[placeholder]").forEach(e=>{ const o=LOATT.get(e); if(o){ for(const a in o) e.setAttribute(a,o[a]); LOATT.delete(e); } });
+}
 const hasBuzz = !!(BUZZ.pulled && BUZZ.pulled["Thanet"]);
 const V = DATA.venues.map(v => ({serves_food:"yes", trading:"confirmed", ...v, menus:(v.menus||[]).map(m => ({format:"html", ...m}))})).map(v => v.serves_food===true ? {...v, serves_food:"yes"} : v);
 const BYID = Object.fromEntries(V.map(v=>[v.id,v]));
 const MAIN = ["Margate","Ramsgate","Broadstairs"];
 const GROUP = {};
-const TOWNS = [["all","All of Thanet"],["Margate","Margate"],["Ramsgate","Ramsgate"],["Broadstairs","Broadstairs"],["villages","Nearby villages"]];
 const townKey = t => GROUP[t] || (MAIN.includes(t) ? t : "villages");
+const TOWNS = [["all","All of Thanet"],["Margate","Margate"],["Ramsgate","Ramsgate"],["Broadstairs","Broadstairs"],["villages","Nearby villages"]].filter(([k])=>k==="all"||DATA.venues.some(v=>townKey(v.town)===k));
 const KIND = {main:"Main menu",seasonal:"Seasonal",weekly:"Weekly",monthly:"Monthly",specials:"Specials","sunday-roast":"Sunday roast","set-menu":"Set menu",festive:"Christmas & festive",event:"Event",other:"Other"};
 const TYPE = {pub:"Pub",restaurant:"Restaurant",cafe:"Café"};
 const FMT = {pdf:"PDF",image:"Picture",social:"Social media post"};
@@ -429,7 +573,9 @@ const k=COMPK.find(([r])=>r.test(c.title+" "+c.text));
 return k?{i:k[1],l:k[2]}:{i:"c-plate",l:"Restaurant"};
 }
 const mini = id => `<svg class="ic" aria-hidden="true"><use href="#${id}"/></svg>`;
-const st = {town:"all", type:"all", hyg:"all", tab:"all", cuisine:"all", when:"any", day:"5", time:"19:00", q:"", sort:"ta", nNew:6, nPlaces:12, nPosts:6};
+const st = {town:"all", type:"all", hyg:"all", tab:"all", cuisine:"all", when:"any", day:"5", time:"19:00", q:"", sort:"ta", nNew:0, nPlaces:12, nPosts:6};
+const NNEW = matchMedia("(min-width:761px)").matches ? 6 : 3; st.nNew = NNEW;
+const DEF = {...st};
 try{ const t=localStorage.getItem("tmw-town"); if(TOWNS.some(x=>x[0]===t)) st.town=t; }catch(e){}
 
 const DAYS=["mon","tue","wed","thu","fri","sat","sun"], DAYN=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
@@ -455,10 +601,20 @@ const rows=DAYS.map((k,i)=>`<li${i===today?' aria-current="date"':""}>${DAYN[i].
 return `<ul class="hrs">${rows}</ul><p class="pmeta">${v.hours_checked?"Checked "+new Date(v.hours_checked+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long"}):""}${v.hours_source?" · "+ext(v.hours_source,"Source"):""}. Check before travelling.</p>`;
 }
 
-const HYG = [["5","5 out of 5"],["4","4 out of 5"],["3-","3 or below"],["await","Awaiting inspection"],["none","No record found"]];
-const hygBand = v => !v.fsa ? "none" : v.fsa.r==="Awaiting" ? "await" : +v.fsa.r>=5 ? "5" : +v.fsa.r>=4 ? "4" : "3-";
+const HYG = [["5","5 out of 5"],["4","4 out of 5"],["3-","3 or below"],["eatsafe","Pass and Eat Safe"],["pass","Pass"],["improve","Improvement required"],["await","Awaiting inspection"],["exempt","Exempt"],["none","No record found"]];
+const FHIS = {"Pass and Eat Safe":"eatsafe","Pass":"pass","Improvement Required":"improve","Exempt":"exempt"};
+const isFHIS = r => Object.prototype.hasOwnProperty.call(FHIS, r);
+const isAwait = r => r==="Awaiting" || r==="Awaiting Inspection";
+const hygBand = v => !v.fsa ? "none" : isAwait(v.fsa.r) ? "await" : isFHIS(v.fsa.r) ? FHIS[v.fsa.r] : +v.fsa.r>=5 ? "5" : +v.fsa.r>=4 ? "4" : "3-";
+const hygCls = r => isAwait(r)||r==="Exempt" ? "" : r==="Improvement Required" ? "bad" : isFHIS(r) ? "good" : +r>=4 ? "good" : +r>=3 ? "mid" : "bad";
 const TAB = [["45","4.5 and above"],["40","4.0 to 4.4"],["35","3.5 to 3.9"],["lt35","Below 3.5"],["none","Not rated or not found"]];
+const taUrl = a => safe(a.u) || (a.i ? `https://www.tripadvisor.co.uk/${a.a?"Attraction":"Restaurant"}_Review-${a.i}-Reviews-x.html` : null);
 const taBand = v => !(v.ta && !v.ta.closed && v.ta.r) ? "none" : v.ta.r>=4.5 ? "45" : v.ta.r>=4 ? "40" : v.ta.r>=3.5 ? "35" : "lt35";
+const fold = s => String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const HAY = new Map();
+const lword = x => LX && x ? x+" "+(LX.ui[x]||LMAP[x]||"") : x;
+const hay = v => { if(!HAY.has(v)) HAY.set(v, fold([v.name, v.town, TYPE[v.type]||v.type, v.cuisine, ...v.menus.map(m=>[m.title, m.valid_dates, KIND[m.type]].map(lword).join(" ")), ...(v.notices||[]).map(n=>n.text||n.note), SAY[v.id]&&SAY[v.id].why].map(lword).join(" \n "))); return HAY.get(v); };
+const matchQ = v => fold(st.q).split(/\s+/).filter(Boolean).every(w=>hay(v).includes(w));
 function inScope(v, skip){
 if(W && openAt(v.hours,W.d,W.m)===false) return false; // unknown hours stay visible
 if(skip!=="town" && st.town!=="all" && townKey(v.town)!==st.town) return false;
@@ -466,18 +622,19 @@ if(skip!=="type" && st.type!=="all" && v.type!==st.type) return false;
 if(skip!=="hyg" && st.hyg!=="all" && hygBand(v)!==st.hyg) return false;
 if(skip!=="tab" && st.tab!=="all" && taBand(v)!==st.tab) return false;
 if(st.cuisine!=="all" && (v.cuisine||"Not classified")!==st.cuisine) return false;
-if(st.q && !(v.name+" "+v.town).toLowerCase().includes(st.q.toLowerCase())) return false;
+if(st.q && !matchQ(v)) return false;
 return true;
 }
 const townLabel = () => TOWNS.find(t=>t[0]===st.town)[1];
 
+const oldInsp = v => !!(v.fsa && v.fsa.d && (new Date(DATA.generated+"T12:00:00") - new Date(v.fsa.d+"T12:00:00")) > 365*864e5);
 function rates(v, big, plain){
 const out=[];
 if(v.fsa){ const r=v.fsa.r, n=+r;
-const cls = r==="Awaiting" ? "" : n>=4 ? "good" : n>=3 ? "mid" : "bad";
-out.push(`<a class="rate ${cls}" href="https://ratings.food.gov.uk/business/${+v.fsa.id}" target="_blank" rel="noopener" title="Food Standards Agency hygiene rating${v.fsa.d?", inspected "+new Date(v.fsa.d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}):""}">${r==="Awaiting"?"Hygiene: awaiting inspection":"Hygiene "+esc(r)+" out of 5"}${v.fsa.d?` <small>inspected ${new Date(v.fsa.d+"T12:00:00").toLocaleDateString("en-GB",{month:"short",year:"numeric"})}</small>`:""}</a>`); }
+const cls = hygCls(r);
+out.push(`<a class="rate ${cls}" href="https://ratings.food.gov.uk/business/${+v.fsa.id}" target="_blank" rel="noopener" title="Food Standards Agency hygiene rating${v.fsa.d?", inspected "+new Date(v.fsa.d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}):""}">${isAwait(r)?"Hygiene: awaiting inspection":isFHIS(r)?"Hygiene: "+esc(r):"Hygiene "+esc(r)+" out of 5"}${v.fsa.d?` <small${oldInsp(v)?' class="old"':""}>inspected ${new Date(v.fsa.d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}${oldInsp(v)?", over a year ago":""}</small>`:""}</a>`); }
 if(v.ta && !v.ta.closed && v.ta.r){ const a=v.ta;
-out.push(`<a class="rate${a.r>=4.5&&a.n>=10?" good":""}" href="https://www.tripadvisor.co.uk/${a.a?"Attraction":"Restaurant"}_Review-${esc(a.i)}-Reviews-x.html" target="_blank" rel="noopener">TripAdvisor ${a.r.toFixed(1)} <small>(${a.n.toLocaleString("en-GB")} reviews)</small></a>`); }
+out.push(`<a class="rate${a.r>=4.5&&a.n>=10?" good":""}" href="${esc(taUrl(a)||"#")}" target="_blank" rel="noopener">TripAdvisor ${a.r.toFixed(1)}${a.n!=null?` <small>(${a.n.toLocaleString("en-GB")} reviews)</small>`:""}</a>`); }
 if(v.ta && v.ta.closed) out.push(`<span class="rate bad">TripAdvisor says closed</span>`);
 if(v.ot && safe(v.ot.u)) out.push(`<a class="rate" href="${esc(v.ot.u)}" target="_blank" rel="noopener">OpenTable${v.ot.r?" "+v.ot.r.toFixed(1):""}</a>`);
 const h = plain ? out.join("").replace(/<a (class="[^"]*")[^>]*>/g,"<span $1>").replace(/<\/a>/g,"</span>") : out.join("");
@@ -486,18 +643,21 @@ return out.length ? `<div class="rates">${h}</div>` : (big?`<div class="rates"><
 
 function towns(){
 $("towns").innerHTML = TOWNS.map(([k,l])=>`<button type="button" class="tbtn" data-t="${k}" aria-pressed="${st.town===k}">${esc(l)}</button>`).join("");
-$("towns").querySelectorAll("button").forEach(b=>b.onclick=()=>{ st.town=b.dataset.t; st.q=""; $("q").value=""; st.nNew=6; st.nPlaces=12; st.nPosts=6; try{localStorage.setItem("tmw-town",st.town)}catch(e){} render(); });
+$("towns").querySelectorAll("button").forEach(b=>b.onclick=()=>{ st.town=b.dataset.t; st.q=""; $("q").value=""; st.nNew=NNEW; st.nPlaces=12; st.nPosts=6; try{localStorage.setItem("tmw-town",st.town)}catch(e){} render(); });
 }
 
 function weeks(){
-const h=DATA.history||[], by={};
-h.slice(1).forEach(x=>{ const d=new Date(x.date+"T12:00:00"), m=new Date(d); m.setDate(d.getDate()-((d.getDay()+6)%7)); const k=m.toISOString().slice(0,10); by[k]=(by[k]||0)+(+x.new_menus||0); });
-return Object.keys(by).sort().map(d=>({d, n:by[d]}));
+const h=DATA.history||[], by={}, cu={};
+h.forEach((x,i)=>{ const kind=x.kind||(i===0?"baseline":"weekly"); if(kind==="baseline") return;
+const d=new Date(x.date+"T12:00:00"), m=new Date(d); m.setDate(d.getDate()-((d.getDay()+6)%7)); const k=m.toISOString().slice(0,10);
+by[k]=(by[k]||0)+(+x.new_menus||0); if(kind==="backfill") cu[k]=(cu[k]||0)+(+x.new_menus||0); });
+return Object.keys(by).sort().map(d=>({d, n:by[d], c:cu[d]||0}));
 }
 function weeklyNote(){
-const wk=weeks(), before=wk.slice(0,-1).slice(-4).map(x=>x.n).sort((a,b)=>a-b);
+const wk=weeks(), before=wk.slice(0,-1).slice(-4).map(x=>x.n-x.c).sort((a,b)=>a-b);
 if(before.length>=2){ const m=before.length%2?before[(before.length-1)/2]:Math.round((before[before.length/2-1]+before[before.length/2])/2);
-return `Usually about ${m} a week. Last week: ${wk.length>1?wk[wk.length-2].n:0}.`; }
+const lw=wk.length>1?wk[wk.length-2]:null, tw=wk[wk.length-1];
+return `${tw&&tw.c?`Includes ${tw.c} from a catch-up search. `:""}Usually about ${m} a week. Last week: ${lw?lw.n:0}${lw&&lw.c?` (${lw.c} from a catch-up search)`:""}.`; }
 const h=DATA.history||[], prev=h.length>1?h[h.length-2]:null;
 return prev ? `${prev.new_menus} the week before (${fmtDate(prev.date)})` : "";
 }
@@ -513,12 +673,12 @@ $("k-menus").textContent = V.reduce((s,v)=>s+v.menus.length,0);
 const wk = weeks(), hh = wk.slice(-6), W=280, H=120, L=8, R=272, slot=(R-L)/6, bw=26, max=Math.max(...hh.map(x=>x.n),1);
 const lab = d => new Date(d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short"});
 $("weeks").setAttribute("viewBox",`0 0 ${W} ${H}`);
-$("weeks").innerHTML = `<title id="weeks-t">New menus each week, last ${hh.length} weeks: ${hh.map(x=>`${lab(x.d)} ${x.n}`).join(", ")}</title><line x1="${L}" x2="${R}" y1="92" y2="92" stroke="var(--ink-2)" stroke-width="1"/>`+hh.map((x,i)=>{ const last=i===hh.length-1, cx=L+(6-hh.length+i)*slot+slot/2, bh=x.n>0?Math.max(3,x.n/max*60):0;
+$("weeks").innerHTML = `<title id="weeks-t">New menus each week, last ${hh.length} weeks: ${hh.map(x=>`${lab(x.d)} ${x.n}${x.c?` including ${x.c} from a catch-up search`:""}`).join(", ")}</title><line x1="${L}" x2="${R}" y1="92" y2="92" stroke="var(--ink-2)" stroke-width="1"/>`+hh.map((x,i)=>{ const last=i===hh.length-1, cx=L+(6-hh.length+i)*slot+slot/2, bh=x.n>0?Math.max(3,x.n/max*60):0;
 return (x.n>0?`<rect x="${(cx-bw/2).toFixed(1)}" y="${(92-bh).toFixed(1)}" width="${bw}" height="${bh.toFixed(1)}" rx="3" fill="${last?"var(--new)":"var(--line)"}" stroke="${last?"var(--new)":"var(--ink-2)"}" stroke-width="1"/>`:`<line x1="${(cx-bw/2).toFixed(1)}" x2="${(cx+bw/2).toFixed(1)}" y1="91" y2="91" stroke="var(--ink-2)" stroke-width="2"/>`)+
 `<text x="${cx.toFixed(1)}" y="${(86-bh).toFixed(1)}" text-anchor="middle" font-size="16" font-weight="700" fill="var(--ink)">${x.n}</text>`; }).join("")+
 (hh.length?`<text x="${(L+(6-hh.length)*slot+slot/2-bw/2).toFixed(1)}" y="112" text-anchor="start" font-size="14" fill="var(--ink-2)">${lab(hh[0].d)}</text><text x="${R}" y="112" text-anchor="end" font-size="14" fill="var(--ink-2)">This week</text>`:"");
 $("weeks").hidden = hh.length < 2;
-$("weeks-rows").innerHTML = wk.slice().reverse().map(x=>`<tr><td>${fmtDate(x.d)}</td><td>${x.n}</td></tr>`).join("");
+$("weeks-rows").innerHTML = wk.slice().reverse().map(x=>`<tr><td>${fmtDate(x.d)}</td><td>${x.n}${x.c?` (${x.c} from a catch-up search)`:""}</td></tr>`).join("");
 const next=nextMonday(DATA.generated), today=new Date().toISOString().slice(0,10);
 $("stamp").innerHTML = `Menus checked <b>${fmtLong(DATA.generated)}</b>. `+(today>next?`<br><span class="late">This week's check is running late</span>`:`Next check <b>${fmtLong(next)}</b>.`);
 }
@@ -538,24 +698,31 @@ $("newcards").innerHTML = rows.length ? rows.slice(0,st.nNew).map(({m,v})=>`<art
 <div class="where">${esc(v.town)} · ${esc(TYPE[v.type]||v.type)} · ${esc(v.cuisine||"")}</div>
 ${m.valid_dates?`<div class="when">${esc(m.valid_dates)}</div>`:""}
 ${rates(v)}
-${safe(m.url)?ext(m.url,`Open the menu <svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg>`,"btn solid"):""}
+${m.format==="image"&&safe(m.url)?viewBtn(m):safe(m.url)?ext(m.url,`Open the menu <svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg>`,"btn solid"):""}
 </article>`).join("") : `<div class="empty">No new menus in ${esc(townLabel())} this week${(st.type!=="all"||st.hyg!=="all"||st.tab!=="all"||st.cuisine!=="all"||st.when!=="any"||st.q)?" with these choices":""}. Try “All of Thanet” or “Show everything”.</div>`;
 const b=$("more-new"); b.hidden = rows.length<=st.nNew; b.textContent=`Show all ${rows.length} new menus`;
 }
 
+const viewBtn = m => `<button type="button" class="viewbtn" data-img="${esc(m.url)}" data-title="${esc(m.title)}">View the menu</button>`;
+function todayLine(v){
+if(!v.hours) return "";
+const d=nowLondon().d, s=v.hours[DAYS[d]]||[];
+return s.length ? `<p class="ptoday">Open today ${s.map(x=>esc(x[0])+"–"+esc(x[1])).join(", ")}</p>` : `<p class="ptoday shut">Closed today</p>`;
+}
+const reportUrl = v => "mailto:support@baskers.net?subject="+encodeURIComponent(`Menu Watch: wrong detail, ${v.name} (${v.town})`);
 function placeRow(v){
 const say=SAY[v.id], menus=v.menus;
-const ml = menus.map(m=>`<li>${ext(m.url,esc(m.title))}${m.is_new_this_week?` <span class="tag new">New</span>`:""}${m.valid_dates?`<br><span class="pmeta">${esc(m.valid_dates)}</span>`:""}</li>`).join("");
-const fsa = v.fsa ? (v.fsa.r==="Awaiting" ? "Awaiting first inspection" : `${esc(v.fsa.r)} out of 5${v.fsa.d?", inspected "+new Date(v.fsa.d+"T12:00:00").toLocaleDateString("en-GB",{month:"long",year:"numeric"}):""}`) : "Not found";
-const ta = v.ta ? (v.ta.closed ? "Marked closed" : v.ta.r ? `${v.ta.r.toFixed(1)} out of 5 from ${v.ta.n.toLocaleString("en-GB")} reviews` : "Listed, no reviews yet") : "Not found";
+const ml = menus.map(m=>`<li>${ext(m.url,esc(m.title))}${m.format==="image"&&safe(m.url)?viewBtn(m):""}${m.is_new_this_week?` <span class="tag new">New</span>`:""}${m.valid_dates?`<br><span class="pmeta">${esc(m.valid_dates)}</span>`:""}</li>`).join("");
 const notes = (v.notices||[]).map(n=>`<li>${ext(n.url, esc(n.text||n.note||""))}</li>`).join("");
-return `<details class="place"><summary><div class="pwho">${vIcon(v,"sm")}<div><div class="pname">${esc(v.name)}</div><div class="pmeta">${esc(v.town)} · ${esc(TYPE[v.type]||v.type)} · ${esc(v.cuisine||"Not classified")} · ${menus.length} menu${menus.length===1?"":"s"}${v.trading!=="confirmed"?" · check it's open":""}${W&&!v.hours?" · Hours not known":""}</div></div></div><svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg><div class="summ-r">${rates(v,false,true)}</div></summary>
-<div class="pbody">
-<div class="pbox"><h4>${mini("t-star")}Ratings</h4><dl class="dl"><dt>Hygiene</dt><dd>${v.fsa&&v.fsa.id?ext(`https://ratings.food.gov.uk/business/${+v.fsa.id}`,fsa):fsa}</dd><dt>TripAdvisor</dt><dd>${v.ta&&v.ta.i&&!v.ta.closed?ext(`https://www.tripadvisor.co.uk/${v.ta.a?"Attraction":"Restaurant"}_Review-${esc(v.ta.i)}-Reviews-x.html`,ta):ta}</dd><dt>OpenTable</dt><dd>${v.ot?ext(v.ot.u,"Bookable online"):"Not listed"}</dd></dl></div>
-<div class="pbox"><h4>${mini("t-clock")}Opening hours</h4>${hoursBox(v)}</div>
-<div class="pbox"><h4>${mini("i-chat")}What people say</h4>${say?`<p class="say">${esc(say.why)}.</p><p class="pmeta">${esc(say.kind)}</p>`:`<p class="pmeta">${hasBuzz?"No social media comments found about this place yet.":"Social media research has not been gathered for this area yet."}</p>`}<div class="links">${ext(v.website,"Website")}${ext(v.social,"Social page")}</div><p class="pmeta">${esc(v.address)}</p></div>
-<div class="pbox"><h4>${mini("t-menu")}Menus</h4>${ml?`<ul>${ml}</ul>`:`<p class="pmeta">No menu found on its own pages.</p>`}${notes?`<h4>News</h4><ul>${notes}</ul>`:""}</div>
-</div></details>`;
+return `<article class="place" data-v="${esc(v.id)}">
+<div class="pwho">${vIcon(v,"sm")}<div><h3 class="pname" tabindex="-1">${esc(v.name)}</h3><div class="pmeta">${esc(v.town)} · ${esc(TYPE[v.type]||v.type)} · ${esc(v.cuisine||"Not classified")} · ${menus.length} menu${menus.length===1?"":"s"}${v.trading!=="confirmed"?" · check it's open":""}${W&&!v.hours?" · Hours not known":""}</div></div></div>
+${todayLine(v)}
+${rates(v,true)}
+${say?`<p class="psay"><b>What people say:</b> ${esc(say.why)}.</p>`:""}
+${ml?`<details class="pfold"><summary>Menus (${menus.length})<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><ul>${ml}</ul></details>`:`<p class="pmeta">No menu found on its own pages.</p>`}
+<details class="pfold"><summary>Hours, address and news<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div>${hoursBox(v)}<p class="pmeta">${esc(v.address)}</p>${notes?`<ul>${notes}</ul>`:""}</div></details>
+<div class="links">${safe(v.website)?ext(v.website,"Website"):""}${safe(v.social)?ext(v.social,"Social page"):""}<a href="${reportUrl(v)}">Report a wrong detail</a></div>
+</article>`;
 }
 function places(){
 const rows=V.filter(v=>v.serves_food!=="no" && inScope(v));
@@ -605,10 +772,10 @@ $("ek-posts").innerHTML = E.posts.map(p=>`<a class="post" href="${esc(safe(p.url
 
 function openPlace(id){
 const v=BYID[id]; if(!v) return;
-Object.assign(st,{town:townKey(v.town),type:"all",cuisine:"all",q:v.name});
-$("q").value=v.name; $("f-type").value="all"; $("f-cuisine").value="all";
+Object.assign(st,{town:townKey(v.town),type:"all",hyg:"all",tab:"all",cuisine:"all",when:"any",q:v.name,nPlaces:1e4});
+syncControls();
 render();
-const d=$("plist").querySelector("details"); if(d){ d.open=true; d.scrollIntoView({block:"start"}); d.querySelector("summary").focus(); }
+const a=$("plist").querySelector(`article[data-v="${CSS.escape(id)}"]`)||$("plist").querySelector("article.place"); if(a){ const h=a.querySelector("h3"); a.scrollIntoView({block:"start"}); h.focus({preventScroll:true}); }
 }
 
 const HERO = {
@@ -638,9 +805,33 @@ $("glance").querySelectorAll(".gbar").forEach(b=>b.onclick=()=>{
 const g=b.dataset.g, k=b.dataset.k; st[g] = st[g]===k ? "all" : k;
 if(g==="type") $("f-type").value = [...$("f-type").options].some(o=>o.value===st.type) ? st.type : "all";
 if(g==="town") try{localStorage.setItem("tmw-town",st.town)}catch(e){}
-st.nNew=6; st.nPlaces=12; render();
+st.nNew=NNEW; st.nPlaces=12; render();
 const again = $("glance").querySelector(`.gbar[data-g="${g}"][data-k="${CSS.escape(k)}"]`); if(again) again.focus({preventScroll:true});
 });
+}
+const LINKK = ["town","type","hyg","tab","cuisine","when","day","time","q","sort"];
+const LINKOK = {town:v=>TOWNS.some(x=>x[0]===v), type:v=>/^[a-z-]{1,20}$/.test(v), hyg:v=>HYG.some(x=>x[0]===v), tab:v=>TAB.some(x=>x[0]===v),
+cuisine:v=>v.length<=60, when:v=>["any","now","pick"].includes(v), day:v=>/^[0-6]$/.test(v), time:v=>/^([01]\d|2[0-3]):[0-5]\d$/.test(v), q:v=>v.length<=80, sort:v=>["ta","name","menus"].includes(v)};
+function fromHash(){
+const got={};
+for(const s of location.hash.slice(1).split("&")){ const i=s.indexOf("="); if(i<1) continue; const k=s.slice(0,i); if(!LINKK.includes(k)) continue;
+let v; try{ v=decodeURIComponent(s.slice(i+1)); }catch(e){ continue; } if(LINKOK[k](v)) got[k]=v; }
+if(!Object.keys(got).length) return false;
+LINKK.forEach(k=>{ st[k]=DEF[k]; }); Object.assign(st, got); st.nNew=NNEW; st.nPlaces=12;
+return true;
+}
+function toHash(){
+const keep=location.hash.slice(1).split("&").filter(s=>s==="big"||s==="std"); if(LX && LANG!=="en") keep.push(LANG);
+const parts=LINKK.filter(k=>k==="day"||k==="time" ? st.when==="pick" : st[k]!==DEF[k]).map(k=>k+"="+encodeURIComponent(st[k]));
+const h=keep.concat(parts).join("&");
+if(location.hash.slice(1)===h) return;
+try{ history.replaceState(null, "", h ? "#"+h : location.pathname+location.search); }catch(e){}
+}
+function syncControls(){
+const has=(id,v)=>[...$(id).options].some(o=>o.value===v);
+$("f-type").value = has("f-type",st.type) ? st.type : "all";
+$("f-cuisine").value = has("f-cuisine",st.cuisine) ? st.cuisine : "all";
+$("f-when").value=st.when; $("f-day").value=st.day; $("f-time").value=st.time; $("q").value=st.q; $("sort").value=st.sort;
 }
 function render(){
 hero();
@@ -650,13 +841,66 @@ $("whenpick").hidden = st.when!=="pick";
 const filtered = st.type!=="all"||st.hyg!=="all"||st.tab!=="all"||st.cuisine!=="all"||st.q||W;
 $("reset").hidden=!filtered && st.town==="all";
 const bits=[townLabel()]; if(st.type!=="all") bits.push((TYPE[st.type]||st.type)+"s"); if(st.hyg!=="all") bits.push("Hygiene: "+HYG.find(x=>x[0]===st.hyg)[1]); if(st.tab!=="all") bits.push("TripAdvisor: "+TAB.find(x=>x[0]===st.tab)[1]); if(st.cuisine!=="all") bits.push(st.cuisine); if(W) bits.push(whenLabel()+" (places with unknown hours still shown)"); if(st.q) bits.push(`“${st.q}”`);
-$("showing").textContent = "Showing: "+bits.join(" · ");
+const pool=V.filter(v=>v.serves_food!=="no"), shown=pool.filter(v=>inScope(v)).length;
+$("showing").textContent = `Showing ${shown} of ${pool.length} places: `+bits.join(" · ");
+const chips=[]; if(st.type!=="all") chips.push(["type",(TYPE[st.type]||st.type)+"s"]); if(st.hyg!=="all") chips.push(["hyg","Hygiene: "+HYG.find(x=>x[0]===st.hyg)[1]]);
+if(st.tab!=="all") chips.push(["tab","TripAdvisor: "+TAB.find(x=>x[0]===st.tab)[1]]); if(st.cuisine!=="all") chips.push(["cuisine",st.cuisine]);
+if(W) chips.push(["when",whenLabel()]); if(st.q) chips.push(["q",`“${st.q}”`]);
+$("fchips").innerHTML = chips.map(([k,l])=>`<button type="button" class="fchip" data-f="${k}" aria-label="Remove filter: ${esc(l)}">${esc(l)} <span aria-hidden="true">✕</span></button>`).join("");
+$("fchips").querySelectorAll("button").forEach((b,i)=>b.onclick=()=>{ st[b.dataset.f]=DEF[b.dataset.f]; st.nNew=NNEW; st.nPlaces=12; syncControls(); render();
+const nb=$("fchips").querySelectorAll("button"); (nb[Math.min(i,nb.length-1)]||$("q")).focus(); });
+const non=[st.town!=="all",st.type!=="all",st.cuisine!=="all",!!W].filter(Boolean).length; $("fmore-n").textContent = non ? `(${non} on)` : "";
 newCards(); places(); glance(); buzz();
+toHash();
 }
 
 if(V.filter(v=>v.hours).length < V.length/4){ const w=$("f-when"); w.hidden=true; const l=document.querySelector('label[for="f-when"]'); if(l) l.hidden=true; }
 if(matchMedia("(min-width:761px)").matches) $("gfold").open=true;
-headline(); cuisines(); render(); eastKent();
+{ const mq=matchMedia("(min-width:761px)"), f=()=>{ if(mq.matches) $("fmore").open=true; }; f(); mq.addEventListener("change",f); }
+const MIXK = [["Christmas & festive",["festive"]],["Main and specials",["main","specials","weekly","monthly","seasonal"]],["Sunday roast",["sunday-roast"]],["Set menus, events and other",null]];
+function mix(){
+const by={};
+(DATA.history||[]).forEach(h=>{ if(h.kind!=="weekly"||!h.new_by_type) return; const k=h.date.slice(0,7); const m=by[k]=by[k]||[0,0,0,0];
+Object.entries(h.new_by_type).forEach(([t,n])=>{ const i=MIXK.findIndex(x=>x[1]&&x[1].includes(t)); m[i<0?3:i]+=+n||0; }); });
+const ks=Object.keys(by).sort().slice(-12).reverse();
+const mon = k => new Date(k+"-15T12:00:00").toLocaleDateString("en-GB",{month:"long",year:"numeric"});
+if(!ks.length){ $("mix").innerHTML=`<p class="pmeta">The monthly mix starts with the next weekly check.</p>`; return; }
+const max=Math.max(1,...ks.map(k=>by[k].reduce((a,b)=>a+b,0)));
+const next=new Date(ks[0]+"-15T12:00:00"); next.setMonth(next.getMonth()+1);
+$("mix").innerHTML = `<ul class="mixkey">${MIXK.map((x,i)=>`<li><i class="k${i}" aria-hidden="true"></i>${esc(x[0])}</li>`).join("")}</ul>
+<div class="mixrows" aria-hidden="true">${ks.map(k=>{ const m=by[k], t=m.reduce((a,b)=>a+b,0); return `<div class="mixrow"><span>${esc(mon(k))}</span><span class="mixbar" style="width:${Math.max(2,Math.round(t/max*100))}%">${m.map((n,i)=>n?`<i class="k${i}" style="width:${n/(t||1)*100}%"></i>`:"").join("")}</span><span class="n">${t}</span></div>`; }).join("")}</div>
+${ks.length<2?`<p class="pmeta">The change from one month to the next starts once there are two months of weekly checks (from ${esc(mon(next.toISOString().slice(0,7)))}).</p>`:""}
+<div class="mixwrap"><table class="mixtable"><thead><tr><th scope="col">Month</th>${MIXK.map(x=>`<th scope="col" class="num">${esc(x[0])}</th>`).join("")}<th scope="col" class="num">All new menus</th><th scope="col" class="num">Change from the month before</th></tr></thead><tbody>${ks.map((k,i)=>{ const m=by[k], t=m.reduce((a,b)=>a+b,0), p=ks[i+1]?by[ks[i+1]].reduce((a,b)=>a+b,0):null;
+return `<tr><th scope="row">${esc(mon(k))}</th>${m.map(n=>`<td class="num">${n}</td>`).join("")}<td class="num">${t}</td><td class="num">${p==null?"–":(t-p>0?"+":"")+(t-p)}</td></tr>`; }).join("")}</tbody></table></div>`;
+}
+{ const dlg=$("viewer"), img=$("viewer-img"), err=$("viewer-err");
+img.addEventListener("error",()=>{ img.hidden=true; err.hidden=false; });
+document.addEventListener("click",e=>{ const b=e.target.closest("[data-img]"); if(!b) return; const u=safe(b.dataset.img); if(!u) return;
+err.hidden=true; img.hidden=false; img.src=u; img.alt=b.dataset.title||""; $("viewer-t").textContent=b.dataset.title||"Menu"; $("viewer-a").href=u;
+if(typeof dlg.showModal==="function") dlg.showModal(); else window.open(u,"_blank","noopener"); });
+$("viewer-x").onclick=()=>dlg.close();
+dlg.addEventListener("click",e=>{ if(e.target===dlg) dlg.close(); });
+dlg.addEventListener("close",()=>{ img.removeAttribute("src"); }); }
+headline(); cuisines(); if(fromHash()) syncControls(); render(); eastKent(); mix();
+function setLang(l){
+LANG = LX && l===LX.code ? l : "en";
+try{ localStorage.setItem(LX.store, LANG); }catch(e){}
+document.documentElement.lang = LANG;
+document.title = LANG==="en" ? LX.title_en : LX.title;
+document.querySelectorAll(".btn.lang").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.l===LANG)));
+if(LANG==="en") untrAll();
+headline(); render(); eastKent(); trAll();
+}
+if(LX){
+const aa=$("aa"), box=document.createElement("div"); box.className="tools"; aa.replaceWith(box);
+box.innerHTML=`<div class="langs" role="group" aria-label="Language / ${esc(LX.group)}"><button type="button" class="btn lang" data-l="en" lang="en" aria-pressed="true">English</button><button type="button" class="btn lang" data-l="${esc(LX.code)}" lang="${esc(LX.code)}" aria-pressed="false">${esc(LX.name)}</button></div>`;
+box.append(aa);
+box.querySelectorAll(".btn.lang").forEach(b=>b.onclick=()=>{ setLang(b.dataset.l); toHash(); });
+let lq=0; new MutationObserver(()=>{ if(LANG!=="en" && !lq){ lq=1; queueMicrotask(()=>{ lq=0; trAll(); }); } })
+.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:LATTS});
+if(LANG!=="en") setLang(LANG);
+addEventListener("hashchange",()=>{ const p=location.hash.slice(1).split("&"); if(p.includes(LX.code)&&LANG==="en") setLang(LX.code); else if(p.includes("en")&&LANG!=="en") setLang("en"); });
+}
 $("f-type").onchange=e=>{st.type=e.target.value;render();};
 $("f-cuisine").onchange=e=>{st.cuisine=e.target.value;render();};
 $("q").oninput=e=>{st.q=e.target.value.trim();render();};
@@ -664,7 +908,11 @@ $("f-when").onchange=e=>{st.when=e.target.value;render();};
 $("f-day").onchange=e=>{st.day=e.target.value;render();};
 $("f-time").onchange=e=>{if(e.target.value){st.time=e.target.value;render();}};
 $("f-day").value=st.day;
-$("sort").onchange=e=>{st.sort=e.target.value;places();};
+$("sort").onchange=e=>{st.sort=e.target.value;places();toHash();};
+addEventListener("hashchange",()=>{ if(fromHash()){ syncControls(); render(); } });
+$("copylink").onclick=async()=>{ toHash(); const b=$("copylink"), u=location.href;
+try{ await navigator.clipboard.writeText(u); b.textContent="Link copied"; setTimeout(()=>{ b.textContent="Copy a link to this view"; },3000); }
+catch(e){ const x=$("linkbox"); x.value=u; x.hidden=false; x.focus(); x.select(); } };
 $("reset").onclick=()=>{Object.assign(st,{town:"all",type:"all",hyg:"all",tab:"all",cuisine:"all",when:"any",q:""});$("q").value="";$("f-when").value="any";$("f-type").value="all";$("f-cuisine").value="all";try{localStorage.setItem("tmw-town","all")}catch(e){}render();};
 $("more-new").onclick=()=>{st.nNew=1e4;newCards();};
 $("more-places").onclick=()=>{st.nPlaces=1e4;places();};
