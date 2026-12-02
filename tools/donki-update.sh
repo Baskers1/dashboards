@@ -5,6 +5,9 @@
 set -euo pipefail
 
 cd "$HOME/dashboards"
+# One job at a time in this repo (see tools/repo-lock.sh; NPT social pull collided with ISS, 2 Dec 2026)
+. "$HOME/dashboards/tools/repo-lock.sh"
+repo_lock 2700
 PY_BIN=/Users/baskersimac/.pyenv/versions/3.13.15/bin/python3  # launchd has a bare PATH
 
 git pull -q --rebase --autostash origin main
