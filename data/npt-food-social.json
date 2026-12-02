@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,15 +27,15 @@
  },
  "posts_fetched": {
   "oldest": "2026-11-19",
-  "newest": "2026-12-01"
+  "newest": "2026-12-02"
  },
  "counts": {
   "api_responses": 733,
   "posts_kept": 2795,
   "comments_read": 611,
   "food_and_drink_posts": 1857,
-  "listing_rows": 286,
-  "listing_rows_forward": 44,
+  "listing_rows": 287,
+  "listing_rows_forward": 42,
   "recurring_fixtures": 11,
   "venues_ranked": 72,
   "closed_venues": 2,
@@ -43,57 +43,6 @@
   "facebook_pages": 107
  },
  "listings": [
-  {
-   "date": "2026-12-01",
-   "venue": "Cwmdu Inn, Shop and Post Office",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "🎄📮 Christmas Post Office Opening Hours! 📮🎄 Our fabulous volunteers are going the extra mile this Christmas, opening Cwmdu Post Office with extended opening hours from 1st December to 23rd December! 🎅 Just in time for Chr",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/CwmduInn/posts/pfbid02is57WN7mMaUhAVcDas2GrVKKmQGqZuK5HFV92Kd7oFi9ZwC2RA7NSdiK4xUKGRZMl",
-   "posted": "2026-11-26",
-   "date_inferred": false,
-   "date_text": "1st December",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-01",
-   "venue": "Memories Cafe Bar",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": null,
-   "price": "£20",
-   "detail": "🎄CHRISTMAS DAY VEG BOX – £20!🎄 Make Christmas dinner prep that little bit easier this year with our fresh Christmas Veg Boxes! 🥕🥔🥦 Packed with all your festive favourites, including: 🥔 Potatoes 🥕 Carrots 🥦 Broccoli 🌱 Par",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/groups/978470938890507/permalink/40279863834991062/",
-   "posted": "2026-11-26",
-   "date_inferred": false,
-   "date_text": "1ST DECEMBER",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-01",
-   "venue": "The Bryncoch Inn",
-   "towns": [
-    "Bryncoch"
-   ],
-   "time": null,
-   "price": "£66",
-   "detail": "⭐️ANOTHER GREAT QUIZ NIGHT⭐️ Another great quiz night at The Bryn! A big well done to 👑PG TIPSY👑 for winning the quiz tonight! What a great group of brains! 👑And another big congratulations to the ladies who opened the s",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/thebryncochinn/posts/pfbid02Z1FK9CKpQn2YwBuNGbWw4iW66r6Pjf11HigYXKbA9kcz85AR7dQ49NpemYmx8zE7l",
-   "posted": "2026-11-24",
-   "date_inferred": true,
-   "date_text": "next Tuesday",
-   "recurring": false,
-   "needs_check": true
-  },
   {
    "date": "2026-12-03",
    "venue": "Cadno Lounge",
@@ -791,6 +740,23 @@
    "date_text": "Apr 29",
    "recurring": false,
    "needs_check": true
+  },
+  {
+   "date": "2027-05-31",
+   "venue": "Schooner Tavern",
+   "towns": [
+    "Briton Ferry"
+   ],
+   "time": null,
+   "price": null,
+   "detail": "Schooners Public House, Briton Ferry. 1989. - Facebook - May 31, 2026 ... Other posts · Schooner Tavern patrons circa 1979 · Schooners watering hole overlooking the pier · The Ship Inn at Giants Grave,Briton Ferry back i",
+   "platform": "Google",
+   "url": "https://www.facebook.com/groups/1016434321744080/posts/26970757299218427/",
+   "posted": null,
+   "date_inferred": false,
+   "date_text": "May 31",
+   "recurring": false,
+   "needs_check": true
   }
  ],
  "recurring": [
@@ -1125,8 +1091,8 @@
    ]
   },
   {
-   "venue": "Le Bistro",
-   "total_mentions": 9,
+   "venue": "The Crown Skewen",
+   "total_mentions": 16,
    "independent_mentions": 7,
    "platforms": [
     "Facebook",
@@ -1135,8 +1101,8 @@
    ]
   },
   {
-   "venue": "The Crown Skewen",
-   "total_mentions": 16,
+   "venue": "Le Bistro",
+   "total_mentions": 9,
    "independent_mentions": 7,
    "platforms": [
     "Facebook",
@@ -1539,6 +1505,15 @@
    ]
   },
   {
+   "venue": "Fusion Pizza",
+   "total_mentions": 3,
+   "independent_mentions": 3,
+   "platforms": [
+    "Facebook",
+    "TikTok"
+   ]
+  },
+  {
    "venue": "Green Dragon",
    "total_mentions": 3,
    "independent_mentions": 3,
@@ -1549,16 +1524,7 @@
    ]
   },
   {
-   "venue": "Fusion Pizza",
-   "total_mentions": 3,
-   "independent_mentions": 3,
-   "platforms": [
-    "Facebook",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "The Rolling Mill",
+   "venue": "Rolling Mill",
    "total_mentions": 4,
    "independent_mentions": 3,
    "platforms": [
@@ -1568,7 +1534,7 @@
    ]
   },
   {
-   "venue": "Rolling Mill",
+   "venue": "The Rolling Mill",
    "total_mentions": 4,
    "independent_mentions": 3,
    "platforms": [
