@@ -1,4 +1,4 @@
-<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-02oUxGYnzjnSjTS9kKBkz5Duk6XthTDQ0JqALAgjq0I=' 'sha256-4Nto6LAyUvJsfAnUoSMGkdNmRcAYQb78/mELeGsnCBg=' 'sha256-EPwTqkhUUxxffSqGt9vq1bsRXj6FM7blpEO5Ea+QlEw=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-mVX5DGY4imCockFYPBajYd3sjmVY4cBmomIWI8UzcFY=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
+<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-MhcnkKqZOhFAB1Kxf+RmnP2QTWUP+PsXzXqQTk903Wg=' 'sha256-S51jqP6zfJPh1fGHN/TRJj9NR9yrReAMBnYLV1xHbjo=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-hn5XXooBChi8hkaBuLjr+K/PBobEviHbjlralNK4bKo=' 'sha256-yT0mm7qbFwCSs6sJ+AUvuNTkXczl05kCCDQbvkOnKE4=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
 var SCHEME=/^\s*([a-z][a-z0-9+.\-]*):/i,HREF={http:1,https:1,mailto:1,tel:1},SRC={http:1,https:1,blob:1};
 function okUrl(v,isSrc){var c=String(v).replace(/[\u0000- ]/g,""),m=SCHEME.exec(c);if(!m)return true;var s=m[1].toLowerCase();
 if(isSrc&&s==="data")return /^data:image\//i.test(c);return !!(isSrc?SRC:HREF)[s];}
@@ -12,13 +12,14 @@ function fixTree(n){if(n.nodeType!==1)return;fixOne(n);var all=n.getElementsByTa
 new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];if(m.type==="attributes")fixOne(m.target);
 else for(var j=0;j<m.addedNodes.length;j++)fixTree(m.addedNodes[j]);}}).observe(document.documentElement,{childList:true,subtree:true,attributes:true});
 })();</script><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Ammanford · Menu Watch</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
-<script>try{if(location.hash==="#big"||(location.hash!=="#std"&&localStorage.getItem("lt-bigtext")==="1"))document.documentElement.classList.add("big")}catch(e){}</script>
+<script>document.documentElement.lang="en";</script>
+<script>try{(function(){var p=location.hash.slice(1).split("&");if(p.indexOf("big")>=0||(p.indexOf("std")<0&&localStorage.getItem("lt-bigtext")==="1"))document.documentElement.classList.add("big")})()}catch(e){}</script>
 <style>
 /* Layout: one calm reading column (max 1040px). Headline number first, one sticky town switch, then
 New menus > Places > What people say > Complaints > Most-shared posts. Large type for readers over 60. */
@@ -65,6 +66,7 @@ border:2px solid var(--accent);background:var(--surface);color:var(--accent);fon
 
 .top{display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:space-between;align-items:flex-start}
 .top>div{min-width:0}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.langs{display:inline-flex;gap:6px}.btn.lang{min-width:6.5em}.btn.lang[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
 .eyebrow{font-weight:700;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
 .stamp{margin-top:8px;color:var(--ink-2)}
 .stamp b{color:var(--ink)}
@@ -73,7 +75,7 @@ border:2px solid var(--accent);background:var(--surface);color:var(--accent);fon
 .hero .htown{font-family:var(--display);font-weight:800;font-size:1.7rem;line-height:1.1;color:#fff;padding:10px 16px;text-shadow:0 2px 6px rgba(0,0,0,.6)}
 .hero span{color:#fff;font-size:.9rem;padding:10px 14px;text-shadow:0 1px 3px rgba(0,0,0,.6)}
 .hero a{color:#fff}
-@media (max-width:640px){.hero{height:110px;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:0}.hero .htown{font-size:1.35rem;padding:0 14px}.hero #hcred{font-size:.8rem;padding:2px 14px 8px}}
+@media (max-width:640px){.hero{height:auto;min-height:130px;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:0}.hero .htown{font-size:1.35rem;padding:0 14px}.hero #hcred{font-size:.875rem;padding:2px 14px 8px}}
 
 .headline{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px}
 @media (max-width:760px){.headline{grid-template-columns:minmax(0,1fr)}.minis{grid-template-rows:none;grid-template-columns:1fr 1fr}.mini{flex-direction:column;align-items:flex-start;gap:6px}}
@@ -91,14 +93,16 @@ border:2px solid var(--accent);background:var(--surface);color:var(--accent);fon
 .weekstable th,.weekstable td{text-align:left;padding:4px 14px 4px 0;border-bottom:1px solid var(--line)}
 @media (max-width:480px){.bignew{grid-template-columns:minmax(0,1fr)}.weeks{width:100%;max-width:320px}}
 .minis{display:grid;gap:16px;grid-template-rows:1fr 1fr}
+@media (max-width:760px){.minis{grid-template-rows:none}}
 .mini{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 20px;display:flex;align-items:center;gap:16px}
 .mini .n{font-family:var(--display);font-weight:800;font-size:2.4rem;line-height:1;font-variant-numeric:tabular-nums;min-width:3ch}
 .mini .l{font-weight:700}
 .mini .d{color:var(--ink-2);font-size:.95rem}
 
+@media (max-width:760px){.filters{position:static}}
 .filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);padding-block:12px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
 .towns{display:flex;flex-wrap:wrap;gap:8px;padding:2px}
-.tbtn{flex:none;min-height:52px;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:var(--surface);font-weight:700;cursor:pointer;white-space:nowrap}
+.tbtn{flex:none;min-height:52px;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:var(--surface);font-weight:700;cursor:pointer;max-width:100%}
 .tbtn:hover{border-color:var(--accent)}
 .tbtn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .more{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
@@ -108,6 +112,9 @@ border:2px solid var(--accent);background:var(--surface);color:var(--accent);fon
 .more select{flex:0 1 auto}
 .reset{background:none;border:0;color:var(--accent);font-weight:700;text-decoration:underline;text-underline-offset:3px;min-height:48px;padding:0 6px;cursor:pointer}
 .showing{color:var(--ink-2);font-size:1rem}
+.fchips{display:flex;flex-wrap:wrap;gap:8px}.fchips:empty{display:none}
+.fchip{min-height:48px;padding:6px 14px;border-radius:999px;border:2px solid var(--accent);background:var(--surface);color:var(--ink);font:inherit;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.fchip:hover{background:var(--line)}
 .whenpick{display:flex;flex-wrap:wrap;gap:10px}
 .whenpick[hidden]{display:none}
 .more .whenpick input{flex:0 1 auto}
@@ -116,8 +123,22 @@ border:2px solid var(--accent);background:var(--surface);color:var(--accent);fon
 @media (max-width:640px){.filters{position:static}.more select{flex:1 1 45%}}
 
 section{display:flex;flex-direction:column;gap:16px;scroll-margin-top:150px}
+.gfold{margin:12px 0 18px}.gfold>summary{display:flex;align-items:center;min-height:48px;padding:8px 16px;border:2px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;cursor:pointer}
+.gfold[open]>summary{margin-bottom:12px}
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px}
+.gpanel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.gpanel h3{margin:0 0 8px;font-size:1.05rem}
+.gbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(48px,1fr) 3.2em;align-items:center;gap:10px;width:100%;min-height:44px;padding:4px 8px;margin:0;border:2px solid transparent;border-radius:10px;background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.gbar:hover{border-color:var(--line)}
+.gbar[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.gbar[disabled]{cursor:default;opacity:.55}
+.gbar .gt{height:10px;border-radius:999px;background:var(--sunk);overflow:hidden}
+.gbar .gt i{display:block;height:100%;border-radius:999px;background:var(--accent)}
+.gbar .gn{text-align:right;font-variant-numeric:tabular-nums}
 .shead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px}
 .shead .count{color:var(--ink-2)}
+.skip{position:absolute;left:-9999px;top:8px;z-index:20;padding:12px 16px;background:var(--surface);color:var(--ink);border-radius:8px;font-weight:700}
+.skip:focus{left:8px}
 .empty{padding:20px;border-radius:var(--r);background:var(--sunk);color:var(--ink-2)}
 .moreBtn{align-self:flex-start}
 
@@ -138,7 +159,7 @@ section{display:flex;flex-direction:column;gap:16px;scroll-margin-top:150px}
 .rate.good{background:var(--good-soft);border-color:transparent;color:var(--good)}
 .rate.bad{background:var(--bad-soft);border-color:transparent;color:var(--bad)}
 .rate.mid{background:var(--warn-soft);border-color:transparent;color:var(--warn)}
-.rate small{font-weight:400;font-size:.85rem}
+.rate small{font-weight:400;font-size:.875rem}
 
 .sortrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .sortrow select{min-height:48px;padding:6px 12px;border-radius:12px;border:2px solid var(--line);background:var(--surface)}
@@ -173,6 +194,7 @@ details[open] .chev{transform:rotate(180deg)}
 .loved{display:flex;flex-wrap:wrap;gap:8px}
 .lchip{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:6px 14px;border-radius:999px;background:var(--good-soft);color:var(--good);font-weight:700;border:0;cursor:pointer;text-align:left}
 span.lchip{cursor:default;background:var(--sunk);color:var(--ink)}
+.lwhy{display:inline-block;vertical-align:top}.lwhy>summary{list-style:none;background:var(--sunk);color:var(--ink)}.lwhy>summary::-webkit-details-marker{display:none}.lwhy>p{margin:6px 0 0;max-width:40ch}
 .lchip:hover{filter:brightness(.97)}
 .complaints{display:flex;flex-direction:column;gap:10px}
 .comp{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--bad);border-radius:var(--r);padding:14px 18px;display:flex;flex-direction:column;gap:4px}
@@ -203,7 +225,6 @@ span.lchip{cursor:default;background:var(--sunk);color:var(--ink)}
 .comp{flex-direction:row!important;gap:14px!important;align-items:flex-start}
 .comp .icol{display:flex;flex-direction:column;gap:8px;flex:none}
 .comp>div{display:flex;flex-direction:column;gap:4px;min-width:0}
-.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.langs{display:inline-flex;gap:6px}.btn.lang{min-width:6.5em}.btn.lang[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
 .totop{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:30;display:inline-flex;align-items:center;gap:8px;min-height:56px;padding:0 20px 0 16px;border-radius:999px;border:0;background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer;transition:opacity .2s,transform .2s}
 body{padding-bottom:88px}
 .totop .ic{width:24px;height:24px}
@@ -245,48 +266,53 @@ body{padding-bottom:88px}
 <symbol id="t-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
 </defs></svg>
 
+<a class="skip" href="#main">Skip to the menus</a>
 <div class="wrap">
 
 <header class="top">
 <div>
-<div class="eyebrow" data-cy="Rhydaman · Dyffryn Aman · Llandybïe · Cross Hands · Llandeilo · Llanelli · Pontarddulais · Gorseinon · Cwm Tawe">Ammanford · Amman Valley · Llandybie · Cross Hands · Llandeilo · Llanelli · Pontarddulais · Gorseinon · Swansea Valley</div>
-<h1 data-cy="Gwyliwr Bwydlenni Rhydaman">Ammanford Menu Watch</h1>
-<p class="sub" data-cy="Bwydlenni newydd o dafarnau, fwytai a chaffis ledled Rhydaman, Cwm Aman a Chwm Gwendraeth, Dyffryn Tywi, Llanelli a Chwm Tawe, gyda sgoriau hylendid, sgoriau adolygiadau a’r hyn mae pobl yn ei ddweud ar-lein.">New menus from pubs, restaurants and cafés across Ammanford, the Amman and Gwendraeth valleys, the Tywi, Llanelli and the Swansea Valley, with hygiene ratings, review scores and what people are saying online.</p>
+<div class="eyebrow">Ammanford · Amman Valley · Llandybie · Cross Hands · Llandeilo · Llanelli · Pontarddulais · Gorseinon · Swansea Valley</div>
+<h1>Ammanford Menu Watch</h1>
+<p class="sub">New menus from pubs, restaurants and cafés across Ammanford, the Amman and Gwendraeth valleys, the Tywi, Llanelli and the Swansea Valley, with hygiene ratings, review scores and what people are saying online.</p>
 <div class="stamp" id="stamp"></div>
 </div>
-<div class="tools"><div class="langs" role="group" aria-label="Language / Iaith"><button type="button" class="btn lang" data-l="en" lang="en" aria-pressed="true">English</button><button type="button" class="btn lang" data-l="cy" lang="cy" aria-pressed="false">Cymraeg</button></div>
-<button type="button" class="btn" id="aa" aria-pressed="false"><span aria-hidden="true" style="font-family:var(--display);font-weight:800">Aa</span><span id="aa-l">Larger text</span></button></div>
+<button type="button" class="btn" id="aa" aria-pressed="false"><span aria-hidden="true" style="font-family:var(--display);font-weight:800">Aa</span><span id="aa-l">Larger text</span></button>
 </header>
+<main id="main">
 
 <figure class="hero" id="hero" aria-labelledby="htown"><span class="htown" id="htown">All of the Ammanford area</span><span id="hcred"></span></figure>
 
-<div class="headline" aria-label="This week in numbers" data-cy-aria="Yr wythnos hon mewn rhifau">
+<div class="headline" aria-label="This week in numbers">
 <div class="bignew">
 <div><div class="n" id="k-new">0</div><div class="l" id="k-new-l">new menus this week</div><div class="d" id="k-new-d"></div></div>
-<div><svg class="weeks" id="weeks" role="img" aria-labelledby="weeks-t"><title id="weeks-t">New menus each week</title></svg><details class="weekstable"><summary data-cy="Dangos y rhifau">Show the numbers</summary><table><thead><tr><th scope="col" data-cy="Wythnos yn dechrau">Week starting</th><th scope="col" data-cy="Bwydlenni newydd">New menus</th></tr></thead><tbody id="weeks-rows"></tbody></table></details></div>
-<a class="btn" href="#new" id="seenew">See the new menus</a>
+<div><svg class="weeks" id="weeks" role="img" aria-labelledby="weeks-t"><title id="weeks-t">New menus each week</title></svg><details class="weekstable"><summary>Show the numbers</summary><table><thead><tr><th scope="col">Week starting</th><th scope="col">New menus</th></tr></thead><tbody id="weeks-rows"></tbody></table></details></div>
+<a class="btn" href="#new">See the new menus</a>
 </div>
 <div class="minis">
-<div class="mini"><div class="n" id="k-places">0</div><div><div class="l" data-cy="lle sy’n gweini bwyd">places serving food</div><div class="d" id="k-places-d"></div></div></div>
-<div class="mini"><div class="n" id="k-menus">0</div><div><div class="l" data-cy="bwydlen y gallwch ei hagor">menus you can open</div><div class="d" data-cy="dolenni i fwydlen pob lle">links to each venue's own menu</div></div></div>
+<div class="mini"><div class="n" id="k-places">0</div><div><div class="l">places serving food</div><div class="d" id="k-places-d"></div></div></div>
+<div class="mini"><div class="n" id="k-menus">0</div><div><div class="l">menus you can open</div><div class="d">links to each venue's own menu</div></div></div>
 </div>
 </div>
 
-<div class="filters" role="region" aria-label="Choose what to show" data-cy-aria="Dewis beth i’w ddangos">
-<div class="towns" role="group" aria-label="Town" data-cy-aria="Ardal" id="towns"></div>
+<details class="gfold" id="gfold"><summary>At a glance: narrow the list by type, town, hygiene or rating</summary><div class="glance" id="glance" role="group" aria-label="Press a bar to show only those places"></div></details>
+<div class="filters" role="region" aria-label="Choose what to show">
+<div class="towns" role="group" aria-label="Town" id="towns"></div>
 <div class="more">
-<label for="f-type" data-cy="Math o le">Type of place</label>
-<select id="f-type"><option value="all" data-cy="Pob lle">All places</option><option value="pub" data-cy="Tafarnau">Pubs</option><option value="restaurant" data-cy="Bwytai">Restaurants</option><option value="cafe" data-cy="Caffis">Cafés</option></select>
-<label for="f-cuisine" data-cy="Math o fwyd">Cuisine</label>
+<label for="f-type">Type of place</label>
+<select id="f-type"><option value="all">All places</option><option value="pub">Pubs</option><option value="restaurant">Restaurants</option><option value="cafe">Cafés</option></select>
+<label for="f-cuisine">Cuisine</label>
 <select id="f-cuisine"></select>
-<label for="f-when" data-cy="Pryd">When</label>
-<select id="f-when"><option value="any" data-cy="Unrhyw bryd">Any time</option><option value="now" data-cy="Ar agor nawr">Open now</option><option value="pick" data-cy="Ar agor ar ddiwrnod ac amser…">Open on a day and time…</option></select>
-<span class="whenpick" id="whenpick" hidden><label for="f-day" data-cy="Diwrnod">Day</label><select id="f-day"><option value="0" data-cy="dydd Llun">Monday</option><option value="1" data-cy="dydd Mawrth">Tuesday</option><option value="2" data-cy="dydd Mercher">Wednesday</option><option value="3" data-cy="dydd Iau">Thursday</option><option value="4" data-cy="dydd Gwener">Friday</option><option value="5" data-cy="dydd Sadwrn">Saturday</option><option value="6" data-cy="dydd Sul">Sunday</option></select><label for="f-time" data-cy="Amser">Time</label><input type="time" id="f-time" value="19:00" step="900"></span>
-<label for="q" data-cy="Chwilio am le">Find a place</label>
-<input type="search" id="q" placeholder="Find a place by name" data-cy-ph="Chwilio am le yn ôl ei enw" autocomplete="off">
-<button type="button" class="reset" id="reset" hidden data-cy="Dangos popeth">Show everything</button>
+<label for="f-when">When</label>
+<select id="f-when"><option value="any">Any time</option><option value="now">Open now</option><option value="pick">Open on a day and time…</option></select>
+<span class="whenpick" id="whenpick" hidden><label for="f-day">Day</label><select id="f-day"><option value="0">Monday</option><option value="1">Tuesday</option><option value="2">Wednesday</option><option value="3">Thursday</option><option value="4">Friday</option><option value="5">Saturday</option><option value="6">Sunday</option></select><label for="f-time">Time</label><input type="time" id="f-time" value="19:00" step="900"></span>
+<label for="q">Search places and menus</label>
+<input type="search" id="q" placeholder="Search names, food and menus" autocomplete="off">
+<button type="button" class="reset" id="reset" hidden>Show everything</button>
+<button type="button" class="reset" id="copylink">Copy a link to this view</button>
+<input type="text" id="linkbox" readonly hidden aria-label="Link to this view">
 </div>
 <div class="showing" id="showing" aria-live="polite"></div>
+<div class="fchips" id="fchips" role="group" aria-label="Filters in use. Press one to remove it"></div>
 </div>
 
 <section id="new" aria-labelledby="h-new">
@@ -296,100 +322,432 @@ body{padding-bottom:88px}
 </section>
 
 <section id="places" aria-labelledby="h-places">
-<div class="shead"><h2 id="h-places" data-cy="Lleoedd a’u sgoriau">Places and their ratings</h2><span class="count" id="c-places"></span></div>
-<div class="sortrow"><label for="sort" data-cy="Trefnu yn ôl">Order by</label>
-<select id="sort"><option value="ta" data-cy="Adolygiadau gorau gyntaf">Best reviewed first</option><option value="name" data-cy="Enw, A i Z">Name, A to Z</option><option value="menus" data-cy="Mwyaf o fwydlenni gyntaf">Most menus first</option></select></div>
-<p class="sub" data-cy="Tapiwch le i weld ei sgôr hylendid bwyd, sgoriau adolygiadau, beth mae pobl yn ei ddweud amdano, a’i fwydlenni.">Tap a place to see its food hygiene rating, review scores, what people say about it, and its menus.</p>
+<div class="shead"><h2 id="h-places">Places and their ratings</h2><span class="count" id="c-places"></span></div>
+<div class="sortrow"><label for="sort">Order by</label>
+<select id="sort"><option value="ta">Best reviewed first</option><option value="name">Name, A to Z</option><option value="menus">Most menus first</option></select></div>
+<p class="sub">Tap a place to see its food hygiene rating, review scores, what people say about it, and its menus.</p>
 <div class="plist" id="plist"></div>
 <button type="button" class="btn moreBtn" id="more-places" hidden></button>
 </section>
 
 <section id="buzz" aria-labelledby="h-buzz">
-<div class="shead"><h2 id="h-buzz" data-cy="Beth mae pobl yn ei ddweud">What people are saying</h2><span class="count" id="c-buzz"></span></div>
+<div class="shead"><h2 id="h-buzz">What people are saying</h2><span class="count" id="c-buzz"></span></div>
 <p class="summary" id="summary"></p>
 <div class="themes" id="themes"></div>
-<h3 data-cy="Hoff leoedd">Best-liked places</h3>
+<h3>Best-liked places</h3>
 <div class="loved" id="loved"></div>
 </section>
 
 <section id="complaints" aria-labelledby="h-comp">
-<div class="shead"><h2 id="h-comp" data-cy="Prif gwynion">Main complaints</h2></div>
+<div class="shead"><h2 id="h-comp">Main complaints</h2></div>
 <div class="complaints" id="comps"></div>
 </section>
 
 <section id="posts" aria-labelledby="h-posts">
-<div class="shead"><h2 id="h-posts" data-cy="Negeseuon a rannwyd fwyaf">Most-shared posts</h2><span class="count" data-cy="Y mwyaf o wylio gyntaf">Most viewed first</span></div>
+<div class="shead"><h2 id="h-posts">Most-shared posts</h2><span class="count">Most viewed first</span></div>
 <div class="posts" id="postlist"></div>
 <button type="button" class="btn moreBtn" id="more-posts" hidden></button>
 </section>
 
+<section id="eastkent" aria-labelledby="h-ek">
+<div class="shead"><h2 id="h-ek">Further afield</h2><span class="count" id="c-ek"></span></div>
+<p class="summary" id="ek-summary"></p>
+<div class="themes" id="ek-themes"></div>
+<h3>Best-liked places</h3>
+<div class="loved" id="ek-loved"></div>
+<h3>Complaints</h3>
+<div class="complaints" id="ek-comps"></div>
+<h3>Most-shared posts</h3>
+<div class="posts" id="ek-posts"></div>
+</section>
+
+</main>
 <footer class="notes">
-<h2 data-cy="Sut mae hyn wedi’i lunio">How this is put together</h2>
-<p data-cy="Daw’r lleoedd o restr yr Asiantaeth Safonau Bwyd o fusnesau bwyd yn Sir Gâr, Abertawe, Castell-nedd Port Talbot a Phowys, wedi’i chyfyngu i dafarnau, bwytai a chaffis lle gallwch eistedd i lawr, ynghyd ag ambell le newydd a ganfuwyd yn lleol. Gadawyd allan ffreuturau, clybiau aelodau a siopau tecawê yn unig.">Places come from the Food Standards Agency's list of food businesses in Carmarthenshire, Swansea, Neath Port Talbot and Powys, narrowed to pubs, restaurants and cafés you can sit down in, plus a few newer places found locally. Canteens, members' clubs and takeaway-only shops are left out.</p>
-<p data-cy="Bob dydd Llun, caiff gwefan pob lle ei gwirio am fwydlenni. Mae bwydlen yn cyfrif yn newydd pan nad oedd ei dolen yno yn y gwiriad wythnosol blaenorol. Lluniwyd y rhifyn cyntaf ar 8 Hydref 2026, a dechreuodd y cyfrif wythnosol gyda’r gwiriad ar 1 Tachwedd 2026. Mae bwydlenni ar ffurf lluniau neu PDF wedi’u cysylltu ond heb eu darllen, felly gwiriwch ddyddiadau a phrydau gyda’r lle. Doedd dim arwydd diweddar ar-lein bod y lleoedd sydd wedi’u marcio “gwiriwch” yn masnachu, ac ar hyn o bryd dim ond sgôr hylendid sydd gan rai lleoedd ar y cyrion (o gwmpas Brynaman, Llandybïe, Gors-las, Cross Hands, Pontyberem a dwyrain Llanelli); caiff eu gwefannau a’u hadolygiadau eu hychwanegu gyda’r diweddariad wythnosol.">Every Monday each venue's own website is checked for menus. A menu counts as new when its link was not there at the previous weekly check. The first edition was put together on 8 October 2026 and the weekly count began with the check on 1 November 2026. Menus shown as pictures or PDFs are linked but not read, so check dates and dishes with the venue. Places marked "check" had no recent sign of trading online, and some outlying places (around Brynamman, Llandybie, Gorslas, Cross Hands, Pontyberem and east Llanelli) only have their hygiene rating so far; their websites and reviews are added on the weekly refresh.</p>
-<p data-cy="&lt;b&gt;Hylendid&lt;/b&gt; yw sgôr yr Asiantaeth Safonau Bwyd o 0 i 5, lle mai 5 yw’r gorau, a ddarllenwyd ar 30 Tachwedd 2026. Mae’n adlewyrchu’r arolygiad diwethaf, a allai fod beth amser yn ôl. Mae sgoriau &lt;b&gt;TripAdvisor&lt;/b&gt; allan o 5, gyda nifer yr adolygiadau mewn cromfachau; mae sgôr o ychydig o adolygiadau yn golygu llai. Mae &lt;b&gt;OpenTable&lt;/b&gt; yn dangos bod modd archebu lle ar-lein yno."><b>Hygiene</b> is the Food Standards Agency rating from 0 to 5, where 5 is best, read on 30 November 2026. It reflects the last inspection, which may be some time ago. <b>TripAdvisor</b> scores are out of 5, with the number of reviews in brackets; a score from only a few reviews means less. <b>OpenTable</b> shows the place takes online bookings there.</p>
-<p data-cy="Daw’r sgoriau hylendid o Gynllun Sgorio Hylendid Bwyd yr Asiantaeth Safonau Bwyd, a ddefnyddir o dan y &lt;a href=&quot;https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Drwydded Llywodraeth Agored&lt;/a&gt;. Dangosir mis yr arolygiad diwethaf gyda phob sgôr.">Hygiene ratings come from the Food Standards Agency's Food Hygiene Rating Scheme, used under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">Open Government Licence</a>. The month of the last inspection is shown with each rating.</p>
-<p data-cy="Daw’r &lt;b&gt;oriau agor&lt;/b&gt; o wefan y lle ei hun neu restr sy’n amlwg ar ei gyfer, wedi’u gwirio ar y dyddiad a ddangosir. Mae’r hidlydd “Pryd” yn cuddio lle dim ond pan fydd ei oriau hysbys yn dweud ei fod ar gau; dangosir lleoedd heb oriau hysbys bob amser. Gwiriwch cyn teithio."><b>Opening hours</b> come from the place’s own website or a listing clearly for it, checked on the date shown. The “When” filter hides a place only when its known hours say it is closed; places with unknown hours are always shown. Check before travelling.</p>
+<h2>How this is put together</h2>
+<p>Places come from the Food Standards Agency's list of food businesses in Carmarthenshire, Swansea, Neath Port Talbot and Powys, narrowed to pubs, restaurants and cafés you can sit down in, plus a few newer places found locally. Canteens, members' clubs and takeaway-only shops are left out.</p>
+<p>Every Monday each venue's own website is checked for menus. A menu counts as new when its link was not there at the previous weekly check. The first edition was put together on 8 October 2026 and the weekly count began with the check on 1 November 2026. Menus shown as pictures or PDFs are linked but not read, so check dates and dishes with the venue. Places marked "check" had no recent sign of trading online, and some outlying places (around Brynamman, Llandybie, Gorslas, Cross Hands, Pontyberem and east Llanelli) only have their hygiene rating so far; their websites and reviews are added on the weekly refresh.</p>
+<p><b>Hygiene</b> is the Food Standards Agency rating from 0 to 5, where 5 is best. It reflects the last inspection, which may be some time ago. <b>TripAdvisor</b> scores are out of 5, with the number of reviews in brackets; a score from only a few reviews means less. <b>OpenTable</b> shows the place takes online bookings there.</p>
+<p>Hygiene ratings come from the Food Standards Agency's Food Hygiene Rating Scheme, used under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">Open Government Licence</a>. The month of the last inspection is shown with each rating.</p>
+<p><b>Opening hours</b> come from the place’s own website or a listing clearly for it, checked on the date shown. The “When” filter hides a place only when its known hours say it is closed; places with unknown hours are always shown. Check before travelling.</p>
 <p id="buzznote"></p>
 </footer>
 </div>
 
-<button type="button" class="totop" id="totop" hidden><svg class="ic" aria-hidden="true"><use href="#i-up"/></svg><span data-cy="Yn ôl i’r brig">Back to top</span></button>
-<script type="text/plain" id="mw-main">
-let LANG="en"; try{ if(location.hash==="#cy"||(location.hash!=="#en"&&localStorage.getItem("amw-lang")==="cy")) LANG="cy"; }catch(e){}
-const tx = (en, cy) => LANG==="cy" ? cy : en;
-const CYD=["Sul","Llun","Mawrth","Mercher","Iau","Gwener","Sadwrn"], CYM=["Ionawr","Chwefror","Mawrth","Ebrill","Mai","Mehefin","Gorffennaf","Awst","Medi","Hydref","Tachwedd","Rhagfyr"], CYMS=["Ion","Chwef","Maw","Ebr","Mai","Meh","Gorff","Awst","Medi","Hyd","Tach","Rhag"];
-// Welsh dates built by hand: many browsers have no cy-GB locale data
-const fd = (d,o) => LANG!=="cy" ? d.toLocaleDateString("en-GB",o) : [o.weekday==="long"?"dydd "+CYD[d.getDay()]:o.weekday?CYD[d.getDay()].slice(0,3):"", o.day?d.getDate():"", (o.month==="long"?CYM:CYMS)[d.getMonth()], o.year?d.getFullYear():""].filter(String).join(" ");
-const DATA = window.__MW.data;
-const BUZZ = window.__MW.buzz;
+<button type="button" class="totop" id="totop" hidden><svg class="ic" aria-hidden="true"><use href="#i-up"/></svg>Back to top</button>
+<script>
 (function(){
 var K="lt-bigtext",h=document.documentElement,b=document.getElementById("aa");
 function put(v){try{localStorage.setItem(K,v?"1":"0")}catch(e){}}
-function apply(on){h.classList.toggle("big",on);b.setAttribute("aria-pressed",String(on));document.getElementById("aa-l").textContent=on?tx("Standard text","Testun arferol"):tx("Larger text","Testun mwy");}
+function apply(on){h.classList.toggle("big",on);b.setAttribute("aria-pressed",String(on));document.getElementById("aa-l").textContent=on?"Standard text":"Larger text";}
 apply(h.classList.contains("big"));
 b.addEventListener("click",function(){var on=!h.classList.contains("big");apply(on);put(on);});
-addEventListener("hashchange",function(){if(location.hash==="#big"){apply(true);put(true);}else if(location.hash==="#std"){apply(false);put(false);}});
+addEventListener("hashchange",function(){var p=location.hash.slice(1).split("&");if(p.indexOf("big")>=0){apply(true);put(true);}else if(p.indexOf("std")>=0){apply(false);put(false);}});
 })();
+</script>
+<script type="module">
+let DATA, BUZZ, RAW;
+try {
+const r = await fetch("data.json", {cache: "no-cache"});
+if (!r.ok) throw new Error("data.json returned HTTP " + r.status);
+const j = await r.json();
+if (!j || !j.data || !Array.isArray(j.data.venues) || !j.buzz) throw new Error("data.json is missing its venues or buzz");
+DATA = j.data; BUZZ = j.buzz; RAW = j;
+} catch (e) {
+const box = document.createElement("div");
+box.setAttribute("role", "alert");
+box.style.cssText = "margin:16px;padding:16px;border:2px solid #b00020;border-radius:8px;background:#fff4f4;color:#000;font-size:16px";
+box.textContent = "The menu list could not be loaded. This page reads its venues from data.json, which did not load (" + e.message + "). Try reloading the page.";
+document.body.prepend(box);
+throw e;
+}
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safe = u => /^https?:\/\//i.test(u||"") ? u : null;
 const ext = (u, t, cls) => safe(u) ? `<a ${cls?`class="${cls}" `:""}href="${esc(u)}" target="_blank" rel="noopener">${t}</a>` : t;
-const fmtDate = iso => fd(new Date(iso+"T12:00:00"),{weekday:"short",day:"numeric",month:"short"});
-const fmtLong = iso => fd(new Date(iso+"T12:00:00"),{weekday:"long",day:"numeric",month:"long"});
+const fmtDate = iso => new Date(iso+"T12:00:00").toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"});
+const fmtLong = iso => new Date(iso+"T12:00:00").toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"});
 function nextMonday(iso){ const d=new Date(iso+"T12:00:00"); d.setDate(d.getDate()+(((8-d.getDay())%7)||7)); return d.toISOString().slice(0,10); }
 
+const LX = {
+"code": "cy",
+"name": "Cymraeg",
+"group": "Iaith",
+"store": "amw-lang",
+"title_en": "Ammanford · Menu Watch",
+"title": "Rhydaman · Gwyliwr Bwydlenni",
+"dates": {
+"days": [
+"Sul",
+"Llun",
+"Mawrth",
+"Mercher",
+"Iau",
+"Gwener",
+"Sadwrn"
+],
+"daysShort": [
+"Sul",
+"Llun",
+"Maw",
+"Mer",
+"Iau",
+"Gwe",
+"Sad"
+],
+"dayLong": "dydd {d}",
+"months": [
+"Ionawr",
+"Chwefror",
+"Mawrth",
+"Ebrill",
+"Mai",
+"Mehefin",
+"Gorffennaf",
+"Awst",
+"Medi",
+"Hydref",
+"Tachwedd",
+"Rhagfyr"
+],
+"monthsShort": [
+"Ion",
+"Chwef",
+"Maw",
+"Ebr",
+"Mai",
+"Meh",
+"Gorff",
+"Awst",
+"Medi",
+"Hyd",
+"Tach",
+"Rhag"
+]
+},
+"ui": {
+"Ammanford · Amman Valley · Llandybie · Cross Hands · Llandeilo · Llanelli · Pontarddulais · Gorseinon · Swansea Valley": "Rhydaman · Dyffryn Aman · Llandybïe · Cross Hands · Llandeilo · Llanelli · Pontarddulais · Gorseinon · Cwm Tawe",
+"Ammanford Menu Watch": "Gwyliwr Bwydlenni Rhydaman",
+"New menus from pubs, restaurants and cafés across Ammanford, the Amman and Gwendraeth valleys, the Tywi, Llanelli and the Swansea Valley, with hygiene ratings, review scores and what people are saying online.": "Bwydlenni newydd o dafarnau, fwytai a chaffis ledled Rhydaman, Cwm Aman a Chwm Gwendraeth, Dyffryn Tywi, Llanelli a Chwm Tawe, gyda sgoriau hylendid, sgoriau adolygiadau a’r hyn mae pobl yn ei ddweud ar-lein.",
+"Larger text": "Testun mwy",
+"Standard text": "Testun arferol",
+"Skip to the menus": "Neidio i’r bwydlenni",
+"Menus checked": "Bwydlenni wedi’u gwirio",
+". Next check": ". Gwiriad nesaf",
+"This week's check is running late": "Mae gwiriad yr wythnos hon yn hwyr",
+"Photo:": "Llun:",
+"This week in numbers": "Yr wythnos hon mewn rhifau",
+"new menus this week": "bwydlen newydd yr wythnos hon",
+"new menu this week": "bwydlen newydd yr wythnos hon",
+"Usually about {n} a week. Last week: {n}.": "Fel arfer tua {n} yr wythnos. Yr wythnos diwethaf: {n}.",
+"Usually about {n} a week. Last week: {n} ({n} from a catch-up search).": "Fel arfer tua {n} yr wythnos. Yr wythnos diwethaf: {n} ({n} o chwiliad dal i fyny).",
+"Includes {n} from a catch-up search. Usually about {n} a week. Last week: {n}.": "Yn cynnwys {n} o chwiliad dal i fyny. Fel arfer tua {n} yr wythnos. Yr wythnos diwethaf: {n}.",
+"Includes {n} from a catch-up search. Usually about {n} a week. Last week: {n} ({n} from a catch-up search).": "Yn cynnwys {n} o chwiliad dal i fyny. Fel arfer tua {n} yr wythnos. Yr wythnos diwethaf: {n} ({n} o chwiliad dal i fyny).",
+"{n} the week before ({t})": "{n} yr wythnos cynt ({t})",
+"Counting starts today — first additions show on {t}": "Mae’r cyfrif yn dechrau heddiw — bydd yr ychwanegiadau cyntaf yn ymddangos {t}",
+"New menus each week": "Bwydlenni newydd bob wythnos",
+"New menus each week, last {n} weeks: {t}": "Bwydlenni newydd bob wythnos, y {n} wythnos diwethaf: {t}",
+"This week": "Yr wythnos hon",
+"Show the numbers": "Dangos y rhifau",
+"Week starting": "Wythnos yn dechrau",
+"New menus": "Bwydlenni newydd",
+"{n} ({n} from a catch-up search)": "{n} ({n} o chwiliad dal i fyny)",
+"See the new menus": "Gweld y bwydlenni newydd",
+"places serving food": "lle sy’n gweini bwyd",
+"in {n} towns and villages": "mewn {n} tref a phentref",
+"menus you can open": "bwydlen y gallwch ei hagor",
+"links to each venue's own menu": "dolenni i fwydlen pob lle",
+"At a glance: narrow the list by type, town, hygiene or rating": "Golwg sydyn: culhau’r rhestr yn ôl math, tref, hylendid neu sgôr",
+"Press a bar to show only those places": "Pwyswch far i ddangos y lleoedd hynny’n unig",
+"Type of place": "Math o le",
+"Town": "Ardal",
+"Food hygiene": "Hylendid bwyd",
+"TripAdvisor rating": "Sgôr TripAdvisor",
+"Choose what to show": "Dewis beth i’w ddangos",
+"All places": "Pob lle",
+"Pubs": "Tafarnau",
+"Restaurants": "Bwytai",
+"Cafés": "Caffis",
+"Pub": "Tafarn",
+"Restaurant": "Bwyty",
+"Café": "Caffi",
+"Cuisine": "Math o fwyd",
+"All cuisines": "Pob math o fwyd",
+"When": "Pryd",
+"Any time": "Unrhyw bryd",
+"Open now": "Ar agor nawr",
+"Open on a day and time…": "Ar agor ar ddiwrnod ac amser…",
+"Day": "Diwrnod",
+"Monday": "dydd Llun",
+"Tuesday": "dydd Mawrth",
+"Wednesday": "dydd Mercher",
+"Thursday": "dydd Iau",
+"Friday": "dydd Gwener",
+"Saturday": "dydd Sadwrn",
+"Sunday": "dydd Sul",
+"Time": "Amser",
+"Open now (places with unknown hours still shown)": "Ar agor nawr (dangosir lleoedd heb oriau hysbys hefyd)",
+"Search places and menus": "Chwilio lleoedd a bwydlenni",
+"Search names, food and menus": "Chwilio enwau, bwyd a bwydlenni",
+"Show everything": "Dangos popeth",
+"Copy a link to this view": "Copïo dolen i’r olwg hon",
+"Link copied": "Dolen wedi’i chopïo",
+"Link to this view": "Dolen i’r olwg hon",
+"Filters in use. Press one to remove it": "Hidlyddion sy’n cael eu defnyddio. Pwyswch un i’w dynnu",
+"Remove filter: {t}": "Tynnu’r hidlydd: {t}",
+"Showing {n} of {n} places: {t}": "Yn dangos {n} o {n} lle: {t}",
+"Hygiene: {t}": "Hylendid: {t}",
+"TripAdvisor: {t}": "TripAdvisor: {t}",
+"5 out of 5": "5 allan o 5",
+"4 out of 5": "4 allan o 5",
+"3 or below": "3 neu is",
+"Pass and Eat Safe": "Pasio a Bwyta’n Ddiogel",
+"Pass": "Pasio",
+"Improvement required": "Angen gwella",
+"Awaiting inspection": "Aros am arolygiad",
+"Exempt": "Wedi’i eithrio",
+"No record found": "Dim cofnod",
+"4.5 and above": "4.5 ac uwch",
+"4.0 to 4.4": "4.0 i 4.4",
+"3.5 to 3.9": "3.5 i 3.9",
+"Below 3.5": "Is na 3.5",
+"Not rated or not found": "Heb sgôr neu heb ei ganfod",
+"New menus this week": "Bwydlenni newydd yr wythnos hon",
+"{n} in {t}": "{n} · {t}",
+"New": "Newydd",
+"Main menu": "Prif fwydlen",
+"Seasonal": "Tymhorol",
+"Weekly": "Wythnosol",
+"Monthly": "Misol",
+"Specials": "Prydau arbennig",
+"Sunday roast": "Cinio dydd Sul",
+"Set menu": "Bwydlen osod",
+"Christmas & festive": "Nadolig a’r ŵyl",
+"Event": "Digwyddiad",
+"Other": "Arall",
+"PDF": "PDF",
+"Picture": "Llun",
+"Social media post": "Neges cyfryngau cymdeithasol",
+"Open the menu": "Agor y fwydlen",
+"No new menus in {t} this week. Try “All of the Ammanford area” or “Show everything”.": "Dim bwydlenni newydd yn {t} yr wythnos hon. Rhowch gynnig ar “Ardal gyfan Rhydaman” neu “Dangos popeth”.",
+"No new menus in {t} this week with these choices. Try “All of the Ammanford area” or “Show everything”.": "Dim bwydlenni newydd yn {t} yr wythnos hon gyda’r dewisiadau hyn. Rhowch gynnig ar “Ardal gyfan Rhydaman” neu “Dangos popeth”.",
+"Show all {n} new menus": "Dangos pob un o’r {n} bwydlen newydd",
+"Places and their ratings": "Lleoedd a’u sgoriau",
+"Order by": "Trefnu yn ôl",
+"Best reviewed first": "Adolygiadau gorau gyntaf",
+"Name, A to Z": "Enw, A i Z",
+"Most menus first": "Mwyaf o fwydlenni gyntaf",
+"Tap a place to see its food hygiene rating, review scores, what people say about it, and its menus.": "Tapiwch le i weld ei sgôr hylendid bwyd, sgoriau adolygiadau, beth mae pobl yn ei ddweud amdano, a’i fwydlenni.",
+"No places match. Try “Show everything”.": "Does dim lleoedd yn cyfateb. Rhowch gynnig ar “Dangos popeth”.",
+"Show all {n} places": "Dangos pob un o’r {n} lle",
+"{n} menu": "{n} bwydlen",
+"{n} menus": "{n} bwydlen",
+"check it's open": "gwiriwch ei fod ar agor",
+"Hours not known": "Oriau ddim yn hysbys",
+"Not classified": "Heb ei ddosbarthu",
+"Hygiene {n} out of 5": "Hylendid {n} allan o 5",
+"Hygiene: awaiting inspection": "Hylendid: aros am arolygiad",
+"inspected {t}": "arolygwyd {t}",
+"Food Standards Agency hygiene rating": "Sgôr hylendid bwyd yr Asiantaeth Safonau Bwyd",
+"Food Standards Agency hygiene rating, inspected {t}": "Sgôr hylendid bwyd yr Asiantaeth Safonau Bwyd, arolygwyd {t}",
+"TripAdvisor {n}": "TripAdvisor {n}",
+"({n} reviews)": "({n} adolygiad)",
+"TripAdvisor says closed": "TripAdvisor: wedi cau",
+"OpenTable {n}": "OpenTable {n}",
+"No ratings found yet": "Dim sgoriau eto",
+"Ratings": "Sgoriau",
+"Hygiene": "Hylendid",
+"{n} out of 5": "{n} allan o 5",
+"{n} out of 5, inspected {t}": "{n} allan o 5, arolygwyd {t}",
+"Awaiting first inspection": "Aros am yr arolygiad cyntaf",
+"Not found": "Heb ei ganfod",
+"{n} out of 5 from {n} reviews": "{n} allan o 5 o {n} adolygiad",
+"Marked closed": "Wedi’i nodi ar gau",
+"Listed, no reviews yet": "Wedi’i restru, dim adolygiadau eto",
+"Bookable online": "Gellir archebu ar-lein",
+"Not listed": "Heb ei restru",
+"Opening hours": "Oriau agor",
+"Hours not known.": "Oriau ddim yn hysbys.",
+"Closed": "Ar gau",
+"Checked {t} ·": "Gwiriwyd {t} ·",
+"Checked {t}. Check before travelling.": "Gwiriwyd {t}. Gwiriwch cyn teithio.",
+"Source": "Ffynhonnell",
+". Check before travelling.": ". Gwiriwch cyn teithio.",
+"What people say": "Beth mae pobl yn ei ddweud",
+"No social media comments found about this place yet.": "Dim sylwadau ar y cyfryngau cymdeithasol am y lle hwn eto.",
+"Social media research has not been gathered for this area yet.": "Does dim ymchwil i’r cyfryngau cymdeithasol wedi’i gasglu ar gyfer yr ardal hon eto.",
+"Website": "Gwefan",
+"Social page": "Tudalen gymdeithasol",
+"Menus": "Bwydlenni",
+"No menu found on its own pages.": "Dim bwydlen ar ei dudalennau ei hun.",
+"News": "Newyddion",
+"What people are saying": "Beth mae pobl yn ei ddweud",
+"From TikTok, Reddit, YouTube, Instagram and Facebook": "O TikTok, Reddit, YouTube, Instagram a Facebook",
+"No social media research covers {t} yet, so this part shows the whole area.": "Does dim ymchwil i’r cyfryngau cymdeithasol yn cwmpasu {t} eto, felly mae’r rhan hon yn dangos yr ardal gyfan.",
+"There is no separate round-up for {t} yet, so this is the summary for the whole area. {t}": "Does dim crynodeb ar wahân ar gyfer {t} eto, felly dyma’r crynodeb ar gyfer yr ardal gyfan. {t}",
+"Best-liked places": "Hoff leoedd",
+"Main complaints": "Prif gwynion",
+"Complaints": "Cwynion",
+"No complaints turned up for {t} in the posts we read.": "Ni ddaeth unrhyw gwynion i’r golwg am {t} yn y negeseuon a ddarllenwyd.",
+"this area": "yr ardal hon",
+"Social media research has not been gathered yet; the first round-up arrives with the Monday refresh.": "Does dim ymchwil i’r cyfryngau cymdeithasol wedi’i gasglu eto; daw’r crynodeb cyntaf gyda diweddariad dydd Llun.",
+"See the post": "Gweld y neges",
+"Seafood & fish and chips": "Bwyd môr a sglodion",
+"Pub food": "Bwyd tafarn",
+"The town itself": "Y dref ei hun",
+"Most-shared posts": "Negeseuon a rannwyd fwyaf",
+"Most viewed first": "Y mwyaf o wylio gyntaf",
+"Show all {n} posts": "Dangos pob un o’r {n} neges",
+"views": "o wyliadau",
+"likes": "o hoffiadau",
+"comments": "o sylwadau",
+"upvotes": "o bleidleisiau",
+"({n} views)": "({n} o wyliadau)",
+"({n}k views)": "({n}k o wyliadau)",
+"({n} upvotes)": "({n} o bleidleisiau)",
+"({n} likes)": "({n} o hoffiadau)",
+"({n} comments)": "({n} o sylwadau)",
+"Further afield": "Ymhellach i ffwrdd",
+"How this is put together": "Sut mae hyn wedi’i lunio",
+"Places come from the Food Standards Agency's list of food businesses in Carmarthenshire, Swansea, Neath Port Talbot and Powys, narrowed to pubs, restaurants and cafés you can sit down in, plus a few newer places found locally. Canteens, members' clubs and takeaway-only shops are left out.": "Daw’r lleoedd o restr yr Asiantaeth Safonau Bwyd o fusnesau bwyd yn Sir Gâr, Abertawe, Castell-nedd Port Talbot a Phowys, wedi’i chyfyngu i dafarnau, bwytai a chaffis lle gallwch eistedd i lawr, ynghyd ag ambell le newydd a ganfuwyd yn lleol. Gadawyd allan ffreuturau, clybiau aelodau a siopau tecawê yn unig.",
+"Every Monday each venue's own website is checked for menus. A menu counts as new when its link was not there at the previous weekly check. The first edition was put together on 8 October 2026 and the weekly count began with the check on 1 November 2026. Menus shown as pictures or PDFs are linked but not read, so check dates and dishes with the venue. Places marked \"check\" had no recent sign of trading online, and some outlying places (around Brynamman, Llandybie, Gorslas, Cross Hands, Pontyberem and east Llanelli) only have their hygiene rating so far; their websites and reviews are added on the weekly refresh.": "Bob dydd Llun, caiff gwefan pob lle ei gwirio am fwydlenni. Mae bwydlen yn cyfrif yn newydd pan nad oedd ei dolen yno yn y gwiriad wythnosol blaenorol. Lluniwyd y rhifyn cyntaf ar 8 Hydref 2026, a dechreuodd y cyfrif wythnosol gyda’r gwiriad ar 1 Tachwedd 2026. Mae bwydlenni ar ffurf lluniau neu PDF wedi’u cysylltu ond heb eu darllen, felly gwiriwch ddyddiadau a phrydau gyda’r lle. Doedd dim arwydd diweddar ar-lein bod y lleoedd sydd wedi’u marcio “gwiriwch” yn masnachu, ac ar hyn o bryd dim ond sgôr hylendid sydd gan rai lleoedd ar y cyrion (o gwmpas Brynaman, Llandybïe, Gors-las, Cross Hands, Pontyberem a dwyrain Llanelli); caiff eu gwefannau a’u hadolygiadau eu hychwanegu gyda’r diweddariad wythnosol.",
+"is the Food Standards Agency rating from 0 to 5, where 5 is best. It reflects the last inspection, which may be some time ago.": "yw sgôr yr Asiantaeth Safonau Bwyd o 0 i 5, lle mai 5 yw’r gorau. Mae’n adlewyrchu’r arolygiad diwethaf, a allai fod beth amser yn ôl.",
+"scores are out of 5, with the number of reviews in brackets; a score from only a few reviews means less.": "— mae’r sgoriau allan o 5, gyda nifer yr adolygiadau mewn cromfachau; mae sgôr o ychydig o adolygiadau yn golygu llai.",
+"shows the place takes online bookings there.": "— mae’n dangos bod modd archebu lle ar-lein yno.",
+"Hygiene ratings come from the Food Standards Agency's Food Hygiene Rating Scheme, used under the": "Daw’r sgoriau hylendid o Gynllun Sgorio Hylendid Bwyd yr Asiantaeth Safonau Bwyd, a ddefnyddir o dan y",
+"Open Government Licence": "Drwydded Llywodraeth Agored",
+". The month of the last inspection is shown with each rating.": ". Dangosir mis yr arolygiad diwethaf gyda phob sgôr.",
+"come from the place’s own website or a listing clearly for it, checked on the date shown. The “When” filter hides a place only when its known hours say it is closed; places with unknown hours are always shown. Check before travelling.": "— daw’r rhain o wefan y lle ei hun neu restr sy’n amlwg ar ei gyfer, wedi’u gwirio ar y dyddiad a ddangosir. Mae’r hidlydd “Pryd” yn cuddio lle dim ond pan fydd ei oriau hysbys yn dweud ei fod ar gau; dangosir lleoedd heb oriau hysbys bob amser. Gwiriwch cyn teithio.",
+"comes from public posts on TikTok, Reddit, YouTube, Instagram and Facebook, read on {t}. Results about places with the same name abroad were left out. It is a snapshot of public talk, not a survey.": "— daw hyn o negeseuon cyhoeddus ar TikTok, Reddit, YouTube, Instagram a Facebook, a ddarllenwyd ar {t}. Gadawyd allan ganlyniadau am leoedd â’r un enw dramor. Ciplun o sgwrs gyhoeddus yw hwn, nid arolwg.",
+"comes from public posts on TikTok, Reddit, YouTube, Instagram and Facebook, not gathered yet; the first round-up arrives with the Monday refresh. Results about places with the same name abroad were left out. It is a snapshot of public talk, not a survey.": "— daw hyn o negeseuon cyhoeddus ar TikTok, Reddit, YouTube, Instagram a Facebook, ond nid yw wedi’i gasglu eto; daw’r crynodeb cyntaf gyda diweddariad dydd Llun. Gadawyd allan ganlyniadau am leoedd â’r un enw dramor. Ciplun o sgwrs gyhoeddus yw hwn, nid arolwg.",
+"Back to top": "Yn ôl i’r brig",
+"All of the Ammanford area": "Ardal gyfan Rhydaman",
+"Ammanford area": "Ardal Rhydaman",
+"Elsewhere nearby": "Mannau eraill gerllaw",
+"places elsewhere nearby": "mannau eraill gerllaw",
+"Ammanford": "Rhydaman",
+"Amman Valley": "Dyffryn Aman",
+"Llandybie & Gorslas": "Llandybïe a Gors-las",
+"Cross Hands & Gwendraeth": "Cross Hands a Chwm Gwendraeth",
+"Llandeilo & Tywi": "Llandeilo a Dyffryn Tywi",
+"Pontarddulais & Hendy": "Pontarddulais a’r Hendy",
+"Swansea Valley": "Cwm Tawe",
+"Cafe & breakfast": "Caffi a brecwast",
+"British pub food": "Bwyd tafarn Prydeinig",
+"Indian & South Asian": "Indiaidd a De Asia",
+"Modern British & European": "Prydeinig ac Ewropeaidd modern",
+"Burgers, BBQ & American": "Byrgyrs, barbeciw ac Americanaidd",
+"Chinese & East Asian": "Tsieineaidd a Dwyrain Asia",
+"Global small plates": "Platiau bach o bedwar ban",
+"Steakhouse": "Tŷ stêc",
+"Thai": "Thai",
+"Pizza": "Pitsa",
+"Spanish & tapas": "Sbaenaidd a tapas",
+"Vegan & vegetarian": "Fegan a llysieuol",
+"Turkish & Mediterranean": "Twrcaidd a Môr y Canoldir",
+"Greek & Mediterranean": "Groegaidd a Môr y Canoldir",
+"Lebanese & Middle Eastern": "Libanaidd a’r Dwyrain Canol",
+"Italian": "Eidalaidd",
+"Japanese": "Japaneaidd",
+"Mexican & Tex-Mex": "Mecsicanaidd a Tex-Mex",
+"Open {t} {n}:{n}": "Ar agor {t} {n}:{n}",
+"Open {t} {n}:{n} (places with unknown hours still shown)": "Ar agor {t} {n}:{n} (dangosir lleoedd heb oriau hysbys hefyd)"
+}
+};
+let LANG = "en";
+if(LX){ let w="en"; try{ w=localStorage.getItem(LX.store)||"en"; }catch(e){} const hp=location.hash.slice(1).split("&");
+if(hp.includes(LX.code)) w=LX.code; else if(hp.includes("en")) w="en"; LANG = w===LX.code ? w : "en"; }
+const LMAP = LX ? (RAW[LX.code]||{}) : {};
+const LESC = s => s.replace(/[.*+?^$()|[\]\\]/g,"\\$&");
+const LPAT = LX ? Object.keys(LX.ui).filter(k=>/\{[nt]\}/.test(k)).map(k=>[new RegExp("^"+LESC(k).replace(/\{n\}/g,"(\\d[\\d,.]*)").replace(/\{t\}/g,"(.+?)")+"$"), LX.ui[k]]) : [];
+const EN_D=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], EN_M=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const LDATE = new RegExp("^(?:("+EN_D.join("|")+"|"+EN_D.map(d=>d.slice(0,3)).join("|")+") )?(?:(\\d{1,2}) )?("+EN_M.join("|")+"|"+EN_M.map(m=>m.slice(0,3)).join("|")+"|Sept)(?: (\\d{4}))?$");
+const LDAY = new RegExp("^("+EN_D.map(d=>d.slice(0,3)).join("|")+"): (.+)$");
+function trDate(s){
+const m=LDATE.exec(s); if(!m||!(m[2]||m[4])) return null; const D=LX.dates;
+const di=m[1]?EN_D.findIndex(d=>d.startsWith(m[1])):-1, mi=EN_M.findIndex(x=>x.startsWith(m[3].slice(0,3)));
+const long=EN_M.includes(m[3]);
+return [di<0?"":(m[1].length>3?D.dayLong.replace("{d}",D.days[di]):D.daysShort[di]), m[2]||"", long?D.months[mi]:D.monthsShort[mi], m[4]||""].filter(String).join(" ");
+}
+function tr(s, d=0){
+if(!s || d>3) return null;
+const x = Object.prototype.hasOwnProperty.call(LX.ui,s) ? LX.ui[s] : Object.prototype.hasOwnProperty.call(LMAP,s) ? LMAP[s] : null;
+if(x!=null) return x;
+const pm=/^(.+?)([,.;:])$/.exec(s); if(pm){ const y=tr(pm[1],d+1); if(y!=null) return y+pm[2]; }
+if(s.includes(" · ")){ const p=s.split(" · "), q=p.map(y=>tr(y,d+1)); return q.some(v=>v!=null) ? p.map((y,i)=>q[i]??y).join(" · ") : null; }
+const dt=trDate(s); if(dt) return dt;
+const hd=LDAY.exec(s); if(hd){ const i=EN_D.findIndex(z=>z.startsWith(hd[1])); return LX.dates.days[i]+": "+(tr(hd[2],d+1)??hd[2]); }
+for(const [re,w] of LPAT){ const m=re.exec(s); if(m){ const v=m.slice(1).map(y=>/^\d[\d,.]*$/.test(y)?y:(tr(y,d+1)??y)); let i=0; return w.replace(/\{(?:n|t|(\d))\}/g,(_,k)=>v[k!=null?+k:i++]); } }
+return null;
+}
+const LORIG = new WeakMap(), LOATT = new WeakMap(), LATTS = ["aria-label","title","placeholder"];
+function trAll(){
+if(!LX || LANG==="en") return;
+const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT); let n;
+while((n=w.nextNode())){ const p=n.parentNode; if(!p||p.nodeName==="SCRIPT"||p.nodeName==="STYLE"||p.closest(".langs")) continue;
+const v=n.nodeValue, t=v.trim(); if(!t) continue; const x=tr(t); if(x!=null && x!==t){ LORIG.set(n,v); n.nodeValue=v.replace(t,x); } }
+document.body.querySelectorAll("[aria-label],[title],[placeholder]").forEach(e=>{ if(e.closest(".langs")) return; LATTS.forEach(a=>{ const v=e.getAttribute(a); if(!v) return;
+const x=tr(v.trim()); if(x!=null && x!==v){ const o=LOATT.get(e)||{}; o[a]=v; LOATT.set(e,o); e.setAttribute(a,x); } }); });
+}
+function untrAll(){
+const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT); let n;
+while((n=w.nextNode())){ if(LORIG.has(n)){ n.nodeValue=LORIG.get(n); LORIG.delete(n); } }
+document.body.querySelectorAll("[aria-label],[title],[placeholder]").forEach(e=>{ const o=LOATT.get(e); if(o){ for(const a in o) e.setAttribute(a,o[a]); LOATT.delete(e); } });
+}
+const hasBuzz = !!(BUZZ.pulled && BUZZ.pulled["Ammanford area"]);
 const V = DATA.venues.map(v => ({serves_food:"yes", trading:"confirmed", ...v, menus:(v.menus||[]).map(m => ({format:"html", ...m}))})).map(v => v.serves_food===true ? {...v, serves_food:"yes"} : v);
 const BYID = Object.fromEntries(V.map(v=>[v.id,v]));
-const GROUPS = [
- ["Ammanford",["Ammanford","Betws","Tycroes","Saron","Penybanc (Ammanford)","Pantyffynnont"]],
- ["Amman Valley",["Glanamman","Garnant","Brynamman","Cwmgors","Gwaun-Cae-Gurwen"]],
- ["Llandybie & Gorslas",["Llandybie","Capel Hendre","Penygroes","Gorslas","Penybanc","Llandyfan","Derwydd"]],
- ["Cross Hands & Gwendraeth",["Cross Hands","Tumble","Cefneithin","Drefach","Llannon","Pontyberem","Pontyates","Ponthenri","Five Roads","Cynheidre"]],
- ["Llandeilo & Tywi",["Llandeilo","Ffairfach","Trapp","Bethlehem","Llanarthne"]],
- ["Llanelli",["Llanelli","Felinfoel","Llangennech","Pwll","Pembrey","Horeb"]],
- ["Pontarddulais & Hendy",["Pontarddulais","Hendy"]],
- ["Gorseinon",["Gorseinon"]],
- ["Swansea Valley",["Pontardawe","Clydach","Ystalyfera","Ystradgynlais"]]];
-const townKey = t => (GROUPS.find(g=>g[1].includes(t))||["other"])[0];
-const TL = {all:"Yr ardal gyfan",other:"Mannau eraill gerllaw",Ammanford:"Rhydaman","Amman Valley":"Dyffryn Aman","Llandybie & Gorslas":"Llandybïe a Gors-las","Cross Hands & Gwendraeth":"Cross Hands a Chwm Gwendraeth","Llandeilo & Tywi":"Llandeilo a Dyffryn Tywi","Pontarddulais & Hendy":"Pontarddulais a’r Hendy","Swansea Valley":"Cwm Tawe"};
-const tl = ([k,l]) => tx(l, TL[k]||l);
-const TOWNS = [["all","All of the area"],...[...GROUPS.map(g=>[g[0],g[0]]),["other","Elsewhere nearby"]].filter(([k])=>DATA.venues.some(v=>townKey(v.town)===k))];
+const MAIN = ["Ammanford", "Amman Valley", "Llandybie & Gorslas", "Cross Hands & Gwendraeth", "Llandeilo & Tywi", "Llanelli", "Pontarddulais & Hendy", "Gorseinon", "Swansea Valley"];
+const GROUP = {"Ammanford":"Ammanford","Betws":"Ammanford","Tycroes":"Ammanford","Saron":"Ammanford","Penybanc (Ammanford)":"Ammanford","Pantyffynnont":"Ammanford","Glanamman":"Amman Valley","Garnant":"Amman Valley","Brynamman":"Amman Valley","Cwmgors":"Amman Valley","Gwaun-Cae-Gurwen":"Amman Valley","Llandybie":"Llandybie & Gorslas","Capel Hendre":"Llandybie & Gorslas","Penygroes":"Llandybie & Gorslas","Gorslas":"Llandybie & Gorslas","Penybanc":"Llandybie & Gorslas","Llandyfan":"Llandybie & Gorslas","Derwydd":"Llandybie & Gorslas","Cross Hands":"Cross Hands & Gwendraeth","Tumble":"Cross Hands & Gwendraeth","Cefneithin":"Cross Hands & Gwendraeth","Drefach":"Cross Hands & Gwendraeth","Llannon":"Cross Hands & Gwendraeth","Pontyberem":"Cross Hands & Gwendraeth","Pontyates":"Cross Hands & Gwendraeth","Ponthenri":"Cross Hands & Gwendraeth","Five Roads":"Cross Hands & Gwendraeth","Cynheidre":"Cross Hands & Gwendraeth","Llandeilo":"Llandeilo & Tywi","Ffairfach":"Llandeilo & Tywi","Trapp":"Llandeilo & Tywi","Bethlehem":"Llandeilo & Tywi","Llanarthne":"Llandeilo & Tywi","Llanelli":"Llanelli","Felinfoel":"Llanelli","Llangennech":"Llanelli","Pwll":"Llanelli","Pembrey":"Llanelli","Horeb":"Llanelli","Pontarddulais":"Pontarddulais & Hendy","Hendy":"Pontarddulais & Hendy","Gorseinon":"Gorseinon","Pontardawe":"Swansea Valley","Clydach":"Swansea Valley","Ystalyfera":"Swansea Valley","Ystradgynlais":"Swansea Valley"};
+const townKey = t => GROUP[t] || (MAIN.includes(t) ? t : "villages");
+const TOWNS = [["all","All of the Ammanford area"],["Ammanford","Ammanford"],["Amman Valley","Amman Valley"],["Llandybie & Gorslas","Llandybie & Gorslas"],["Cross Hands & Gwendraeth","Cross Hands & Gwendraeth"],["Llandeilo & Tywi","Llandeilo & Tywi"],["Llanelli","Llanelli"],["Pontarddulais & Hendy","Pontarddulais & Hendy"],["Gorseinon","Gorseinon"],["Swansea Valley","Swansea Valley"],["villages","Elsewhere nearby"]].filter(([k])=>k==="all"||DATA.venues.some(v=>townKey(v.town)===k));
 const KIND = {main:"Main menu",seasonal:"Seasonal",weekly:"Weekly",monthly:"Monthly",specials:"Specials","sunday-roast":"Sunday roast","set-menu":"Set menu",festive:"Christmas & festive",event:"Event",other:"Other"};
 const TYPE = {pub:"Pub",restaurant:"Restaurant",cafe:"Café"};
 const FMT = {pdf:"PDF",image:"Picture",social:"Social media post"};
-const KIND_CY = {main:"Prif fwydlen",seasonal:"Tymhorol",weekly:"Wythnosol",monthly:"Misol",specials:"Prydau arbennig","sunday-roast":"Cinio dydd Sul","set-menu":"Bwydlen osod",festive:"Nadolig a’r ŵyl",event:"Digwyddiad",other:"Arall"};
-const TYPE_CY = {pub:"Tafarn",restaurant:"Bwyty",cafe:"Caffi"};
-const TYPES = {pub:["Pubs","Tafarnau"],restaurant:["Restaurants","Bwytai"],cafe:["Cafés","Caffis"]};
-const FMT_CY = {pdf:"PDF",image:"Llun",social:"Neges cyfryngau cymdeithasol"};
-const CUI_CY = {"Cafe & breakfast":"Caffi a brecwast","British pub food":"Bwyd tafarn Prydeinig","Indian & South Asian":"Indiaidd a De Asia","Modern British & European":"Prydeinig ac Ewropeaidd modern","Burgers, BBQ & American":"Byrgyrs, barbeciw ac Americanaidd","Chinese & East Asian":"Tsieineaidd a Dwyrain Asia","Seafood & fish and chips":"Bwyd môr a sglodion","Global small plates":"Platiau bach o bedwar ban","Steakhouse":"Tŷ stêc","Thai":"Thai","Pizza":"Pitsa","Spanish & tapas":"Sbaenaidd a tapas","Vegan & vegetarian":"Fegan a llysieuol","Turkish & Mediterranean":"Twrcaidd a Môr y Canoldir","Greek & Mediterranean":"Groegaidd a Môr y Canoldir","Lebanese & Middle Eastern":"Libanaidd a’r Dwyrain Canol","Italian":"Eidalaidd","Japanese":"Japaneaidd","Mexican & Tex-Mex":"Mecsicanaidd a Tex-Mex","Not classified":"Heb ei ddosbarthu"};
-const K = () => LANG==="cy" ? KIND_CY : KIND, TY = () => LANG==="cy" ? TYPE_CY : TYPE, FM = () => LANG==="cy" ? FMT_CY : FMT;
-const cu = c => LANG==="cy" ? (CUI_CY[c]||c) : c;
 const SAY = {};
 (BUZZ.places||[]).forEach(p=>{ if(p.venue) SAY[p.venue]=p; });
 
-const CUI = {"Chinese & East Asian":"c-bowl","Cafe & breakfast":"c-cafe","British pub food":"c-pub","Burgers, BBQ & American":"c-flame","Italian":"c-pizza","Thai":"c-bowl","Japanese":"c-bowl","Indian, Sri Lankan & Nepalese":"c-chilli","Anglo-Indian":"c-chilli","Mediterranean & Middle Eastern":"c-leaf","Turkish":"c-leaf","Vegan & vegetarian":"c-leaf","Modern British & European":"c-plate","Seafood & fish and chips":"c-fish","Spanish & tapas":"c-tapas","Latin American":"c-taco","Mexican & Tex-Mex":"c-taco","Global small plates":"c-globe","Brazilian & Latin American":"c-taco","Burgers (halal)":"c-flame","Greek & Mediterranean":"c-leaf","Indian & South Asian":"c-chilli","Lebanese & Middle Eastern":"c-leaf","Pizza":"c-pizza","Steakhouse":"c-flame","Steakhouse & Mediterranean (Turkish)":"c-flame","Turkish & Mediterranean":"c-leaf"};
+const CUI = {"Cafe & breakfast":"c-cafe","British pub food":"c-pub","Burgers, BBQ & American":"c-flame","Italian":"c-pizza","Thai":"c-bowl","Japanese":"c-bowl","Indian, Sri Lankan & Nepalese":"c-chilli","Anglo-Indian":"c-chilli","Mediterranean & Middle Eastern":"c-leaf","Turkish":"c-leaf","Vegan & vegetarian":"c-leaf","Modern British & European":"c-plate","Seafood & fish and chips":"c-fish","Spanish & tapas":"c-tapas","Latin American":"c-taco","Mexican & Tex-Mex":"c-taco","Global small plates":"c-globe"};
 const TYPEI = {pub:"c-pub",cafe:"c-cafe",restaurant:"c-plate"};
 const ico = (id, cls) => `<span class="badge${cls?" "+cls:""}" aria-hidden="true"><svg class="ic"><use href="#${id}"/></svg></span>`;
 const vIcon = (v, cls) => ico(CUI[v.cuisine] || TYPEI[v.type] || "c-pin", cls);
@@ -400,24 +758,22 @@ const COMPK = [[/fish|chip|oyster|lobster|seafood/i,"c-fish","Seafood & fish and
 function compKind(c){
 const n=norm(c.title.split(",")[0]);
 const v=V.find(v=>{const vn=norm(v.name.split(" (")[0]); return vn.length>3 && (n.startsWith(vn)||vn.startsWith(n));});
-if(v) return {i:CUI[v.cuisine]||TYPEI[v.type]||"c-plate", l:cu(v.cuisine)||TY()[v.type]||tx("Restaurant","Bwyty")};
+if(v) return {i:CUI[v.cuisine]||TYPEI[v.type]||"c-plate", l:v.cuisine||TYPE[v.type]||"Restaurant"};
 const k=COMPK.find(([r])=>r.test(c.title+" "+c.text));
-return k?{i:k[1],l:k[2]}:{i:"c-plate",l:tx("Restaurant","Bwyty")};
+return k?{i:k[1],l:k[2]}:{i:"c-plate",l:"Restaurant"};
 }
 const mini = id => `<svg class="ic" aria-hidden="true"><use href="#${id}"/></svg>`;
-const st = {town:"all", type:"all", cuisine:"all", when:"any", day:"5", time:"19:00", q:"", sort:"ta", nNew:6, nPlaces:12, nPosts:6};
+const st = {town:"all", type:"all", hyg:"all", tab:"all", cuisine:"all", when:"any", day:"5", time:"19:00", q:"", sort:"ta", nNew:6, nPlaces:12, nPosts:6};
+const DEF = {...st};
 try{ const t=localStorage.getItem("amw-town"); if(TOWNS.some(x=>x[0]===t)) st.town=t; }catch(e){}
 
-// Opening hours: v.hours = {mon:[["12:00","22:00"]], ...} in UK local time; missing = not known.
-const DAYS=["mon","tue","wed","thu","fri","sat","sun"], DAYN_EN=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], DAYN_CY=["Llun", "Mawrth", "Mercher", "Iau", "Gwener", "Sadwrn", "Sul"];
-const DAYN = () => LANG==="cy" ? DAYN_CY : DAYN_EN;
+const DAYS=["mon","tue","wed","thu","fri","sat","sun"], DAYN=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
 const mins = s => { const [h,m]=s.split(":"); return +h*60 + +m; };
 function nowLondon(){
 const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/London",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date());
 const g=t=>p.find(x=>x.type===t).value;
 return {d:DAYS.indexOf(g("weekday").toLowerCase().slice(0,3)), m:+g("hour")*60 + +g("minute")};
 }
-// true/false, or null when hours are not known. A slot closing at or before it opens runs past midnight.
 function openAt(h,d,m){
 if(!h) return null;
 for(const [o,c] of h[DAYS[d]]||[]){ const a=mins(o), b=mins(c); if(b>a ? m>=a&&m<b : m>=a) return true; }
@@ -426,149 +782,181 @@ return false;
 }
 let W=null; // the moment the When filter asks about, set in render()
 const whenAt = () => st.when==="now" ? nowLondon() : st.when==="pick" ? {d:+st.day, m:mins(st.time||"19:00")} : null;
-const whenLabel = () => st.when==="now" ? tx("Open now","Ar agor nawr") : tx(`Open ${DAYN()[+st.day]} ${st.time}`,`Ar agor dydd ${DAYN()[+st.day]} ${st.time}`);
+const whenLabel = () => st.when==="now" ? "Open now" : `Open ${DAYN[+st.day]} ${st.time}`;
 function hoursBox(v){
-if(!v.hours) return `<p class="pmeta">${tx("Hours not known.","Oriau ddim yn hysbys.")}</p>`;
-const today=nowLondon().d, dn=DAYN();
-const rows=DAYS.map((k,i)=>`<li${i===today?' aria-current="date"':""}>${LANG==="cy"?dn[i]:dn[i].slice(0,3)}: ${(v.hours[k]||[]).length?v.hours[k].map(s=>esc(s[0])+"–"+esc(s[1])).join(", "):tx("Closed","Ar gau")}</li>`).join("");
-return `<ul class="hrs">${rows}</ul><p class="pmeta">${v.hours_checked?tx("Checked ","Gwiriwyd ")+fd(new Date(v.hours_checked+"T12:00:00"),{day:"numeric",month:"long"}):""}${v.hours_source?" · "+ext(v.hours_source,tx("Source","Ffynhonnell")):""}. ${tx("Check before travelling.","Gwiriwch cyn teithio.")}</p>`;
+if(!v.hours) return `<p class="pmeta">Hours not known.</p>`;
+const today=nowLondon().d;
+const rows=DAYS.map((k,i)=>`<li${i===today?' aria-current="date"':""}>${DAYN[i].slice(0,3)}: ${(v.hours[k]||[]).length?v.hours[k].map(s=>esc(s[0])+"–"+esc(s[1])).join(", "):"Closed"}</li>`).join("");
+return `<ul class="hrs">${rows}</ul><p class="pmeta">${v.hours_checked?"Checked "+new Date(v.hours_checked+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long"}):""}${v.hours_source?" · "+ext(v.hours_source,"Source"):""}. Check before travelling.</p>`;
 }
 
-function inScope(v){
+const HYG = [["5","5 out of 5"],["4","4 out of 5"],["3-","3 or below"],["eatsafe","Pass and Eat Safe"],["pass","Pass"],["improve","Improvement required"],["await","Awaiting inspection"],["exempt","Exempt"],["none","No record found"]];
+const FHIS = {"Pass and Eat Safe":"eatsafe","Pass":"pass","Improvement Required":"improve","Exempt":"exempt"};
+const isFHIS = r => Object.prototype.hasOwnProperty.call(FHIS, r);
+const isAwait = r => r==="Awaiting" || r==="Awaiting Inspection";
+const hygBand = v => !v.fsa ? "none" : isAwait(v.fsa.r) ? "await" : isFHIS(v.fsa.r) ? FHIS[v.fsa.r] : +v.fsa.r>=5 ? "5" : +v.fsa.r>=4 ? "4" : "3-";
+const hygCls = r => isAwait(r)||r==="Exempt" ? "" : r==="Improvement Required" ? "bad" : isFHIS(r) ? "good" : +r>=4 ? "good" : +r>=3 ? "mid" : "bad";
+const TAB = [["45","4.5 and above"],["40","4.0 to 4.4"],["35","3.5 to 3.9"],["lt35","Below 3.5"],["none","Not rated or not found"]];
+const taUrl = a => safe(a.u) || (a.i ? `https://www.tripadvisor.co.uk/${a.a?"Attraction":"Restaurant"}_Review-${a.i}-Reviews-x.html` : null);
+const taBand = v => !(v.ta && !v.ta.closed && v.ta.r) ? "none" : v.ta.r>=4.5 ? "45" : v.ta.r>=4 ? "40" : v.ta.r>=3.5 ? "35" : "lt35";
+const fold = s => String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const HAY = new Map();
+const lword = x => LX && x ? x+" "+(LX.ui[x]||LMAP[x]||"") : x;
+const hay = v => { if(!HAY.has(v)) HAY.set(v, fold([v.name, v.town, TYPE[v.type]||v.type, v.cuisine, ...v.menus.map(m=>[m.title, m.valid_dates, KIND[m.type]].map(lword).join(" ")), ...(v.notices||[]).map(n=>n.text||n.note), SAY[v.id]&&SAY[v.id].why].map(lword).join(" \n "))); return HAY.get(v); };
+const matchQ = v => fold(st.q).split(/\s+/).filter(Boolean).every(w=>hay(v).includes(w));
+function inScope(v, skip){
 if(W && openAt(v.hours,W.d,W.m)===false) return false; // unknown hours stay visible
-if(st.town!=="all" && townKey(v.town)!==st.town) return false;
-if(st.type!=="all" && v.type!==st.type) return false;
+if(skip!=="town" && st.town!=="all" && townKey(v.town)!==st.town) return false;
+if(skip!=="type" && st.type!=="all" && v.type!==st.type) return false;
+if(skip!=="hyg" && st.hyg!=="all" && hygBand(v)!==st.hyg) return false;
+if(skip!=="tab" && st.tab!=="all" && taBand(v)!==st.tab) return false;
 if(st.cuisine!=="all" && (v.cuisine||"Not classified")!==st.cuisine) return false;
-if(st.q && !(v.name+" "+v.town).toLowerCase().includes(st.q.toLowerCase())) return false;
+if(st.q && !matchQ(v)) return false;
 return true;
 }
-const townLabel = () => tl(TOWNS.find(t=>t[0]===st.town));
+const townLabel = () => TOWNS.find(t=>t[0]===st.town)[1];
 
-function rates(v, big){
+function rates(v, big, plain){
 const out=[];
 if(v.fsa){ const r=v.fsa.r, n=+r;
-const cls = r==="Awaiting" ? "" : n>=4 ? "good" : n>=3 ? "mid" : "bad";
-out.push(`<a class="rate ${cls}" href="https://ratings.food.gov.uk/business/${+v.fsa.id}" target="_blank" rel="noopener" title="${tx("Food Standards Agency hygiene rating","Sgôr hylendid bwyd yr Asiantaeth Safonau Bwyd")}">${r==="Awaiting"?tx("Hygiene: awaiting inspection","Hylendid: aros am arolygiad"):tx("Hygiene "+esc(r)+" out of 5","Hylendid "+esc(r)+" allan o 5")}${v.fsa.d?` <small>${tx("inspected","arolygwyd")} ${fd(new Date(v.fsa.d+"T12:00:00"),{month:"short",year:"numeric"})}</small>`:""}</a>`); }
+const cls = hygCls(r);
+out.push(`<a class="rate ${cls}" href="https://ratings.food.gov.uk/business/${+v.fsa.id}" target="_blank" rel="noopener" title="Food Standards Agency hygiene rating${v.fsa.d?", inspected "+new Date(v.fsa.d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}):""}">${isAwait(r)?"Hygiene: awaiting inspection":isFHIS(r)?"Hygiene: "+esc(r):"Hygiene "+esc(r)+" out of 5"}${v.fsa.d?` <small>inspected ${new Date(v.fsa.d+"T12:00:00").toLocaleDateString("en-GB",{month:"short",year:"numeric"})}</small>`:""}</a>`); }
 if(v.ta && !v.ta.closed && v.ta.r){ const a=v.ta;
-out.push(`<a class="rate${a.r>=4.5&&a.n>=10?" good":""}" href="${esc(a.u||(a.i?("https://www.tripadvisor.co.uk/"+(a.a?"Attraction":"Restaurant")+"_Review-"+a.i+"-Reviews-x.html"):"#"))}" target="_blank" rel="noopener">TripAdvisor ${a.r.toFixed(1)} ${a.n!=null?`<small>(${a.n.toLocaleString("en-GB")} ${tx("reviews","adolygiad")})</small>`:""}</a>`); }
-if(v.ta && v.ta.closed) out.push(`<span class="rate bad">${tx("TripAdvisor says closed","TripAdvisor: wedi cau")}</span>`);
+out.push(`<a class="rate${a.r>=4.5&&a.n>=10?" good":""}" href="${esc(taUrl(a)||"#")}" target="_blank" rel="noopener">TripAdvisor ${a.r.toFixed(1)}${a.n!=null?` <small>(${a.n.toLocaleString("en-GB")} reviews)</small>`:""}</a>`); }
+if(v.ta && v.ta.closed) out.push(`<span class="rate bad">TripAdvisor says closed</span>`);
 if(v.ot && safe(v.ot.u)) out.push(`<a class="rate" href="${esc(v.ot.u)}" target="_blank" rel="noopener">OpenTable${v.ot.r?" "+v.ot.r.toFixed(1):""}</a>`);
-return out.length ? `<div class="rates">${out.join("")}</div>` : (big?`<div class="rates"><span class="rate">${tx("No ratings found yet","Dim sgoriau eto")}</span></div>`:"");
+const h = plain ? out.join("").replace(/<a (class="[^"]*")[^>]*>/g,"<span $1>").replace(/<\/a>/g,"</span>") : out.join("");
+return out.length ? `<div class="rates">${h}</div>` : (big?`<div class="rates"><span class="rate">No ratings found yet</span></div>`:"");
 }
 
 function towns(){
-$("towns").innerHTML = TOWNS.map(([k,l])=>`<button type="button" class="tbtn" data-t="${k}" aria-pressed="${st.town===k}">${esc(tl([k,l]))}</button>`).join("");
+$("towns").innerHTML = TOWNS.map(([k,l])=>`<button type="button" class="tbtn" data-t="${k}" aria-pressed="${st.town===k}">${esc(l)}</button>`).join("");
 $("towns").querySelectorAll("button").forEach(b=>b.onclick=()=>{ st.town=b.dataset.t; st.q=""; $("q").value=""; st.nNew=6; st.nPlaces=12; st.nPosts=6; try{localStorage.setItem("amw-town",st.town)}catch(e){} render(); });
 }
 
 function weeks(){
-const h=DATA.history||[], by={};
-h.slice(1).forEach(x=>{ const d=new Date(x.date+"T12:00:00"), m=new Date(d); m.setDate(d.getDate()-((d.getDay()+6)%7)); const k=m.toISOString().slice(0,10); by[k]=(by[k]||0)+(+x.new_menus||0); });
-return Object.keys(by).sort().map(d=>({d, n:by[d]}));
+const h=DATA.history||[], by={}, cu={};
+h.forEach((x,i)=>{ const kind=x.kind||(i===0?"baseline":"weekly"); if(kind==="baseline") return;
+const d=new Date(x.date+"T12:00:00"), m=new Date(d); m.setDate(d.getDate()-((d.getDay()+6)%7)); const k=m.toISOString().slice(0,10);
+by[k]=(by[k]||0)+(+x.new_menus||0); if(kind==="backfill") cu[k]=(cu[k]||0)+(+x.new_menus||0); });
+return Object.keys(by).sort().map(d=>({d, n:by[d], c:cu[d]||0}));
 }
 function weeklyNote(){
-const wk=weeks(), before=wk.slice(0,-1).slice(-4).map(x=>x.n).sort((a,b)=>a-b);
-if(before.length>=2){ const m=before.length%2?before[(before.length-1)/2]:Math.round((before[before.length/2-1]+before[before.length/2])/2), lw=wk.length>1?wk[wk.length-2].n:0;
-return tx(`Usually about ${m} a week. Last week: ${lw}.`,`Fel arfer tua ${m} yr wythnos. Yr wythnos diwethaf: ${lw}.`); }
-return null;
+const wk=weeks(), before=wk.slice(0,-1).slice(-4).map(x=>x.n-x.c).sort((a,b)=>a-b);
+if(before.length>=2){ const m=before.length%2?before[(before.length-1)/2]:Math.round((before[before.length/2-1]+before[before.length/2])/2);
+const lw=wk.length>1?wk[wk.length-2]:null, tw=wk[wk.length-1];
+return `${tw&&tw.c?`Includes ${tw.c} from a catch-up search. `:""}Usually about ${m} a week. Last week: ${lw?lw.n:0}${lw&&lw.c?` (${lw.c} from a catch-up search)`:""}.`; }
+const h=DATA.history||[], prev=h.length>1?h[h.length-2]:null;
+return prev ? `${prev.new_menus} the week before (${fmtDate(prev.date)})` : "";
 }
 function headline(){
 const h=DATA.history, prev=h.length>1?h[h.length-2]:null;
 const newM = V.flatMap(v=>v.menus).filter(m=>m.is_new_this_week).length;
 $("k-new").textContent = DATA.baseline ? "–" : newM;
-$("k-new-l").textContent = tx(newM===1 ? "new menu this week" : "new menus this week", "bwydlen newydd yr wythnos hon");
-$("k-new-d").textContent = DATA.baseline ? tx("Counting starts next Monday","Bydd y cyfrif yn dechrau ddydd Llun nesaf") : weeklyNote() ? weeklyNote() : prev ? tx(`${prev.new_menus} the week before (${fmtDate(prev.date)})`,`${prev.new_menus} yr wythnos cynt (${fmtDate(prev.date)})`) : "";
+$("k-new-l").textContent = newM===1 ? "new menu this week" : "new menus this week";
+$("k-new-d").textContent = DATA.baseline ? `Counting starts today — first additions show on ${fmtLong(nextMonday(DATA.generated))}` : weeklyNote();
 $("k-places").textContent = V.filter(v=>v.serves_food==="yes").length;
-$("k-places-d").textContent = (n=>tx(`in ${n} towns and villages`,`mewn ${n} tref a phentref`))(new Set(V.map(v=>v.town)).size);
+$("k-places-d").textContent = "in "+new Set(V.map(v=>v.town)).size+" towns and villages";
 $("k-menus").textContent = V.reduce((s,v)=>s+v.menus.length,0);
 const wk = weeks(), hh = wk.slice(-6), W=280, H=120, L=8, R=272, slot=(R-L)/6, bw=26, max=Math.max(...hh.map(x=>x.n),1);
-const lab = d => fd(new Date(d+"T12:00:00"),{day:"numeric",month:"short"});
+const lab = d => new Date(d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short"});
 $("weeks").setAttribute("viewBox",`0 0 ${W} ${H}`);
-$("weeks").innerHTML = `<title id="weeks-t">${esc(tx(`New menus each week, last ${hh.length} weeks: ${hh.map(x=>`${lab(x.d)} ${x.n}`).join(", ")}`,`Bwydlenni newydd bob wythnos, y ${hh.length} wythnos diwethaf: ${hh.map(x=>`${lab(x.d)} ${x.n}`).join(", ")}`))}</title><line x1="${L}" x2="${R}" y1="92" y2="92" stroke="var(--ink-2)" stroke-width="1"/>`+hh.map((x,i)=>{ const last=i===hh.length-1, cx=L+(6-hh.length+i)*slot+slot/2, bh=x.n>0?Math.max(3,x.n/max*60):0;
+$("weeks").innerHTML = `<title id="weeks-t">New menus each week, last ${hh.length} weeks: ${hh.map(x=>`${lab(x.d)} ${x.n}${x.c?` including ${x.c} from a catch-up search`:""}`).join(", ")}</title><line x1="${L}" x2="${R}" y1="92" y2="92" stroke="var(--ink-2)" stroke-width="1"/>`+hh.map((x,i)=>{ const last=i===hh.length-1, cx=L+(6-hh.length+i)*slot+slot/2, bh=x.n>0?Math.max(3,x.n/max*60):0;
 return (x.n>0?`<rect x="${(cx-bw/2).toFixed(1)}" y="${(92-bh).toFixed(1)}" width="${bw}" height="${bh.toFixed(1)}" rx="3" fill="${last?"var(--new)":"var(--line)"}" stroke="${last?"var(--new)":"var(--ink-2)"}" stroke-width="1"/>`:`<line x1="${(cx-bw/2).toFixed(1)}" x2="${(cx+bw/2).toFixed(1)}" y1="91" y2="91" stroke="var(--ink-2)" stroke-width="2"/>`)+
 `<text x="${cx.toFixed(1)}" y="${(86-bh).toFixed(1)}" text-anchor="middle" font-size="16" font-weight="700" fill="var(--ink)">${x.n}</text>`; }).join("")+
-(hh.length?`<text x="${(L+(6-hh.length)*slot+slot/2-bw/2).toFixed(1)}" y="112" text-anchor="start" font-size="14" fill="var(--ink-2)">${lab(hh[0].d)}</text><text x="${R}" y="112" text-anchor="end" font-size="14" fill="var(--ink-2)">${tx("This week","Yr wythnos hon")}</text>`:"");
+(hh.length?`<text x="${(L+(6-hh.length)*slot+slot/2-bw/2).toFixed(1)}" y="112" text-anchor="start" font-size="14" fill="var(--ink-2)">${lab(hh[0].d)}</text><text x="${R}" y="112" text-anchor="end" font-size="14" fill="var(--ink-2)">This week</text>`:"");
 $("weeks").hidden = hh.length < 2;
-$("weeks-rows").innerHTML = wk.slice().reverse().map(x=>`<tr><td>${fmtDate(x.d)}</td><td>${x.n}</td></tr>`).join("");
+$("weeks-rows").innerHTML = wk.slice().reverse().map(x=>`<tr><td>${fmtDate(x.d)}</td><td>${x.n}${x.c?` (${x.c} from a catch-up search)`:""}</td></tr>`).join("");
 const next=nextMonday(DATA.generated), today=new Date().toISOString().slice(0,10);
-$("stamp").innerHTML = tx("Menus checked","Bwydlenni wedi’u gwirio")+` <b>${fmtLong(DATA.generated)}</b>. `+(today>next?`<br><span class="late">${tx("This week’s check is running late","Mae gwiriad yr wythnos hon yn hwyr")}</span>`:`${tx("Next check","Gwiriad nesaf")} <b>${fmtLong(next)}</b>.`);
+$("stamp").innerHTML = `Menus checked <b>${fmtLong(DATA.generated)}</b>. `+(today>next?`<br><span class="late">This week's check is running late</span>`:`Next check <b>${fmtLong(next)}</b>.`);
 }
 
 function cuisines(){
 const c=[...new Set(V.map(v=>v.cuisine||"Not classified"))].sort((a,b)=>(a==="Not classified")-(b==="Not classified")||a.localeCompare(b));
-$("f-cuisine").innerHTML = `<option value="all">${tx("All cuisines","Pob math o fwyd")}</option>`+c.map(x=>`<option value="${esc(x)}">${esc(cu(x))}</option>`).join("");
-$("f-cuisine").value=st.cuisine;
+$("f-cuisine").innerHTML = `<option value="all">All cuisines</option>`+c.map(x=>`<option>${esc(x)}</option>`).join("");
 }
 
 function newCards(){
-const pick = DATA.baseline ? (m=>m.signal||m.type==="festive") : (m=>m.is_new_this_week);
-$("h-new").textContent = DATA.baseline ? tx("Christmas & festive menus already out","Bwydlenni Nadolig a’r ŵyl sydd allan yn barod") : tx("New menus this week","Bwydlenni newydd yr wythnos hon");
-const rows = V.filter(inScope).flatMap(v=>v.menus.filter(pick).map(m=>({m,v})))
+const rows = V.filter(inScope).flatMap(v=>v.menus.filter(m=>m.is_new_this_week).map(m=>({m,v})))
 .sort((a,b)=>(b.m.type==="festive")-(a.m.type==="festive")||a.v.name.localeCompare(b.v.name));
-$("c-new").textContent = tx(`${rows.length} in ${townLabel()}`,`${rows.length} · ${townLabel()}`);
+$("c-new").textContent = `${rows.length} in ${townLabel()}`;
 $("newcards").innerHTML = rows.length ? rows.slice(0,st.nNew).map(({m,v})=>`<article class="mcard">
-<div class="tags">${DATA.baseline?"":`<span class="tag new">${tx("New","Newydd")}</span>`}<span class="tag${m.type==="festive"?" fest":""}">${esc(K()[m.type]||m.type)}</span>${FM()[m.format]?`<span class="tag">${FM()[m.format]}</span>`:""}</div>
+<div class="tags"><span class="tag new">New</span><span class="tag${m.type==="festive"?" fest":""}">${esc(KIND[m.type]||m.type)}</span>${FMT[m.format]?`<span class="tag">${FMT[m.format]}</span>`:""}</div>
 <div class="vhead">${vIcon(v)}<div><div class="venue">${esc(v.name)}</div><div class="title">${esc(m.title)}</div></div></div>
-<div class="where">${esc(v.town)} · ${esc(TY()[v.type]||v.type)} · ${esc(cu(v.cuisine||""))}</div>
+<div class="where">${esc(v.town)} · ${esc(TYPE[v.type]||v.type)} · ${esc(v.cuisine||"")}</div>
 ${m.valid_dates?`<div class="when">${esc(m.valid_dates)}</div>`:""}
 ${rates(v)}
-${safe(m.url)?ext(m.url,`${tx("Open the menu","Agor y fwydlen")} <svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg>`,"btn solid"):""}
-</article>`).join("") : `<div class="empty">${tx(`${DATA.baseline?"No festive menus found":"No new menus"} in ${esc(townLabel())} ${DATA.baseline?"yet":"this week"} with these choices. Try “All of the area” or “Show everything”.`,`${DATA.baseline?"Dim bwydlenni Nadolig wedi’u canfod eto":"Dim bwydlenni newydd yr wythnos hon"} gyda’r dewisiadau hyn. Rhowch gynnig ar “Yr ardal gyfan” neu “Dangos popeth”.`)}</div>`;
-const b=$("more-new"); b.hidden = rows.length<=st.nNew; b.textContent=tx(`Show all ${rows.length} ${DATA.baseline?"festive":"new"} menus`,`Dangos pob un o’r ${rows.length} bwydlen ${DATA.baseline?"Nadolig":"newydd"}`);
+${safe(m.url)?ext(m.url,`Open the menu <svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg>`,"btn solid"):""}
+</article>`).join("") : `<div class="empty">No new menus in ${esc(townLabel())} this week${(st.type!=="all"||st.hyg!=="all"||st.tab!=="all"||st.cuisine!=="all"||st.when!=="any"||st.q)?" with these choices":""}. Try “All of the Ammanford area” or “Show everything”.</div>`;
+const b=$("more-new"); b.hidden = rows.length<=st.nNew; b.textContent=`Show all ${rows.length} new menus`;
 }
 
 function placeRow(v){
 const say=SAY[v.id], menus=v.menus;
-const ml = menus.map(m=>`<li>${ext(m.url,esc(m.title))}${m.is_new_this_week?` <span class="tag new">${tx("New","Newydd")}</span>`:""}${m.valid_dates?`<br><span class="pmeta">${esc(m.valid_dates)}</span>`:""}</li>`).join("");
-const fsa = v.fsa ? (v.fsa.r==="Awaiting" ? tx("Awaiting first inspection","Aros am yr arolygiad cyntaf") : `${esc(v.fsa.r)} ${tx("out of 5","allan o 5")}${v.fsa.d?tx(", inspected ",", arolygwyd ")+fd(new Date(v.fsa.d+"T12:00:00"),{month:"long",year:"numeric"}):""}`) : tx("Not found","Heb ei ganfod");
-const ta = v.ta ? (v.ta.closed ? tx("Marked closed","Wedi’i nodi ar gau") : v.ta.r ? (v.ta.n!=null ? tx(`${v.ta.r.toFixed(1)} out of 5 from ${v.ta.n.toLocaleString("en-GB")} reviews`,`${v.ta.r.toFixed(1)} allan o 5 o ${v.ta.n.toLocaleString("en-GB")} adolygiad`) : tx(`${v.ta.r.toFixed(1)} out of 5`,`${v.ta.r.toFixed(1)} allan o 5`)) : tx("Listed, no reviews yet","Wedi’i restru, dim adolygiadau eto")) : tx("Not found","Heb ei ganfod");
+const ml = menus.map(m=>`<li>${ext(m.url,esc(m.title))}${m.is_new_this_week?` <span class="tag new">New</span>`:""}${m.valid_dates?`<br><span class="pmeta">${esc(m.valid_dates)}</span>`:""}</li>`).join("");
+const fsa = v.fsa ? (isAwait(v.fsa.r) ? "Awaiting first inspection" : `${esc(v.fsa.r)}${isFHIS(v.fsa.r)?"":" out of 5"}${v.fsa.d?", inspected "+new Date(v.fsa.d+"T12:00:00").toLocaleDateString("en-GB",{month:"long",year:"numeric"}):""}`) : "Not found";
+const ta = v.ta ? (v.ta.closed ? "Marked closed" : v.ta.r ? `${v.ta.r.toFixed(1)} out of 5${v.ta.n!=null?` from ${v.ta.n.toLocaleString("en-GB")} reviews`:""}` : "Listed, no reviews yet") : "Not found";
 const notes = (v.notices||[]).map(n=>`<li>${ext(n.url, esc(n.text||n.note||""))}</li>`).join("");
-return `<details class="place"><summary><div class="pwho">${vIcon(v,"sm")}<div><div class="pname">${esc(v.name)}</div><div class="pmeta">${esc(v.town)} · ${esc(TY()[v.type]||v.type)} · ${esc(cu(v.cuisine||"Not classified"))} · ${tx(`${menus.length} menu${menus.length===1?"":"s"}`,`${menus.length} bwydlen`)}${v.trading!=="confirmed"?tx(" · check it’s open"," · gwiriwch ei fod ar agor"):""}${W&&!v.hours?tx(" · Hours not known"," · Oriau ddim yn hysbys"):""}</div></div></div><svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg><div class="summ-r">${rates(v)}</div></summary>
+return `<details class="place" data-v="${esc(v.id)}"><summary><div class="pwho">${vIcon(v,"sm")}<div><div class="pname">${esc(v.name)}</div><div class="pmeta">${esc(v.town)} · ${esc(TYPE[v.type]||v.type)} · ${esc(v.cuisine||"Not classified")} · ${menus.length} menu${menus.length===1?"":"s"}${v.trading!=="confirmed"?" · check it's open":""}${W&&!v.hours?" · Hours not known":""}</div></div></div><svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg><div class="summ-r">${rates(v,false,true)}</div></summary>
 <div class="pbody">
-<div class="pbox"><h4>${mini("t-star")}${tx("Ratings","Sgoriau")}</h4><dl class="dl"><dt>${tx("Hygiene","Hylendid")}</dt><dd>${fsa}</dd><dt>TripAdvisor</dt><dd>${ta}</dd><dt>OpenTable</dt><dd>${v.ot?ext(v.ot.u,tx("Bookable online","Gellir archebu ar-lein")):tx("Not listed","Heb ei restru")}</dd></dl></div>
-<div class="pbox"><h4>${mini("t-clock")}${tx("Opening hours","Oriau agor")}</h4>${hoursBox(v)}</div>
-<div class="pbox"><h4>${mini("i-chat")}${tx("What people say","Beth mae pobl yn ei ddweud")}</h4>${say?`<p class="say">${esc(say.why)}.</p><p class="pmeta">${esc(say.kind)}</p>`:`<p class="pmeta">${tx("No social media comments found about this place yet.","Dim sylwadau ar y cyfryngau cymdeithasol am y lle hwn eto.")}</p>`}<div class="links">${ext(v.website,tx("Website","Gwefan"))}${ext(v.social,tx("Social page","Tudalen gymdeithasol"))}</div><p class="pmeta">${esc(v.address)}</p></div>
-<div class="pbox"><h4>${mini("t-menu")}${tx("Menus","Bwydlenni")}</h4>${ml?`<ul>${ml}</ul>`:`<p class="pmeta">${tx("No menu found on its own pages.","Dim bwydlen ar ei dudalennau ei hun.")}</p>`}${notes?`<h4>${tx("News","Newyddion")}</h4><ul>${notes}</ul>`:""}</div>
+<div class="pbox"><h4>${mini("t-star")}Ratings</h4><dl class="dl"><dt>Hygiene</dt><dd>${v.fsa&&v.fsa.id?ext(`https://ratings.food.gov.uk/business/${+v.fsa.id}`,fsa):fsa}</dd><dt>TripAdvisor</dt><dd>${v.ta&&!v.ta.closed&&taUrl(v.ta)?ext(taUrl(v.ta),ta):ta}</dd><dt>OpenTable</dt><dd>${v.ot?ext(v.ot.u,"Bookable online"):"Not listed"}</dd></dl></div>
+<div class="pbox"><h4>${mini("t-clock")}Opening hours</h4>${hoursBox(v)}</div>
+<div class="pbox"><h4>${mini("i-chat")}What people say</h4>${say?`<p class="say">${esc(say.why)}.</p><p class="pmeta">${esc(say.kind)}</p>`:`<p class="pmeta">${hasBuzz?"No social media comments found about this place yet.":"Social media research has not been gathered for this area yet."}</p>`}<div class="links">${ext(v.website,"Website")}${ext(v.social,"Social page")}</div><p class="pmeta">${esc(v.address)}</p></div>
+<div class="pbox"><h4>${mini("t-menu")}Menus</h4>${ml?`<ul>${ml}</ul>`:`<p class="pmeta">No menu found on its own pages.</p>`}${notes?`<h4>News</h4><ul>${notes}</ul>`:""}</div>
 </div></details>`;
 }
 function places(){
 const rows=V.filter(v=>v.serves_food!=="no" && inScope(v));
-const taS=v=>v.ta&&!v.ta.closed&&v.ta.r?(v.ta.r*(v.ta.n||0)+4*25)/((v.ta.n||0)+25):0;
+const taS=v=>v.ta&&!v.ta.closed&&v.ta.r?(v.ta.r*v.ta.n+4*25)/(v.ta.n+25):0;
 rows.sort(st.sort==="name"?(a,b)=>a.name.localeCompare(b.name):st.sort==="menus"?(a,b)=>b.menus.length-a.menus.length||a.name.localeCompare(b.name):(a,b)=>taS(b)-taS(a)||a.name.localeCompare(b.name));
-$("c-places").textContent=tx(`${rows.length} in ${townLabel()}`,`${rows.length} · ${townLabel()}`);
-$("plist").innerHTML = rows.length ? rows.slice(0,st.nPlaces).map(placeRow).join("") : `<div class="empty">${tx("No places match. Try “Show everything”.","Does dim lleoedd yn cyfateb. Rhowch gynnig ar “Dangos popeth”.")}</div>`;
-const b=$("more-places"); b.hidden=rows.length<=st.nPlaces; b.textContent=tx(`Show all ${rows.length} places`,`Dangos pob un o’r ${rows.length} lle`);
+$("c-places").textContent=`${rows.length} in ${townLabel()}`;
+$("plist").innerHTML = rows.length ? rows.slice(0,st.nPlaces).map(placeRow).join("") : `<div class="empty">No places match. Try “Show everything”.</div>`;
+const b=$("more-places"); b.hidden=rows.length<=st.nPlaces; b.textContent=`Show all ${rows.length} places`;
 }
 
 function buzz(){
-const A="Ammanford area", has=(BUZZ.themes.length+BUZZ.places.length+BUZZ.posts.length)>0;
-const t = st.town!=="all" && BUZZ.summary[st.town] ? st.town : A;
-const inT = towns => t===A || (towns||[]).some(x=>townKey(x)===st.town||x===st.town);
-$("summary").textContent = has ? (BUZZ.summary[t]||BUZZ.summary[A]||"") : tx("Social media and local news haven’t been read for this area yet. The first read happens with the weekly refresh, so this part fills in from Monday.","Dydy’r cyfryngau cymdeithasol a’r newyddion lleol ddim wedi’u darllen ar gyfer yr ardal hon eto. Bydd y darlleniad cyntaf yn digwydd gyda’r diweddariad wythnosol, felly bydd y rhan hon yn llenwi o ddydd Llun.");
-let th = BUZZ.themes.filter(x=>x.scope===t); if(!th.length) th = BUZZ.themes.filter(x=>x.scope===A && (st.town==="all"||inT(x.towns)));
+const scoped = st.town==="all"||MAIN.includes(st.town);
+const t = scoped && st.town!=="all" ? st.town : "Ammanford area";
+$("summary").textContent = !hasBuzz ? "Social media research has not been gathered for this area yet." : !scoped ? `No social media research covers ${st.town==="villages"?"places elsewhere nearby":st.town} yet, so this part shows the whole area.` : BUZZ.summary[t] ? BUZZ.summary[t] : (t!=="Ammanford area" && BUZZ.summary["Ammanford area"] ? `There is no separate round-up for ${st.town} yet, so this is the summary for the whole area. ${BUZZ.summary["Ammanford area"]}` : "");
+let th = BUZZ.themes.filter(x=>x.scope===t);
+if(!th.length) th = BUZZ.themes.filter(x=>x.scope==="Ammanford area" && x.towns.includes(t));
 $("themes").innerHTML = th.map(x=>`<article class="theme"><div class="vhead">${ico(themeIcon(x.title),"sm")}<h3>${esc(x.title)}</h3></div><p class="meaning">${esc(x.meaning)}</p><p class="ev">${x.evidence.map(e=>ext(e.u,esc(e.t))+(e.n?` (${esc(e.n)})`:"")).join(", ")}</p></article>`).join("");
-const lp = BUZZ.places.filter(p=>st.town==="all"||inT([p.town]));
-$("loved").innerHTML = lp.length ? lp.map(p=>p.venue&&BYID[p.venue]?`<button type="button" class="lchip" data-v="${esc(p.venue)}" title="${esc(p.why)}">${mini(CUI[BYID[p.venue].cuisine]||"i-heart")}${esc(p.name)}</button>`:`<span class="lchip" title="${esc(p.why)}">${mini("i-heart")}${esc(p.name)}</span>`).join("") : `<div class="empty">${tx("None gathered yet.","Dim wedi’u casglu eto.")}</div>`;
+const lp = BUZZ.places.filter(p=>t==="Ammanford area"||p.town===t);
+$("loved").innerHTML = lp.map(p=>p.venue&&BYID[p.venue]?`<button type="button" class="lchip" data-v="${esc(p.venue)}" title="${esc(p.why)}">${mini(CUI[BYID[p.venue].cuisine]||"i-heart")}${esc(p.name)}</button>`:`<details class="lwhy"><summary class="lchip">${mini("i-heart")}${esc(p.name)}</summary><p>${esc(p.why)}</p></details>`).join("");
 $("loved").querySelectorAll("button").forEach(b=>b.onclick=()=>openPlace(b.dataset.v));
-$("c-buzz").textContent = tx("From local news, TikTok, Reddit and YouTube","O newyddion lleol, TikTok, Reddit a YouTube");
-const cs = BUZZ.complaints.filter(c=>st.town==="all"||inT(c.towns));
-$("comps").innerHTML = cs.length ? cs.map(c=>`<div class="comp">${(k=>`<div class="icol">${ico("t-alert","sm bad")}${ico(k.i,"sm")}</div><div><b>${esc(c.title)}</b><span class="town">${esc(c.towns.join(", "))} · ${esc(k.l)}</span>`)(compKind(c))}<p>${esc(c.text)}${c.link?" "+ext(c.link,tx("See the post","Gweld y neges")):""}</p></div></div>`).join("") : `<div class="empty">${tx("No complaints gathered yet.","Dim cwynion wedi’u casglu eto.")}</div>`;
+$("c-buzz").textContent = "From TikTok, Reddit, YouTube, Instagram and Facebook";
+const cs = BUZZ.complaints.filter(c=>t==="Ammanford area"||c.towns.includes(t));
+$("comps").innerHTML = cs.length ? cs.map(c=>`<div class="comp">${(k=>`<div class="icol">${ico("t-alert","sm bad")}${ico(k.i,"sm")}</div><div><b>${esc(c.title)}</b><span class="town">${esc(c.towns.join(", "))} · ${esc(k.l)}</span>`)(compKind(c))}<p>${esc(c.text)}${c.link?" "+ext(c.link,"See the post"):""}</p></div></div>`).join("") : `<div class="empty">${hasBuzz?`No complaints turned up for ${esc(t==='Ammanford area'?'this area':t)} in the posts we read.`:`Social media research has not been gathered yet; the first round-up arrives with the Monday refresh.`}</div>`;
 const num = p => { const m=/^([\d.]+)(k?)$/i.exec(p.n||""); const v=m?parseFloat(m[1])*(m[2]?1000:1):0; return /view|like/.test(p.unit)?v:v/100; };
-const ps = BUZZ.posts.filter(p=>st.town==="all"||inT(p.towns)).sort((a,b)=>num(b)-num(a));
-const icon = p => p.platform==="Reddit"||p.platform==="Facebook"||p.platform==="News" ? "i-chat" : "i-play";
-$("postlist").innerHTML = ps.length ? ps.slice(0,st.nPosts).map(p=>`<a class="post" href="${esc(safe(p.url)||"#")}" target="_blank" rel="noopener">
+const ps = BUZZ.posts.filter(p=>t==="Ammanford area"||p.towns.includes(t)).sort((a,b)=>num(b)-num(a));
+const icon = p => p.platform==="Reddit"||p.platform==="Facebook" ? "i-chat" : "i-play";
+$("postlist").innerHTML = ps.slice(0,st.nPosts).map(p=>`<a class="post" href="${esc(safe(p.url)||"#")}" target="_blank" rel="noopener">
 <span class="thumb"><svg class="ic" aria-hidden="true" style="width:32px;height:32px"><use href="#${icon(p)}"/></svg>${p.thumb?`<img src="${esc(p.thumb)}" alt="" loading="lazy" width="88" height="110" onerror="this.remove()">`:""}</span>
-<span style="display:flex;flex-direction:column;gap:6px;min-width:0"><span class="num">${esc(p.n)}<small>${esc(p.unit)}</small></span><span class="pt">${esc(p.title)}</span><span class="why">${esc(p.why)}</span><span class="plat">${esc(p.platform)} · ${esc(p.towns.join(", "))}</span></span></a>`).join("") : `<div class="empty">${tx("No posts gathered yet.","Dim negeseuon wedi’u casglu eto.")}</div>`;
-const b=$("more-posts"); b.hidden=ps.length<=st.nPosts; b.textContent=tx(`Show all ${ps.length} posts`,`Dangos pob un o’r ${ps.length} neges`);
-$("buzznote").innerHTML = has ? tx(`<b>What people are saying</b> comes from public posts and local news, read on ${esc(BUZZ.pulled[A])}. Results about places with the same name elsewhere were left out.`,`Daw <b>Beth mae pobl yn ei ddweud</b> o negeseuon cyhoeddus a newyddion lleol, a ddarllenwyd ar ${esc(BUZZ.pulled[A]).replace(/[A-Z][a-z]+/,mo=>CYM[["January","February","March","April","May","June","July","August","September","October","November","December"].indexOf(mo)]||mo)}. Gadawyd allan ganlyniadau am leoedd â’r un enw mewn mannau eraill.`) : tx(`<b>What people are saying</b> will come from public posts and local news, read each Monday.`,`Bydd <b>Beth mae pobl yn ei ddweud</b> yn dod o negeseuon cyhoeddus a newyddion lleol, a ddarllenir bob dydd Llun.`);
+<span style="display:flex;flex-direction:column;gap:6px;min-width:0"><span class="num">${esc(p.n)}<small>${esc(p.unit)}</small></span><span class="pt">${esc(p.title)}</span><span class="why">${esc(p.why)}</span><span class="plat">${esc(p.platform)} · ${esc(p.towns.join(", "))}</span></span></a>`).join("");
+const b=$("more-posts"); b.hidden=ps.length<=st.nPosts; b.textContent=`Show all ${ps.length} posts`;
+const PK = Object.keys(BUZZ.pulled||{});
+function pulledText(){ const by={}; PK.forEach(k=>{ (by[BUZZ.pulled[k]]=by[BUZZ.pulled[k]]||[]).push(k==="Ammanford area"?"the whole area":k); }); const ds=Object.keys(by); return ds.length===1 ? "read on "+esc(ds[0]) : "read on "+ds.map(d=>`${esc(d)} for ${esc(by[d].join(", "))}`).join(" and "); }
+$("buzznote").innerHTML = `<b>What people are saying</b> comes from public posts on TikTok, Reddit, YouTube, Instagram and Facebook, ${PK.length ? pulledText() : "not gathered yet; the first round-up arrives with the Monday refresh"}. Results about places with the same name abroad were left out. It is a snapshot of public talk, not a survey.${BUZZ.eastkent?` <b>Further afield</b> covers ${"".replace(/, ([^,]*)$/," and $1")}, from posts read on ${esc(BUZZ.eastkent.pulled)}.`:""}`;
+}
+
+function eastKent(){
+const E=BUZZ.eastkent; if(!E){ $("eastkent").hidden=true; return; }
+$("c-ek").textContent = "";
+$("ek-summary").textContent = E.summary;
+$("ek-themes").innerHTML = E.themes.map(x=>`<article class="theme"><div class="vhead">${ico(themeIcon(x.title),"sm")}<h3>${esc(x.title)}</h3></div><p class="meaning">${esc(x.meaning)}</p><p class="ev">${x.evidence.map(e=>ext(e.u,esc(e.t))+(e.n?` (${esc(e.n)})`:"")).join(", ")}</p><span class="town">${esc(x.towns.join(", "))}</span></article>`).join("");
+$("ek-loved").innerHTML = E.places.map(p=>`<span class="lchip" title="${esc(p.why)}">${mini("i-heart")}${esc(p.name)} · ${esc(p.town)}</span>`).join("");
+$("ek-comps").innerHTML = E.complaints.map(c=>`<div class="comp"><div><b>${esc(c.title)}</b> <span class="town">${esc(c.towns.join(", "))}</span><p>${esc(c.text)}${c.link?" "+ext(c.link,"See the post"):""}</p></div></div>`).join("");
+$("ek-posts").innerHTML = E.posts.map(p=>`<a class="post" href="${esc(safe(p.url)||"#")}" target="_blank" rel="noopener">
+<span class="thumb"><svg class="ic" aria-hidden="true" style="width:32px;height:32px"><use href="#${p.platform==="Reddit"||p.platform==="Facebook"?"i-chat":"i-play"}"/></svg>${p.thumb?`<img src="${esc(p.thumb)}" alt="" loading="lazy" width="88" height="110" onerror="this.remove()">`:""}</span>
+<span style="display:flex;flex-direction:column;gap:6px;min-width:0"><span class="num">${esc(p.n)}<small>${esc(p.unit)}</small></span><span class="pt">${esc(p.title)}</span><span class="why">${esc(p.why)}</span><span class="plat">${esc(p.platform)} · ${esc(p.towns.join(", "))}</span></span></a>`).join("");
 }
 
 function openPlace(id){
 const v=BYID[id]; if(!v) return;
-Object.assign(st,{town:townKey(v.town),type:"all",cuisine:"all",q:v.name});
-$("q").value=v.name; $("f-type").value="all"; $("f-cuisine").value="all";
+Object.assign(st,{town:townKey(v.town),type:"all",hyg:"all",tab:"all",cuisine:"all",when:"any",q:v.name,nPlaces:1e4});
+syncControls();
 render();
-const d=$("plist").querySelector("details"); if(d){ d.open=true; d.scrollIntoView({block:"start"}); d.querySelector("summary").focus(); }
+const d=$("plist").querySelector(`details[data-v="${CSS.escape(id)}"]`)||$("plist").querySelector("details"); if(d){ d.open=true; d.scrollIntoView({block:"start"}); d.querySelector("summary").focus(); }
 }
 
 const HERO = {"all": {"f": "https://images.unsplash.com/photo-1516823827591-d59ad9c3ef98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600", "alt": "The Loughor estuary between Llanelli and Swansea, with the hills beyond", "n": "Sean Alabaster", "u": "seanalf"}};
@@ -577,36 +965,92 @@ const h=HERO[st.town]||HERO.all, q="utm_source=ammanford-menu-watch&amp;utm_medi
 $("hero").style.backgroundImage=`linear-gradient(180deg,transparent 35%,rgba(10,30,36,.7)),url("${h.f}"),url("hero.jpg")`;
 $("hero").setAttribute("title",h.alt);
 $("htown").textContent=townLabel();
-$("hcred").innerHTML=`${tx("Photo","Llun")}: <a href="https://unsplash.com/@${h.u}?${q}" target="_blank" rel="noopener">${esc(h.n)}</a> / <a href="https://unsplash.com/?${q}" target="_blank" rel="noopener">Unsplash</a>`;
+$("hcred").innerHTML=`Photo: <a href="https://unsplash.com/@${h.u}?${q}" target="_blank" rel="noopener">${esc(h.n)}</a> / <a href="https://unsplash.com/?${q}" target="_blank" rel="noopener">Unsplash</a>`;
+}
+function glance(){
+const base = V.filter(v=>v.serves_food!=="no");
+const types = [...new Set(base.map(v=>v.type))].map(k=>[k, TYPE[k]||(k.charAt(0).toUpperCase()+k.slice(1))]);
+const P = [["type","Type of place",types,v=>v.type],["town","Town",TOWNS.filter(x=>x[0]!=="all"),v=>townKey(v.town)],["hyg","Food hygiene",HYG,hygBand],["tab","TripAdvisor rating",TAB,taBand]];
+$("glance").innerHTML = P.map(([key,title,opts,of])=>{
+const pool = base.filter(v=>inScope(v,key));
+const rows = opts.map(([k,l])=>[k,l,pool.filter(v=>of(v)===k).length]).filter(r=>r[2]>0||st[key]===r[0]);
+const max = Math.max(1,...rows.map(r=>r[2]));
+return `<div class="gpanel"><h3>${esc(title)}</h3>${rows.map(([k,l,n])=>`<button type="button" class="gbar" data-g="${key}" data-k="${esc(k)}" aria-pressed="${st[key]===k}"${n||st[key]===k?"":" disabled"}><span>${esc(l)}</span><span class="gt" aria-hidden="true"><i style="width:${Math.round(n/max*100)}%"></i></span><span class="gn">${n}</span></button>`).join("")}</div>`;
+}).join("");
+$("glance").querySelectorAll(".gbar").forEach(b=>b.onclick=()=>{
+const g=b.dataset.g, k=b.dataset.k; st[g] = st[g]===k ? "all" : k;
+if(g==="type") $("f-type").value = [...$("f-type").options].some(o=>o.value===st.type) ? st.type : "all";
+if(g==="town") try{localStorage.setItem("amw-town",st.town)}catch(e){}
+st.nNew=6; st.nPlaces=12; render();
+const again = $("glance").querySelector(`.gbar[data-g="${g}"][data-k="${CSS.escape(k)}"]`); if(again) again.focus({preventScroll:true});
+});
+}
+const LINKK = ["town","type","hyg","tab","cuisine","when","day","time","q","sort"];
+const LINKOK = {town:v=>TOWNS.some(x=>x[0]===v), type:v=>/^[a-z-]{1,20}$/.test(v), hyg:v=>HYG.some(x=>x[0]===v), tab:v=>TAB.some(x=>x[0]===v),
+cuisine:v=>v.length<=60, when:v=>["any","now","pick"].includes(v), day:v=>/^[0-6]$/.test(v), time:v=>/^([01]\d|2[0-3]):[0-5]\d$/.test(v), q:v=>v.length<=80, sort:v=>["ta","name","menus"].includes(v)};
+function fromHash(){
+const got={};
+for(const s of location.hash.slice(1).split("&")){ const i=s.indexOf("="); if(i<1) continue; const k=s.slice(0,i); if(!LINKK.includes(k)) continue;
+let v; try{ v=decodeURIComponent(s.slice(i+1)); }catch(e){ continue; } if(LINKOK[k](v)) got[k]=v; }
+if(!Object.keys(got).length) return false;
+LINKK.forEach(k=>{ st[k]=DEF[k]; }); Object.assign(st, got); st.nNew=6; st.nPlaces=12;
+return true;
+}
+function toHash(){
+const keep=location.hash.slice(1).split("&").filter(s=>s==="big"||s==="std"); if(LX && LANG!=="en") keep.push(LANG);
+const parts=LINKK.filter(k=>k==="day"||k==="time" ? st.when==="pick" : st[k]!==DEF[k]).map(k=>k+"="+encodeURIComponent(st[k]));
+const h=keep.concat(parts).join("&");
+if(location.hash.slice(1)===h) return;
+try{ history.replaceState(null, "", h ? "#"+h : location.pathname+location.search); }catch(e){}
+}
+function syncControls(){
+const has=(id,v)=>[...$(id).options].some(o=>o.value===v);
+$("f-type").value = has("f-type",st.type) ? st.type : "all";
+$("f-cuisine").value = has("f-cuisine",st.cuisine) ? st.cuisine : "all";
+$("f-when").value=st.when; $("f-day").value=st.day; $("f-time").value=st.time; $("q").value=st.q; $("sort").value=st.sort;
 }
 function render(){
 hero();
 towns();
 W = whenAt();
 $("whenpick").hidden = st.when!=="pick";
-const filtered = st.type!=="all"||st.cuisine!=="all"||st.q||W;
+const filtered = st.type!=="all"||st.hyg!=="all"||st.tab!=="all"||st.cuisine!=="all"||st.q||W;
 $("reset").hidden=!filtered && st.town==="all";
-const bits=[townLabel()]; if(st.type!=="all") bits.push(tx(...TYPES[st.type])); if(st.cuisine!=="all") bits.push(cu(st.cuisine)); if(W) bits.push(whenLabel()+tx(" (places with unknown hours still shown)"," (dangosir lleoedd heb oriau hysbys hefyd)")); if(st.q) bits.push(`“${st.q}”`);
-$("showing").textContent = tx("Showing: ","Yn dangos: ")+bits.join(" · ");
-newCards(); places(); buzz();
+const bits=[townLabel()]; if(st.type!=="all") bits.push((TYPE[st.type]||st.type)+"s"); if(st.hyg!=="all") bits.push("Hygiene: "+HYG.find(x=>x[0]===st.hyg)[1]); if(st.tab!=="all") bits.push("TripAdvisor: "+TAB.find(x=>x[0]===st.tab)[1]); if(st.cuisine!=="all") bits.push(st.cuisine); if(W) bits.push(whenLabel()+" (places with unknown hours still shown)"); if(st.q) bits.push(`“${st.q}”`);
+const pool=V.filter(v=>v.serves_food!=="no"), shown=pool.filter(v=>inScope(v)).length;
+$("showing").textContent = `Showing ${shown} of ${pool.length} places: `+bits.join(" · ");
+const chips=[]; if(st.type!=="all") chips.push(["type",(TYPE[st.type]||st.type)+"s"]); if(st.hyg!=="all") chips.push(["hyg","Hygiene: "+HYG.find(x=>x[0]===st.hyg)[1]]);
+if(st.tab!=="all") chips.push(["tab","TripAdvisor: "+TAB.find(x=>x[0]===st.tab)[1]]); if(st.cuisine!=="all") chips.push(["cuisine",st.cuisine]);
+if(W) chips.push(["when",whenLabel()]); if(st.q) chips.push(["q",`“${st.q}”`]);
+$("fchips").innerHTML = chips.map(([k,l])=>`<button type="button" class="fchip" data-f="${k}" aria-label="Remove filter: ${esc(l)}">${esc(l)} <span aria-hidden="true">✕</span></button>`).join("");
+$("fchips").querySelectorAll("button").forEach((b,i)=>b.onclick=()=>{ st[b.dataset.f]=DEF[b.dataset.f]; st.nNew=6; st.nPlaces=12; syncControls(); render();
+const nb=$("fchips").querySelectorAll("button"); (nb[Math.min(i,nb.length-1)]||$("q")).focus(); });
+newCards(); places(); glance(); buzz();
+toHash();
 }
 
-function setLang(l){
-LANG = l==="cy" ? "cy" : "en";
-try{ localStorage.setItem("amw-lang", LANG); }catch(e){}
-document.documentElement.lang = LANG;
-document.title = tx("Ammanford · Menu Watch","Rhydaman · Gwyliwr Bwydlenni");
-document.querySelectorAll("[data-cy]").forEach(el=>{ if(el.dataset.en===undefined) el.dataset.en=el.innerHTML; el.innerHTML = tx(el.dataset.en, el.dataset.cy); });
-document.querySelectorAll("[data-cy-aria]").forEach(el=>{ if(el.dataset.enAria===undefined) el.dataset.enAria=el.getAttribute("aria-label"); el.setAttribute("aria-label", tx(el.dataset.enAria, el.dataset.cyAria)); });
-document.querySelectorAll("[data-cy-ph]").forEach(el=>{ if(el.dataset.enPh===undefined) el.dataset.enPh=el.placeholder; el.placeholder = tx(el.dataset.enPh, el.dataset.cyPh); });
-document.querySelectorAll(".btn.lang").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.l===LANG)));
-$("aa-l").textContent = document.documentElement.classList.contains("big") ? tx("Standard text","Testun arferol") : tx("Larger text","Testun mwy");
-$("seenew").textContent = DATA.baseline ? tx("See the festive menus","Gweld y bwydlenni Nadolig") : tx("See the new menus","Gweld y bwydlenni newydd");
 if(V.filter(v=>v.hours).length < V.length/4){ const w=$("f-when"); w.hidden=true; const l=document.querySelector('label[for="f-when"]'); if(l) l.hidden=true; }
-headline(); cuisines(); render();
+if(matchMedia("(min-width:761px)").matches) $("gfold").open=true;
+headline(); cuisines(); if(fromHash()) syncControls(); render(); eastKent();
+function setLang(l){
+LANG = LX && l===LX.code ? l : "en";
+try{ localStorage.setItem(LX.store, LANG); }catch(e){}
+document.documentElement.lang = LANG;
+document.title = LANG==="en" ? LX.title_en : LX.title;
+document.querySelectorAll(".btn.lang").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.l===LANG)));
+if(LANG==="en") untrAll();
+headline(); render(); eastKent(); trAll();
 }
-document.querySelectorAll(".btn.lang").forEach(b=>b.onclick=()=>setLang(b.dataset.l));
-setLang(LANG);
+if(LX){
+const aa=$("aa"), box=document.createElement("div"); box.className="tools"; aa.replaceWith(box);
+box.innerHTML=`<div class="langs" role="group" aria-label="Language / ${esc(LX.group)}"><button type="button" class="btn lang" data-l="en" lang="en" aria-pressed="true">English</button><button type="button" class="btn lang" data-l="${esc(LX.code)}" lang="${esc(LX.code)}" aria-pressed="false">${esc(LX.name)}</button></div>`;
+box.append(aa);
+box.querySelectorAll(".btn.lang").forEach(b=>b.onclick=()=>{ setLang(b.dataset.l); toHash(); });
+let lq=0; new MutationObserver(()=>{ if(LANG!=="en" && !lq){ lq=1; queueMicrotask(()=>{ lq=0; trAll(); }); } })
+.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:LATTS});
+if(LANG!=="en") setLang(LANG);
+addEventListener("hashchange",()=>{ const p=location.hash.slice(1).split("&"); if(p.includes(LX.code)&&LANG==="en") setLang(LX.code); else if(p.includes("en")&&LANG!=="en") setLang("en"); });
+}
 $("f-type").onchange=e=>{st.type=e.target.value;render();};
 $("f-cuisine").onchange=e=>{st.cuisine=e.target.value;render();};
 $("q").oninput=e=>{st.q=e.target.value.trim();render();};
@@ -614,8 +1058,12 @@ $("f-when").onchange=e=>{st.when=e.target.value;render();};
 $("f-day").onchange=e=>{st.day=e.target.value;render();};
 $("f-time").onchange=e=>{if(e.target.value){st.time=e.target.value;render();}};
 $("f-day").value=st.day;
-$("sort").onchange=e=>{st.sort=e.target.value;places();};
-$("reset").onclick=()=>{Object.assign(st,{town:"all",type:"all",cuisine:"all",when:"any",q:""});$("q").value="";$("f-when").value="any";$("f-type").value="all";$("f-cuisine").value="all";try{localStorage.setItem("amw-town","all")}catch(e){}render();};
+$("sort").onchange=e=>{st.sort=e.target.value;places();toHash();};
+addEventListener("hashchange",()=>{ if(fromHash()){ syncControls(); render(); } });
+$("copylink").onclick=async()=>{ toHash(); const b=$("copylink"), u=location.href;
+try{ await navigator.clipboard.writeText(u); b.textContent="Link copied"; setTimeout(()=>{ b.textContent="Copy a link to this view"; },3000); }
+catch(e){ const x=$("linkbox"); x.value=u; x.hidden=false; x.focus(); x.select(); } };
+$("reset").onclick=()=>{Object.assign(st,{town:"all",type:"all",hyg:"all",tab:"all",cuisine:"all",when:"any",q:""});$("q").value="";$("f-when").value="any";$("f-type").value="all";$("f-cuisine").value="all";try{localStorage.setItem("amw-town","all")}catch(e){}render();};
 $("more-new").onclick=()=>{st.nNew=1e4;newCards();};
 $("more-places").onclick=()=>{st.nPlaces=1e4;places();};
 $("more-posts").onclick=()=>{st.nPosts=1e4;buzz();};
@@ -623,24 +1071,4 @@ $("more-posts").onclick=()=>{st.nPosts=1e4;buzz();};
 t.onclick=()=>{scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"}); const h=document.querySelector("h1"); if(h){h.setAttribute("tabindex","-1"); h.focus({preventScroll:true});}}; }
 </script>
 
-<script type="text/plain" id="mw-cy">
-/* Welsh for venue notes, menu titles and the social-media section (data the main switch leaves in English) */
-(function(){const M=window.__MW.cy||{};let q=0;
-function run(){q=0;if(typeof LANG==="undefined"||LANG!=="cy")return;const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const t=n.nodeValue.trim();if(t&&M[t])n.nodeValue=n.nodeValue.replace(t,M[t])}}
-new MutationObserver(()=>{if(!q){q=1;requestAnimationFrame(run)}}).observe(document.body,{childList:true,subtree:true,characterData:true});run();})();
-</script>
-
-
-<script>
-/* Loads data.json (venues, "What people are saying", Welsh text), then runs the page scripts above. */
-(function(){
-function run(id){var s=document.getElementById(id);if(!s)return;var n=document.createElement("script");n.textContent=s.textContent;document.body.appendChild(n);}
-fetch("data.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error("data.json returned HTTP "+r.status);return r.json();}).then(function(j){
-if(!j||!j.data||!Array.isArray(j.data.venues)||!j.buzz)throw new Error("data.json is missing its venues or buzz");
-window.__MW=j;run("mw-main");run("mw-cy");
-}).catch(function(e){var b=document.createElement("div");b.setAttribute("role","alert");
-b.style.cssText="margin:16px;padding:16px;border:2px solid #b00020;border-radius:8px;background:#fff4f4;color:#000;font-size:16px";
-b.textContent="The menu list could not be loaded ("+e.message+"). Try reloading the page. / Nid oedd modd llwytho'r rhestr. Ail-lwythwch y dudalen.";document.body.prepend(b);});
-})();
-</script>
 </body></html>
