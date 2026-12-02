@@ -46,6 +46,24 @@ supplies a bare `PATH`. A pyenv upgrade silently breaks them all.
 | `com.dashboards.linkcheck` | `tools/linkcheck-update.sh` (in this repo; runs `tools/check_links.py`, ~20 min incl. lychee) | weekly, Sun 05:41 | `~/dashboards`, SSH remote | `/tmp/dashboards-linkcheck.{log,err}`, report `~/.cache/linkcheck/report-<date>.md` |
 | hourly sync | `~/bin/sync-dashboards.sh` (not in this repo) | hourly at :10 | `~/dashboards-source`, HTTPS + keychain | `~/dashboards-source/.last-sync-status.txt` |
 
+### One job at a time: `tools/repo-lock.sh`
+
+The four `~/dashboards` jobs share one working tree, so each takes a lock straight after its `cd`
+(`. tools/repo-lock.sh; repo_lock 2700`, or `repo_lock 120 skip` for ISS). Observed failure that
+caused it, 2 Dec 2026: the ISS job committed at 06:23:06 while `com.dashboards.nptsocial` was mid-pull,
+and the pull died with exit 128, `/tmp/dashboards-nptsocial.err` reading "warning: fetch updated the
+current branch head ... error: Your local changes to the following files would be overwritten by
+merge: data/orbit.json ... fatal: Cannot fast-forward your working tree." `--autostash` cannot help:
+git tries that fast-forward before the rebase step that autostash covers.
+
+- The lock is `.git/dashboards-job.lock`, taken with macOS `/usr/bin/shlock` and holding the owner's
+  pid. A lock whose process has died is taken over on the next attempt; a live job is never robbed,
+  however slow. Remove it by hand with `rm -f ~/dashboards/.git/dashboards-job.lock`.
+- Any job that exits non-zero, or ISS skipping 6 runs in a row, appends to
+  `~/Library/Logs/dashboards-job-failures.log` and raises a macOS notification.
+- `bash tools/test_repo_lock.sh` checks it (macOS only, since it needs `shlock`; not in CI).
+- A Claude session or a person running git in `~/dashboards` by hand does not take the lock.
+
 Credentials: the keychain works fine under launchd — do not "fix" it. `com.dashboards.nptsocial` is
 the one job that needs more than the keychain, because ScrapeCreators is a paid API: it reads
 `SCRAPECREATORS_API_KEY` from `~/.config/npt-social/env`, which is outside the repo and outside the
