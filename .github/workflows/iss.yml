@@ -18,10 +18,8 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      # A venv, because python3 -I ignores the per-user folder that a plain pip install
-      # falls back to on the runner (run 1 failed: ModuleNotFoundError: No module named 'sgp4').
-      - run: python3 -m venv "$RUNNER_TEMP/venv" && "$RUNNER_TEMP/venv/bin/pip" install --quiet sgp4==2.27
-      - run: '"$RUNNER_TEMP/venv/bin/python" -I tools/fetch_orbit.py'
+      - run: python3 -m pip install --quiet sgp4==2.27
+      - run: python3 -I tools/fetch_orbit.py
       - name: Kp and AuroraWatch (a failure keeps the previous data/kp.json)
-        run: '"$RUNNER_TEMP/venv/bin/python" -I tools/fetch_kp.py || echo "::warning::fetch_kp failed; keeping the previous data/kp.json"'
+        run: python3 -I tools/fetch_kp.py || echo "::warning::fetch_kp failed; keeping the previous data/kp.json"
       - run: bash tools/gha_commit.sh "ISS position $(date -u '+%Y-%m-%d %H:%M')" data/orbit.json data/kp.json
