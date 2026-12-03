@@ -1,0 +1,25 @@
+# ISS orbit, track, visible passes and crew (data/orbit.json), plus Kp and AuroraWatch
+# (data/kp.json, fetched at most every 30 minutes) for the Space Weather page.
+# Moved here from the iMac's com.dashboards.iss launchd job on 3 Dec 2026.
+# Every 10 minutes, not 5: GitHub Pages soft-limits builds to about 10 an hour.
+name: ISS and Kp
+on:
+  schedule:
+    - cron: "3-59/10 * * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: iss-and-kp
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 -m pip install --quiet sgp4==2.27
+      - run: python3 -I tools/fetch_orbit.py
+      - name: Kp and AuroraWatch (a failure keeps the previous data/kp.json)
+        run: python3 -I tools/fetch_kp.py || echo "::warning::fetch_kp failed; keeping the previous data/kp.json"
+      - run: bash tools/gha_commit.sh "ISS position $(date -u '+%Y-%m-%d %H:%M')" data/orbit.json data/kp.json

@@ -1,7 +1,7 @@
 # dashboards
 
 Static dashboards published via GitHub Pages. Data files under `data/` are
-refreshed by scheduled jobs on the owner's iMac, committed, and pushed; the
+refreshed by scheduled GitHub Actions workflows and jobs on the owner's iMac, committed, and pushed; the
 Pages build then republishes the site.
 
 ## Debugging rule: no fix without an observed failure
@@ -31,17 +31,35 @@ Three habits to keep:
   (`git log --oneline -1 HEAD` vs `origin/main`) before anything else. A fetch
   updates remote refs only; it never touches the working tree.
 
+## Scheduled jobs on GitHub Actions (moved from the iMac, 3 Dec 2026)
+
+| Workflow | Runs | Writes | Notes |
+|---|---|---|---|
+| `.github/workflows/iss.yml` | every 10 min (`3-59/10`) | `data/orbit.json`, `data/kp.json` | was `com.dashboards.iss`; Kp/AuroraWatch still fetched at most every 30 min |
+| `.github/workflows/donki.yml` | every 3 h at :17 | `data/donki.json` | was `com.dashboards.donki` |
+| `.github/workflows/linkcheck-shadow.yml` | Sundays 06:11 | nothing (report only) | compares a GitHub-side run with the iMac's ledger; the iMac job below still owns the ledger |
+
+Each workflow pushes through `tools/gha_commit.sh`: it commits only its own files and, if another
+writer pushed first, rebases and retries three times (test: `bash tools/test_gha_commit.sh`).
+Each workflow has its own concurrency group, so a slow run waits instead of overlapping itself.
+GitHub may start a scheduled run some minutes late; that is expected, not a failure.
+The iMac's `com.dashboards.iss` and `com.dashboards.donki` agents were unloaded when these took
+over; their plists are kept in `~/Library/LaunchAgents/disabled/` for a quick rollback
+(`mv` back and `launchctl bootstrap gui/$(id -u) <plist>`).
+
 ## Scheduled jobs on the iMac (`baskersimac@iMac`)
 
-All four are launchd agents in `~/Library/LaunchAgents`, run only while the user is
-logged in, and hardcode
+These still run on the iMac: the NPT social pull (its cache holds people's posts and usernames,
+which must not sit in a public repo's Actions cache) and the weekly link check (until the
+report-only run shows GitHub's results match). They are launchd agents in `~/Library/LaunchAgents`,
+run only while the user is logged in, and hardcode
 `/Users/baskersimac/.pyenv/versions/3.13.15/bin/python3` because launchd
 supplies a bare `PATH`. A pyenv upgrade silently breaks them all.
 
 | Job | Script | Interval | Repo | Logs |
 |---|---|---|---|---|
-| `com.dashboards.iss` | `tools/iss-update.sh` (in this repo; runs `tools/fetch_orbit.py`, which needs `sgp4==2.27` in that python, and `tools/fetch_kp.py`, which goes to the network at most every 30 min) | 600s | `~/dashboards`, SSH remote | `/tmp/dashboards-iss.{log,err}` |
-| `com.dashboards.donki` | `tools/donki-update.sh` (in this repo) | 10800s | `~/dashboards`, SSH remote | `/tmp/dashboards-donki.{log,err}` |
+| ~~`com.dashboards.iss`~~ moved to Actions | `tools/iss-update.sh` (in this repo; runs `tools/fetch_orbit.py`, which needs `sgp4==2.27` in that python, and `tools/fetch_kp.py`, which goes to the network at most every 30 min) | 600s | `~/dashboards`, SSH remote | `/tmp/dashboards-iss.{log,err}` |
+| ~~`com.dashboards.donki`~~ moved to Actions | `tools/donki-update.sh` (in this repo) | 10800s | `~/dashboards`, SSH remote | `/tmp/dashboards-donki.{log,err}` |
 | `com.dashboards.nptsocial` | `tools/npt-social-update.sh` (in this repo; runs `tools/fetch_npt_social.py`) | daily 06:23 | `~/dashboards`, SSH remote | `/tmp/dashboards-nptsocial.{log,err}` |
 | `com.dashboards.linkcheck` | `tools/linkcheck-update.sh` (in this repo; runs `tools/check_links.py`, ~20 min incl. lychee) | weekly, Sun 05:41 | `~/dashboards`, SSH remote | `/tmp/dashboards-linkcheck.{log,err}`, report `~/.cache/linkcheck/report-<date>.md` |
 | hourly sync | `~/bin/sync-dashboards.sh` (not in this repo) | hourly at :10 | `~/dashboards-source`, HTTPS + keychain | `~/dashboards-source/.last-sync-status.txt` |

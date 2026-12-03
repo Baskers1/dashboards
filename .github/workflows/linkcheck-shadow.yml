@@ -1,0 +1,26 @@
+# REPORT ONLY. Runs the weekly link check from GitHub's servers to see whether its results
+# match the iMac's (com.dashboards.linkcheck, Sundays 05:41), because GitHub's addresses are
+# blocked by more websites than a home connection is. It commits nothing and changes no page.
+# The run summary lists every link whose state differs from the committed data/link-ledger.json.
+# lychee is skipped: it is only a second opinion and never changes the ledger.
+name: Link check (report only)
+on:
+  schedule:
+    - cron: "11 6 * * 0"     # Sundays, 30 minutes after the iMac's run
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: linkcheck-shadow
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 -m pip install --quiet curl_cffi==0.16.3 certifi==2026.7.22
+      - run: command -v dig || (sudo apt-get update -q && sudo apt-get install -y -q dnsutils)
+      - run: python3 -I tools/check_links.py --dry-run --no-lychee
+      - name: Compare with the iMac's ledger
+        run: python3 -I tools/compare_linkcheck.py data/link-ledger.json ~/.cache/linkcheck/results-$(date -u +%F).jsonl >> "$GITHUB_STEP_SUMMARY"

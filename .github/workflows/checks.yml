@@ -20,6 +20,10 @@ jobs:
           python3 tools/test_fetch_orbit.py
       - name: Self-tests for tools/fetch_npt_social.py
         run: python3 tools/test_fetch_npt_social.py
+      - name: Self-tests for tools/gha_commit.sh (offline, local bare repo)
+        run: bash tools/test_gha_commit.sh
+      - name: Self-tests for tools/compare_linkcheck.py
+        run: python3 tools/test_compare_linkcheck.py
       - name: Self-tests for tools/sync.py
         run: python3 tools/test_sync.py
       - name: Self-tests for tools/check_hardened.py
