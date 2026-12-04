@@ -1,4 +1,4 @@
-<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-3ikZhWc4VO7dgcHvSJyB9aA0//N/cqYnp602s2u52Vg=' 'sha256-ItvTkmFtoz0ypc++Uhj1tHx5Ml+5RVESQY0gBihfhmc=' 'sha256-WvDw4mgITXrBCOkUGSNzxbmoSQFu8W0R9/8CT2LgvXE=' 'sha256-XesaWVRuVGUX9igfLkFfo5lgwzUQT+VArzmYBvJnMPk=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-u0R0IeBdlCcpbayBAICOp7bFVHw4Dyd9w8d78QYP5Qg=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
+<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-3ikZhWc4VO7dgcHvSJyB9aA0//N/cqYnp602s2u52Vg=' 'sha256-ItvTkmFtoz0ypc++Uhj1tHx5Ml+5RVESQY0gBihfhmc=' 'sha256-WvDw4mgITXrBCOkUGSNzxbmoSQFu8W0R9/8CT2LgvXE=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-a4+vPvnO6CTO0NKPZRwvBmOGb3yLczXbUR6gJfgfiaE=' 'sha256-u0R0IeBdlCcpbayBAICOp7bFVHw4Dyd9w8d78QYP5Qg=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
 var SCHEME=/^\s*([a-z][a-z0-9+.\-]*):/i,HREF={http:1,https:1,mailto:1,tel:1},SRC={http:1,https:1,blob:1};
 function okUrl(v,isSrc){var c=String(v).replace(/[\u0000- ]/g,""),m=SCHEME.exec(c);if(!m)return true;var s=m[1].toLowerCase();
 if(isSrc&&s==="data")return /^data:image\//i.test(c);return !!(isSrc?SRC:HREF)[s];}
@@ -158,7 +158,7 @@ set(s,false);b.addEventListener("click",function(){set(!h.classList.contains("bi
 <p class="age" id="age" hidden></p>
 <section class="glance" id="glance" aria-labelledby="gh"><h2 id="gh" class="vh">Right now</h2></section>
 <div class="tabs" id="tabs" role="tablist" aria-label="Location"></div>
-<nav class="jump" aria-label="Jump to a section"><a class="jl" href="#w">Weather</a><a class="jl" href="#aq">Air</a><a class="jl" href="#rl">Rivers</a><a class="jl" href="#fl">Floods</a><a class="jl" href="#sw">Sewage</a></nav>
+<nav class="jump" aria-label="Jump to a section"><a class="jl" href="#w">Weather</a><a class="jl" href="#aq">Air</a><a class="jl" href="#rl">Rivers</a><a class="jl" href="#fl">Floods</a><a class="jl" href="#sw">Sewage</a><a class="jl" href="#k">Walks</a></nav>
 <figure class="hero" id="hero"></figure>
 
 <section class="card wide" aria-labelledby="w">
@@ -206,6 +206,13 @@ set(s,false);b.addEventListener("click",function(){set(!h.classList.contains("bi
 </ul>
 <p class="small" style="margin:8px 0 0">A monitor reading indicates a discharge rather than confirming one. The data does not measure water quality or volume, and a record here is not a swim-safety rating.</p>
 </details>
+</section>
+
+<section class="wide" aria-labelledby="k">
+<h2 id="k">Walk Ideas</h2>
+<div class="filters" id="filters"></div>
+<div class="walks" id="walks"></div>
+<details class="about"><summary>About these walks</summary><p class="small">Walks are listed for the place you have chosen, nearest or easiest first. Distances and times come from the linked pages; times marked (estimate) are ours, at about 4 km an hour. The links go to other websites whose routes may differ a little from the ones described here, and some were written on a single day, so check conditions before setting off. Leeds has frequent trains and buses (Kirkstall Forge has its own station); check Traveline for times. The small tiles beside each walk are simple illustrations of its type (waterside or parks and woods), not photographs of the route.</p></details>
 </section>
 </main>
 <script type="text/plain" data-pd-run>
@@ -322,13 +329,13 @@ var TABS=[["cc","Leeds city centre","city-centre"],["hd","Headingley","headingle
 var LOCK,LOC,LAT,LON,DAILY,HOURLY,BAKED_NOW;
 var AIR=window.__PD.AIR;
 var RIVERS=window.__PD.RIVERS;
-var FLOODS={"asofMs":1796374706320,"items":[]};
+var FLOODS={"asofMs":1796375536818,"items":[]};
 var SPILLS=window.__PD.SPILLS;
 var OUTLOOK=null;
 var SITE={"tablabel":"Leeds","land":"Parks & woods","rng":"typical","scene":"chilterns","airnote":"Leeds Centre (urban background, about 0.4 km north of the city centre) and Leeds Headingley Kerbside (beside a busy road) are Defra's two stations in these places. Headingley Kerbside does not measure ozone, so ozone comes from Leeds Centre. Roundhay and Kirkstall have no station of their own and use the nearest."};
 var AREAS=window.__PD.AREAS;
-var WALKS={};
-var WSETS={};
+var WALKS=window.__PD.WALKS;
+var WSETS={"cc":["canal","meanwood","kirkforge","roundhay","templenewsam","rothwell","horsforth","goldenacre"],"hd":["meanwood","goldenacre","eccup","kirkforge","horsforth","chevin","roundhay","canal"],"rh":["roundhay","templenewsam","eccup","harewood","goldenacre","meanwood"],"ks":["kirkforge","canal","horsforth","meanwood","chevin","goldenacre"]};
 function dist(a,b,c,d){var R=Math.PI/180,x=(c-a)*R,y=(d-b)*R*Math.cos((a+c)/2*R);return 6371*Math.sqrt(x*x+y*y)}
 function sunTimes(d,lat,lon){var R=Math.PI/180,y=d.getFullYear(),m=d.getMonth(),dd=d.getDate(),N=Math.floor((Date.UTC(y,m,dd)-Date.UTC(y,0,0))/864e5),lh=lon/15,out=[];
  [1,0].forEach(function(rise){var t=N+((rise?6:18)-lh)/24,M=0.9856*t-3.289,L=M+1.916*Math.sin(M*R)+0.02*Math.sin(2*M*R)+282.634;L=(L%360+360)%360;
@@ -517,8 +524,7 @@ function ageText(a){var h=Math.floor(a/60);return (a>=180?"Old data · ":"")+(a<
 function renderAge(){var el=$("age");if(!el)return;var a=null;try{a=ageMins(BAKED_NOW&&BAKED_NOW.when,nowLondon())}catch(e){}
  if(a==null){el.hidden=true;el.textContent="";return}
  var t=ageText(a),c="age"+(a>=180?" old":"");if(el.className!==c)el.className=c;if(el.getAttribute("data-en")!==t){el.setAttribute("data-en",t);el.textContent=t}el.hidden=false}
-var METW={"asofMs":1796374706320,"items":[]};
-function drawWalks(){}
+var METW={"asofMs":1796375536818,"items":[]};
 function moLink(u){return /^https:\/\/www\.metoffice\.gov\.uk\//.test(String(u||""))?String(u):"https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings"}
 function renderMetw(){var el=$("metw");if(!el)return;var M=METW||{},it=M.items||[],old=M.asofMs&&Date.now()-M.asofMs>108e5;
  if(!M.asofMs){el.innerHTML='<p class="small">Met Office warnings have not been fetched for this copy of the page. See <a href="https://www.metoffice.gov.uk/weather/warnings-and-advice/uk-warnings" target="_blank" rel="noopener">Met Office weather warnings</a>.</p>';return}
