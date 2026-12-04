@@ -55,10 +55,11 @@ assert p.returncode == 5 and p.stdout == "all fine\n", (p.returncode, p.stdout)
 
 # a private line withholds ALL output, names only line number + pattern, and fails the run
 p = subprocess.run([py, os.path.join(HERE, "log_guard.py"), "--", py, "-c",
-                    "print('first line is fine'); import sys; print('mail example.person@example.org', file=sys.stderr)"],
+                    "print('first line is fine', flush=True); import sys; print('mail example.person@example.org', file=sys.stderr)"],
                    capture_output=True, text=True)
 assert p.returncode == 3, p.returncode
 assert "example.org" not in p.stdout + p.stderr and "first line is fine" not in p.stdout, p.stdout
+# (the child flushes, so its two lines arrive in order; on CI an unflushed stdout came after stderr)
 assert "line 2: email" in p.stdout, p.stdout
 
 # no command given
