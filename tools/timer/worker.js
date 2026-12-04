@@ -16,6 +16,9 @@
 export const SCHEDULE = [
   { repo: "Baskers1/dashboards", workflow: "iss.yml", tz: "UTC", hours: "*", minutes: [0, 10, 20, 30, 40, 50] },
   { repo: "Baskers1/dashboards", workflow: "donki.yml", tz: "UTC", hours: [0, 3, 6, 9, 12, 15, 18, 21], minutes: [15] },
+  // Night-sky data: 12:05 London builds the new night's computed part, then hourly through the night.
+  { repo: "Baskers1/dashboards", workflow: "sky-data.yml", tz: "Europe/London",
+    hours: [12, 17, 18, 19, 20, 21, 22, 23, 0, 1, 2, 3, 4, 5, 6, 7, 8], minutes: [5] },
 ];
 
 // The clock time of `date` in `tz`, rounded to the nearest 5-minute tick (a cron event can be a
