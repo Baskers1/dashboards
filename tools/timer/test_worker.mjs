@@ -10,6 +10,14 @@ assert.deepEqual(names("2026-12-04T10:00:00Z"), ["iss.yml"]);
 assert.deepEqual(names("2026-12-04T10:05:00Z"), []);
 assert.deepEqual(names("2026-12-04T09:15:00Z"), ["donki.yml"]);
 assert.deepEqual(names("2026-12-04T10:15:00Z"), []);
+// Sky data at :05 London time: 12:05, then hourly 17:05 to 08:05. Not in the day.
+assert.deepEqual(names("2026-12-04T12:05:00Z"), ["sky-data.yml"]);
+assert.deepEqual(names("2026-12-04T17:05:00Z"), ["sky-data.yml"]);
+assert.deepEqual(names("2026-12-05T03:05:00Z"), ["sky-data.yml"]);
+assert.deepEqual(names("2026-12-05T08:05:00Z"), ["sky-data.yml"]);
+assert.deepEqual(names("2026-12-05T09:05:00Z"), []);
+assert.deepEqual(names("2026-12-04T15:05:00Z"), []);
+assert.deepEqual(names("2026-07-01T11:05:00Z"), ["sky-data.yml"]); // 12:05 BST
 // A tick that arrives a few seconds late still counts.
 assert.deepEqual(names("2026-12-04T10:00:07Z"), ["iss.yml"]);
 assert.deepEqual(names("2026-12-04T09:59:56Z"), ["iss.yml"]);

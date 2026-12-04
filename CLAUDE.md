@@ -58,6 +58,7 @@ refused dispatch makes the Cloudflare run fail, so it shows in the Worker's dash
 | `.github/workflows/iss.yml` | every 10 min (`3-59/10`) | `data/orbit.json`, `data/kp.json` | was `com.dashboards.iss`; Kp/AuroraWatch still fetched at most every 30 min |
 | `.github/workflows/donki.yml` | every 3 h at :17 | `data/donki.json` | was `com.dashboards.donki` |
 | `.github/workflows/linkcheck-shadow.yml` | Sundays 06:11 | nothing (report only) | compares a GitHub-side run with the iMac's ledger; the iMac job below still owns the ledger |
+| `.github/workflows/sky-data.yml` | 12:05, then hourly 17:05-08:05 Europe/London (timer only) | `data/sky/<town>.json` | `tools/fetch_sky.py`; the 12:05 run starts a new night |
 
 Each workflow pushes through `tools/gha_commit.sh`: it commits only its own files and, if another
 writer pushed first, rebases and retries three times (test: `bash tools/test_gha_commit.sh`).
@@ -232,6 +233,26 @@ Do not type those brace pairs literally in any `.md` file here: GitHub Pages run
 Jekyll's Liquid, and an unclosed double brace failed the Pages build on 18 Nov 2026.
 
 ## Generated data files
+
+`data/sky/<town>.json` (one per sky page, about 10 KB) is written by `tools/fetch_sky.py` from
+`sky-data.yml`. Four parts, each with its own `...At` time, and a part that cannot be refreshed keeps its
+previous copy: `daily` (computed with Skyfield + DE421, no network: twilight bands, dark window = darkest
+twilight band minus Moon-up time, Moon card, planets, meteor showers, ISS passes from `data/orbit.json`),
+`weather` (Open-Meteo hourly cloud by layer, visibility, dew point; fog and dew flags), `seeing` (7Timer!,
+indicative, refetched every 3 hours) and `space` (copied from `data/kp.json`). The "night" is the London
+date of the evening and rolls over at 12:00 London time. `stale` lists parts the page should flag. Towns
+and the yearly meteor list are in `tools/sky_static.json`; the meteor list must be extended each December
+from the next IMO calendar (the run warns from 30 days before it ends). Rise and set times use Skyfield's
+`find_risings` / `find_settings` (top limb), which matched USNO to the minute; the older
+`risings_and_settings` was 1.5 minutes out for the Moon. `python3 tools/test_fetch_sky.py` checks it.
+
+### No private text in logs: `tools/log_guard.py`
+
+Sarah's rule: no log may ever print anything private. Any new scheduled step that can print fetched
+text runs as `python3 tools/log_guard.py -- <command>`. The guard captures all output and, if any line
+looks like an email, phone number, key, token, password or a GitHub-masked secret, prints none of it
+(only line numbers and pattern names) and fails the run with exit 3. `fetch_sky.py` also refuses to write
+a data file that matches. `python3 tools/test_log_guard.py` covers it.
 
 `data/kp.json` holds NOAA planetary Kp (last 30 days, plus the 3-day forecast) and the AuroraWatch UK
 status, written by `tools/fetch_kp.py` from the ISS job. Each source fails soft, keeping its previous

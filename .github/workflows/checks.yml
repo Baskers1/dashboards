@@ -18,6 +18,12 @@ jobs:
         run: |
           python3 -m pip install --quiet sgp4==2.27
           python3 tools/test_fetch_orbit.py
+      - name: Self-tests for tools/fetch_sky.py (no network; astronomy checked against USNO)
+        run: |
+          python3 -m pip install --quiet skyfield==1.55 skyfield-data==7.0.0
+          python3 tools/test_fetch_sky.py
+      - name: Self-tests for tools/log_guard.py
+        run: python3 tools/test_log_guard.py
       - name: Self-tests for tools/fetch_npt_social.py
         run: python3 tools/test_fetch_npt_social.py
       - name: Self-tests for tools/gha_commit.sh (offline, local bare repo)

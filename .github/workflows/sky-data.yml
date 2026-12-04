@@ -1,0 +1,34 @@
+# Per-town night-sky data (data/sky/<town>.json) for the sky pages: tonight's dark window, Moon,
+# planets, meteor showers and ISS passes (computed), hourly cloud by layer (Open-Meteo), seeing
+# (7Timer!) and space weather (copied from data/kp.json). See tools/fetch_sky.py.
+# No schedule here: GitHub's own schedule cannot be relied on (CLAUDE.md, "Paused 4 Dec 2026").
+# The Cloudflare timer (tools/timer/) starts it at 12:05 and hourly 17:05-08:05 Europe/London.
+# Every step that can print fetched text runs through tools/log_guard.py (no private text in logs).
+name: Sky data
+on:
+  workflow_dispatch:
+    inputs:
+      force_daily:
+        description: "Recompute tonight's computed part even if it already exists"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: sky-data
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      # A venv for the same reason as iss.yml: python3 -I ignores the per-user site folder.
+      # skyfield-data bundles the DE421 ephemeris, so nothing is downloaded from NASA/JPL at run time.
+      - run: python3 -m venv "$RUNNER_TEMP/venv" && "$RUNNER_TEMP/venv/bin/pip" install --quiet skyfield==1.55 skyfield-data==7.0.0 sgp4==2.27
+      - name: Build data/sky/*.json
+        env:
+          FORCE: ${{ inputs.force_daily && '--force-daily' || '' }}
+        run: python3 -I tools/log_guard.py -- "$RUNNER_TEMP/venv/bin/python" -I tools/fetch_sky.py $FORCE
+      - name: Commit and push
+        run: python3 -I tools/log_guard.py -- bash tools/gha_commit.sh "Sky data $(date -u '+%Y-%m-%d %H:%M')" data/sky/*.json
