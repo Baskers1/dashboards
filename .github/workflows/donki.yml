@@ -2,8 +2,9 @@
 # Moved back here from the iMac's com.dashboards.donki launchd job on 3 Dec 2026.
 name: DONKI snapshot
 on:
-  # schedule: paused 4 Dec 2026. GitHub started no scheduled run of this workflow from 23:14 on
-  # 3 Dec to 08:55 on 4 Dec, so the iMac's launchd job runs it again. Run by hand from the Actions tab.
+  # No schedule: here. GitHub started no scheduled run of this workflow from 23:14 on 3 Dec to
+  # 08:55 on 4 Dec 2026, so the Cloudflare timer (tools/timer/) starts it with workflow_dispatch.
+  # Run by hand from the Actions tab as well.
   workflow_dispatch: {}
 permissions:
   contents: write
