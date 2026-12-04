@@ -572,6 +572,30 @@
    "blurb": "Your stargazing guide for Rickmansworth: what's visible tonight, moon phase and how clear the skies are likely to be."
   },
   {
+   "id": "local:sky-leeds",
+   "area": "sky",
+   "slug": "leeds",
+   "name": "Leeds night sky",
+   "refresh_tasks": [
+    "trig_01NTcr39czUs5KcrChm42w6V",
+    "trig_01575SzYtwaVj7PWhwE2t5bM"
+   ],
+   "show_in": "leeds",
+   "blurb": "Your stargazing guide for Leeds: what's visible tonight, moon phase and how clear the skies are likely to be."
+  },
+  {
+   "id": "local:sky-harrogate",
+   "area": "sky",
+   "slug": "harrogate",
+   "name": "Harrogate night sky",
+   "refresh_tasks": [
+    "trig_01NTcr39czUs5KcrChm42w6V",
+    "trig_01575SzYtwaVj7PWhwE2t5bM"
+   ],
+   "show_in": "harrogate",
+   "blurb": "Your stargazing guide for Harrogate: what's visible tonight, moon phase and how clear the skies are likely to be."
+  },
+  {
    "id": "local:sky-neath",
    "area": "sky",
    "slug": "neath",
