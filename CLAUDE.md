@@ -33,14 +33,15 @@ Three habits to keep:
 
 ## Scheduled jobs on GitHub Actions (moved from the iMac, 3 Dec 2026)
 
-**Paused 4 Dec 2026.** After the move, GitHub started no scheduled run of `iss.yml` or `donki.yml`
-between 23:14 on 3 Dec and 08:55 on 4 Dec (only the two runs started by hand exist), so the Space
-Weather data went 9½ hours stale. Its history shows the same weakness before: in late October the
-3-hourly DONKI schedule ran every 4 to 8 hours. The iMac's `com.dashboards.iss` and
-`com.dashboards.donki` agents were restored at 08:56 and their schedules removed from the two
-workflows, so only one writer touches each file. The workflows stay for runs by hand. Do not put
-the schedules back until something reliable starts them (for example an external timer calling
-`workflow_dispatch`), or both writers will fight over `data/orbit.json`.
+**Back on Actions, timer only (4 Dec 2026).** After the move, GitHub's own `schedule:` started no
+run of `iss.yml` or `donki.yml` between 23:14 on 3 Dec and 08:55 on 4 Dec, so the Space Weather data
+went 9½ hours stale (in late October the 3-hourly DONKI schedule had also run only every 4 to 8 hours).
+The iMac's `com.dashboards.iss` and `com.dashboards.donki` agents were restored at 08:56 as a stopgap.
+Once the Cloudflare timer below was deployed, both workflows went back to Actions with no `schedule:`
+of their own: the timer starts them with `workflow_dispatch`. Checked 15:05 on 4 Dec: neither agent is
+in `launchctl list` or `~/Library/LaunchAgents`, and the timer had started `iss.yml` every 10 minutes
+all afternoon. So there is one writer per file again. Do not reload the iMac agents, and do not add a
+`schedule:` back to these workflows, or two writers will fight over `data/orbit.json`.
 
 ### The Cloudflare timer (`tools/timer/`)
 
@@ -55,8 +56,8 @@ refused dispatch makes the Cloudflare run fail, so it shows in the Worker's dash
 
 | Workflow | Runs | Writes | Notes |
 |---|---|---|---|
-| `.github/workflows/iss.yml` | every 10 min (`3-59/10`) | `data/orbit.json`, `data/kp.json` | was `com.dashboards.iss`; Kp/AuroraWatch still fetched at most every 30 min |
-| `.github/workflows/donki.yml` | every 3 h at :17 | `data/donki.json` | was `com.dashboards.donki` |
+| `.github/workflows/iss.yml` | every 10 min at :00, :10 … UTC (timer only) | `data/orbit.json`, `data/kp.json` | was `com.dashboards.iss`; Kp/AuroraWatch still fetched at most every 30 min |
+| `.github/workflows/donki.yml` | every 3 h at :15 UTC (timer only) | `data/donki.json` | was `com.dashboards.donki` |
 | `.github/workflows/linkcheck-shadow.yml` | Sundays 06:11 | nothing (report only) | compares a GitHub-side run with the iMac's ledger; the iMac job below still owns the ledger |
 | `.github/workflows/sky-data.yml` | 12:05, then hourly 17:05-08:05 Europe/London (timer only) | `data/sky/<town>.json` | `tools/fetch_sky.py`; the 12:05 run starts a new night |
 
@@ -64,8 +65,8 @@ Each workflow pushes through `tools/gha_commit.sh`: it commits only its own file
 writer pushed first, rebases and retries three times (test: `bash tools/test_gha_commit.sh`).
 Each workflow has its own concurrency group, so a slow run waits instead of overlapping itself.
 GitHub may start a scheduled run some minutes late; that is expected, not a failure.
-The iMac's `com.dashboards.iss` and `com.dashboards.donki` agents were unloaded when these took
-over, then restored on 4 Dec (see above).
+The iMac's `com.dashboards.iss` and `com.dashboards.donki` agents were unloaded on 3 Dec, restored
+for a few hours on 4 Dec, and removed again once the timer took over (see above).
 
 ## Scheduled jobs on the iMac (`baskersimac@iMac`)
 
@@ -78,15 +79,13 @@ supplies a bare `PATH`. A pyenv upgrade silently breaks them all.
 
 | Job | Script | Interval | Repo | Logs |
 |---|---|---|---|---|
-| `com.dashboards.iss` (restored 4 Dec) | `tools/iss-update.sh` (in this repo; runs `tools/fetch_orbit.py`, which needs `sgp4==2.27` in that python, and `tools/fetch_kp.py`, which goes to the network at most every 30 min) | 600s | `~/dashboards`, SSH remote | `/tmp/dashboards-iss.{log,err}` |
-| `com.dashboards.donki` (restored 4 Dec) | `tools/donki-update.sh` (in this repo) | 10800s | `~/dashboards`, SSH remote | `/tmp/dashboards-donki.{log,err}` |
 | `com.dashboards.nptsocial` | `tools/npt-social-update.sh` (in this repo; runs `tools/fetch_npt_social.py`) | daily 06:23 | `~/dashboards`, SSH remote | `/tmp/dashboards-nptsocial.{log,err}` |
 | `com.dashboards.linkcheck` | `tools/linkcheck-update.sh` (in this repo; runs `tools/check_links.py`, ~20 min incl. lychee) | weekly, Sun 05:41 | `~/dashboards`, SSH remote | `/tmp/dashboards-linkcheck.{log,err}`, report `~/.cache/linkcheck/report-<date>.md` |
 | hourly sync | `~/bin/sync-dashboards.sh` (not in this repo) | hourly at :10 | `~/dashboards-source`, HTTPS + keychain | `~/dashboards-source/.last-sync-status.txt` |
 
 ### One job at a time: `tools/repo-lock.sh`
 
-The four `~/dashboards` jobs share one working tree, so each takes a lock straight after its `cd`
+The `~/dashboards` jobs (now two: NPT social and the link check; ISS and DONKI ran here until 4 Dec) share one working tree, so each takes a lock straight after its `cd`
 (`. tools/repo-lock.sh; repo_lock 2700`, or `repo_lock 120 skip` for ISS). Observed failure that
 caused it, 2 Dec 2026: the ISS job committed at 06:23:06 while `com.dashboards.nptsocial` was mid-pull,
 and the pull died with exit 128, `/tmp/dashboards-nptsocial.err` reading "warning: fetch updated the
