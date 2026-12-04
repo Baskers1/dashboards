@@ -33,6 +33,15 @@ Three habits to keep:
 
 ## Scheduled jobs on GitHub Actions (moved from the iMac, 3 Dec 2026)
 
+**Paused 4 Dec 2026.** After the move, GitHub started no scheduled run of `iss.yml` or `donki.yml`
+between 23:14 on 3 Dec and 08:55 on 4 Dec (only the two runs started by hand exist), so the Space
+Weather data went 9½ hours stale. Its history shows the same weakness before: in late October the
+3-hourly DONKI schedule ran every 4 to 8 hours. The iMac's `com.dashboards.iss` and
+`com.dashboards.donki` agents were restored at 08:56 and their schedules removed from the two
+workflows, so only one writer touches each file. The workflows stay for runs by hand. Do not put
+the schedules back until something reliable starts them (for example an external timer calling
+`workflow_dispatch`), or both writers will fight over `data/orbit.json`.
+
 | Workflow | Runs | Writes | Notes |
 |---|---|---|---|
 | `.github/workflows/iss.yml` | every 10 min (`3-59/10`) | `data/orbit.json`, `data/kp.json` | was `com.dashboards.iss`; Kp/AuroraWatch still fetched at most every 30 min |
@@ -44,8 +53,7 @@ writer pushed first, rebases and retries three times (test: `bash tools/test_gha
 Each workflow has its own concurrency group, so a slow run waits instead of overlapping itself.
 GitHub may start a scheduled run some minutes late; that is expected, not a failure.
 The iMac's `com.dashboards.iss` and `com.dashboards.donki` agents were unloaded when these took
-over; their plists are kept in `~/Library/LaunchAgents/disabled/` for a quick rollback
-(`mv` back and `launchctl bootstrap gui/$(id -u) <plist>`).
+over, then restored on 4 Dec (see above).
 
 ## Scheduled jobs on the iMac (`baskersimac@iMac`)
 
@@ -58,8 +66,8 @@ supplies a bare `PATH`. A pyenv upgrade silently breaks them all.
 
 | Job | Script | Interval | Repo | Logs |
 |---|---|---|---|---|
-| ~~`com.dashboards.iss`~~ moved to Actions | `tools/iss-update.sh` (in this repo; runs `tools/fetch_orbit.py`, which needs `sgp4==2.27` in that python, and `tools/fetch_kp.py`, which goes to the network at most every 30 min) | 600s | `~/dashboards`, SSH remote | `/tmp/dashboards-iss.{log,err}` |
-| ~~`com.dashboards.donki`~~ moved to Actions | `tools/donki-update.sh` (in this repo) | 10800s | `~/dashboards`, SSH remote | `/tmp/dashboards-donki.{log,err}` |
+| `com.dashboards.iss` (restored 4 Dec) | `tools/iss-update.sh` (in this repo; runs `tools/fetch_orbit.py`, which needs `sgp4==2.27` in that python, and `tools/fetch_kp.py`, which goes to the network at most every 30 min) | 600s | `~/dashboards`, SSH remote | `/tmp/dashboards-iss.{log,err}` |
+| `com.dashboards.donki` (restored 4 Dec) | `tools/donki-update.sh` (in this repo) | 10800s | `~/dashboards`, SSH remote | `/tmp/dashboards-donki.{log,err}` |
 | `com.dashboards.nptsocial` | `tools/npt-social-update.sh` (in this repo; runs `tools/fetch_npt_social.py`) | daily 06:23 | `~/dashboards`, SSH remote | `/tmp/dashboards-nptsocial.{log,err}` |
 | `com.dashboards.linkcheck` | `tools/linkcheck-update.sh` (in this repo; runs `tools/check_links.py`, ~20 min incl. lychee) | weekly, Sun 05:41 | `~/dashboards`, SSH remote | `/tmp/dashboards-linkcheck.{log,err}`, report `~/.cache/linkcheck/report-<date>.md` |
 | hourly sync | `~/bin/sync-dashboards.sh` (not in this repo) | hourly at :10 | `~/dashboards-source`, HTTPS + keychain | `~/dashboards-source/.last-sync-status.txt` |
