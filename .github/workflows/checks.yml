@@ -24,6 +24,8 @@ jobs:
         run: bash tools/test_gha_commit.sh
       - name: Self-tests for tools/compare_linkcheck.py
         run: python3 tools/test_compare_linkcheck.py
+      - name: Self-tests for tools/timer/worker.js (Cloudflare timer, no network)
+        run: node tools/timer/test_worker.mjs
       - name: Self-tests for tools/sync.py
         run: python3 tools/test_sync.py
       - name: Self-tests for tools/check_hardened.py

@@ -42,6 +42,17 @@ workflows, so only one writer touches each file. The workflows stay for runs by 
 the schedules back until something reliable starts them (for example an external timer calling
 `workflow_dispatch`), or both writers will fight over `data/orbit.json`.
 
+### The Cloudflare timer (`tools/timer/`)
+
+Because GitHub's own `schedule:` cannot be relied on, a Cloudflare Worker, `dashboards-timer`, starts
+the workflows with `workflow_dispatch`. One Cron Trigger fires every 5 minutes (the free plan allows 5
+per account); `SCHEDULE` in `tools/timer/worker.js` says which workflow is due on which tick, in UTC or
+Europe/London time. To add a job: add a `SCHEDULE` row, run `node tools/timer/test_worker.mjs`, and
+redeploy with `cd tools/timer && npx wrangler deploy`. Its only secret is `GH_TOKEN`: a fine-grained
+token for `dashboards` and `dashboards-data` with "Actions: Read and write" and nothing else
+(`npx wrangler secret put GH_TOKEN`). The Worker logs only workflow names and HTTP status codes; a
+refused dispatch makes the Cloudflare run fail, so it shows in the Worker's dashboard.
+
 | Workflow | Runs | Writes | Notes |
 |---|---|---|---|
 | `.github/workflows/iss.yml` | every 10 min (`3-59/10`) | `data/orbit.json`, `data/kp.json` | was `com.dashboards.iss`; Kp/AuroraWatch still fetched at most every 30 min |
