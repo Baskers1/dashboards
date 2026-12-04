@@ -2,8 +2,8 @@
 # Moved back here from the iMac's com.dashboards.donki launchd job on 3 Dec 2026.
 name: DONKI snapshot
 on:
-  schedule:
-    - cron: "17 */3 * * *"   # every 3 hours, off the hour
+  # schedule: paused 4 Dec 2026. GitHub started no scheduled run of this workflow from 23:14 on
+  # 3 Dec to 08:55 on 4 Dec, so the iMac's launchd job runs it again. Run by hand from the Actions tab.
   workflow_dispatch: {}
 permissions:
   contents: write
