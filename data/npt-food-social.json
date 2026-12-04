@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,15 +27,15 @@
  },
  "posts_fetched": {
   "oldest": "2026-11-19",
-  "newest": "2026-12-03"
+  "newest": "2026-12-04"
  },
  "counts": {
-  "api_responses": 733,
-  "posts_kept": 2795,
+  "api_responses": 729,
+  "posts_kept": 2762,
   "comments_read": 611,
-  "food_and_drink_posts": 1857,
-  "listing_rows": 287,
-  "listing_rows_forward": 42,
+  "food_and_drink_posts": 1831,
+  "listing_rows": 283,
+  "listing_rows_forward": 38,
   "recurring_fixtures": 11,
   "venues_ranked": 72,
   "closed_venues": 2,
@@ -43,74 +43,6 @@
   "facebook_pages": 107
  },
  "listings": [
-  {
-   "date": "2026-12-03",
-   "venue": "Cadno Lounge",
-   "towns": [
-    "Neath"
-   ],
-   "time": "6pm",
-   "price": "£20",
-   "detail": "🎨 Our next Paint & Sip is coming up! 🍷 Fancy getting creative with us? Join us on Thursday 3rd December at 6pm for an evening of painting, sipping and a little bit of fun! Whether you’re a budding artist or just fancy tr",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/cadnolounge/posts/pfbid029GKtjxdKXeSrVDJ2GJqEpFGewtwU6Ty1sSqz4eUXHnZRirbiRp96AUUWTHageeSEl",
-   "posted": "2026-11-13",
-   "date_inferred": false,
-   "date_text": "3rd December",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-03",
-   "venue": "Pop In Cafe",
-   "towns": [
-    "Aberavon"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "🎄🎁 THE POP-IN CAFÉ CHRISTMAS TOY APPEAL IS BACK! 🎁🎄 ❤️ It's that time of year again when our thoughts turn to those less fortunate than ourselves, especially the children who deserve a little Christmas magic. We're once ",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/thepopincafe/posts/pfbid0YiyaaDmZWwqG8bcMJzRndhbxUg27d6vbZVTMpSfkZDhH8mGrwawN8mmWQixGFgtal",
-   "posted": "2026-11-02",
-   "date_inferred": false,
-   "date_text": "3rd December.",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-03",
-   "venue": "The Ranch Breakfast Bar And Grill",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "6pm",
-   "price": null,
-   "detail": "‼️ANNOUNCEMENT ‼️ Hi all the countdown is on for The Ranch Christmas light switch on Thursday December 3rd 6pm What to expect Santa will be visiting The Ranch to switch on the lights Along with some special guests on the",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/darrenandemmascafe/posts/pfbid02BpdibBZGFcVachg7A67stEwNGWn6YuDArzrvAvLgj5K7LgqBmptXGj7SMHJjGTyzl",
-   "posted": "2026-11-25",
-   "date_inferred": false,
-   "date_text": "December 3rd",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-03",
-   "venue": "The Ranch Breakfast Bar And Grill",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "6PM",
-   "price": null,
-   "detail": "Hi Everyone it’s that time when we are all excited for our Christmas events 🎅🤶🎄 so today’s post is all about The Ranch Christmas Lights Switch on Yes you are all invited once again to come and get into the Christmas Spir",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/darrenandemmascafe/posts/pfbid03ApC59T1ppEhcG76S22Rz6KsiSbwh6RQcvj28pnAjksnC54gq5at8kRjkcjshKFpl",
-   "posted": "2026-11-16",
-   "date_inferred": false,
-   "date_text": "DECEMBER 3RD",
-   "recurring": false,
-   "needs_check": false
-  },
   {
    "date": "2026-12-04",
    "venue": "Pop In Cafe",
@@ -952,8 +884,8 @@
   },
   {
    "venue": "The Arch",
-   "total_mentions": 30,
-   "independent_mentions": 17,
+   "total_mentions": 29,
+   "independent_mentions": 16,
    "platforms": [
     "Facebook",
     "Google",
@@ -1091,8 +1023,8 @@
    ]
   },
   {
-   "venue": "The Crown Skewen",
-   "total_mentions": 16,
+   "venue": "Le Bistro",
+   "total_mentions": 9,
    "independent_mentions": 7,
    "platforms": [
     "Facebook",
@@ -1101,8 +1033,8 @@
    ]
   },
   {
-   "venue": "Le Bistro",
-   "total_mentions": 9,
+   "venue": "The Crown Skewen",
+   "total_mentions": 16,
    "independent_mentions": 7,
    "platforms": [
     "Facebook",
@@ -1337,7 +1269,7 @@
    ]
   },
   {
-   "venue": "Dillwyn Arms",
+   "venue": "The Dillwyn Arms",
    "total_mentions": 13,
    "independent_mentions": 4,
    "platforms": [
@@ -1347,7 +1279,7 @@
    ]
   },
   {
-   "venue": "The Dillwyn Arms",
+   "venue": "Dillwyn Arms",
    "total_mentions": 13,
    "independent_mentions": 4,
    "platforms": [
@@ -1371,16 +1303,6 @@
    "independent_mentions": 4,
    "platforms": [
     "Facebook",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "The Arch Bar & Nightclub",
-   "total_mentions": 5,
-   "independent_mentions": 4,
-   "platforms": [
-    "Facebook",
-    "Google",
     "TikTok"
    ]
   },
@@ -1462,6 +1384,16 @@
   {
    "venue": "Old White Horse",
    "total_mentions": 13,
+   "independent_mentions": 3,
+   "platforms": [
+    "Facebook",
+    "Google",
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "The Arch Bar & Nightclub",
+   "total_mentions": 4,
    "independent_mentions": 3,
    "platforms": [
     "Facebook",
@@ -1676,11 +1608,6 @@
    "dated": 9
   },
   {
-   "source": "https://www.facebook.com/theminersarmsskewen",
-   "posts": 12,
-   "dated": 9
-  },
-  {
    "source": "https://www.facebook.com/TheArchNeath",
    "posts": 12,
    "dated": 9
@@ -1696,22 +1623,12 @@
    "dated": 8
   },
   {
-   "source": "https://www.facebook.com/groups/CrossKeysNeath",
-   "posts": 19,
-   "dated": 8
-  },
-  {
    "source": "https://www.facebook.com/Neath-Cafe-and-Car-Wash-100092523406388",
    "posts": 12,
    "dated": 8
   },
   {
    "source": "https://www.facebook.com/61576650613872",
-   "posts": 12,
-   "dated": 8
-  },
-  {
-   "source": "https://www.facebook.com/NeathFoodFest",
    "posts": 12,
    "dated": 8
   },
@@ -1741,6 +1658,11 @@
    "dated": 7
   },
   {
+   "source": "https://www.facebook.com/groups/CrossKeysNeath",
+   "posts": 16,
+   "dated": 7
+  },
+  {
    "source": "https://www.facebook.com/ThePigIronTavern",
    "posts": 12,
    "dated": 7
@@ -1761,7 +1683,17 @@
    "dated": 7
   },
   {
+   "source": "https://www.facebook.com/NeathFoodFest",
+   "posts": 9,
+   "dated": 7
+  },
+  {
    "source": "https://www.facebook.com/tysoevillagehall",
+   "posts": 12,
+   "dated": 7
+  },
+  {
+   "source": "https://www.facebook.com/100063703086121",
    "posts": 12,
    "dated": 7
   }
