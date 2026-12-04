@@ -7,6 +7,8 @@
   "plymouth": "Plymouth & Ivybridge (Plympton, Plymstock & villages)",
   "neath-port-talbot": "Neath Port Talbot",
   "staffordshire": "Staffordshire",
+  "leeds": "Leeds",
+  "harrogate": "Harrogate",
   "sky": "Sky & space"
  },
  "dashboards": [
@@ -371,6 +373,20 @@
   {
    "id": "RLBsVPiLZh1JLFnNvkkEnv",
    "area": "neath-port-talbot",
+   "slug": "weather",
+   "name": "Weather",
+   "blurb": "Your local forecast at a glance: what to expect today, the days ahead, and any air quality or flood warnings worth knowing before you head out."
+  },
+  {
+   "id": "ErQMhAR6X5ALfdSxSKrMWv",
+   "area": "leeds",
+   "slug": "weather",
+   "name": "Weather",
+   "blurb": "Your local forecast at a glance: what to expect today, the days ahead, and any air quality or flood warnings worth knowing before you head out."
+  },
+  {
+   "id": "1pud5uGrg5Yxbzi4n8Bpxc",
+   "area": "harrogate",
    "slug": "weather",
    "name": "Weather",
    "blurb": "Your local forecast at a glance: what to expect today, the days ahead, and any air quality or flood warnings worth knowing before you head out."
