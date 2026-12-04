@@ -461,6 +461,26 @@
    "blurb": "Waiting to be seen at hospital? Get a clear picture of how long local referrals are currently taking, so you know what to expect."
   },
   {
+   "id": "U2r59NSuyPZ1t6GYFCZS6m",
+   "area": "leeds",
+   "slug": "referral-waits",
+   "name": "Referral Waits",
+   "aliases": [
+    "dae8ba9c-4cfc-4c1e-b641-0cc848a6df82"
+   ],
+   "blurb": "Waiting to be seen at hospital? Get a clear picture of how long local referrals are currently taking, so you know what to expect."
+  },
+  {
+   "id": "66sTWQepuo1rp6HHZRhhPa",
+   "area": "harrogate",
+   "slug": "referral-waits",
+   "name": "Referral Waits",
+   "aliases": [
+    "294f81e4-70e8-4ff2-b959-71c5e783b17d"
+   ],
+   "blurb": "Waiting to be seen at hospital? Get a clear picture of how long local referrals are currently taking, so you know what to expect."
+  },
+  {
    "id": "local:space-weather",
    "aliases": [
     "NvPaKgRWa6JmtNSsPp5MFH"
