@@ -147,7 +147,7 @@ assert not f.meteor_list_warning(STATIC["showers"], dt.datetime(2026, 6, 1, tzin
 # Tiangong: per town, passes plus the highest it can ever get; Dundee and Leeds never reach 10 degrees
 TG = ["1 48274U 21035A   26338.47237517  .00018028  00000+0  22006-3 0  9995",
       "2 48274  41.4713   7.1143 0008463 352.6746   7.3967 15.59992401319760"]
-tgp = f.tiangong_passes({"tleTiangong": TG}, STATIC["towns"], dt.datetime(2026, 12, 8, 12, 0, tzinfo=UTC))
+tgp = f.tiangong_passes({"tleTiangong": TG}, STATIC["towns"], dt.datetime(2026, 12, 10, 12, 0, tzinfo=UTC))  # window to 20 Dec: Ramsgate from 18 Dec
 assert set(tgp) == set(STATIC["towns"])
 assert tgp["dundee"]["maxEl"] < 10 and tgp["leeds"]["maxEl"] < 10 and not tgp["dundee"]["passes"]
 assert 13 < tgp["ramsgate"]["maxEl"] < 15.5 and tgp["ramsgate"]["passes"] and tgp["plymouth"]["passes"]
