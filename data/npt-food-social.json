@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,7 +27,7 @@
  },
  "posts_fetched": {
   "oldest": "2026-11-19",
-  "newest": "2026-12-04"
+  "newest": "2026-12-05"
  },
  "counts": {
   "api_responses": 729,
@@ -35,7 +35,7 @@
   "comments_read": 611,
   "food_and_drink_posts": 1831,
   "listing_rows": 283,
-  "listing_rows_forward": 38,
+  "listing_rows_forward": 34,
   "recurring_fixtures": 11,
   "venues_ranked": 72,
   "closed_venues": 2,
@@ -43,74 +43,6 @@
   "facebook_pages": 107
  },
  "listings": [
-  {
-   "date": "2026-12-04",
-   "venue": "Pop In Cafe",
-   "towns": [
-    "Aberavon"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "❤️ Who said community spirit has gone? ❤️ Christmas spirit is well and truly alive and kicking in Aberavon! The amount of kindness, generosity and love surrounding the Pop-In Café the last 2 weeks has been absolutely inc",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/thepopincafe/posts/pfbid02BXGaixZ6eJ9yeAXLW4HV9e8T8kBVzyzx66oHo9JoK7kCj26gGQRmxDrJLQMfua8Wl",
-   "posted": "2026-11-26",
-   "date_inferred": false,
-   "date_text": "4th December.",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-04",
-   "venue": "The Arch Bar & Nightclub",
-   "towns": [
-    "Neath"
-   ],
-   "time": "7PM",
-   "price": "£10",
-   "detail": "🚨🎟️LOW TICKET WARNING – DON’T MISS OUT!🎟️🚨 We’re heading into one of our busiest festive periods at The Arch, and tickets for the following events are running LOW! 👀🎄 If you’re planning on joining us, we strongly recomme",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/TheArchNeath/posts/pfbid02ne9VQv7ffUkSDGxLNUNAdPnYRJCeEBmA9bjQ1N5CuY4Qmdexgq4L9Png5sA428TAl",
-   "posted": "2026-11-18",
-   "date_inferred": false,
-   "date_text": "4TH DECEMBER",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-04",
-   "venue": "The Arch Bar & Nightclub",
-   "towns": [
-    "Neath"
-   ],
-   "time": "7pm",
-   "price": "£10",
-   "detail": "🎄 CHRISTMAS BINGO LINGO IS COMING TO THE ARCH! 🎄 We’re excited to host Neath’s first Christmas Bingo Lingo — a night of festive fun, big prizes and dancing, all in support of Sophie 💙 ALL PROCEEDS GO TOWARDS SOPHIE’S TRE",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/TheArchNeath/posts/pfbid0nkouoGQytPpFjSQ4UCZa372H74G1HkBCeQbqgFtfz5aTRpkUa3HbpnfqJaRREFSNl",
-   "posted": "2026-11-05",
-   "date_inferred": false,
-   "date_text": "4th December",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-04",
-   "venue": "The Castle Hotel",
-   "towns": [
-    "Neath"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "🎄 CHRISTMAS GIVEAWAY – WIN 4 TICKETS! 🎄 Fancy an evening with two Welsh sporting legends? We’re giving away FOUR tickets to An Evening with Alan Curtis & Mike Ruddock! 📍 The Castle Hotel, Neath 📅 Friday 4th December 2026",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/groups/68860453452/permalink/10166454049883453/",
-   "posted": "2026-11-26",
-   "date_inferred": false,
-   "date_text": "4th December",
-   "recurring": false,
-   "needs_check": false
-  },
   {
    "date": "2026-12-06",
    "venue": "Cadno Lounge",
@@ -1023,8 +955,8 @@
    ]
   },
   {
-   "venue": "Le Bistro",
-   "total_mentions": 9,
+   "venue": "The Crown Skewen",
+   "total_mentions": 16,
    "independent_mentions": 7,
    "platforms": [
     "Facebook",
@@ -1033,8 +965,8 @@
    ]
   },
   {
-   "venue": "The Crown Skewen",
-   "total_mentions": 16,
+   "venue": "Le Bistro",
+   "total_mentions": 9,
    "independent_mentions": 7,
    "platforms": [
     "Facebook",
@@ -1269,7 +1201,7 @@
    ]
   },
   {
-   "venue": "The Dillwyn Arms",
+   "venue": "Dillwyn Arms",
    "total_mentions": 13,
    "independent_mentions": 4,
    "platforms": [
@@ -1279,7 +1211,7 @@
    ]
   },
   {
-   "venue": "Dillwyn Arms",
+   "venue": "The Dillwyn Arms",
    "total_mentions": 13,
    "independent_mentions": 4,
    "platforms": [
@@ -1437,15 +1369,6 @@
    ]
   },
   {
-   "venue": "Fusion Pizza",
-   "total_mentions": 3,
-   "independent_mentions": 3,
-   "platforms": [
-    "Facebook",
-    "TikTok"
-   ]
-  },
-  {
    "venue": "Green Dragon",
    "total_mentions": 3,
    "independent_mentions": 3,
@@ -1456,7 +1379,16 @@
    ]
   },
   {
-   "venue": "Rolling Mill",
+   "venue": "Fusion Pizza",
+   "total_mentions": 3,
+   "independent_mentions": 3,
+   "platforms": [
+    "Facebook",
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "The Rolling Mill",
    "total_mentions": 4,
    "independent_mentions": 3,
    "platforms": [
@@ -1466,7 +1398,7 @@
    ]
   },
   {
-   "venue": "The Rolling Mill",
+   "venue": "Rolling Mill",
    "total_mentions": 4,
    "independent_mentions": 3,
    "platforms": [
