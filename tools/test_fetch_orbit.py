@@ -11,11 +11,14 @@ CREW = json.dumps({"iss_expedition": 75, "people": [
     {"name": "Ann <script>Lee</script>", "agency": "NASA", "position": "Commander", "flag_code": "us", "iss": True},
     {"name": "Bo Chen", "agency": "CMSA", "flag_code": "cn", "iss": False},
     {"name": "Cy Ito", "agency": "JAXA", "flag_code": "x\"y", "iss": True}]})
+TG = """CSS (TIANHE)
+1 48274U 21035A   26338.47237517  .00018028  00000+0  22006-3 0  9995
+2 48274  41.4713   7.1143 0008463 352.6746   7.3967 15.59992401319760"""
 NOW = dt.datetime(2026, 11, 2, 23, 0, tzinfo=dt.timezone.utc)
 calls = []
 def fake(url):
     calls.append(url)
-    return TLE if "celestrak" in url else CREW
+    return (TG if "48274" in url else TLE) if "celestrak" in url else CREW
 
 s = f.build(fake, NOW, {})
 # position: matches wheretheiss.at for the same moment (14.18 N, 107.00 E at 2026-11-02 23:30:14 UTC)
@@ -38,7 +41,27 @@ s2 = f.build(fake, NOW + dt.timedelta(hours=1), s)
 assert calls == [] and s2["tle"] == s["tle"] and s2["tleAt"] == s["tleAt"]
 def down(url): raise OSError("boom")
 s3 = f.build(down, NOW + dt.timedelta(hours=13), s)
-assert s3["people"] == s["people"] and {e["source"] for e in s3["errors"]} == {"tle", "people"}
+assert s3["people"] == s["people"] and {e["source"] for e in s3["errors"]} == {"tle", "people", "tleTiangong"}
+assert s3["tleTiangong"] == s["tleTiangong"]
+# Tiangong: its own TLE, never mistaken for the ISS one; a bad response leaves the ISS untouched
+assert s["tleTiangong"][0].startswith("1 48274") and s["tle"][0].startswith("1 25544")
+def no_tg(url): return CREW if "people" in url else TLE   # Tiangong's request answered with the ISS TLE
+s4 = f.build(no_tg, NOW, {})
+assert "tleTiangong" not in s4 and s4["passes"] and [e["source"] for e in s4["errors"]] == ["tleTiangong"]
+
+# Tiangong passes (TLE of 4 Dec 2026). Its orbit is tilted 41.5 degrees, so from Britain it only skims the south.
+TGT = s["tleTiangong"]
+assert f.max_elevation(30.0, TGT) == 90.0
+assert 13 < f.max_elevation(51.335, TGT) < 15.5          # Ramsgate
+assert f.max_elevation(56.462, TGT) < 10                 # Dundee: never 10 degrees up, so never listed
+T0 = dt.datetime(2026, 12, 4, 12, 0, tzinfo=dt.timezone.utc)
+tgs = f.states(TGT, T0, 20 * 1440, 20)
+rg = f.passes(tgs, 51.335, 1.42, keep=20, std_mag=f.TIANGONG_MAG)
+du = f.passes(tgs, 56.462, -2.97, keep=20, std_mag=f.TIANGONG_MAG)
+assert not du, du[:1]
+assert rg and rg[0]["start"].startswith("2026-12-18T18:1"), rg[:1]          # first evening run from about 18 Dec
+assert all(10 <= p["peakEl"] <= 15 and 90 < p["path"][1][0] < 270 and -1 < p["mag"] < 1.5 for p in rg), rg
+assert all(p["start"] >= "2026-12-14" for p in f.passes(tgs, 51.335, 1.42, std_mag=f.TIANGONG_MAG))
 try:
     f.build(down, NOW, {}); raise AssertionError("no orbit data at all must refuse")
 except SystemExit:

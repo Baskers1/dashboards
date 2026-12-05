@@ -7,6 +7,8 @@ Run by tools/iss-update.sh (launchd com.dashboards.iss) every 10 minutes. Needs 
 
 Sources (free, no key), each fetched only when the saved copy is old, and kept when a fetch fails:
 - CelesTrak: the ISS orbit data (TLE), at most every 6 hours
+- CelesTrak: Tiangong's orbit data (TLE, NORAD 48274, the Tianhe core module), at most every 6 hours. Only
+  kept here for tools/fetch_sky.py, which works out Tiangong passes once a night; a failure never stops the ISS.
 - corquaid's International Space Station APIs: who is in space, at most every 12 hours
 Then, with no network: the ground track from 45 minutes ago to 100 minutes ahead, and the visible passes
 for each place in tools/places.json over the next 10 days (times can shift by a minute or so that far out;
@@ -16,6 +18,11 @@ they sharpen as fresh orbit data arrives). A pass is visible when the ISS is at 
 import datetime as dt, json, math, os, re, sys, urllib.request
 
 TLE_URL = "https://celestrak.org/NORAD/elements/gp.php?CATNR=25544&FORMAT=TLE"
+TIANGONG_URL = "https://celestrak.org/NORAD/elements/gp.php?CATNR=48274&FORMAT=TLE"
+# Rough brightness at 1000 km for passes(): the ISS figure has been used since the ISS tab was built.
+# Tiangong's comes from published overhead passes of about magnitude -2.0 to -2.2 at 74-84 degrees
+# (roughly 390-400 km away), scaled to 1000 km: about -0.2.
+ISS_MAG, TIANGONG_MAG = -1.8, -0.2
 CREW_URL = "https://corquaid.github.io/international-space-station-APIs/JSON/people-in-space.json"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ISO = "%Y-%m-%dT%H:%M:%SZ"
@@ -30,13 +37,28 @@ def get(url):
         return r.read().decode("utf-8")
 
 
-def parse_tle(text):
+def parse_tle(text, catnr="25544", name="ISS"):
     lines = [l.strip() for l in text.splitlines() if l.strip()]
-    l1 = next((l for l in lines if l.startswith("1 25544")), None)
-    l2 = next((l for l in lines if l.startswith("2 25544")), None)
+    l1 = next((l for l in lines if l.startswith("1 " + catnr)), None)
+    l2 = next((l for l in lines if l.startswith("2 " + catnr)), None)
     if not (l1 and l2 and len(l1) == 69 and len(l2) == 69):
-        raise ValueError("no ISS TLE in the response")
+        raise ValueError(f"no {name} TLE in the response")
     return [l1, l2]
+
+
+def parse_tle_tiangong(text):
+    return parse_tle(text, "48274", "Tiangong")
+
+
+def max_elevation(lat, tle):
+    """Highest the satellite can ever get above the horizon at this latitude, in degrees (spherical Earth).
+    It never goes further from the equator than its inclination, so a place north of that sees it at best
+    from the ground distance between the two latitudes."""
+    inc = float(tle[1][8:16])
+    n = float(tle[1][52:63]) * 2 * math.pi / 86400          # mean motion, rad/s
+    a = (398600.4418 / n ** 2) ** (1 / 3)                    # orbit radius, km
+    th = math.radians(max(0.0, abs(lat) - inc))
+    return round(math.degrees(math.atan2(math.cos(th) - R_EARTH / a, math.sin(th))), 1) if th else 90.0
 
 
 def parse_crew(text):
@@ -113,7 +135,7 @@ def subpoint(x):
 COMPASS = "N NNE NE ENE E ESE SE SSE S SSW SW WSW W WNW NW NNW".split()
 
 
-def passes(sts, lat, lon, keep=6):
+def passes(sts, lat, lon, keep=6, std_mag=ISS_MAG):
     pos, up, east, north = observer(lat, lon)
     found, cur = [], None
     for t, x, lit, sun in sts:
@@ -137,8 +159,8 @@ def passes(sts, lat, lon, keep=6):
     c = lambda a: COMPASS[int((a + 11.25) % 360 // 22.5)]
     return [{"start": p["start"].strftime(ISO), "end": p["end"].strftime(ISO), "peak": p["peakT"].strftime(ISO),
              "peakEl": round(p["peakEl"]), "from": c(p["azStart"]), "to": c(p["azEnd"]),
-             # rough brightness: -1.8 at 1000 km, fainter with distance (ignores how much of it is lit)
-             "mag": round(-1.8 + 5 * math.log10(p["minRange"] / 1000), 1),
+             # rough brightness: std_mag at 1000 km, fainter with distance (ignores how much of it is lit)
+             "mag": round(std_mag + 5 * math.log10(p["minRange"] / 1000), 1),
              # where it appears, peaks and disappears: [azimuth, elevation] in degrees, for drawing its path across the sky
              "path": [[round(p["azStart"]), round(p["elStart"])], [round(p["peakAz"]), round(p["peakEl"])], [round(p["azEnd"]), round(p["elEnd"])]]}
             for p in found if p["end"] > p["start"]][:keep]
@@ -155,7 +177,8 @@ def build(fetch=get, now=None, old=None, places=None):
     now = (now or dt.datetime.now(dt.timezone.utc)).replace(microsecond=0)
     old, errors = old or {}, []
     snap = {"fetchedAt": now.strftime(ISO)}
-    for key, url, parse, hours in (("tle", TLE_URL, parse_tle, TLE_HOURS), ("people", CREW_URL, parse_crew, CREW_HOURS)):
+    for key, url, parse, hours in (("tle", TLE_URL, parse_tle, TLE_HOURS), ("people", CREW_URL, parse_crew, CREW_HOURS),
+                                   ("tleTiangong", TIANGONG_URL, parse_tle_tiangong, TLE_HOURS)):
         if key in old and age_h(old, key + "At", now) < hours:
             snap[key], snap[key + "At"] = old[key], old[key + "At"]
             continue
