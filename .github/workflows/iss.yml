@@ -1,5 +1,6 @@
 # ISS orbit, track, visible passes and crew (data/orbit.json), plus Kp and AuroraWatch
-# (data/kp.json, fetched at most every 30 minutes) for the Space Weather page.
+# (data/kp.json, fetched at most every 30 minutes) for the Space Weather page, and the aurora chance
+# for each sky town (data/aurora.json, from NOAA's OVATION grid, every run).
 # Moved here from the iMac's com.dashboards.iss launchd job on 3 Dec 2026.
 # Every 10 minutes, not 5: GitHub Pages soft-limits builds to about 10 an hour.
 name: ISS and Kp
@@ -26,4 +27,8 @@ jobs:
       - run: '"$RUNNER_TEMP/venv/bin/python" -I tools/fetch_orbit.py'
       - name: Kp and AuroraWatch (a failure keeps the previous data/kp.json)
         run: '"$RUNNER_TEMP/venv/bin/python" -I tools/fetch_kp.py || echo "::warning::fetch_kp failed; keeping the previous data/kp.json"'
-      - run: bash tools/gha_commit.sh "ISS position $(date -u '+%Y-%m-%d %H:%M')" data/orbit.json data/kp.json
+      # Aurora chance per sky town from NOAA's OVATION grid (0.9 MB in, about 0.5 KB out). A failure leaves
+      # the previous data/aurora.json untouched; the page checks its forecastFor time before showing it.
+      - name: Aurora chance per town (a failure keeps the previous data/aurora.json)
+        run: 'python3 -I tools/log_guard.py -- "$RUNNER_TEMP/venv/bin/python" -I tools/fetch_aurora.py || echo "::warning::fetch_aurora failed; keeping the previous data/aurora.json"'
+      - run: bash tools/gha_commit.sh "ISS position $(date -u '+%Y-%m-%d %H:%M')" data/orbit.json data/kp.json $(test -f data/aurora.json && echo data/aurora.json)

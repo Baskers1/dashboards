@@ -56,7 +56,7 @@ refused dispatch makes the Cloudflare run fail, so it shows in the Worker's dash
 
 | Workflow | Runs | Writes | Notes |
 |---|---|---|---|
-| `.github/workflows/iss.yml` | every 10 min at :00, :10 … UTC (timer only) | `data/orbit.json`, `data/kp.json` | was `com.dashboards.iss`; Kp/AuroraWatch still fetched at most every 30 min |
+| `.github/workflows/iss.yml` | every 10 min at :00, :10 … UTC (timer only) | `data/orbit.json`, `data/kp.json`, `data/aurora.json` | was `com.dashboards.iss`; Kp/AuroraWatch still fetched at most every 30 min |
 | `.github/workflows/donki.yml` | every 3 h at :15 UTC (timer only) | `data/donki.json` | was `com.dashboards.donki` |
 | `.github/workflows/linkcheck-shadow.yml` | Sundays 06:11 | nothing (report only) | compares a GitHub-side run with the iMac's ledger; the iMac job below still owns the ledger |
 | `.github/workflows/sky-data.yml` | 12:05, then hourly 17:05-08:05 Europe/London (timer only) | `data/sky/<town>.json` | `tools/fetch_sky.py`; the 12:05 run starts a new night |
@@ -259,6 +259,18 @@ a data file that matches. `python3 tools/test_log_guard.py` covers it.
 status, written by `tools/fetch_kp.py` from the ISS job. Each source fails soft, keeping its previous
 part of the file. The page treats the file as optional: missing or malformed, it renders without
 "tonight" and the Kp labels.
+
+`data/aurora.json` (about 0.5 KB) holds the aurora chance for each town in `tools/sky_static.json`, written by
+`tools/fetch_aurora.py` from the ISS job every 10 minutes. The source is NOAA SWPC's OVATION grid
+(`ovation_aurora_latest.json`, about 0.9 MB, one-degree cells of `[lon 0-359, lat, chance %]`), whose value is
+the chance of aurora **directly overhead** that cell, 30 to 90 minutes ahead. From the UK the aurora is
+usually seen low in the north from far south of any cell with a chance, so each town gets `overhead` (its own
+cell) and `north` (the highest cell at or north of the town within `rangeKm`, 1,000 km: NOAA says a bright
+aurora can be seen from as far as that). It is a nowcast for the next hour, not a forecast for tonight; that
+is the Kp forecast in `data/kp.json`. On any failure the previous file is left untouched, so a page must
+check `forecastFor` before showing it. `python3 tools/test_fetch_aurora.py` covers it and runs in CI.
+Checked 6 Dec 2026 against the live file: the nearest cell with any chance was at 65°N, about 950 km from
+Dundee but at a longitude with 0%, so every town read 0/0 on a quiet morning.
 
 `data/orbit.json` feeds the ISS tab: the ISS orbit data (TLE, from CelesTrak, refetched every 6 hours), the
 ground track from 45 minutes ago to 100 minutes ahead, visible passes for each place in `tools/places.json`
