@@ -236,7 +236,9 @@ Jekyll's Liquid, and an unclosed double brace failed the Pages build on 18 Nov 2
 `data/sky/<town>.json` (one per sky page, about 10 KB) is written by `tools/fetch_sky.py` from
 `sky-data.yml`. Four parts, each with its own `...At` time, and a part that cannot be refreshed keeps its
 previous copy: `daily` (computed with Skyfield + DE421, no network: twilight bands, dark window = darkest
-twilight band minus Moon-up time, Moon card, planets, meteor showers, ISS passes from `data/orbit.json`),
+twilight band minus Moon-up time, Moon card, planets, meteor showers, ISS and Tiangong passes from `data/orbit.json`, and `tiangongMaxEl`, the highest Tiangong can
+ever get from that town: its orbit is tilted 41.5°, so from Dundee, Carnoustie, Leeds and Harrogate it never reaches the 10° a
+pass needs),
 `weather` (Open-Meteo hourly cloud by layer, visibility, dew point; fog and dew flags), `seeing` (7Timer!,
 indicative, refetched every 3 hours) and `space` (copied from `data/kp.json`). The "night" is the London
 date of the evening and rolls over at 12:00 London time. `stale` lists parts the page should flag. Towns
@@ -260,7 +262,8 @@ part of the file. The page treats the file as optional: missing or malformed, it
 
 `data/orbit.json` feeds the ISS tab: the ISS orbit data (TLE, from CelesTrak, refetched every 6 hours), the
 ground track from 45 minutes ago to 100 minutes ahead, visible passes for each place in `tools/places.json`
-over the next 10 days, and the crew (corquaid's community-kept list, every 12 hours). `tools/fetch_orbit.py`
+over the next 10 days, and the crew (corquaid's community-kept list, every 12 hours). It also keeps Tiangong's
+orbit data (`tleTiangong`, CelesTrak NORAD 48274, every 6 hours) for `fetch_sky.py`; a Tiangong failure never stops the ISS. `tools/fetch_orbit.py`
 works these out on the iMac with SGP4; each source keeps its previous copy if a fetch fails, and it refuses
 to write only when there is no orbit data at all. `tools/places.json` must match `PLACES` in
 `sky/space-weather/index.html` (`tools/test_fetch_orbit.py` checks).

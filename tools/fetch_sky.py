@@ -17,7 +17,7 @@ that cannot be refreshed keeps its previous copy (the same fail-soft rule as fet
 - space   copied from data/kp.json (AuroraWatch UK status, Kp forecast), which the ISS job keeps fresh.
 
 Times in the file are UTC ("...Z"); the page shows them in Europe/London time.
-Inputs: tools/sky_static.json (towns and the yearly meteor list), data/orbit.json (ISS orbit), data/kp.json.
+Inputs: tools/sky_static.json (towns and the yearly meteor list), data/orbit.json (ISS and Tiangong orbits), data/kp.json.
 Needs skyfield and skyfield-data (DE421 ephemeris, bundled) and sgp4 (for the ISS passes).
 
 Logs carry only town names, part names, counts and error types. The whole file is checked with
@@ -277,6 +277,17 @@ def iss_passes(orbit, towns, now):
     return {k: fo.passes(sts, lat, lon) for k, (lat, lon) in towns.items()}
 
 
+def tiangong_passes(orbit, towns, now):
+    """{town: {"passes": [...], "maxEl": degrees}} for 10 days, same rules as the ISS. Tiangong's orbit is tilted
+    41.5 degrees, so from Britain it only ever skims the southern sky; maxEl says how high it can ever get from
+    each town, so a town where it never reaches 10 degrees can say so instead of "no passes"."""
+    fo = _load("fetch_orbit")
+    tle = orbit["tleTiangong"]
+    sts = fo.states(tle, now.replace(second=0, microsecond=0), fo.DAYS * 1440, 20)
+    return {k: {"passes": fo.passes(sts, lat, lon, std_mag=fo.TIANGONG_MAG), "maxEl": fo.max_elevation(lat, tle)}
+            for k, (lat, lon) in towns.items()}
+
+
 # ---------- network parts ----------
 
 def get(url):
@@ -356,6 +367,9 @@ def build_town(town, lat, lon, now, old, static, ctx, fetch=get, force_daily=Fal
             d = compute_daily(lat, lon, night, ctx["ts"], ctx["eph"], static["showers"], now)
             d["iss"] = (ctx.get("iss") or {}).get(town, [])
             d["issTleAt"] = ctx.get("issTleAt")
+            tg = (ctx.get("tiangong") or {}).get(town)
+            if tg is not None:
+                d["tiangong"], d["tiangongMaxEl"], d["tiangongTleAt"] = tg["passes"], tg["maxEl"], ctx.get("tiangongTleAt")
             snap["daily"], snap["dailyAt"] = d, iso(now)
             notes.append(f"daily {night} new: {len(d['planets'])} planets, {len(d['iss'])} ISS passes")
         except Exception as e:
@@ -465,6 +479,10 @@ def main(argv, fetch=get):
             ctx["iss"], ctx["issTleAt"] = iss_passes(orbit, towns, now), orbit.get("tleAt")
         except Exception as e:
             print(f"::warning::ISS passes not worked out: {type(e).__name__}")
+        try:
+            ctx["tiangong"], ctx["tiangongTleAt"] = tiangong_passes(orbit, towns, now), orbit.get("tleTiangongAt")
+        except Exception as e:
+            print(f"::warning::Tiangong passes not worked out: {type(e).__name__}")
 
     failed_weather = 0
     for town, (lat, lon) in towns.items():
