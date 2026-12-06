@@ -618,6 +618,66 @@
    ],
    "show_in": "neath-port-talbot",
    "blurb": "The same night-sky guide, tuned for Port Talbot, so you're looking up at exactly the right moment."
+  },
+  {
+   "id": "HGCJ81XVafHeyeZQc9mLNL",
+   "area": "leeds",
+   "slug": "whats-on",
+   "name": "What's On",
+   "blurb": "Gigs, markets, family days and community events across the area, all in one list, so you never miss out on what's happening nearby.",
+   "aliases": [
+    "83b15605-2755-49d0-896c-b50e5543a381"
+   ]
+  },
+  {
+   "id": "G9eXRLUj4HpgKfknyCVKDs",
+   "area": "leeds",
+   "slug": "season-ahead",
+   "name": "Season Ahead",
+   "blurb": "A look at what the coming months have in store: seasonal events, dates for the diary and things to plan around.",
+   "aliases": [
+    "7aae27c4-5570-4006-87c7-d634ef368142"
+   ]
+  },
+  {
+   "id": "FR6ehK1WjD6apobVeo1iud",
+   "area": "leeds",
+   "slug": "whats-on-big",
+   "name": "What's On (big buttons)",
+   "blurb": "The same events, with larger, easy-tap buttons and clearer text. Perfect if you prefer a simpler screen, or you're browsing on a phone.",
+   "aliases": [
+    "74bd460a-d909-4e32-bc25-5dac198253b0"
+   ]
+  },
+  {
+   "id": "1SDVY1p4xmCTNSZGeryKaU",
+   "area": "harrogate",
+   "slug": "whats-on",
+   "name": "What's On",
+   "blurb": "Gigs, markets, family days and community events across the area, all in one list, so you never miss out on what's happening nearby.",
+   "aliases": [
+    "03854aee-b67d-47e8-8dea-9b482f4c95cd"
+   ]
+  },
+  {
+   "id": "EU8rHkVtSmjMyUpgdgy3QN",
+   "area": "harrogate",
+   "slug": "season-ahead",
+   "name": "Season Ahead",
+   "blurb": "A look at what the coming months have in store: seasonal events, dates for the diary and things to plan around.",
+   "aliases": [
+    "6d10b8d4-04f6-45f1-a984-6c50bfee0c83"
+   ]
+  },
+  {
+   "id": "QBYdyBgyKC6xkHQZaFeNWZ",
+   "area": "harrogate",
+   "slug": "whats-on-big",
+   "name": "What's On (big buttons)",
+   "blurb": "The same events, with larger, easy-tap buttons and clearer text. Perfect if you prefer a simpler screen, or you're browsing on a phone.",
+   "aliases": [
+    "bbbb1fc5-fe2d-4130-bd97-87752501be6e"
+   ]
   }
  ],
  "intros": {
