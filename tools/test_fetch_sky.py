@@ -141,7 +141,12 @@ assert len(STATIC["towns"]) == 10
 for sh in STATIC["showers"]:
     assert sh["from"] <= sh["peak"][:10] <= sh["to"], sh["code"]
     f.parse_iso(sh["peak"])
-assert f.meteor_list_warning(STATIC["showers"], dt.datetime(2026, 12, 4, tzinfo=UTC))
-assert not f.meteor_list_warning(STATIC["showers"], dt.datetime(2026, 6, 1, tzinfo=UTC))
+assert f.meteor_list_warning(STATIC["showers"], dt.datetime(2027, 12, 4, tzinfo=UTC))
+assert not f.meteor_list_warning(STATIC["showers"], dt.datetime(2026, 12, 4, tzinfo=UTC))
+# both IMO years present, each with the same 13 showers, and no gap at the turn of the year
+for yr in ("2026", "2027"):
+    assert sorted(x["code"] for x in STATIC["showers"] if x["peak"][:4] == yr) == sorted(
+        ["QUA", "LYR", "ETA", "SDA", "CAP", "PER", "DRA", "ORI", "STA", "NTA", "LEO", "GEM", "URS"]), yr
+assert any(x["code"] == "QUA" and x["from"] == "2026-12-28" for x in STATIC["showers"])
 
 print("fetch_sky: all checks passed")
