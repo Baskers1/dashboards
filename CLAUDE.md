@@ -205,16 +205,34 @@ It later became a redirect stub to the ISS tab of `space-weather`, and on
 adding a published page, add its `dashboards.json` entry in the same commit, or
 nothing will ever check it; when removing one, delete the page in the same commit.
 
-## Known weak spot in `~/bin/sync-dashboards.sh`
+## The hourly sync, `~/bin/sync-dashboards.sh` (rewritten 7 Dec 2026)
 
-`✓ sync complete` is appended to `.last-sync-status.txt` *before* the
-commit/push block, and the push is `git push -q origin main 2>/dev/null` whose
-failure path only echoes a warning and exits 0. So a clean heartbeat does not
-prove the push landed. To check whether commits are stranded locally:
+Until 7 Dec 2026 the script wrote `✓ sync complete` before its push, and pushed only
+after making a commit of its own. So a clean heartbeat did not prove anything landed,
+and commits made by hand on `main` in `~/dashboards-source` were never pushed. That is
+what stranded the Venue Watch fixes overnight on 6-7 Dec: GitHub moved on, and every
+hourly pull from 01:20 to 09:21 failed with "Not possible to fast-forward", seen by
+nobody (incident F6).
+
+Now the script:
+
+- pulls with `--ff-only`, and syncs only when the checkout is on `main`;
+- pushes whenever `main` is ahead of `origin/main`, whoever made the commits;
+- writes `✓ sync complete` only after the pull, commit and push have all worked;
+- on any failure (pull, push, or checkout not on `main`) writes
+  `✗ <reason> (ahead A, behind B)` to `.last-sync-status.txt`, appends a
+  `com.dashboards.sync:` line to `~/Library/Logs/dashboards-job-failures.log`,
+  raises a macOS notification and exits 1.
+
+So a `✓` line now means the push landed. To check by hand anyway:
 
     cd ~/dashboards-source && git fetch -q origin main && git log --oneline origin/main..HEAD
 
-Empty output means everything is pushed.
+Empty output means everything is pushed. The script is not in any repo. Its backup from
+before the change is `~/bin/sync-dashboards.sh.bak-2026-12-07`, and its test harness is
+`bash ~/bin/sync-test/test-sync.sh ~/bin/sync-dashboards.sh` (a throwaway bare repo,
+5 cases). Do not point the harness at the backup: the old script ignores `SYNC_DIR` and
+would sync the real repo.
 
 ## Listing links and data/link-ledger.json
 
