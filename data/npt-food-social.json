@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -26,91 +26,39 @@
   "note": "Those five networks have no ScrapeCreators endpoint and return HTTP 404. Facebook has no keyword search, so its pages and groups are found via Google and read directly."
  },
  "posts_fetched": {
-  "oldest": "2026-11-19",
-  "newest": "2026-12-06"
+  "oldest": "2026-11-27",
+  "newest": "2026-12-07"
  },
  "counts": {
-  "api_responses": 729,
-  "posts_kept": 2762,
-  "comments_read": 611,
-  "food_and_drink_posts": 1831,
-  "listing_rows": 283,
-  "listing_rows_forward": 34,
-  "recurring_fixtures": 11,
-  "venues_ranked": 72,
+  "api_responses": 723,
+  "posts_kept": 2549,
+  "comments_read": 637,
+  "food_and_drink_posts": 1694,
+  "listing_rows": 284,
+  "listing_rows_forward": 44,
+  "recurring_fixtures": 10,
+  "venues_ranked": 59,
   "closed_venues": 2,
-  "facebook_groups": 22,
-  "facebook_pages": 107
+  "facebook_groups": 21,
+  "facebook_pages": 109
  },
  "listings": [
   {
-   "date": "2026-12-06",
-   "venue": "Cadno Lounge",
-   "towns": [
-    "Bryncoch",
-    "Neath"
-   ],
-   "time": "7pm",
-   "price": null,
-   "detail": "🎶 An evening of music for a wonderful cause ❤️ We’re delighted to be welcoming Côr Dynion Bryncoch Men's Choir to Cadno on Sunday 6th December at 7pm for a special evening of music and community. Entry is completely free",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/cadnolounge/posts/pfbid0zaYHs42xxTpupPMcffuNQ8AYMCDVqXfTWe2t1jB7MHRKHNQHGP1hB5tcRQMeAy5el",
-   "posted": "2026-11-20",
-   "date_inferred": false,
-   "date_text": "6th December",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-06",
-   "venue": "Castell-Nedd Arms",
-   "towns": [
-    "Neath"
-   ],
-   "time": "11am",
-   "price": null,
-   "detail": "BAR BOOT IS COMING TO THE CASTELL-NEDD ARMS! We’re doing something a little different at the Castell, and we’d love you to come along! On Sunday 6th December , from 11am, we’re hosting our Bar Boot, bringing together loc",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/CastellNeddArms/posts/pfbid0oiBNKFhpQhBUfCEGiMEHLVAvKdrbSqrMm26hD8ep63rj882dhZLwb4DCMRfU8bd5l",
-   "posted": "2026-11-21",
-   "date_inferred": false,
-   "date_text": "6th December",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-06",
-   "venue": "Cwmdu Inn, Shop and Post Office",
+   "date": "2026-12-07",
+   "venue": "Glan Afan Coffee Co",
    "towns": [
     "Neath Port Talbot"
    ],
-   "time": "9.30am",
-   "price": "Free Entry",
-   "detail": "COMING ⭐️UP ⭐️THIS ⭐️WEEK⭐️in Cwmdu Post office open Tuesday & Friday 9.30am - 1.30pm. 📮📮 Shop open normal hours this week Tues, Wed, Thurs & Fri 9.30am - 1.30pm. Shop also open Saturday 10.30am- 12.30pm 🥦🍅🍞🍌🥦🍅🍞🍌 ✅Tuesda",
+   "time": "9am",
+   "price": null,
+   "detail": "Our customers always give us the best compliments 🥰 Serving 💅 Monday - Saturday, 9am-4pm #porttalbot #glanafancoffeeco #smallbusiness #coffee",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/CwmduInn/posts/pfbid029WCJvTqbb9tzmrNQMQbPRktRfUXFXWHjwFU9qnMGB6J4MG2Mm5Tn5pqj1T86BB1Kl",
-   "posted": "2026-11-23",
-   "date_inferred": false,
-   "date_text": "December 6",
+   "url": "https://www.facebook.com/reel/1814345826516558/",
+   "posted": "2026-12-05",
+   "date_inferred": true,
+   "date_text": "Monday",
    "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-06",
-   "venue": "Cwmdu Inn, Shop and Post Office",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "9.30am",
-   "price": "Free Entry",
-   "detail": "COMING ⭐️UP ⭐️THIS ⭐️WEEK⭐️in Cwmdu ............ Post office open Tuesday & Friday 9.30am - 1.30pm. 📮📮 Shop open normal hours this week Tues, Wed, Thurs & Fri 9.30am - 1.30pm. Shop also open Saturday 10.30am- 12.30pm 🥦🍅🍞",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/CwmduInn/posts/pfbid02ZfFdnxcVKgUcGMg4ScXVwgqK5bDehrK4vX2wmDWJ3wMzg3jCCr8gKdEUrrCNKnfSl",
-   "posted": "2026-11-15",
-   "date_inferred": false,
-   "date_text": "December 6",
-   "recurring": false,
-   "needs_check": false
+   "needs_check": true
   },
   {
    "date": "2026-12-08",
@@ -122,7 +70,7 @@
    "price": null,
    "detail": "Date For The Diary / December 8th All Welcome To St Teilo’s Christmas Doo, Xmas Dinner & Entertainment 🎄 Tuesday 8th December At The Colliers Arms Pontrhydyfen. Tickets And A Preorder Needed Before This Event Many Thanks",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/thecolliersarms/posts/pfbid08FFBYmrWYq629rY1k98YYotUnxPmw1sxALanBwcEQAFBsUqA7y5yob9icQ846uu5l",
+   "url": "https://www.facebook.com/thecolliersarms/posts/pfbid08LPDCMeE6mUgZ9VfYTfML6arxWAHVRh2fpVP1ZV39nNjaL82EQdCinEfkModWXcCl",
    "posted": "2026-11-16",
    "date_inferred": false,
    "date_text": "December 8th",
@@ -130,19 +78,53 @@
    "needs_check": false
   },
   {
-   "date": "2026-12-10",
+   "date": "2026-12-09",
+   "venue": "Le Bistro The Crown Skewen",
+   "towns": [
+    "Skewen"
+   ],
+   "time": "9:30",
+   "price": null,
+   "detail": "Whilst for many December brings laughter, fun and Christmas Cheer there are many families who only feel worried and stressed about how they will feed their little ones over the Christmas Holidays. This Christmas Le Bistr",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/LeBistroTheCrownSkewen/posts/pfbid0ZLUY5P1izPAKDZHEq1n8SfcQx4RZY1tJRmqfSZzGHdGU2Xr1BSF4N75bxyt8xN4nl",
+   "posted": "2026-12-02",
+   "date_inferred": false,
+   "date_text": "9th Dec.",
+   "recurring": false,
+   "needs_check": false
+  },
+  {
+   "date": "2026-12-09",
    "venue": "The Ranch Breakfast Bar And Grill",
    "towns": [
     "Neath Port Talbot"
    ],
-   "time": "6pm",
-   "price": "£30.00",
-   "detail": "🎄🎅 INTRODUCING OUR FIRST EVER ALN CHRISTMAS SUPPER WITH SANTA! 🎅🎄Thursday 10th December 6pm For the first time ever, we’re so excited to be hosting a very special ALN Christmas Supper With Santa at The Ranch! ❤️ We know ",
+   "time": null,
+   "price": null,
+   "detail": "Hi everyone just a reminder that our Christmas midweek carvery is starting this Wednesday And a reminder that this Wednesday will be the last in the evenings as our Supper with Santa goes right through every evening thro",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/darrenandemmascafe/posts/pfbid0nidE9DKVKWsEWVXXW1Ao56i7svpPqEoWx5gisyhR27sAR98XVeV14pKiBRRuPWSXl",
-   "posted": "2026-11-17",
+   "url": "https://www.facebook.com/darrenandemmascafe/posts/pfbid02N8TNieHt4bDRztM749bCQHgKU9jFrBdkXUxsJJimQZAw16hwUBGxYw1YtAFyrmhgl",
+   "posted": "2026-12-06",
+   "date_inferred": true,
+   "date_text": "this Wednesday",
+   "recurring": true,
+   "needs_check": true
+  },
+  {
+   "date": "2026-12-12",
+   "venue": "The Bryncoch Inn",
+   "towns": [
+    "Bryncoch"
+   ],
+   "time": "11am",
+   "price": "£35.95",
+   "detail": "POV: Your December plans just got sorted. 🥂✨ ​Gather the group chat and join us on Saturday, 12th December from 11am–3pm for our Festive Bottomless Brunch from just £35.95pp. Endless fizz, festive plates, and the best vi",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1783780180415918/",
+   "posted": "2026-12-02",
    "date_inferred": false,
-   "date_text": "10th December",
+   "date_text": "12th December",
    "recurring": false,
    "needs_check": false
   },
@@ -156,7 +138,7 @@
    "price": "£20",
    "detail": "🎤 SOUL & MOTOWN NIGHT AT THE COLLIERS ARMS!🎶 Get ready for a fantastic night of classic Soul & Motown with the brilliant Leroy “Badboy” Brown!🕺 Join us for a night of great music, dancing and all those timeless classics ",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/thecolliersarms/posts/pfbid0Tze8QMWoHjwoNsnmqxqsERFuLFNtTQnm6xY1xMwKpdhSJ4ZAuiUQRZdYiga5vDC1l",
+   "url": "https://www.facebook.com/thecolliersarms/posts/pfbid0U5nA3wJWqaEP4wwrYchKKoRek1DceXnAaD6GkZgWMx7pf4pYLpuZssXHAVtN7Vitl",
    "posted": "2026-11-19",
    "date_inferred": false,
    "date_text": "12th December",
@@ -173,10 +155,44 @@
    "price": "£20",
    "detail": "🎄🎉 CHRISTMAS JOIN THE PARTY AT THE COLLIERS ARMS! 🎉🎄💃🕺🪩🍾 Christmas is coming, and we’re getting ready for two fantastic nights of live music and festive fun!🎅🍻 📅 Saturday 12th December** 🎶 Leroy Brown 🎤 Soul • Motown • R",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/thecolliersarms/posts/pfbid02uPtEy7zMZfafng1k8Zr2ny7ZcaP2kdgLCP2yFV23ckcwjHJVXVKDaGpAGwsTCmjpl",
+   "url": "https://www.facebook.com/thecolliersarms/posts/pfbid02uV2Gchn57XyM45uP38uvFEBLzfFxtGsMDW85A6e42WA7hpxWR7uZ1TCAWCoXnryTl",
    "posted": "2026-10-07",
    "date_inferred": false,
    "date_text": "12th December",
+   "recurring": false,
+   "needs_check": false
+  },
+  {
+   "date": "2026-12-12",
+   "venue": "Treats cafe and wine bar",
+   "towns": [
+    "Neath Port Talbot"
+   ],
+   "time": "3pm",
+   "price": null,
+   "detail": "🎄 A LITTLE EARLY CHRISTMAS CELEBRATION! 🎄 Or Last-minute plans? We’ve got you covered! We’re delighted to announce that the amazing Sam Freeman will be joining us next Saturday, 12th December, from 3pm–5pm! 🎶 We’ll have ",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/TreatsofOldMarketStreet/posts/pfbid0Pcx7NNwYmAoEjEiZrT38hCF3EcyPiGtaG6FK23Cmjk6s2b8LVTzSa2QCRWX2VmiXl",
+   "posted": "2026-12-02",
+   "date_inferred": false,
+   "date_text": "12th December",
+   "recurring": false,
+   "needs_check": false
+  },
+  {
+   "date": "2026-12-13",
+   "venue": "Bar 98",
+   "towns": [
+    "Neath Port Talbot"
+   ],
+   "time": "5pm",
+   "price": null,
+   "detail": "🎄 On Sunday 13th December, we have a secret singer performing from 5pm! This is not a ticketed event, but space is limited, so it will be first come first serve. Can you guess who it is 👀 Answers below 👇",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02P7gWk5QtNDWKSDf4oWwiWw7kHjsJiHxWZTCFwT7bEzeVkg36ysTsh1xwowp2KY1jl&id=61558407041109",
+   "posted": "2026-12-01",
+   "date_inferred": false,
+   "date_text": "13th December",
    "recurring": false,
    "needs_check": false
   },
@@ -190,10 +206,78 @@
    "price": "£13",
    "detail": "🎅🎄 BREAKFAST WITH SANTA AT CADNO! 🎄🎅 Join us on Sunday 13th December, 9am–10:30am, for a magical festive morning at Cadno! ❤️ Little ones can enjoy a delicious breakfast, get creative with some Christmas colouring and ac",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/cadnolounge/posts/pfbid034dzjinLu6E3YkCZYrze9LVUUxjKwNfpoym6NwgdXGQDHUTkBnvpWTQUqU78BmCRdl",
+   "url": "https://www.facebook.com/cadnolounge/posts/pfbid034j8mNN8cdyykn1fhPfALgkJkW5aDr6toGXRM7yLA45k1i5pngKxZCz44xTb3F4vFl",
    "posted": "2026-11-07",
    "date_inferred": false,
    "date_text": "13th December",
+   "recurring": false,
+   "needs_check": false
+  },
+  {
+   "date": "2026-12-13",
+   "venue": "Portablo Coffi",
+   "towns": [
+    "Neath Port Talbot"
+   ],
+   "time": "10am",
+   "price": null,
+   "detail": "All I want for Christmas is… a coffi after my 5K 🎄☕️ First Run Portablo of December. A run down the beach and back with this lot is a tidy way to start the run-up to Christmas ⚓️ Same again next Sunday, 10am outside Port",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/portablocoffi/posts/pfbid0o1ZNZvFxy9Gj1NK6zGq4g3XJEg6PwdqiPosx8Pmk1zuiWLfaW2u8fg6DeocnYyHnl",
+   "posted": "2026-12-06",
+   "date_inferred": true,
+   "date_text": "next Sunday",
+   "recurring": false,
+   "needs_check": true
+  },
+  {
+   "date": "2026-12-13",
+   "venue": "Treats cafe and wine bar",
+   "towns": [
+    "Neath"
+   ],
+   "time": "5:00pm",
+   "price": "£19.95",
+   "detail": "💚 THE GRINCH THAT TRIED TO STEAL TREATS! 🎄 On this cosy winter’s evening, amongst the Neath area, lies the little town of Whoville, home of all the WHO’s… As we count down the sleeps to that one special day, our WHO’s of",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/TreatsofOldMarketStreet/posts/pfbid02NsV3YVf5qoDcRMe5UzWNsTnF58Een8DTobDoggEf1RAwxPeZSuYGjW84fV3SSewUl",
+   "posted": "2026-11-05",
+   "date_inferred": false,
+   "date_text": "December 13th",
+   "recurring": false,
+   "needs_check": false
+  },
+  {
+   "date": "2026-12-14",
+   "venue": "Oakwood Inn",
+   "towns": [
+    "Neath Port Talbot"
+   ],
+   "time": "6pm",
+   "price": null,
+   "detail": "🎄✨ IT’S THE MOST WONDERFUL TIME OF THE YEAR AT THE OAKWOOD INN! ✨🎄 There’s lots of festive magic happening at your village pub this December, and we’d absolutely love you to join us! ❤️ We’ve got a jam-packed month of Ch",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid021LzdKbXYig3AM2Dd9P3NqNoKEZpNYM1PeABDKmLzbr85Z9JoX6UH29zzs6iXXiwHl&id=100057402434015",
+   "posted": "2026-12-01",
+   "date_inferred": false,
+   "date_text": "14th December",
+   "recurring": false,
+   "needs_check": false
+  },
+  {
+   "date": "2026-12-15",
+   "venue": "Oakwood Inn",
+   "towns": [
+    "Neath Port Talbot"
+   ],
+   "time": "6pm",
+   "price": null,
+   "detail": "🎄✨ IT’S THE MOST WONDERFUL TIME OF THE YEAR AT THE OAKWOOD INN! ✨🎄 There’s lots of festive magic happening at your village pub this December, and we’d absolutely love you to join us! ❤️ We’ve got a jam-packed month of Ch",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid021LzdKbXYig3AM2Dd9P3NqNoKEZpNYM1PeABDKmLzbr85Z9JoX6UH29zzs6iXXiwHl&id=100057402434015",
+   "posted": "2026-12-01",
+   "date_inferred": false,
+   "date_text": "15th December",
    "recurring": false,
    "needs_check": false
   },
@@ -205,27 +289,61 @@
    ],
    "time": "7pm",
    "price": null,
-   "detail": "🎄🎅 IT'S BEGINNING TO LOOK A LOT LIKE QUIZ-MAS! We're getting into the Christmas spirit at Bar 98 with our Big Christmas Quiz! Gather your team, brush up on your festive trivia and get ready for a night of Christmas-theme",
+   "detail": "🧠🎄 THINK YOU'RE THE BEST PUB QUIZ TEAM IN PONTARDAWE? Time to put your knowledge to the test! Get your team together and head to Bar 98 for our BIG CHRISTMAS QUIZ. Expect festive questions, a bit of friendly competition ",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0Gqu2ZghForUJNdTHUS3pKEq3XpCKpTTFneEXCf38S3EFKXVC3k3YBBTfgM3uaXuXl&id=61558407041109",
-   "posted": "2026-11-26",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02X3M5XsTC2yd7fjYKEEZCDUWrDeo2Cv7wnZiuiydwzyxwWJ3jcffMM2rypTGh3wcFl&id=61558407041109",
+   "posted": "2026-11-30",
    "date_inferred": false,
    "date_text": "17th December",
    "recurring": false,
    "needs_check": false
   },
   {
+   "date": "2026-12-17",
+   "venue": "The Bryncoch Inn",
+   "towns": [
+    "Bryncoch"
+   ],
+   "time": "8pm",
+   "price": "£50",
+   "detail": "It’s Quiz Day! 🧠🍻 ​Our KwizzBit Online Quiz kicks off tonight at 8pm! Come down, grab a drink, and play along on your phone for a shot at the £50 Sizzling overall prize AND a £20 gift card for our top in-house team! 🏆 ​G",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/thebryncochinn/posts/pfbid02TppHhiN8P3k1uuAEhUJ3zg6XvPC3QaWcRooL6W7fyX3xf5fTrNCbzx9hZyq9TB61l",
+   "posted": "2026-12-03",
+   "date_inferred": false,
+   "date_text": "17th December",
+   "recurring": false,
+   "needs_check": false
+  },
+  {
+   "date": "2026-12-17",
+   "venue": "The Bryncoch Inn",
+   "towns": [
+    "Bryncoch"
+   ],
+   "time": "8pm",
+   "price": "£50",
+   "detail": "Gather the dream team—the road to New Year's Day starts this Thursday! 🎅🍻 ​Head down this Thursday, 3rd December at 8pm for our KwizzBit Smartphone Quiz. Compete against players across Sizzling for the £50 overall prize,",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/thebryncochinn/posts/pfbid0C1ZWzjFCSLdWAdhfHwPeM9DwKGshf5vJKRC4MuYwq1TvPJaC2hXGSVVrfHe3WnaFl",
+   "posted": "2026-12-02",
+   "date_inferred": false,
+   "date_text": "17th Dec",
+   "recurring": false,
+   "needs_check": false
+  },
+  {
    "date": "2026-12-18",
-   "venue": "Cwmdu Inn, Shop and Post Office",
+   "venue": "Oakwood Inn",
    "towns": [
     "Neath Port Talbot"
    ],
-   "time": "9.30am",
-   "price": "Free Entry",
-   "detail": "COMING ⭐️UP ⭐️THIS ⭐️WEEK⭐️in Cwmdu Post office open Tuesday & Friday 9.30am - 1.30pm. 📮📮 Shop open normal hours this week Tues, Wed, Thurs & Fri 9.30am - 1.30pm. Shop also open Saturday 10.30am- 12.30pm 🥦🍅🍞🍌🥦🍅🍞🍌 ✅Tuesda",
+   "time": "6pm",
+   "price": null,
+   "detail": "🎄✨ IT’S THE MOST WONDERFUL TIME OF THE YEAR AT THE OAKWOOD INN! ✨🎄 There’s lots of festive magic happening at your village pub this December, and we’d absolutely love you to join us! ❤️ We’ve got a jam-packed month of Ch",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/CwmduInn/posts/pfbid029WCJvTqbb9tzmrNQMQbPRktRfUXFXWHjwFU9qnMGB6J4MG2Mm5Tn5pqj1T86BB1Kl",
-   "posted": "2026-11-23",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid021LzdKbXYig3AM2Dd9P3NqNoKEZpNYM1PeABDKmLzbr85Z9JoX6UH29zzs6iXXiwHl&id=100057402434015",
+   "posted": "2026-12-01",
    "date_inferred": false,
    "date_text": "18th December",
    "recurring": false,
@@ -233,16 +351,50 @@
   },
   {
    "date": "2026-12-18",
-   "venue": "Cwmdu Inn, Shop and Post Office",
+   "venue": "The Arch Bar & Nightclub",
    "towns": [
     "Neath Port Talbot"
    ],
-   "time": "9.30am",
-   "price": "Free Entry",
-   "detail": "COMING ⭐️UP ⭐️THIS ⭐️WEEK⭐️in Cwmdu ............ Post office open Tuesday & Friday 9.30am - 1.30pm. 📮📮 Shop open normal hours this week Tues, Wed, Thurs & Fri 9.30am - 1.30pm. Shop also open Saturday 10.30am- 12.30pm 🥦🍅🍞",
+   "time": null,
+   "price": "£8",
+   "detail": "If MSN was still around, we’d be sending everyone a nudge about this one on black friday! 😂 The amount of messages we’ve had since announcing this event has been incredible! A proper throwback with two names that defined",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/CwmduInn/posts/pfbid02ZfFdnxcVKgUcGMg4ScXVwgqK5bDehrK4vX2wmDWJ3wMzg3jCCr8gKdEUrrCNKnfSl",
-   "posted": "2026-11-15",
+   "url": "https://www.facebook.com/TheArchNeath/posts/pfbid07ouyPp575nHmomh2syowgKeYZ93Z5i7QkRRMmry9zCxM6uy1cy1UxJCvAU8MBC9Xl",
+   "posted": "2026-12-06",
+   "date_inferred": false,
+   "date_text": "18th December",
+   "recurring": false,
+   "needs_check": false
+  },
+  {
+   "date": "2026-12-18",
+   "venue": "The Arch Bar & Nightclub",
+   "towns": [
+    "Neath"
+   ],
+   "time": "9pm",
+   "price": "£8",
+   "detail": "Two names that take us straight back to the good old days… and we’re bringing them to Neath! DJ CAMMY & DJ RANKIN. The tunes we grew up with, the memories we’ll never forget and a chance to do it all over again! ❤️ The A",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1625300432135906/",
+   "posted": "2026-12-03",
+   "date_inferred": false,
+   "date_text": "18th December",
+   "recurring": false,
+   "needs_check": false
+  },
+  {
+   "date": "2026-12-18",
+   "venue": "The Arch Bar & Nightclub",
+   "towns": [
+    "Neath"
+   ],
+   "time": null,
+   "price": null,
+   "detail": "If only we could go back to the days when these two filled our phones with music… Well, for one night, we can! The Concept proudly presents… DJ CAMMY & DJ RANKIN Friday 18th December The Arch, Neath",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1478176604504892/",
+   "posted": "2026-12-02",
    "date_inferred": false,
    "date_text": "18th December",
    "recurring": false,
@@ -258,7 +410,7 @@
    "price": null,
    "detail": "Let’s see who’s old enough to remember this era… 😂 If you could go back to the 2000's for one night, what tune would you want to hear? Drop it in the comments below! We’ve got something special lined up for our first eve",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/TheArchNeath/posts/pfbid0qGiQfGNz2bfgKJ7FYy8ZvhcZvL4U1BtKVKb132W4e4P32UmKzXJhTQ9AMw2jUX4xl",
+   "url": "https://www.facebook.com/TheArchNeath/posts/pfbid0qMrSJrAhaRD5LK6AvoEeKDquBfbBz4qtQJ5omJA6Xg5WmTdcsVMmuEPbkCLiCXFFl",
    "posted": "2026-11-24",
    "date_inferred": false,
    "date_text": "18/12/26",
@@ -275,10 +427,27 @@
    "price": null,
    "detail": "🎄 CLOCK OFF. CHRISTMAS STARTS HERE! 🙌 Get the gang together for DMF’s Black Friday Day Party at The Arch! 🎅 Dance music like you’ve never seen before — massive 90s & 00s club classics and Ibiza anthems brought to life by",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/TheArchNeath/posts/pfbid0Kp1kjZSGbg2eTuRGzYtjzfD72QJsNgxePp4R14nFVtvz8RvPc83xvz7nDeighnmLl",
+   "url": "https://www.facebook.com/TheArchNeath/posts/pfbid0Ku9nP9Dz9J7t2MGPUCSUugxVeQ1svWkKT5K9dQonNWTCXY8AxnNgYxgdVQH7Syd7l",
    "posted": "2026-11-23",
    "date_inferred": false,
    "date_text": "18th December",
+   "recurring": false,
+   "needs_check": false
+  },
+  {
+   "date": "2026-12-19",
+   "venue": "Castell-Nedd Arms",
+   "towns": [
+    "Neath"
+   ],
+   "time": "10AM",
+   "price": "£15",
+   "detail": "🎄 CHRISTMAS CRAFT FAIR🌲 We’ve got another fantastic community event coming to the Castell, and this time we’re getting into the Christmas spirit! On Saturday 19th December, we’re welcoming the Central Craft Fair to the C",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/CastellNeddArms/posts/pfbid02L9296RY6msGsxv8gqUD99VdW3JsBxA6F4WbvvNVVFnPbW4XfXyAQJFzwyY3GWggzl",
+   "posted": "2026-12-03",
+   "date_inferred": false,
+   "date_text": "19TH DECEMBER",
    "recurring": false,
    "needs_check": false
   },
@@ -292,7 +461,7 @@
    "price": "£10",
    "detail": "🚨🎟️LOW TICKET WARNING – DON’T MISS OUT!🎟️🚨 We’re heading into one of our busiest festive periods at The Arch, and tickets for the following events are running LOW! 👀🎄 If you’re planning on joining us, we strongly recomme",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/TheArchNeath/posts/pfbid02ne9VQv7ffUkSDGxLNUNAdPnYRJCeEBmA9bjQ1N5CuY4Qmdexgq4L9Png5sA428TAl",
+   "url": "https://www.facebook.com/TheArchNeath/posts/pfbid02njHX4VuPDFubqXVenyd1ehGwAUixSaAa38WqQSzXAyV1ByS8uSqyPpKodiiPxTDQl",
    "posted": "2026-11-18",
    "date_inferred": false,
    "date_text": "19TH DECEMBER",
@@ -309,7 +478,7 @@
    "price": "£20",
    "detail": "🎄🎉 CHRISTMAS JOIN THE PARTY AT THE COLLIERS ARMS! 🎉🎄💃🕺🪩🍾 Christmas is coming, and we’re getting ready for two fantastic nights of live music and festive fun!🎅🍻 📅 Saturday 12th December** 🎶 Leroy Brown 🎤 Soul • Motown • R",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/thecolliersarms/posts/pfbid02uPtEy7zMZfafng1k8Zr2ny7ZcaP2kdgLCP2yFV23ckcwjHJVXVKDaGpAGwsTCmjpl",
+   "url": "https://www.facebook.com/thecolliersarms/posts/pfbid02uV2Gchn57XyM45uP38uvFEBLzfFxtGsMDW85A6e42WA7hpxWR7uZ1TCAWCoXnryTl",
    "posted": "2026-10-07",
    "date_inferred": false,
    "date_text": "19th December",
@@ -326,10 +495,44 @@
    "price": "£10",
    "detail": "BREAKFAST WITH SANTA IS COMING TO THE OLD WHITE HORSE!🎅🏻🎄 Santa’s making a very special stop at The Old White Horse this Christmas, and you’re all invited! Bring the little ones along for a magical morning filled with fe",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/OldWhiteHorseInn/posts/pfbid0oK2XAHhbbMyhyEqKV3HnF1tBoMmaayk7ng4esetiheHfVNauMiCAa15JQAzWSe7ol",
+   "url": "https://www.facebook.com/OldWhiteHorseInn/posts/pfbid0oQAYosVK9Gy6itqgCn4vdaJMRNsTH2prZxhFkZ3CjFWHFVQAiQK3VP15SyaybGxcl",
    "posted": "2026-11-17",
    "date_inferred": false,
    "date_text": "19th December",
+   "recurring": false,
+   "needs_check": false
+  },
+  {
+   "date": "2026-12-20",
+   "venue": "The Dillwyn Arms",
+   "towns": [
+    "Neath Port Talbot"
+   ],
+   "time": "6PM",
+   "price": "£2",
+   "detail": "🎄🎅🏽THE DILLWYN ARMS CHRISTMAS RAFFLE! 🎅🏽🎄 🚨 DRAWN ON SUNDAY 20TH DECEMBER AT 6PM! 🚨 Our Christmas raffle is back with 24 fantastic prizes up for grabs! 🎁 📺 40” Smart TV 🍟 Air Fryer 🏇 Chepstow Races Tickets ⚽ Swans Match ",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/thedillwynarms/posts/pfbid0isBq1r61dPG5gUSPoStX41gjpY4hprT4c1fpZQ72L9gDenfQQEfL2VWhDk3uyDHkl",
+   "posted": "2026-12-05",
+   "date_inferred": false,
+   "date_text": "20TH DECEMBER",
+   "recurring": false,
+   "needs_check": false
+  },
+  {
+   "date": "2026-12-20",
+   "venue": "The Glyn Clydach Hotel",
+   "towns": [
+    "Neath"
+   ],
+   "time": "5:30PM",
+   "price": "£10",
+   "detail": "🎄✨ CHRISTMAS MARKETS AT THE LOFT – TWO DAYS OF FESTIVE MAGIC! ✨🎄 Join us at The Glyn Clydach Hotel this December for a magical Christmas experience, with festive markets, local traders, gifts, food, music and plenty of C",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/groups/121676847869402/permalink/29396023283341370/",
+   "posted": "2026-12-05",
+   "date_inferred": false,
+   "date_text": "20TH DECEMBER",
    "recurring": false,
    "needs_check": false
   },
@@ -343,7 +546,7 @@
    "price": "£32.50",
    "detail": "🎄 Pre-order Cozonac - Romanian Christmas Loaf 🎄 We'll be making Cozonac again this year 💃 You can pre-order in-store or right now on our website: https://www.rosasbakery.co.uk/pre-order Orders must be placed by 21st Dece",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/rosasbakery.co.uk/posts/pfbid0oqw6VeHpKiLTMQMXorfZfTnxqSWb3PV8sJJKkq5yxTNy1ZhnQKgPL6BV2WQKYu5tl",
+   "url": "https://www.facebook.com/rosasbakery.co.uk/posts/pfbid0ow589E5XsZmdmpSowSr1hSPh67SfNiGir6okrPbVfCzTvxTe9fQRNx61fxWngSK3l",
    "posted": "2026-11-15",
    "date_inferred": false,
    "date_text": "21st December",
@@ -357,13 +560,30 @@
     "Bryncoch"
    ],
    "time": "9:30am",
-   "price": null,
-   "detail": "🎅🎄 **BREAKFAST WITH SANTA AT THE BRYN!** 🎄🎅 Make this Christmas extra magical with a special morning at The Bryn! ❤️ Join us for a festive Breakfast with Santa, where little ones can enjoy a lovely breakfast and meet the",
+   "price": "£11.99",
+   "detail": "Look who we caught sneaking around the Christmas tree this morning! 👀🎄 ​Our cheeky little Elf has been checking out the menu, and it turns out he’s just getting everything ready for the big man himself! 🎅✨ ​Bring the kid",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/thebryncochinn/posts/pfbid0X8ursNXYuFYAgSv4dcvLb3SE7JpFxTreeVoLkw7awFZBQssUE29av7LPdFP94tjUl",
-   "posted": "2026-11-24",
+   "url": "https://www.facebook.com/thebryncochinn/posts/pfbid0ffCi6hmpcgiofgGAsz11ZhdzK7v8o2cHen4vdJae21bZ6zsrox998DpFpnSAwJjMl",
+   "posted": "2026-12-04",
    "date_inferred": false,
    "date_text": "21st December",
+   "recurring": false,
+   "needs_check": false
+  },
+  {
+   "date": "2026-12-21",
+   "venue": "The Glyn Clydach Hotel",
+   "towns": [
+    "Neath"
+   ],
+   "time": "5:30PM",
+   "price": "£10",
+   "detail": "🎄✨ CHRISTMAS MARKETS AT THE LOFT – TWO DAYS OF FESTIVE MAGIC! ✨🎄 Join us at The Glyn Clydach Hotel this December for a magical Christmas experience, with festive markets, local traders, gifts, food, music and plenty of C",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/groups/121676847869402/permalink/29396023283341370/",
+   "posted": "2026-12-05",
+   "date_inferred": false,
+   "date_text": "21ST DECEMBER",
    "recurring": false,
    "needs_check": false
   },
@@ -377,8 +597,8 @@
    "price": "Free entry",
    "detail": "🎅🎄 CHRISTMAS MAGIC IS COMING TO THE CASTELL-NEDD ARMS! 🎄🎅 We’re bringing some festive magic to the heart of Neath this Christmas, and we want as many families as possible to come and enjoy it! ❤️ Get ready for an afterno",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/CastellNeddArms/posts/pfbid031a6M8dt2nA76KFfPqdratjBo2gn68uN48kDJ4AdfQhgttG7mjt2ARdbpuEyJPJ1xl",
-   "posted": "2026-11-16",
+   "url": "https://www.facebook.com/CastellNeddArms/posts/pfbid0LNnJoBXsBUVuLNsnxSqRonkFQ7jFwfCmeVozV8BasY4ivrFGGpAa1Go7EExMZpt8l",
+   "posted": "2026-11-29",
    "date_inferred": false,
    "date_text": "22ND DECEMBER",
    "recurring": false,
@@ -394,7 +614,7 @@
    "price": null,
    "detail": "And our festive menu is finally here🎄🎉 Come and join us between the 30th of November and the 22nd of December to try our lovely Christmas Fayre menu at 🎄The Crown and Sceptre Inn Cadoxton 🎄 💥 please note that bookings, d",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02MAkcqE4WgLwJCrDnF1QkYgDDR2xKYnTDAVmA3spocoBCMjFyRiUmyehzNDTSqHUUl&id=61557396391147",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02MFteUorEE7qNaeUExx6aDVkj7v42JZKyU75TixLe5jVSjSN4EyyUTk8J85F2CzcJl&id=61557396391147",
    "posted": "2026-11-18",
    "date_inferred": false,
    "date_text": "22nd of December",
@@ -403,18 +623,35 @@
   },
   {
    "date": "2026-12-23",
-   "venue": "Cwmdu Inn, Shop and Post Office",
+   "venue": "Cinnamon Kitchen",
    "towns": [
     "Neath Port Talbot"
    ],
-   "time": null,
-   "price": null,
-   "detail": "🎄📮 Christmas Post Office Opening Hours! 📮🎄 Our fabulous volunteers are going the extra mile this Christmas, opening Cwmdu Post Office with extended opening hours from 1st December to 23rd December! 🎅 Just in time for Chr",
+   "time": "5pm",
+   "price": "£15.95",
+   "detail": "🎄 CHRISTMAS PARTY BOOKINGS 🎄 Celebrate at Cinnamon Kitchen! *2 Course £15.95 | 3 Course £17.95* 📅 16 Nov - 23 Dec 2026 Mon - Thurs, 5pm - 10pm Perfect for family gatherings & work parties Advance booking & pre-order requ",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/CwmduInn/posts/pfbid02is57WN7mMaUhAVcDas2GrVKKmQGqZuK5HFV92Kd7oFi9ZwC2RA7NSdiK4xUKGRZMl",
-   "posted": "2026-11-26",
+   "url": "https://www.facebook.com/CinnamonKitchenPortTalbot/posts/pfbid0oNdttGZZzBDiohKEBupmtiji9saz9SQ2tq6kTLNpZERmGzNcCQQ9Nz9JKRNLMTKLl",
+   "posted": "2026-10-22",
    "date_inferred": false,
-   "date_text": "23rd December",
+   "date_text": "23 Dec",
+   "recurring": false,
+   "needs_check": false
+  },
+  {
+   "date": "2026-12-24",
+   "venue": "Oakwood Inn",
+   "towns": [
+    "Neath Port Talbot"
+   ],
+   "time": "6pm",
+   "price": null,
+   "detail": "🎄✨ IT’S THE MOST WONDERFUL TIME OF THE YEAR AT THE OAKWOOD INN! ✨🎄 There’s lots of festive magic happening at your village pub this December, and we’d absolutely love you to join us! ❤️ We’ve got a jam-packed month of Ch",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid021LzdKbXYig3AM2Dd9P3NqNoKEZpNYM1PeABDKmLzbr85Z9JoX6UH29zzs6iXXiwHl&id=100057402434015",
+   "posted": "2026-12-01",
+   "date_inferred": false,
+   "date_text": "24th December",
    "recurring": false,
    "needs_check": false
   },
@@ -428,10 +665,44 @@
    "price": "£32.50",
    "detail": "🎄 Pre-order Cozonac - Romanian Christmas Loaf 🎄 We'll be making Cozonac again this year 💃 You can pre-order in-store or right now on our website: https://www.rosasbakery.co.uk/pre-order Orders must be placed by 21st Dece",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/rosasbakery.co.uk/posts/pfbid0oqw6VeHpKiLTMQMXorfZfTnxqSWb3PV8sJJKkq5yxTNy1ZhnQKgPL6BV2WQKYu5tl",
+   "url": "https://www.facebook.com/rosasbakery.co.uk/posts/pfbid0ow589E5XsZmdmpSowSr1hSPh67SfNiGir6okrPbVfCzTvxTe9fQRNx61fxWngSK3l",
    "posted": "2026-11-15",
    "date_inferred": false,
    "date_text": "24th December",
+   "recurring": false,
+   "needs_check": false
+  },
+  {
+   "date": "2026-12-26",
+   "venue": "The Arch Bar & Nightclub",
+   "towns": [
+    "Neath"
+   ],
+   "time": "9pm",
+   "price": "£4",
+   "detail": "🎁 BOXING DAY IN NEATH BELONGS TO THE ARCH 🎁 Everyone’s home for Christmas, the group chat’s finally agreed on a night out, and you know exactly where you’ll bump into half of Neath… 🪩 THE ARCH PRESENTS BOXING DAY: UNWRAP",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/TheArchNeath/posts/pfbid0hc1vY4R1cwqmMzMiZKccHDxj1fB5hKfDBWv9JDAvc783HT9tNGEf7nzktfHdKeXXl",
+   "posted": "2026-12-03",
+   "date_inferred": false,
+   "date_text": "26 December",
+   "recurring": false,
+   "needs_check": false
+  },
+  {
+   "date": "2026-12-27",
+   "venue": "The Rock and Fountain Inn",
+   "towns": [
+    "Neath Port Talbot"
+   ],
+   "time": "12pm",
+   "price": "£21",
+   "detail": "🎄✨ CHRISTMAS & NEW YEAR OPENING TIMES! ✨🎄 The festive season is officially upon us here at The Rock & Fountain! 🍷🔥 Whether you're joining us for a festive meal, a Christmas catch-up or a few drinks with friends, we can't",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/Rockandfountaininnpenhow/posts/pfbid036zx8Qz6bBU3TH7rnEtS9P4vU2hsfrEfFHMVV4GS8qKX7L7TaY52qbJGZhr3QgrJfl",
+   "posted": "2026-11-18",
+   "date_inferred": false,
+   "date_text": "27TH DECEMBER",
    "recurring": false,
    "needs_check": false
   },
@@ -445,112 +716,44 @@
    "price": "FREE ENTRY",
    "detail": "👑✨ SLEEPING BEAUTY IS COMING TO THE CASTELL-NEDD ARMS! ✨👑 🎭 OH YES IT IS!!! 🎭 Get ready for a magical afternoon of laughter, music, excitement and plenty of pantomime madness as we bring SLEEPING BEAUTY to the Castell th",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/CastellNeddArms/posts/pfbid02AWqnvXmfxuWEWD7C56WcKY2zntydsLK7duBxbaRAcQTAxztkd1hwkfNEgCkYgrtXl",
-   "posted": "2026-11-18",
+   "url": "https://www.facebook.com/CastellNeddArms/posts/pfbid08SwEjHHbxiBwAqgmKje9n2Maa63goK3AZ1DqgK4qXHnxAXeVzxTWpvDijkZsSsBYl",
+   "posted": "2026-11-30",
    "date_inferred": false,
    "date_text": "28th December",
    "recurring": false,
    "needs_check": false
   },
   {
-   "date": "2026-12-31",
-   "venue": "Sally O'Brien's Irish Pub",
+   "date": "2027-01-05",
+   "venue": "Pop In Cafe",
    "towns": [
     "Neath Port Talbot"
    ],
-   "time": "1am",
-   "price": "FREE ENTRY",
-   "detail": "🍾 Come join us for another fun filled New Year’s Eve as we party as only we know how. 🎁 Plus, help us celebrate our 3 year anniversary of being open as we first opened our doors on December 31st 2023. 🕰️ We do a countdow",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/sallyobriensprague/posts/pfbid02FbVRjL3chpnWNFoBkRSL9am7v4FQ18BiC2CtzJnE1JeeHe3Z9FpUwvZn8mvQdXTCl",
-   "posted": "2026-11-25",
-   "date_inferred": false,
-   "date_text": "December 31st",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2027-02-05",
-   "venue": "Colliers Arms",
-   "towns": [
-    "Skewen"
-   ],
    "time": null,
    "price": null,
-   "detail": "What are the stories behind old Colliers Arms photos? - Facebook - Feb 5, 2026 ... What is the history of the Colliers Arms Skewen pub? The Colliers in Skewen is named for the area's coal mines and served as a social cen",
-   "platform": "Google",
-   "url": "https://www.facebook.com/groups/1254610991785012/posts/2004619230117514/",
-   "posted": null,
-   "date_inferred": false,
-   "date_text": "Feb 5",
-   "recurring": false,
-   "needs_check": true
-  },
-  {
-   "date": "2027-02-06",
-   "venue": "Blancos Hotel, Bar & Restaurant",
-   "towns": [
-    "Port Talbot"
-   ],
-   "time": null,
-   "price": "£25",
-   "detail": "🏆 SIX NATIONS 2027 AT BLANCO’S! 🏆🏉 Get ready for another fantastic Six Nations Championship! Join us at Blanco’s to cheer on Wales, enjoy great food and soak up the match-day atmosphere! 🏉🍻 🏉 WALES FIXTURES 🏴 Saturday 6t",
+   "detail": "A little update from us at the Pop-In Café ❤️ It’s with a heavy heart that we have to let you all know that the café will be closed until Tuesday, 5th January, due to ongoing problems with our leaking roof. Repairs will ",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/Blancoshotel/posts/pfbid0i7Aq67cXaaekiwsMWQrzr4xmGpmPndNEoYLB6HvkMXzggVkvxUr1xL8ZE2KGTccWl",
-   "posted": "2026-11-24",
+   "url": "https://www.facebook.com/thepopincafe/posts/pfbid0MTo8g81prRXpnJhy1cb6VcHZZvK4z2ZFjKEjxnettr97DCjyd3B4TVNMezVPHcthl",
+   "posted": "2026-12-02",
    "date_inferred": false,
-   "date_text": "6th February",
+   "date_text": "5th January",
    "recurring": false,
    "needs_check": false
   },
   {
-   "date": "2027-02-13",
+   "date": "2027-01-09",
    "venue": "Blancos Hotel, Bar & Restaurant",
    "towns": [
-    "Port Talbot"
+    "Neath Port Talbot"
    ],
    "time": null,
    "price": "£25",
-   "detail": "🏆 SIX NATIONS 2027 AT BLANCO’S! 🏆🏉 Get ready for another fantastic Six Nations Championship! Join us at Blanco’s to cheer on Wales, enjoy great food and soak up the match-day atmosphere! 🏉🍻 🏉 WALES FIXTURES 🏴 Saturday 6t",
+   "detail": "Kick-start 2027 in style with the sensational FABBAMANIA – ABBA Tribute Act! Get ready for an unforgettable evening of iconic hits, fantastic food and dancing the night away to all your ABBA favourites! 📅 Saturday 9th Ja",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/Blancoshotel/posts/pfbid0i7Aq67cXaaekiwsMWQrzr4xmGpmPndNEoYLB6HvkMXzggVkvxUr1xL8ZE2KGTccWl",
-   "posted": "2026-11-24",
+   "url": "https://www.facebook.com/Blancoshotel/posts/pfbid0Dakb5C67Tu5reLUMyPwjqnZ6AA2uQvtDPUdFqMztncXLmjZd9KW2Eva9sMc5MYbGl",
+   "posted": "2026-12-02",
    "date_inferred": false,
-   "date_text": "13th February",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2027-02-20",
-   "venue": "Blancos Hotel, Bar & Restaurant",
-   "towns": [
-    "Port Talbot"
-   ],
-   "time": null,
-   "price": "£25",
-   "detail": "🏆 SIX NATIONS 2027 AT BLANCO’S! 🏆🏉 Get ready for another fantastic Six Nations Championship! Join us at Blanco’s to cheer on Wales, enjoy great food and soak up the match-day atmosphere! 🏉🍻 🏉 WALES FIXTURES 🏴 Saturday 6t",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/Blancoshotel/posts/pfbid0i7Aq67cXaaekiwsMWQrzr4xmGpmPndNEoYLB6HvkMXzggVkvxUr1xL8ZE2KGTccWl",
-   "posted": "2026-11-24",
-   "date_inferred": false,
-   "date_text": "20th February",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2027-03-06",
-   "venue": "Blancos Hotel, Bar & Restaurant",
-   "towns": [
-    "Port Talbot"
-   ],
-   "time": null,
-   "price": "£25",
-   "detail": "🏆 SIX NATIONS 2027 AT BLANCO’S! 🏆🏉 Get ready for another fantastic Six Nations Championship! Join us at Blanco’s to cheer on Wales, enjoy great food and soak up the match-day atmosphere! 🏉🍻 🏉 WALES FIXTURES 🏴 Saturday 6t",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/Blancoshotel/posts/pfbid0i7Aq67cXaaekiwsMWQrzr4xmGpmPndNEoYLB6HvkMXzggVkvxUr1xL8ZE2KGTccWl",
-   "posted": "2026-11-24",
-   "date_inferred": false,
-   "date_text": "6th March",
+   "date_text": "9th January",
    "recurring": false,
    "needs_check": false
   },
@@ -560,11 +763,11 @@
    "towns": [
     "Resolven"
    ],
-   "time": null,
+   "time": "2pm",
    "price": null,
-   "detail": "Resolven Market - Some more amazing handmade items for... - Mar 12, 2026 ... Some more amazing handmade items for glow & grain woodwork! All handmade from reclaimed wood and made into something amazing see for yourself t",
+   "detail": "Some more amazing handmade items for glow & grain woodwork ... - Mar 12, 2026 ... All handmade from reclaimed wood and made into something amazing see for yourself to at Resolven Market 7-2pm SA11 4SR.",
    "platform": "Google",
-   "url": "https://www.facebook.com/resolvenmarket/photos/1548241330641722/",
+   "url": "https://www.facebook.com/resolvenmarket/posts/some-more-amazing-handmade-items-for-glow-grain-woodwork-all-handmade-from-recla/1548241437308378/",
    "posted": null,
    "date_inferred": false,
    "date_text": "Mar 12",
@@ -572,117 +775,48 @@
    "needs_check": true
   },
   {
-   "date": "2027-03-13",
-   "venue": "Blancos Hotel, Bar & Restaurant",
+   "date": "2027-04-12",
+   "venue": "Neath Hotel",
    "towns": [
-    "Port Talbot"
-   ],
-   "time": null,
-   "price": "£25",
-   "detail": "🏆 SIX NATIONS 2027 AT BLANCO’S! 🏆🏉 Get ready for another fantastic Six Nations Championship! Join us at Blanco’s to cheer on Wales, enjoy great food and soak up the match-day atmosphere! 🏉🍻 🏉 WALES FIXTURES 🏴 Saturday 6t",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/Blancoshotel/posts/pfbid0i7Aq67cXaaekiwsMWQrzr4xmGpmPndNEoYLB6HvkMXzggVkvxUr1xL8ZE2KGTccWl",
-   "posted": "2026-11-24",
-   "date_inferred": false,
-   "date_text": "13th March",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2027-04-29",
-   "venue": "The Dillwyn Arms",
-   "towns": [
-    "Pontardawe"
+    "Briton Ferry",
+    "Neath"
    ],
    "time": null,
    "price": null,
-   "detail": "I can highly recommend this Pontardawe pub for a good breakfast ... - Apr 29, 2026 ... A woman reviews the breakfast at The Dillwyn Arms hotel in Pontardawe, Wales. She showcases the menu, which includes options like a f",
+   "detail": "Neath Hotel review: excellent service and food - Facebook - Apr 12, 2026 ... All the work buddies sat together waiting for our breakfast at Neath Cafe and Car Wash down Briton Ferry, brekkie was so nice, great service ..",
    "platform": "Google",
-   "url": "https://www.facebook.com/61581913513878/videos/dillwyn-arma-pontardawe-for-breakfast/3915309105445355/",
+   "url": "https://www.facebook.com/groups/493816954581634/posts/1994830391146942/",
    "posted": null,
    "date_inferred": false,
-   "date_text": "Apr 29",
-   "recurring": false,
-   "needs_check": true
-  },
-  {
-   "date": "2027-05-31",
-   "venue": "Schooner Tavern",
-   "towns": [
-    "Briton Ferry"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "Schooners Public House, Briton Ferry. 1989. - Facebook - May 31, 2026 ... Other posts · Schooner Tavern patrons circa 1979 · Schooners watering hole overlooking the pier · The Ship Inn at Giants Grave,Briton Ferry back i",
-   "platform": "Google",
-   "url": "https://www.facebook.com/groups/1016434321744080/posts/26970757299218427/",
-   "posted": null,
-   "date_inferred": false,
-   "date_text": "May 31",
+   "date_text": "Apr 12",
    "recurring": false,
    "needs_check": true
   }
  ],
  "recurring": [
   {
-   "venue": "Blancos Hotel, Bar & Restaurant",
-   "pattern": "every Sunday",
-   "time": "12pm",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "detail": "SUNDAY LUNCH AT BLANCO’S! 🤍 Sundays are made for roasts, good food and time with the ones you love! 😍 Join us every Sunday from 12pm–5pm and enjoy a delicious Sunday roast with all the trimmings! 🥕🥔 ✨ 2 COURSES Adults £1",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/Blancoshotel/posts/pfbid031iPkE3EuLJZrFA9vBVERX6rrshaH2HogUWf1MRgRUY9uxsxXeh4eP6RJQcdrMUDnl",
-   "posted": "2026-11-24"
-  },
-  {
-   "venue": "Castell-Nedd Arms",
-   "pattern": "EVERY FRIDAY",
-   "time": "8pm",
+   "venue": "Cadno Lounge",
+   "pattern": "every Tuesday",
+   "time": "5pm",
    "towns": [
     "Neath"
    ],
-   "detail": "BUSTER KARAOKE EVERY FRIDAY & SATURDAY AT THE CASTELL! Looking for a good night out in Neath? Get yourself down to the Castell Nedd Arms for Buster Karaoke, live every Friday and Saturday from 8pm. Whether you’re grabbin",
+   "detail": "Tuesday plans? We’ve got you covered. 🍷🍴 Three tapas plates, a drink and a little midweek indulgence. Enjoy 3 tapas plates plus a free glass of wine, Cruzcampo or soft drink for just £13.95 every Tuesday from 5pm. Who sa",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/CastellNeddArms/posts/pfbid02CLEFtsT619hgDh3qCaTnUkF3qLXnfXwEAK6W6XhWBTqGsMDF7odePVQSFpp2AgGml",
-   "posted": "2026-11-18"
-  },
-  {
-   "venue": "Le Bistro",
-   "pattern": "every Sunday",
-   "time": "3pm",
-   "towns": [
-    "Skewen"
-   ],
-   "detail": "Sunday Carvery @ Le Bistro the Crown Skewen available every Sunday till 3pm. Walk ins welcome 01792 951030 #Carvery #Skewen #Le Bistro #Good Food #Nice Vibes",
-   "platform": "TikTok",
-   "url": "https://www.tiktok.com/@lebistrothecrown/video/7666765874207935766",
-   "posted": "2026-07-26"
-  },
-  {
-   "venue": "Memo Beach Cafe",
-   "pattern": "every Thursday",
-   "time": "6pm",
-   "towns": [
-    "Aberavon"
-   ],
-   "detail": "every Thursday, 6pm 5K, all levels welcome Meet at Memo Beach Cafe, Aberavon promenade #runclub #bootsbuoysandbanter #porttalbot #swansea #southwales",
-   "platform": "TikTok",
-   "url": "https://www.tiktok.com/@b4nderz/video/7669381091320417558",
-   "posted": "2026-08-02"
+   "url": "https://www.facebook.com/reel/1577119607771431/",
+   "posted": "2026-12-01"
   },
   {
    "venue": "Resolven Market",
-   "pattern": "every Saturday",
-   "time": "6am",
+   "pattern": "Every Saturday",
+   "time": "5.45",
    "towns": [
     "Resolven"
    ],
-   "detail": "We love coming here, just looking around has become a little family tradition every Saturday for us. If your not from the area, parking is 50p - this needs to be cash and most places inside are cash only but some do acce",
-   "platform": "TikTok",
-   "url": "https://www.tiktok.com/@life_with_lott/video/7617592084815531286",
-   "posted": "2026-03-18"
+   "detail": "Resolven Market (@resolvenmarket) - Mentions | Facebook - The Gemstone Cowboy at Resolven Market Every Saturday Rain or Shine all undercover. Gates open at 5.45 for car booters, open to the public from 7am onwards, ...",
+   "platform": "Google",
+   "url": "https://www.facebook.com/resolvenmarket/mentions/",
+   "posted": null
   },
   {
    "venue": "Rosa’s Bakery",
@@ -698,19 +832,6 @@
   },
   {
    "venue": "The Bryncoch Inn",
-   "pattern": "EVERY TUESDAY",
-   "time": "8:30PM",
-   "towns": [
-    "Bryncoch",
-    "Neath"
-   ],
-   "detail": "The Bryncoch Inn | Neath - Facebook - TONIGHT @8:30PM QUIZZES RUN EVERY TUESDAY & SUNDAY EVENING More chances to win, more reasons to play! #QuizNight #CrackTheSafe #PubQuiz.",
-   "platform": "Google",
-   "url": "https://www.facebook.com/thebryncochinn/",
-   "posted": null
-  },
-  {
-   "venue": "The Bryncoch Inn",
    "pattern": "WEEKLY",
    "time": "1.50",
    "towns": [
@@ -718,8 +839,20 @@
    ],
    "detail": "🧠🍻 **TUESDAY QUIZ NIGHT AT THE BRYNCOCH INN!** 🍻🧠 Fancy testing your knowledge and having a bit of fun? Get your thinking caps on and join us for our **WEEKLY TUESDAY QUIZ!** 🎉 📅 **Every Tuesday** 💷 **Just £1.50 per pers",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/thebryncochinn/posts/pfbid0hkRLMcDMC731JGvsbyAceQqYXkGPs6rdJ37KSprJGN9sQ7ynW6ArkGUzi2cNQWxCl",
-   "posted": "2026-11-24"
+   "url": "https://www.facebook.com/thebryncochinn/posts/pfbid0mbyjcXUKUar9t9gpRHy44oY88x2MGR51snKk8FQavRmEwcXzGri4KCw2mCF4nwUbl",
+   "posted": "2026-12-01"
+  },
+  {
+   "venue": "The Bryncoch Inn",
+   "pattern": "every Thursday",
+   "time": null,
+   "towns": [
+    "Bryncoch"
+   ],
+   "detail": "Already arguing over the answers and it’s not even Thursday yet! 😂🎄 ​Join us at The Bryn this Thursday 3rd December (and every Thursday up to Christmas!) for our sizzling festive KwizzBit! 🧠✨ ​💷 £50 National Prize for th",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/reel/1826700541785292/",
+   "posted": "2026-12-01"
   },
   {
    "venue": "The Bryncoch Inn",
@@ -728,22 +861,46 @@
    "towns": [
     "Bryncoch"
    ],
-   "detail": "🧠🍻 SUNDAY QUIZ NIGHT AT THE BRYNCOCH INN!🍻🧠 Fancy testing your knowledge and having a bit of fun? Join us every Sunday for our quiz night! 🎉 🕗 Starts at 8pm 💷 Just £1.50 per person Gather your friends, get your thinking ",
+   "detail": "🧠🍻 **SUNDAY QUIZ NIGHT AT THE BRYNCOCH INN!** 🍻🧠 Fancy testing your knowledge and having a bit of fun? Join us every Sunday for our quiz night! 🎉 🕗 **Starts at 8pm** 💷 **Just £1.50 per person** Gather your friends, get y",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/thebryncochinn/posts/pfbid02KkJJpDEfmAtt3UJMcYPbrXTN6MibZ3oZauZGF5t9nf8XamBzSSJKZRqVJMbaMdrhl",
-   "posted": "2026-11-22"
+   "url": "https://www.facebook.com/thebryncochinn/posts/pfbid021pWsDuMrWRZx8RDTdigJHgpW3EiTeF75BE6tKoT8iaXbr94FTUPANLXNinAkrjU8l",
+   "posted": "2026-11-29"
   },
   {
-   "venue": "The Colliers Arms Pontrhydyfen",
-   "pattern": "Every Friday",
-   "time": "8:30pm",
+   "venue": "The Old White Horse Inn",
+   "pattern": "weekly",
+   "time": null,
    "towns": [
-    "Pontrhydyfen"
+    "Neath"
    ],
-   "detail": "🎤✨ KARAOKE FRIDAYS AT THE COLLIERS ARMS PONTRYDYFEN! ✨🎤 Get ready to grab the mic and sing your heart out! 🎶 📍 The Colliers Arms, Pontrhydyfen 📅 Every Friday Night ⏰ 8:30pm – 11:30pm 🎟️ FREE ENTRY!",
+   "detail": "Come with us to our favourite spot for Sunday lunch! 😋 📍 The Old White Horse Inn, Neath, South Wales — hands down one of the best places for a hearty pub lunch. We come here regularly, and it never disappoints. Here’s wh",
+   "platform": "TikTok",
+   "url": "https://www.tiktok.com/@tastewiths_/photo/7500658555792526614",
+   "posted": "2025-05-04"
+  },
+  {
+   "venue": "The Ranch Breakfast Bar And Grill",
+   "pattern": "every Wednesday",
+   "time": null,
+   "towns": [
+    "Neath Port Talbot"
+   ],
+   "detail": "Hi everyone just a reminder that our Christmas midweek carvery is starting this Wednesday And a reminder that this Wednesday will be the last in the evenings as our Supper with Santa goes right through every evening thro",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/thecolliersarms/posts/pfbid0J5DGyGBBsV9NR1GZke2XFjFQsPotiPwjXD8QjFhokNLqj4EGSdFE3pC29kJkKrEXl",
-   "posted": "2026-09-18"
+   "url": "https://www.facebook.com/darrenandemmascafe/posts/pfbid02N8TNieHt4bDRztM749bCQHgKU9jFrBdkXUxsJJimQZAw16hwUBGxYw1YtAFyrmhgl",
+   "posted": "2026-12-06"
+  },
+  {
+   "venue": "The Rising Sun Inn",
+   "pattern": "each week",
+   "time": null,
+   "towns": [
+    "Neath Port Talbot"
+   ],
+   "detail": "Don't forget folks its Open Mic again this Tuesday. A different host each week to mix it up. Brave the weather and come and enjoy the cozy friendly warm atmosphere while listening to old and newer classics mixed in with ",
+   "platform": "Facebook",
+   "url": "https://www.facebook.com/therisingsuninnabersychan/posts/pfbid0tQfV4y5pc9mXEd1WrnUmobg5pbVkLkxmbKyZdU7Kk3bDLZe4r2sATjWFgDCrLyJdl",
+   "posted": "2026-11-29"
   },
   {
    "venue": "The Rising Sun Inn",
@@ -754,98 +911,52 @@
    ],
    "detail": "Open mic is back at The Rising Sun Inn ! After a short break whilst the new Restaurant settles in the Open Mic is back run by a team of volunteers who you will be familiar with 😀. Starting at 8pm every Tuesday in the top",
    "platform": "Facebook",
-   "url": "https://www.facebook.com/therisingsuninnabersychan/posts/pfbid02UMpsmDPp8BzjP3yiLMkiEB6th2mCg8S4BfhDyVvowhAtnmjNXqVZNhs9KGAvPsr9l",
+   "url": "https://www.facebook.com/therisingsuninnabersychan/posts/pfbid02USxuQoBXfz4Y78heDQEqUBz5kdd4H8fdkT3iAt46SXk4yR3YuLd3weEgT1QhuuSDl",
    "posted": "2026-10-25"
   }
  ],
  "venues": [
   {
-   "venue": "Resolven Market",
-   "total_mentions": 37,
-   "independent_mentions": 33,
+   "venue": "Neath Market",
+   "total_mentions": 34,
+   "independent_mentions": 29,
    "platforms": [
     "Facebook",
     "Google",
+    "Reddit",
+    "TikTok",
+    "YouTube"
+   ]
+  },
+  {
+   "venue": "Resolven Market",
+   "total_mentions": 28,
+   "independent_mentions": 24,
+   "platforms": [
+    "Facebook",
+    "Google",
+    "Instagram",
     "TikTok"
    ]
   },
   {
    "venue": "The Mine",
-   "total_mentions": 33,
-   "independent_mentions": 28,
-   "platforms": [
-    "Facebook",
-    "Google",
-    "Instagram",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Neath Market",
-   "total_mentions": 24,
-   "independent_mentions": 22,
-   "platforms": [
-    "Facebook",
-    "Google",
-    "Reddit",
-    "TikTok",
-    "YouTube"
-   ]
-  },
-  {
-   "venue": "The Ranch",
-   "total_mentions": 31,
-   "independent_mentions": 21,
-   "platforms": [
-    "Facebook",
-    "Google",
-    "Instagram",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Mulligans",
-   "total_mentions": 28,
-   "independent_mentions": 21,
-   "platforms": [
-    "Facebook",
-    "Google",
-    "TikTok",
-    "YouTube"
-   ]
-  },
-  {
-   "venue": "The Arch",
-   "total_mentions": 29,
+   "total_mentions": 20,
    "independent_mentions": 16,
    "platforms": [
     "Facebook",
     "Google",
-    "Reddit",
-    "TikTok",
-    "YouTube"
-   ]
-  },
-  {
-   "venue": "Portablo Coffi",
-   "total_mentions": 24,
-   "independent_mentions": 15,
-   "platforms": [
-    "Facebook",
-    "Google",
     "Instagram",
-    "TikTok",
-    "YouTube"
+    "TikTok"
    ]
   },
   {
-   "venue": "The Brit",
-   "total_mentions": 20,
+   "venue": "Bar 98",
+   "total_mentions": 16,
    "independent_mentions": 14,
    "platforms": [
     "Facebook",
     "Google",
-    "TikTok",
     "YouTube"
    ]
   },
@@ -862,48 +973,101 @@
   },
   {
    "venue": "The Front",
-   "total_mentions": 12,
-   "independent_mentions": 10,
+   "total_mentions": 13,
+   "independent_mentions": 12,
    "platforms": [
     "Facebook",
+    "Google",
     "TikTok",
     "YouTube"
    ]
   },
   {
-   "venue": "The Duke",
-   "total_mentions": 10,
-   "independent_mentions": 10,
+   "venue": "The Brit",
+   "total_mentions": 16,
+   "independent_mentions": 12,
    "platforms": [
     "Facebook",
-    "Instagram",
+    "Google",
+    "TikTok",
     "YouTube"
    ]
   },
   {
-   "venue": "Sgwd Gwladys",
-   "total_mentions": 13,
-   "independent_mentions": 8,
-   "platforms": [
-    "Facebook",
-    "Google",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Welsh House",
-   "total_mentions": 14,
-   "independent_mentions": 8,
+   "venue": "The Ranch",
+   "total_mentions": 19,
+   "independent_mentions": 11,
    "platforms": [
     "Facebook",
     "Google",
     "Instagram",
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "Portablo Coffi",
+   "total_mentions": 15,
+   "independent_mentions": 10,
+   "platforms": [
+    "Facebook",
+    "Google",
+    "TikTok",
+    "YouTube"
+   ]
+  },
+  {
+   "venue": "Sand Rabbit",
+   "total_mentions": 9,
+   "independent_mentions": 9,
+   "platforms": [
+    "Facebook",
+    "Google",
     "TikTok"
    ]
   },
   {
    "venue": "Neath Food and Drink Festival",
-   "total_mentions": 10,
+   "total_mentions": 11,
+   "independent_mentions": 9,
+   "platforms": [
+    "Facebook",
+    "Google",
+    "Reddit",
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "Rock & Fountain",
+   "total_mentions": 9,
+   "independent_mentions": 9,
+   "platforms": [
+    "Facebook",
+    "Google"
+   ]
+  },
+  {
+   "venue": "Lamb and Flag",
+   "total_mentions": 12,
+   "independent_mentions": 9,
+   "platforms": [
+    "Facebook",
+    "Google"
+   ]
+  },
+  {
+   "venue": "Mulligans",
+   "total_mentions": 14,
+   "independent_mentions": 8,
+   "platforms": [
+    "Facebook",
+    "Google",
+    "TikTok",
+    "YouTube"
+   ]
+  },
+  {
+   "venue": "The Arch",
+   "total_mentions": 17,
    "independent_mentions": 8,
    "platforms": [
     "Facebook",
@@ -915,7 +1079,7 @@
   },
   {
    "venue": "The Tyn",
-   "total_mentions": 18,
+   "total_mentions": 16,
    "independent_mentions": 8,
    "platforms": [
     "Facebook",
@@ -924,117 +1088,9 @@
    ]
   },
   {
-   "venue": "Neath Pub Rock Festival",
-   "total_mentions": 13,
-   "independent_mentions": 7,
-   "platforms": [
-    "Facebook",
-    "Google",
-    "TikTok",
-    "YouTube"
-   ]
-  },
-  {
-   "venue": "Bollywood Lounge",
-   "total_mentions": 19,
-   "independent_mentions": 7,
-   "platforms": [
-    "Facebook",
-    "Google",
-    "TikTok",
-    "YouTube"
-   ]
-  },
-  {
-   "venue": "Grand Sultan",
-   "total_mentions": 7,
-   "independent_mentions": 7,
-   "platforms": [
-    "TikTok",
-    "YouTube"
-   ]
-  },
-  {
-   "venue": "The Crown Skewen",
-   "total_mentions": 16,
-   "independent_mentions": 7,
-   "platforms": [
-    "Facebook",
-    "Google",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Le Bistro",
-   "total_mentions": 9,
-   "independent_mentions": 7,
-   "platforms": [
-    "Facebook",
-    "Google",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Aberafan Shopping Centre",
-   "total_mentions": 10,
-   "independent_mentions": 7,
-   "platforms": [
-    "Facebook",
-    "TikTok",
-    "YouTube"
-   ]
-  },
-  {
-   "venue": "Mulligans Neath",
-   "total_mentions": 7,
-   "independent_mentions": 7,
-   "platforms": [
-    "Google",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Lamb and Flag",
-   "total_mentions": 8,
-   "independent_mentions": 7,
-   "platforms": [
-    "Facebook",
-    "Google"
-   ]
-  },
-  {
-   "venue": "Carnivore by the Mine",
-   "total_mentions": 6,
-   "independent_mentions": 6,
-   "platforms": [
-    "Facebook",
-    "Instagram",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "T-Bones",
-   "total_mentions": 6,
-   "independent_mentions": 6,
-   "platforms": [
-    "Google",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "The Ranch Breakfast Bar And Grill",
-   "total_mentions": 6,
-   "independent_mentions": 6,
-   "platforms": [
-    "Facebook",
-    "Google",
-    "TikTok"
-   ]
-  },
-  {
    "venue": "Bagle Brook",
-   "total_mentions": 6,
-   "independent_mentions": 6,
+   "total_mentions": 7,
+   "independent_mentions": 7,
    "platforms": [
     "Google",
     "TikTok",
@@ -1043,8 +1099,8 @@
   },
   {
    "venue": "Saint Hugo",
-   "total_mentions": 13,
-   "independent_mentions": 6,
+   "total_mentions": 14,
+   "independent_mentions": 7,
    "platforms": [
     "Facebook",
     "Google",
@@ -1052,168 +1108,71 @@
    ]
   },
   {
-   "venue": "Cadno Lounge",
-   "total_mentions": 5,
-   "independent_mentions": 5,
+   "venue": "Lucky Star",
+   "total_mentions": 10,
+   "independent_mentions": 7,
    "platforms": [
+    "Facebook",
     "Google",
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "Welsh House",
+   "total_mentions": 6,
+   "independent_mentions": 6,
+   "platforms": [
+    "Facebook",
     "Instagram",
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "Booths by the Bridge",
+   "total_mentions": 6,
+   "independent_mentions": 6,
+   "platforms": [
     "Reddit",
     "TikTok"
    ]
   },
   {
    "venue": "Food at The Shed",
-   "total_mentions": 5,
-   "independent_mentions": 5,
-   "platforms": [
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Sand Rabbit",
-   "total_mentions": 5,
-   "independent_mentions": 5,
-   "platforms": [
-    "Facebook",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Booths by the Bridge",
-   "total_mentions": 5,
-   "independent_mentions": 5,
-   "platforms": [
-    "Google",
-    "Reddit",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Neath Kitchen",
-   "total_mentions": 9,
-   "independent_mentions": 5,
-   "platforms": [
-    "Facebook",
-    "Google",
-    "TikTok",
-    "YouTube"
-   ]
-  },
-  {
-   "venue": "The Brit Public House & Restaurant",
-   "total_mentions": 5,
-   "independent_mentions": 5,
-   "platforms": [
-    "Google"
-   ]
-  },
-  {
-   "venue": "Neath Cafe and Car Wash",
-   "total_mentions": 11,
-   "independent_mentions": 5,
-   "platforms": [
-    "Facebook",
-    "Google"
-   ]
-  },
-  {
-   "venue": "Neath and Port Talbot Eats",
-   "total_mentions": 5,
-   "independent_mentions": 5,
-   "platforms": [
-    "Facebook",
-    "Google"
-   ]
-  },
-  {
-   "venue": "Saint Hugo Bakery",
-   "total_mentions": 5,
-   "independent_mentions": 5,
-   "platforms": [
-    "Google"
-   ]
-  },
-  {
-   "venue": "Le Bistro The Crown Skewen",
-   "total_mentions": 7,
-   "independent_mentions": 5,
-   "platforms": [
-    "Facebook",
-    "Google"
-   ]
-  },
-  {
-   "venue": "Cross Keys Neath",
-   "total_mentions": 8,
-   "independent_mentions": 5,
-   "platforms": [
-    "Facebook"
-   ]
-  },
-  {
-   "venue": "New Garden",
-   "total_mentions": 5,
-   "independent_mentions": 5,
-   "platforms": [
-    "Facebook",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Afan Tavern",
-   "total_mentions": 7,
-   "independent_mentions": 4,
-   "platforms": [
-    "Facebook",
-    "Google",
-    "Instagram",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Bella Ciao",
    "total_mentions": 6,
-   "independent_mentions": 4,
+   "independent_mentions": 6,
    "platforms": [
-    "Facebook",
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "Mulligans Neath",
+   "total_mentions": 6,
+   "independent_mentions": 6,
+   "platforms": [
+    "Google"
+   ]
+  },
+  {
+   "venue": "Shun Da",
+   "total_mentions": 6,
+   "independent_mentions": 6,
+   "platforms": [
     "Google",
     "TikTok"
    ]
   },
   {
-   "venue": "Casa Pizza",
-   "total_mentions": 4,
-   "independent_mentions": 4,
+   "venue": "Chopsticks",
+   "total_mentions": 5,
+   "independent_mentions": 5,
    "platforms": [
-    "TikTok",
-    "YouTube"
-   ]
-  },
-  {
-   "venue": "Flame & Bake",
-   "total_mentions": 4,
-   "independent_mentions": 4,
-   "platforms": [
-    "Facebook",
-    "Instagram",
     "TikTok"
    ]
   },
   {
-   "venue": "The Dillwyn Arms",
-   "total_mentions": 13,
-   "independent_mentions": 4,
-   "platforms": [
-    "Facebook",
-    "Google",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Dillwyn Arms",
-   "total_mentions": 13,
-   "independent_mentions": 4,
+   "venue": "The Crown Skewen",
+   "total_mentions": 16,
+   "independent_mentions": 5,
    "platforms": [
     "Facebook",
     "Google",
@@ -1222,27 +1181,91 @@
   },
   {
    "venue": "Fortune House",
-   "total_mentions": 4,
-   "independent_mentions": 4,
+   "total_mentions": 5,
+   "independent_mentions": 5,
    "platforms": [
-    "Instagram",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Leicester House",
-   "total_mentions": 4,
-   "independent_mentions": 4,
-   "platforms": [
-    "Facebook",
     "TikTok"
    ]
   },
   {
    "venue": "Rosa's Bakery",
+   "total_mentions": 5,
+   "independent_mentions": 5,
+   "platforms": [
+    "Google",
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "Neath Cafe and Car Wash",
+   "total_mentions": 10,
+   "independent_mentions": 5,
+   "platforms": [
+    "Facebook",
+    "Google"
+   ]
+  },
+  {
+   "venue": "The Ranch Breakfast Bar And Grill",
+   "total_mentions": 5,
+   "independent_mentions": 5,
+   "platforms": [
+    "Facebook",
+    "Google"
+   ]
+  },
+  {
+   "venue": "Golden Grill",
+   "total_mentions": 5,
+   "independent_mentions": 5,
+   "platforms": [
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "Mint Masala",
+   "total_mentions": 10,
+   "independent_mentions": 4,
+   "platforms": [
+    "Facebook",
+    "Google",
+    "Instagram",
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "Sgwd Gwladys",
    "total_mentions": 4,
    "independent_mentions": 4,
    "platforms": [
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "T-Bones",
+   "total_mentions": 4,
+   "independent_mentions": 4,
+   "platforms": [
+    "Google",
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "Cinnamon Kitchen",
+   "total_mentions": 8,
+   "independent_mentions": 4,
+   "platforms": [
+    "Facebook",
+    "Google",
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "Pig Iron",
+   "total_mentions": 4,
+   "independent_mentions": 4,
+   "platforms": [
+    "Facebook",
     "Google",
     "TikTok"
    ]
@@ -1259,7 +1282,38 @@
    ]
   },
   {
-   "venue": "Shun Da",
+   "venue": "Le Bistro",
+   "total_mentions": 8,
+   "independent_mentions": 4,
+   "platforms": [
+    "Facebook",
+    "Google",
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "Green Dragon",
+   "total_mentions": 4,
+   "independent_mentions": 4,
+   "platforms": [
+    "Facebook",
+    "Google",
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "Neath Kitchen",
+   "total_mentions": 9,
+   "independent_mentions": 4,
+   "platforms": [
+    "Facebook",
+    "Google",
+    "TikTok",
+    "YouTube"
+   ]
+  },
+  {
+   "venue": "Wok 2 Yip",
    "total_mentions": 4,
    "independent_mentions": 4,
    "platforms": [
@@ -1268,12 +1322,11 @@
    ]
   },
   {
-   "venue": "Seventh Heaven",
+   "venue": "Saint Hugo Bakery",
    "total_mentions": 4,
    "independent_mentions": 4,
    "platforms": [
-    "Google",
-    "TikTok"
+    "Google"
    ]
   },
   {
@@ -1281,31 +1334,49 @@
    "total_mentions": 4,
    "independent_mentions": 4,
    "platforms": [
-    "Facebook",
     "Google"
    ]
   },
   {
-   "venue": "Mint Masala",
+   "venue": "New Garden",
+   "total_mentions": 4,
+   "independent_mentions": 4,
+   "platforms": [
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "Carnivore by the Mine",
    "total_mentions": 3,
    "independent_mentions": 3,
    "platforms": [
+    "Instagram",
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "Neath Pub Rock Festival",
+   "total_mentions": 9,
+   "independent_mentions": 3,
+   "platforms": [
+    "Facebook",
     "Google",
     "TikTok"
    ]
   },
   {
-   "venue": "Pig Iron",
+   "venue": "The Pig Iron Tavern",
    "total_mentions": 3,
    "independent_mentions": 3,
    "platforms": [
+    "Facebook",
     "Google",
     "TikTok"
    ]
   },
   {
-   "venue": "Bar 98",
-   "total_mentions": 5,
+   "venue": "Old Skool",
+   "total_mentions": 6,
    "independent_mentions": 3,
    "platforms": [
     "Facebook",
@@ -1315,7 +1386,7 @@
   },
   {
    "venue": "Old White Horse",
-   "total_mentions": 13,
+   "total_mentions": 12,
    "independent_mentions": 3,
    "platforms": [
     "Facebook",
@@ -1324,110 +1395,65 @@
    ]
   },
   {
-   "venue": "The Arch Bar & Nightclub",
-   "total_mentions": 4,
+   "venue": "Afan Tavern",
+   "total_mentions": 8,
    "independent_mentions": 3,
    "platforms": [
     "Facebook",
     "Google",
+    "Instagram",
     "TikTok"
    ]
   },
   {
-   "venue": "Wild West Street Food",
-   "total_mentions": 5,
+   "venue": "Bollywood Lounge",
+   "total_mentions": 15,
    "independent_mentions": 3,
    "platforms": [
     "Facebook",
     "Google",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Memo",
-   "total_mentions": 3,
-   "independent_mentions": 3,
-   "platforms": [
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Big Food Festival",
-   "total_mentions": 3,
-   "independent_mentions": 3,
-   "platforms": [
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Chopsticks",
-   "total_mentions": 3,
-   "independent_mentions": 3,
-   "platforms": [
-    "Google",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Green Dragon",
-   "total_mentions": 3,
-   "independent_mentions": 3,
-   "platforms": [
-    "Facebook",
-    "Google",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Fusion Pizza",
-   "total_mentions": 3,
-   "independent_mentions": 3,
-   "platforms": [
-    "Facebook",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Rolling Mill",
-   "total_mentions": 4,
-   "independent_mentions": 3,
-   "platforms": [
-    "Facebook",
-    "Google",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "The Rolling Mill",
-   "total_mentions": 4,
-   "independent_mentions": 3,
-   "platforms": [
-    "Facebook",
-    "Google",
-    "TikTok"
-   ]
-  },
-  {
-   "venue": "Neath General Market",
-   "total_mentions": 3,
-   "independent_mentions": 3,
-   "platforms": [
-    "Google",
+    "TikTok",
     "YouTube"
    ]
   },
   {
-   "venue": "Pop In Cafe",
+   "venue": "The Duke",
    "total_mentions": 3,
    "independent_mentions": 3,
    "platforms": [
+    "Instagram",
+    "YouTube"
+   ]
+  },
+  {
+   "venue": "Grand Sultan",
+   "total_mentions": 3,
+   "independent_mentions": 3,
+   "platforms": [
+    "YouTube"
+   ]
+  },
+  {
+   "venue": "Cadno Lounge",
+   "total_mentions": 3,
+   "independent_mentions": 3,
+   "platforms": [
+    "Facebook",
     "Google",
     "Reddit"
    ]
   },
   {
-   "venue": "The Loft",
-   "total_mentions": 11,
+   "venue": "The Brit Public House & Restaurant",
+   "total_mentions": 3,
+   "independent_mentions": 3,
+   "platforms": [
+    "Google"
+   ]
+  },
+  {
+   "venue": "Le Bistro The Crown Skewen",
+   "total_mentions": 7,
    "independent_mentions": 3,
    "platforms": [
     "Facebook",
@@ -1435,8 +1461,8 @@
    ]
   },
   {
-   "venue": "Neath Deli",
-   "total_mentions": 3,
+   "venue": "Bryncoch Inn",
+   "total_mentions": 6,
    "independent_mentions": 3,
    "platforms": [
     "Facebook",
@@ -1453,12 +1479,11 @@
    ]
   },
   {
-   "venue": "Bryncoch Inn",
-   "total_mentions": 6,
+   "venue": "Seventh Heaven",
+   "total_mentions": 3,
    "independent_mentions": 3,
    "platforms": [
-    "Facebook",
-    "Google"
+    "TikTok"
    ]
   }
  ],
@@ -1480,12 +1505,12 @@
  ],
  "feeds": [
   {
-   "source": "https://www.facebook.com/CwmduInn",
+   "source": "https://www.facebook.com/TheArchNeath",
    "posts": 12,
    "dated": 11
   },
   {
-   "source": "https://www.facebook.com/SparVictoriaRoad",
+   "source": "https://www.facebook.com/thebritpubcwmavon",
    "posts": 12,
    "dated": 11
   },
@@ -1495,17 +1520,17 @@
    "dated": 10
   },
   {
-   "source": "https://www.facebook.com/CastellNeddArms",
+   "source": "https://www.facebook.com/tynytwrtavern",
    "posts": 12,
    "dated": 10
   },
   {
-   "source": "https://www.facebook.com/thebritpubcwmavon",
+   "source": "https://www.facebook.com/Neath-Cafe-and-Car-Wash-100092523406388",
    "posts": 12,
    "dated": 10
   },
   {
-   "source": "https://www.facebook.com/thedillwynarms",
+   "source": "https://www.facebook.com/TheOtherPlacePontardawe",
    "posts": 12,
    "dated": 10
   },
@@ -1515,23 +1540,8 @@
    "dated": 10
   },
   {
-   "source": "https://www.facebook.com/groups/1656209797940838",
+   "source": "https://www.facebook.com/groups/121676847869402",
    "posts": 19,
-   "dated": 9
-  },
-  {
-   "source": "https://www.facebook.com/Murphys-Main-Stage-100087437112160",
-   "posts": 12,
-   "dated": 9
-  },
-  {
-   "source": "https://www.facebook.com/tynytwrtavern",
-   "posts": 12,
-   "dated": 9
-  },
-  {
-   "source": "https://www.facebook.com/TheOtherPlacePontardawe",
-   "posts": 12,
    "dated": 9
   },
   {
@@ -1540,22 +1550,67 @@
    "dated": 9
   },
   {
-   "source": "https://www.facebook.com/TheArchNeath",
+   "source": "https://www.facebook.com/theminersarmsskewen",
    "posts": 12,
    "dated": 9
   },
   {
-   "source": "https://www.facebook.com/groups/196453747792207",
-   "posts": 19,
-   "dated": 8
+   "source": "https://www.facebook.com/The-Ferryman-INN-61561532715288",
+   "posts": 12,
+   "dated": 9
   },
   {
-   "source": "https://www.facebook.com/groups/whatsonkidsneathvalley",
+   "source": "https://www.facebook.com/GwynHallQuizNights",
+   "posts": 12,
+   "dated": 9
+  },
+  {
+   "source": "https://www.facebook.com/groups/1048348985663965",
    "posts": 18,
    "dated": 8
   },
   {
-   "source": "https://www.facebook.com/Neath-Cafe-and-Car-Wash-100092523406388",
+   "source": "https://www.facebook.com/groups/Eatoutveganwales",
+   "posts": 16,
+   "dated": 8
+  },
+  {
+   "source": "https://www.facebook.com/groups/1254610991785012",
+   "posts": 18,
+   "dated": 8
+  },
+  {
+   "source": "https://www.facebook.com/groups/CrossKeysNeath",
+   "posts": 19,
+   "dated": 8
+  },
+  {
+   "source": "https://www.facebook.com/groups/522746875006607",
+   "posts": 17,
+   "dated": 8
+  },
+  {
+   "source": "https://www.facebook.com/CastellNeddArms",
+   "posts": 12,
+   "dated": 8
+  },
+  {
+   "source": "https://www.facebook.com/darrenandemmascafe",
+   "posts": 12,
+   "dated": 8
+  },
+  {
+   "source": "https://www.facebook.com/TheLoftneath",
+   "posts": 12,
+   "dated": 8
+  },
+  {
+   "source": "https://www.facebook.com/thedillwynarms",
+   "posts": 12,
+   "dated": 8
+  },
+  {
+   "source": "https://www.facebook.com/NeathFoodFest",
    "posts": 12,
    "dated": 8
   },
@@ -1565,94 +1620,63 @@
    "dated": 8
   },
   {
+   "source": "https://www.facebook.com/61579471164161",
+   "posts": 12,
+   "dated": 8
+  },
+  {
    "source": "https://www.facebook.com/rosasbakery.co.uk",
    "posts": 12,
    "dated": 8
   },
   {
-   "source": "https://www.facebook.com/cadnolounge",
+   "source": "https://www.facebook.com/Rockandfountaininnpenhow",
    "posts": 12,
    "dated": 8
   },
   {
-   "source": "https://www.facebook.com/groups/1048348985663965",
+   "source": "https://www.facebook.com/The-Lamb-and-Flag-Glyn-Neath-61575689846004",
+   "posts": 12,
+   "dated": 8
+  },
+  {
+   "source": "https://www.facebook.com/groups/1035410089888866",
+   "posts": 18,
+   "dated": 7
+  },
+  {
+   "source": "https://www.facebook.com/groups/1016434321744080",
+   "posts": 18,
+   "dated": 7
+  },
+  {
+   "source": "https://www.facebook.com/groups/68860453452",
    "posts": 19,
-   "dated": 7
-  },
-  {
-   "source": "https://www.facebook.com/groups/neathtowntalk",
-   "posts": 19,
-   "dated": 7
-  },
-  {
-   "source": "https://www.facebook.com/groups/1254610991785012",
-   "posts": 19,
-   "dated": 7
-  },
-  {
-   "source": "https://www.facebook.com/groups/CrossKeysNeath",
-   "posts": 16,
-   "dated": 7
-  },
-  {
-   "source": "https://www.facebook.com/ThePigIronTavern",
-   "posts": 12,
-   "dated": 7
-  },
-  {
-   "source": "https://www.facebook.com/Gossip-cafe-port-talbot-100063565991028",
-   "posts": 12,
-   "dated": 7
-  },
-  {
-   "source": "https://www.facebook.com/Thai-Food-Cafe-100049167354912",
-   "posts": 12,
-   "dated": 7
-  },
-  {
-   "source": "https://www.facebook.com/TheLoftneath",
-   "posts": 12,
-   "dated": 7
-  },
-  {
-   "source": "https://www.facebook.com/NeathFoodFest",
-   "posts": 9,
-   "dated": 7
-  },
-  {
-   "source": "https://www.facebook.com/tysoevillagehall",
-   "posts": 12,
-   "dated": 7
-  },
-  {
-   "source": "https://www.facebook.com/100063703086121",
-   "posts": 12,
    "dated": 7
   }
  ],
  "listing_groups": [
   "https://www.facebook.com/groups/196453747792207",
-  "https://www.facebook.com/groups/1656209797940838",
   "https://www.facebook.com/groups/1719701018281009",
+  "https://www.facebook.com/groups/Gig-Guide-for-Neath-and-Port-Talbot-1719701018281009",
   "https://www.facebook.com/groups/1048348985663965",
+  "https://www.facebook.com/groups/1656209797940838",
+  "https://www.facebook.com/groups/121676847869402",
+  "https://www.facebook.com/groups/Neathungagged",
+  "https://www.facebook.com/groups/493816954581634",
   "https://www.facebook.com/groups/neathtowntalk",
-  "https://www.facebook.com/groups/162080734827137",
-  "https://www.facebook.com/groups/813363855449441",
-  "https://www.facebook.com/groups/16882914141",
   "https://www.facebook.com/groups/14773211051",
   "https://www.facebook.com/groups/447580032039413",
-  "https://www.facebook.com/groups/Gig-Guide-for-Neath-and-Port-Talbot-1719701018281009",
   "https://www.facebook.com/groups/198518347874",
-  "https://www.facebook.com/groups/121676847869402",
   "https://www.facebook.com/groups/1547730155456541",
-  "https://www.facebook.com/groups/828876644147114",
-  "https://www.facebook.com/groups/whatsonkidsneathvalley",
+  "https://www.facebook.com/groups/neathporttalbotcommunitynewsandevents",
+  "https://www.facebook.com/groups/1035410089888866",
+  "https://www.facebook.com/groups/Eatoutveganwales",
   "https://www.facebook.com/groups/1254610991785012",
   "https://www.facebook.com/groups/1016434321744080",
+  "https://www.facebook.com/groups/68860453452",
   "https://www.facebook.com/groups/CrossKeysNeath",
-  "https://www.facebook.com/groups/978470938890507",
-  "https://www.facebook.com/groups/522746875006607",
-  "https://www.facebook.com/groups/68860453452"
+  "https://www.facebook.com/groups/522746875006607"
  ],
  "errors": []
 }
