@@ -72,7 +72,7 @@
    "id": "GxRwChkzXrSMukphXMyAky",
    "area": "east-kent",
    "slug": "referral-waits",
-   "name": "Referral Waits",
+   "name": "NHS Waiting Times",
    "aliases": [
     "81365a8b-6746-4a75-b25e-d841e614697a"
    ],
@@ -82,7 +82,7 @@
    "id": "3tHzURDoGBo53pXmhT9D2d",
    "area": "east-kent",
    "slug": "waiting-charts",
-   "name": "Waiting & Outcome Charts",
+   "name": "NHS Charts & Outcomes",
    "aliases": [
     "175bae3c-6ecc-4f2e-b099-31315d5bb4ee"
    ],
@@ -147,7 +147,7 @@
    "id": "1ap1HPBzNXcBw1tXUb7HP1",
    "area": "west-herts",
    "slug": "referral-waits",
-   "name": "Referral Waits",
+   "name": "NHS Waiting Times",
    "aliases": [
     "04b8831e-e840-4b3f-a9a8-270cb6a0a72c"
    ],
@@ -157,7 +157,7 @@
    "id": "GBeYq1Pe1gojBtBko66GWX",
    "area": "west-herts",
    "slug": "waiting-charts",
-   "name": "Waiting & Outcome Charts",
+   "name": "NHS Charts & Outcomes",
    "aliases": [
     "7af5a868-4a9a-4069-961d-5f8e04ac6764"
    ],
@@ -222,7 +222,7 @@
    "id": "KW9d4HfJUrrcoFqwri2tzC",
    "area": "tayside",
    "slug": "referral-waits",
-   "name": "Referral Waits",
+   "name": "NHS Waiting Times",
    "aliases": [
     "95d660e5-6d42-46ae-8e9b-f881321ca7f9"
    ],
@@ -232,7 +232,7 @@
    "id": "9WPeF5bi5z5jXiCkewiF64",
    "area": "tayside",
    "slug": "waiting-charts",
-   "name": "Waiting & Outcome Charts",
+   "name": "NHS Charts & Outcomes",
    "aliases": [
     "44e3a1df-0f4b-46dd-9f4e-9c0841d7b845"
    ],
@@ -291,7 +291,7 @@
    "id": "WMTkiPBR3iJxxy3Eoh4NE3",
    "area": "ammanford",
    "slug": "referral-waits",
-   "name": "Referral Waits",
+   "name": "NHS Waiting Times",
    "aliases": [
     "edb46253-275c-4cfb-8c04-6f826c691ae0"
    ],
@@ -301,7 +301,7 @@
    "id": "3End8nyEVNwRs1hwJym7xc",
    "area": "ammanford",
    "slug": "waiting-charts",
-   "name": "Waiting & Outcome Charts",
+   "name": "NHS Charts & Outcomes",
    "aliases": [
     "121f1000-6cc0-4731-9b17-6dc374662ef1"
    ],
@@ -360,14 +360,14 @@
    "id": "6ThmgZwjDLhGX5jsP75EKd",
    "area": "plymouth",
    "slug": "referral-waits",
-   "name": "Referral Waits",
+   "name": "NHS Waiting Times",
    "blurb": "Waiting to be seen at hospital? Get a clear picture of how long local referrals are currently taking, so you know what to expect."
   },
   {
    "id": "GaRAts7QJcRgJehP4GhYHz",
    "area": "plymouth",
    "slug": "waiting-charts",
-   "name": "Waiting & Outcome Charts",
+   "name": "NHS Charts & Outcomes",
    "blurb": "The bigger picture on hospital waiting times and outcomes, shown as simple charts so trends are easy to follow without wading through reports."
   },
   {
@@ -437,7 +437,7 @@
    "id": "JZPxyZiLMEKogzNgrokD19",
    "area": "neath-port-talbot",
    "slug": "referral-waits",
-   "name": "Referral Waits",
+   "name": "NHS Waiting Times",
    "aliases": [
     "8e314f83-74b9-4e81-8a25-839e06791630"
    ],
@@ -447,7 +447,7 @@
    "id": "SVC9HE8EWYV6yVj5GykLxq",
    "area": "neath-port-talbot",
    "slug": "waiting-charts",
-   "name": "Waiting & Outcome Charts",
+   "name": "NHS Charts & Outcomes",
    "aliases": [
     "ce6428b5-f0ed-49cd-a8ee-eda362b84cea"
    ],
@@ -457,28 +457,48 @@
    "id": "FtnSqUFf4fa9q8kCZKJAVT",
    "area": "staffordshire",
    "slug": "referral-waits",
-   "name": "Referral Waits",
+   "name": "NHS Waiting Times",
    "blurb": "Waiting to be seen at hospital? Get a clear picture of how long local referrals are currently taking, so you know what to expect."
   },
   {
    "id": "U2r59NSuyPZ1t6GYFCZS6m",
    "area": "leeds",
    "slug": "referral-waits",
-   "name": "Referral Waits",
+   "name": "NHS Waiting Times",
    "aliases": [
     "dae8ba9c-4cfc-4c1e-b641-0cc848a6df82"
    ],
    "blurb": "Waiting to be seen at hospital? Get a clear picture of how long local referrals are currently taking, so you know what to expect."
   },
   {
+   "id": "W7nC619GNzV5WZGe7kjV5t",
+   "area": "leeds",
+   "slug": "waiting-charts",
+   "name": "NHS Charts & Outcomes",
+   "aliases": [
+    "ebcb5573-4d3d-46c3-b4b6-c946ae3da5cb"
+   ],
+   "blurb": "The bigger picture on hospital waiting times and outcomes, shown as simple charts so trends are easy to follow without wading through reports."
+  },
+  {
    "id": "66sTWQepuo1rp6HHZRhhPa",
    "area": "harrogate",
    "slug": "referral-waits",
-   "name": "Referral Waits",
+   "name": "NHS Waiting Times",
    "aliases": [
     "294f81e4-70e8-4ff2-b959-71c5e783b17d"
    ],
    "blurb": "Waiting to be seen at hospital? Get a clear picture of how long local referrals are currently taking, so you know what to expect."
+  },
+  {
+   "id": "XrReVyWTPAg5FUETy8Zdvw",
+   "area": "harrogate",
+   "slug": "waiting-charts",
+   "name": "NHS Charts & Outcomes",
+   "aliases": [
+    "f9d8cb22-f49c-41ab-8d6e-cc6935efcab8"
+   ],
+   "blurb": "The bigger picture on hospital waiting times and outcomes, shown as simple charts so trends are easy to follow without wading through reports."
   },
   {
    "id": "local:space-weather",
