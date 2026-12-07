@@ -458,7 +458,20 @@
    "area": "staffordshire",
    "slug": "referral-waits",
    "name": "NHS Waiting Times",
-   "blurb": "Waiting to be seen at hospital? Get a clear picture of how long local referrals are currently taking, so you know what to expect."
+   "blurb": "Waiting to be seen at hospital? Get a clear picture of how long local referrals are currently taking, so you know what to expect.",
+   "aliases": [
+    "789ae158-a959-449a-bc4e-128de4c98fbe"
+   ]
+  },
+  {
+   "id": "RP3dxrgDCK3Ee8iFpp11no",
+   "area": "staffordshire",
+   "slug": "waiting-charts",
+   "name": "NHS Charts & Outcomes",
+   "aliases": [
+    "c56f50e9-f38d-4d17-bf6d-e371109e3bb0"
+   ],
+   "blurb": "The bigger picture on hospital waiting times and outcomes, shown as simple charts so trends are easy to follow without wading through reports."
   },
   {
    "id": "U2r59NSuyPZ1t6GYFCZS6m",
