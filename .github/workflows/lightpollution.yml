@@ -1,0 +1,23 @@
+# Light pollution per sky town (data/sky/lightpollution.json) from lightpollutionmap.info's
+# World Atlas 2015 layer. The atlas does not change, so this runs by hand only (Actions tab >
+# Light pollution > Run workflow), e.g. after a town is added to tools/sky_static.json.
+# The key is the repository secret LPM_API_KEY; the script never prints it and runs under log_guard.
+name: Light pollution
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: light-pollution
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Fetch data/sky/lightpollution.json
+        env:
+          LPM_API_KEY: ${{ secrets.LPM_API_KEY }}
+        run: python3 -I tools/log_guard.py -- python3 -I tools/fetch_lightpollution.py
+      - run: python3 -I tools/log_guard.py -- bash tools/gha_commit.sh "Light pollution $(date -u '+%Y-%m-%d %H:%M')" data/sky/lightpollution.json

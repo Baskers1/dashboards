@@ -272,6 +272,15 @@ check `forecastFor` before showing it. `python3 tools/test_fetch_aurora.py` cove
 Checked 6 Dec 2026 against the live file: the nearest cell with any chance was at 65°N, about 950 km from
 Dundee but at a longitude with 0%, so every town read 0/0 on a quiet morning.
 
+`data/sky/lightpollution.json` (under 1 KB) holds each sky town's light pollution from lightpollutionmap.info's
+World Atlas 2015 layer (`wa_2015`, Falchi et al. 2016): the artificial sky brightness in mcd/m2, its ratio to the natural
+sky, the total in mag/arcsec2 (the SQM unit; bigger is darker) and an approximate Bortle class worked out from that.
+`tools/fetch_lightpollution.py` writes it, run by hand only from `.github/workflows/lightpollution.yml` (the atlas does
+not change; re-run after adding a town). The key is the repository secret `LPM_API_KEY`, granted by Jurij Stare on
+4 Dec 2026 for this cached, credited use; the script never prints it. Credit on the page: "Jurij Stare,
+www.lightpollutionmap.info". All towns or nothing: a failed run keeps the previous file.
+`python3 tools/test_fetch_lightpollution.py` covers it and runs in CI.
+
 `data/orbit.json` feeds the ISS tab: the ISS orbit data (TLE, from CelesTrak, refetched every 6 hours), the
 ground track from 45 minutes ago to 100 minutes ahead, visible passes for each place in `tools/places.json`
 over the next 10 days, and the crew (corquaid's community-kept list, every 12 hours). It also keeps Tiangong's
