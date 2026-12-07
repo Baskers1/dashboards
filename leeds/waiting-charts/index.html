@@ -1,0 +1,546 @@
+<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-XQTJSxRzqfaHrYnvxzsjFwv8mBGDOiUfScomY8vVybs=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-tAPAqPkYfZTrzq/AdsqdLmbzHPyvIviHVM80Ddg6oz4=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
+var SCHEME=/^\s*([a-z][a-z0-9+.\-]*):/i,HREF={http:1,https:1,mailto:1,tel:1},SRC={http:1,https:1,blob:1};
+function okUrl(v,isSrc){var c=String(v).replace(/[\u0000- ]/g,""),m=SCHEME.exec(c);if(!m)return true;var s=m[1].toLowerCase();
+if(isSrc&&s==="data")return /^data:image\//i.test(c);return !!(isSrc?SRC:HREF)[s];}
+function fixOne(n){if(n.nodeType!==1)return;var a=n.attributes;
+for(var j=a.length-1;j>=0;j--){var k=a[j].name.toLowerCase(),v=a[j].value;
+if(k.slice(0,2)==="on"){if(!(k==="onerror"&&v==="this.remove()"))n.removeAttribute(a[j].name);}
+else if((k==="href"||k==="xlink:href"||k==="action"||k==="formaction")&&!okUrl(v,false))n.removeAttribute(a[j].name);
+else if((k==="src"||k==="srcset"||k==="poster")&&!okUrl(v,true))n.removeAttribute(a[j].name);}
+if(n.tagName==="A"&&n.getAttribute("target")==="_blank"&&n.getAttribute("rel")!=="noopener noreferrer")n.setAttribute("rel","noopener noreferrer");}
+function fixTree(n){if(n.nodeType!==1)return;fixOne(n);var all=n.getElementsByTagName("*");for(var i=0;i<all.length;i++)fixOne(all[i]);}
+new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];if(m.type==="attributes")fixOne(m.target);
+else for(var j=0;j<m.addedNodes.length;j++)fixTree(m.addedNodes[j]);}}).observe(document.documentElement,{childList:true,subtree:true,attributes:true});
+})();</script><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>NHS Leeds Referrals and Waiting Times</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+[hidden]{display:none!important}
+html{font-size:100%}
+:root{
+  --bg:#f3f6f7; --surface:#ffffff; --surface2:#e9eff1; --line:#d3dde1; --grid:#e3eaed;
+  --ink:#13232b; --ink2:#4a5d66; --accent:#0a5c6e; --accent-ink:#ffffff; --other:#7d8f97; --track:#d6e4e8;
+  --good:#2b7a4b; --mid:#9a5f0e; --bad:#b03a3a;
+  --font:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+  --display:'Fraunces',Georgia,serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1a20; --surface:#152730; --surface2:#1c333d; --line:#2a444f; --grid:#223b45;
+    --ink:#e6eff2; --ink2:#9db3bc; --accent:#57b9cc; --accent-ink:#06222a; --other:#7f969f; --track:#2a4650;
+    --good:#5dc083; --mid:#e0a44f; --bad:#e2736f; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1a20; --surface:#152730; --surface2:#1c333d; --line:#2a444f; --grid:#223b45;
+  --ink:#e6eff2; --ink2:#9db3bc; --accent:#57b9cc; --accent-ink:#06222a; --other:#7f969f; --track:#2a4650;
+  --good:#5dc083; --mid:#e0a44f; --bad:#e2736f; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:0.875rem;line-height:1.45;margin:0;padding-inline:16px;padding-block:20px 40px}
+.wrap{max-width:1000px;margin:0 auto}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.4rem,3.5vw,1.75rem);margin:0 0 4px;letter-spacing:-.01em}
+h2{font-size:1.0625rem;margin:0 0 4px;font-weight:600}
+.sub{color:var(--ink2);margin:0 0 14px;max-width:70ch}
+a{color:var(--accent)}
+.filters{margin-top:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:16px}
+.lbl{display:block;font-size:0.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin-bottom:6px;font-weight:600}
+select{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:10px 12px}
+button{font:inherit;color:var(--accent);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:7px 12px;cursor:pointer}
+button:focus-visible,select:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:16px}
+.cardhead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.hint{color:var(--ink2);margin:0;font-size:0.8125rem;max-width:60ch}
+
+/* 1. the question and its answer */
+.hero .q{font-size:1.0625rem;color:var(--ink2);margin:0}
+.hero .big{font-size:clamp(2.4rem,8vw,3.5rem);font-weight:700;line-height:1.05;margin:4px 0 8px;letter-spacing:-.02em}
+.hero .say{font-size:1.125rem;margin:0 0 4px;max-width:60ch}
+.hero .say b{color:var(--accent)}
+.hero .fine{color:var(--ink2);margin:8px 0 0;max-width:62ch}
+
+/* 2. the race track: one row per provider on one shared week scale */
+.track{position:relative;padding:28px 0 4px}
+.trow{display:grid;grid-template-columns:minmax(100px,170px) 1fr;align-items:center;gap:10px;min-height:44px}
+.tname{font-weight:500;line-height:1.2}
+.tname .tag{display:block;font-size:0.75rem;font-weight:600;color:var(--accent)}
+.tname .tag.best{color:var(--ink2)}
+.lane{position:relative;height:44px}
+.lane::before{content:'';position:absolute;left:0;right:0;top:50%;border-top:1px solid var(--grid)}
+.dot{position:absolute;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:var(--other);box-shadow:0 0 0 2px var(--surface)}
+.dot.home{background:var(--accent);width:22px;height:22px;margin:-11px 0 0 -11px}
+.dot .dv{position:absolute;left:50%;bottom:calc(100% + 3px);transform:translateX(-50%);font-size:0.75rem;font-family:var(--mono);color:var(--ink);white-space:nowrap}
+.trow.nat .tname{color:var(--ink2);font-weight:400}
+.trow.nat .dot{background:var(--surface);box-shadow:inset 0 0 0 2px var(--other)}
+.overlay{position:absolute;inset:0;display:grid;grid-template-columns:minmax(100px,170px) 1fr;gap:10px;pointer-events:none}
+.overlay>div{position:relative}
+.std{position:absolute;top:0;bottom:0;border-left:2px dashed var(--ink2)}
+.std span{position:absolute;top:0;left:6px;font-size:0.75rem;color:var(--ink2);white-space:nowrap}
+.std.r span{left:auto;right:6px}
+/* the annotation: a bracket from the shortest wait to the home wait */
+.gaprow{display:grid;grid-template-columns:minmax(100px,170px) 1fr;gap:10px}
+.gap{position:relative;height:36px}
+.gap{margin-top:4px}.gap i{position:absolute;top:0;height:10px;border:2px solid var(--accent);border-bottom:0}
+.gap span{position:absolute;top:18px;font-size:0.8125rem;font-weight:600;color:var(--accent);white-space:nowrap;transform:translateX(-50%)}
+.ticks{position:relative;height:18px;font-size:0.75rem;color:var(--ink2);font-family:var(--mono)}
+.ticks>span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.ticks>span:first-child{transform:none}.ticks>span:last-child{transform:translateX(-100%)}.ticks span span{position:static;transform:none}
+.tip{position:fixed;z-index:5;background:var(--ink);color:var(--surface);font-size:0.8125rem;padding:6px 9px;border-radius:6px;pointer-events:none;max-width:260px}
+
+/* 3. one card per provider */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.pc{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px}
+.pc.home{border:2px solid var(--accent)}
+.pc h3{font-size:1rem;margin:0;font-weight:600}
+.pc .hm{display:inline-block;font-size:0.75rem;font-weight:600;color:var(--accent-ink);background:var(--accent);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+.pc .where{color:var(--ink2);font-size:0.8125rem;margin:2px 0 10px}
+.pc .wait{font-size:1.75rem;font-weight:700;margin:0;line-height:1.1}
+.pc .wait small{display:block;font-size:0.8125rem;font-weight:400;color:var(--ink2)}
+.ppl{display:flex;gap:3px;margin:12px 0 4px}
+.ppl svg{width:20px;height:24px}
+.ppl .on{fill:var(--accent)}.ppl .off{fill:var(--track)}
+.ppl-t{font-size:0.8125rem;margin:0 0 10px}
+.badges{list-style:none;margin:0;padding:10px 0 0;border-top:1px solid var(--line);display:grid;gap:6px;font-size:0.8125rem}
+.badges li{display:flex;gap:8px;align-items:flex-start}
+.badges .ic{flex:none;width:18px;height:18px;border-radius:50%;display:inline-grid;place-items:center;font-size:0.75rem;font-weight:700;color:var(--surface);margin-top:1px}
+.badges .good .ic{background:var(--good)}.badges .mid .ic{background:var(--mid)}.badges .bad .ic{background:var(--bad)}.badges .dist .ic{background:var(--ink2)}
+
+/* card extras: the year's trend and the CQC report card */
+.sec{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
+.sec h4{font-size:0.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin:0 0 6px;font-weight:600}
+.tr{display:flex;align-items:center;gap:10px;font-size:0.875rem}
+.tr .ar{flex:none;width:26px;height:26px;border-radius:50%;display:inline-grid;place-items:center;font-weight:700;color:var(--surface);font-size:0.875rem}
+.tr.good .ar{background:var(--good)}.tr.bad .ar{background:var(--bad)}.tr.same .ar{background:var(--ink2)}
+.tr small{display:block;color:var(--ink2);font-size:0.75rem}
+.spark{display:block;width:100%;height:34px;margin-top:6px}
+.spark polyline{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.spark circle{fill:var(--accent);stroke:var(--surface);stroke-width:2}
+.cqc .yr{font-size:0.8125rem;margin:0 0 6px}.cqc .yr b{font-size:1.125rem}
+.cqc .old{color:var(--mid);font-weight:600}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.chip{display:flex;gap:6px;align-items:center;font-size:0.75rem;padding:4px 6px;border-radius:6px;background:var(--surface2)}
+.chip.ov{grid-column:1/-1;font-size:0.8125rem;font-weight:600}
+.chip .ic{flex:none;width:18px;height:18px;border-radius:50%;display:inline-grid;place-items:center;font-size:0.75rem;font-weight:700;color:var(--surface)}
+.chip.good .ic{background:var(--good)}.chip.mid .ic{background:var(--mid)}.chip.bad .ic{background:var(--bad)}
+.chip{align-items:flex-start}.chip .q{display:block;color:var(--ink2);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+
+/* A&E: one row per provider, most seen within 4 hours first */
+.aegrid{display:grid;gap:4px;margin-top:10px}
+.aer{display:grid;grid-template-columns:minmax(110px,190px) auto 1fr;gap:6px 14px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.aer:last-child{border-bottom:0}
+.aer .nm{font-weight:500}.aer .nm .tag{display:block;font-size:0.75rem;font-weight:600;color:var(--accent)}
+.aer .ppl{margin:0}
+.aer .t{font-size:0.8125rem}
+.aer .t b{font-size:1rem}
+.aer .lw{display:block;color:var(--ink2)}
+@media (max-width:560px){.aer{grid-template-columns:1fr}}
+
+.h3{font-size:0.9375rem;margin:16px 0 2px;font-weight:600}
+.card>h3,.cardhead h3{font-size:1.0625rem;margin:0 0 4px;font-weight:600}
+/* the guided journey: numbered steps, a step bar, a "next" link at the end of each step */
+.steps{position:sticky;top:0;z-index:4;background:var(--bg);padding:8px 0;margin:0 0 8px;border-bottom:1px solid var(--line)}
+.steps ol{list-style:none;margin:0;padding:0;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.steps a{display:flex;align-items:center;gap:6px;white-space:nowrap;text-decoration:none;color:var(--ink);font-size:0.8125rem;font-weight:500;padding:6px 10px 6px 6px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.steps a[aria-current="step"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.steps .n{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--surface2);color:var(--ink);font-size:0.75rem;font-weight:700}
+.steps a[aria-current="step"] .n{background:var(--accent-ink);color:var(--accent)}
+.step{padding-top:20px;scroll-margin-top:56px}
+.sh{display:flex;align-items:center;gap:10px;font-size:1.375rem;margin:0 0 4px;font-weight:700}
+.sh .num{display:inline-grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-size:1rem}
+.lead{color:var(--ink2);margin:0 0 14px;max-width:65ch;font-size:0.9375rem}
+.next{display:flex;justify-content:flex-end;margin:4px 0 0}
+.next a{font-weight:600;text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.qd>summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:600;color:var(--accent-ink);background:var(--accent);border-radius:999px;padding:9px 16px;margin-bottom:14px}
+.qd>summary::-webkit-details-marker{display:none}
+.qd>summary::before{content:'+';font-size:1.125rem;line-height:1}
+.qd[open]>summary::before{content:'\2212'}
+.qd .sm-close,.qd[open] .sm-open{display:none}.qd[open] .sm-close{display:inline}
+.qd>summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+/* 3. deaths gauge: one bar per provider, three zones from that provider's own limits, a needle at its value */
+.drow{display:grid;grid-template-columns:minmax(110px,190px) 1fr;gap:6px 14px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.drow:last-child{border-bottom:0}
+.drow .w{font-size:0.8125rem}.drow .w b{display:block;font-size:0.875rem}
+.gauge{position:relative;height:16px;border-radius:8px;overflow:visible;display:flex}
+.gauge i{display:block;height:100%}
+.gauge .zl{background:color-mix(in srgb,var(--good) 28%,var(--surface));border-radius:8px 0 0 8px}
+.gauge .zm{background:var(--surface2)}
+.gauge .zh{background:color-mix(in srgb,var(--bad) 28%,var(--surface));border-radius:0 8px 8px 0}
+.gauge .nd{position:absolute;top:-5px;width:4px;height:26px;margin-left:-2px;border-radius:2px;background:var(--ink);box-shadow:0 0 0 2px var(--surface)}
+.gauge .one{position:absolute;top:-3px;bottom:-3px;border-left:1px dashed var(--ink2)}
+.zkey{display:flex;flex-wrap:wrap;gap:14px;font-size:0.75rem;color:var(--ink2);margin-top:10px}
+.zkey i{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.zkey .zl{background:color-mix(in srgb,var(--good) 28%,var(--surface))}.zkey .zm{background:var(--surface2);box-shadow:inset 0 0 0 1px var(--line)}.zkey .zh{background:color-mix(in srgb,var(--bad) 28%,var(--surface))}
+/* 4. A&E calendar strip: one square per month, one hue light to dark */
+.cal{display:grid;grid-template-columns:minmax(110px,190px) 1fr;gap:6px 14px;align-items:center;padding:6px 0}
+.sq{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;max-width:420px}
+.sq span{aspect-ratio:1;border-radius:3px;min-width:14px}
+.cal .mo{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;max-width:420px;font-size:0.75rem;color:var(--ink2);text-align:center}
+.cal small{grid-column:2;font-size:0.75rem;color:var(--ink2)}
+/* 5. escalation ladder */
+.ladder{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px}
+.rung{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;border-radius:8px;padding:10px;background:var(--surface2)}
+.rung .lv{font-size:1.5rem;font-weight:700;text-align:center;line-height:1}
+.rung .lv small{display:block;font-size:0.75rem;font-weight:500;color:var(--ink2)}
+.rung h3{font-size:0.875rem;margin:0 0 4px}
+.rung.empty{opacity:.6}
+.rung ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.rung li{font-size:0.8125rem}.rung li b{font-weight:600}
+.rung.l4,.rung.l5{box-shadow:inset 4px 0 0 var(--bad)}.rung.l3,.rung.l2{box-shadow:inset 4px 0 0 var(--mid)}.rung.l1{box-shadow:inset 4px 0 0 var(--good)}
+/* 6. inspection timeline */
+.irow{display:grid;grid-template-columns:minmax(110px,190px) 1fr;gap:6px 14px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.irow .nm{font-size:0.8125rem;font-weight:500}.irow .nm small{display:block;color:var(--ink2);font-weight:400;font-size:0.75rem}
+.tl{position:relative;height:46px}
+.tl::before{content:'';position:absolute;left:0;right:0;top:20px;border-top:1px solid var(--grid)}
+.ev{position:absolute;top:20px;transform:translate(-50%,-50%);border-radius:50%;background:var(--accent);box-shadow:0 0 0 2px var(--surface);display:grid;place-items:center;color:var(--accent-ink);font-size:0.75rem;font-weight:700}
+.ev.mat{background:var(--other)}
+.tlax{position:relative;height:16px;font-size:0.75rem;color:var(--ink2);font-family:var(--mono)}
+.tlax span{position:absolute;transform:translateX(-50%)}
+@media (max-width:560px){.drow,.cal,.irow{grid-template-columns:1fr}.cal small{grid-column:1}}
+
+/* table view: the same numbers as text */
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line)}
+thead th{font-size:0.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);background:var(--surface2);font-weight:600}
+tbody th{font-weight:500}
+td.n{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+.notes{color:var(--ink2);margin-bottom:16px}
+.notes p{margin:0 0 10px;max-width:75ch}
+.notes dl{margin:8px 0 10px;max-width:75ch}.notes dt{font-weight:600;color:var(--ink)}.notes dd{margin:0 0 8px}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:560px){.trow,.overlay,.gaprow{grid-template-columns:92px 1fr}.card{padding:14px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="person" viewBox="0 0 20 24"><circle cx="10" cy="5" r="4.5"/><path d="M2 23v-6a8 8 0 0 1 16 0v6z"/></symbol></svg>
+<div class="wrap" data-kind="finder">
+  <h1>NHS Leeds Referrals and Waiting Times</h1>
+  <p class="sub" id="meta"></p>
+
+  <nav class="steps" aria-label="Steps through this page"><ol id="stepNav"></ol></nav>
+
+  <section class="step" id="s-wait" aria-labelledby="s-wait-h">
+    <h2 class="sh" id="s-wait-h"><span class="num" aria-hidden="true"></span><span>Where's the shortest wait?</span></h2>
+    <p class="lead">Choose a specialty. We'll show which nearby hospitals have the shortest waits.</p>
+    <div class="filters">
+      <div><label class="lbl" for="spec">Specialty</label><select id="spec"></select></div>
+      <div id="stageBox"><label class="lbl" for="stage">Waiting for</label><select id="stage"></select></div>
+    </div>
+    <div class="card hero" aria-live="polite" id="hero"></div>
+    <div class="card">
+      <div class="cardhead">
+        <div><h3 id="trackH">How long people have waited</h3><p class="hint" id="trackHint"></p></div>
+        <button type="button" id="tbtn" aria-pressed="false">Show as table</button>
+      </div>
+      <div id="trackBox"></div>
+      <div id="tableBox" hidden></div>
+    </div>
+  </section>
+
+  <section class="step" id="s-compare" aria-labelledby="s-compare-h">
+    <h2 class="sh" id="s-compare-h"><span class="num" aria-hidden="true"></span><span>Compare each one</span></h2>
+    <p class="lead">One card per hospital: its wait, whether that is getting better or worse, and anything worth knowing before a referral.</p>
+    <div class="grid" id="cards"></div>
+  </section>
+
+  <section class="step" id="s-urgent" aria-labelledby="s-urgent-h" hidden>
+    <h2 class="sh" id="s-urgent-h"><span class="num" aria-hidden="true"></span><span>If it's urgent: A&amp;E</span></h2>
+    <p class="lead" id="aeHint"></p>
+    <div class="card ae" id="aeBox" hidden>
+      <div class="aegrid" id="aeRows"></div>
+      <div id="aeCal" hidden><h3 class="h3">Month by month</h3><p class="hint">Each square is one month: darker means more people were dealt with within 4 hours.</p><div id="aeCalRows"></div></div>
+      <p class="hint" style="margin-top:10px">A&amp;E is not a referral waiting list, so it is measured differently: how many people were seen and then admitted, transferred or sent home within 4 hours of arriving.</p>
+    </div>
+  </section>
+
+  <section class="step" id="s-quality" aria-labelledby="s-quality-h" hidden>
+    <h2 class="sh" id="s-quality-h"><span class="num" aria-hidden="true"></span><span>Quality and safety</span></h2>
+    <p class="lead" id="qLead"></p>
+    <details class="qd" id="qDetails">
+      <summary><span class="sm-open">Show quality and safety</span><span class="sm-close">Hide quality and safety</span></summary>
+      <div class="card" id="dBox" hidden>
+        <h3 id="dH">Hospital deaths: more or fewer than expected?</h3>
+        <p class="hint" id="dHint"></p>
+        <div id="dRows"></div>
+        <div class="zkey" aria-hidden="true"><span><i class="zl"></i>Fewer than expected</span><span><i class="zm"></i>As expected</span><span><i class="zh"></i>More than expected</span></div>
+      </div>
+      <div class="card" id="eBox" hidden>
+        <h3 id="eH">How closely is each board being watched?</h3>
+        <p class="hint">The Welsh Government's escalation ladder. Level 1 is routine; level 5 is special measures. A board can be on more than one rung for different parts of its work.</p>
+        <ol class="ladder" id="eRows"></ol>
+      </div>
+      <div class="card" id="iBox" hidden>
+        <h3 id="iH">Inspections over time</h3>
+        <p class="hint" id="iHint"></p>
+        <div id="iRows"></div>
+      </div>
+    </details>
+  </section>
+
+  <section class="step" id="s-read" aria-labelledby="s-read-h">
+    <h2 class="sh" id="s-read-h"><span class="num" aria-hidden="true"></span><span>How to read this</span></h2>
+    <div class="notes card">
+      <dl>
+        <dt>"Half have waited longer than…"</dt>
+        <dd>Line up everyone on the waiting list by how long they have waited so far: this is the wait of the person in the middle (the median). It is not a promise of how long a new referral will take.</dd>
+        <dt id="tenT"></dt>
+        <dd>Out of every 10 people on the list, how many have waited no longer than the standard so far.</dd>
+        <dt>The ticks and warnings</dt>
+        <dd id="ckNote"></dd>
+      </dl>
+      <p>A shorter wait elsewhere is a reason to talk about choice with the patient, not a guarantee.</p>
+      <div id="siteNote"></div>
+      <p id="mainLink"></p>
+    </div>
+  </section>
+</div>
+<div class="tip" id="tip" hidden></div>
+<script>
+// source 68b98166b5bf
+var DATA_META={"region":"leeds","title":"Leeds","nation":"england","orgs":[{"id":"lth","name":"Leeds Teaching Hospitals","short":"Leeds","sites":"Leeds General Infirmary, St James's, Chapel Allerton, Seacroft, Wharfedale (Otley)","home":true,"code":"RR8"},{"id":"btf","name":"Bradford Teaching Hospitals","short":"Bradford","sites":"Bradford Royal Infirmary, St Luke's","dist":"about 10 miles from Leeds","code":"RAE"},{"id":"myt","name":"Mid Yorkshire Teaching","short":"Mid Yorkshire","sites":"Pinderfields (Wakefield), Pontefract, Dewsbury","dist":"about 10 miles from Leeds","code":"RXF"},{"id":"chf","name":"Calderdale and Huddersfield","short":"Calderdale & Huddersfield","sites":"Huddersfield Royal Infirmary, Calderdale Royal (Halifax)","dist":"about 15 to 20 miles from Leeds","code":"RWY"},{"id":"hdf","name":"Harrogate and District","short":"Harrogate","sites":"Harrogate District Hospital","dist":"about 15 miles from Leeds","code":"RCD"},{"id":"air","name":"Airedale","short":"Airedale","sites":"Airedale General, Steeton (near Keighley)","dist":"about 15 miles from Leeds","code":"RCF"}],"benchmark":{"id":"eng","code":"E92000001","name":"England"},"ons_area":"NHS West Yorkshire","comparator_ons_areas":["NHS Humber and North Yorkshire","England"],"langs":["en"],"standard":{"weeks":18,"target_pct":92},"intro":"Hospital waiting lists for referrals from Leeds, with neighbouring trusts you can refer to under Right to Choose. Filter by trust, care type and specialty.","site_note":"\u003cp>\u003cb>Site level.\u003c/b> NHS England publishes these figures per trust, not per hospital site or day surgery unit. Leeds Teaching Hospitals' figures cover Leeds General Infirmary, St James's, Chapel Allerton, Seacroft and Wharfedale together. Waits for an individual site need the trust's own booking data.\u003c/p>","data_through":"2026-09","fetched_at":"2026-12-04T09:21:35Z","sources_failed":[],"periods":{"rtt_england":"2026-09","ae_england":"2026-10","cqc":"https://www.cqc.org.uk/system/files/2026-12/01_December_2026_Latest_ratings.ods","shmi":"Jul25-Jun26","ons":"2025"},"waits_calculated":true,"main_url":"https://baskers1.github.io/dashboards/leeds/referral-waits/"};
+var DATA_FIND={"stages":[["all","Waiting list (referral to treatment)"]],"std_weeks":18,"rows":{"all":[["General Surgery","btf",9.9,34.5,393,68],["Urology","btf",13.0,32.4,1763,64],["Trauma and Orthopaedics","btf",13.6,40.1,1868,61],["Ear, Nose and Throat","btf",14.0,34.7,3460,61],["Ophthalmology","btf",9.7,26.6,2293,78],["Oral Surgery","btf",18.0,43.5,2091,50],["Plastic Surgery","btf",10.7,33.4,1029,70],["General Internal Medicine","btf",5.0,20.5,44,91],["Gastroenterology","btf",11.9,33.4,1279,68],["Cardiology","btf",11.5,26.1,904,70],["Dermatology","btf",4.9,21.4,1001,88],["Respiratory Medicine","btf",11.0,27.6,750,73],["Neurology","btf",19.0,42.4,1438,47],["Rheumatology","btf",8.0,22.8,603,86],["Elderly Medicine","btf",7.1,20.0,50,90],["Gynaecology","btf",9.4,29.1,2379,75],["General Surgery","hdf",9.6,29.9,2286,74],["Urology","hdf",8.4,31.9,1331,77],["Trauma and Orthopaedics","hdf",12.7,36.7,3603,64],["Ear, Nose and Throat","hdf",15.0,32.6,2953,58],["Ophthalmology","hdf",7.8,27.1,1789,80],["Oral Surgery","hdf",14.3,37.3,848,61],["General Internal Medicine","hdf",5.5,13.8,3,100],["Gastroenterology","hdf",10.2,24.7,1102,78],["Cardiology","hdf",12.4,30.0,1371,66],["Dermatology","hdf",5.9,17.2,1795,94],["Respiratory Medicine","hdf",4.7,14.9,271,96],["Neurology","hdf",17.0,42.1,1021,52],["Rheumatology","hdf",6.8,16.8,347,93],["Elderly Medicine","hdf",6.5,16.0,100,94],["Gynaecology","hdf",10.2,30.0,1654,73],["General Surgery","air",6.6,27.8,1714,83],["Urology","air",8.1,28.9,999,81],["Trauma and Orthopaedics","air",11.1,38.8,1470,71],["Ear, Nose and Throat","air",11.1,28.8,1174,72],["Ophthalmology","air",5.4,24.4,769,88],["Oral Surgery","air",12.3,35.4,475,68],["Plastic Surgery","air",6.0,18.2,72,92],["General Internal Medicine","air",10.5,19.4,7,86],["Gastroenterology","air",9.7,30.1,812,76],["Cardiology","air",10.7,28.5,1535,75],["Dermatology","air",5.0,12.6,36,100],["Respiratory Medicine","air",12.5,33.9,618,66],["Neurology","air",11.9,30.3,1061,73],["Rheumatology","air",9.9,25.2,364,80],["Elderly Medicine","air",6.6,16.6,55,98],["Gynaecology","air",12.6,36.0,1826,65],["General Surgery","lth",10.1,28.8,1796,77],["Urology","lth",12.7,31.2,4122,65],["Trauma and Orthopaedics","lth",15.9,50.8,6795,55],["Ear, Nose and Throat","lth",14.8,47.8,3277,56],["Ophthalmology","lth",7.7,24.1,4650,81],["Oral Surgery","lth",10.8,30.9,2125,73],["Neurosurgery","lth",11.1,47.3,579,64],["Plastic Surgery","lth",14.6,45.6,2684,58],["Cardiothoracic Surgery","lth",7.2,28.4,444,80],["General Internal Medicine","lth",1.8,3.8,105,100],["Gastroenterology","lth",7.9,33.0,2888,75],["Cardiology","lth",4.7,14.4,3162,96],["Dermatology","lth",10.7,33.0,5561,69],["Respiratory Medicine","lth",4.6,15.6,715,94],["Neurology","lth",12.7,29.4,3101,67],["Rheumatology","lth",13.6,33.8,2190,61],["Elderly Medicine","lth",4.5,10.9,53,96],["Gynaecology","lth",14.2,42.0,10149,58],["General Surgery","chf",9.7,31.2,5526,73],["Urology","chf",9.6,28.7,1756,77],["Trauma and Orthopaedics","chf",10.7,29.7,2537,71],["Ear, Nose and Throat","chf",13.6,35.6,5293,64],["Ophthalmology","chf",7.4,23.6,2447,83],["Oral Surgery","chf",12.8,35.9,1499,64],["Plastic Surgery","chf",13.8,37.2,611,59],["General Internal Medicine","chf",11.7,17.2,140,94],["Gastroenterology","chf",8.8,27.9,2257,79],["Cardiology","chf",9.0,23.9,1789,82],["Dermatology","chf",7.2,20.5,1964,89],["Respiratory Medicine","chf",8.5,23.0,928,87],["Neurology","chf",6.6,19.6,689,88],["Rheumatology","chf",10.9,26.8,1055,76],["Elderly Medicine","chf",10.4,23.3,209,80],["Gynaecology","chf",9.9,33.4,3024,73],["General Surgery","myt",12.7,34.6,1830,67],["Urology","myt",10.8,33.2,3467,68],["Trauma and Orthopaedics","myt",15.2,44.0,5314,57],["Ear, Nose and Throat","myt",15.4,38.1,7339,56],["Ophthalmology","myt",12.2,33.7,5078,66],["Oral Surgery","myt",12.0,33.8,3662,68],["Plastic Surgery","myt",9.5,30.7,1943,76],["General Internal Medicine","myt",2.0,5.1,36,100],["Gastroenterology","myt",6.9,31.9,3206,79],["Cardiology","myt",6.0,19.6,836,89],["Dermatology","myt",6.2,21.9,1676,86],["Respiratory Medicine","myt",9.5,26.9,1417,76],["Neurology","myt",16.5,42.2,2458,54],["Rheumatology","myt",7.8,27.0,654,78],["Elderly Medicine","myt",11.9,40.1,534,65],["Gynaecology","myt",15.7,42.5,6390,56]]},"checks":{"lth":[["Hospital deaths as expected (SHMI 1.14)","good"]],"btf":[["Hospital deaths as expected (SHMI 1.16)","good"]],"myt":[["Hospital deaths as expected (SHMI 1.12)","good"]],"chf":[["More hospital deaths than expected (SHMI 1.18)","bad"]],"hdf":[["Hospital deaths as expected (SHMI 1.01)","good"]],"air":[["Hospital deaths as expected (SHMI 0.93)","good"]]},"ae":{"month":"2026-10","long":"waited over 12 hours after the decision to admit them","rows":[["lth",75.5,718],["btf",82.8,204],["myt",69.2,475],["chf",82.9,138],["hdf",65.7,48],["air",48.6,103]]},"trend":{"btf":{"General Surgery":[["2025-10",12.5],["2025-11",13.0],["2025-12",10.8],["2026-01",10.6],["2026-02",11.1],["2026-03",10.0],["2026-04",12.9],["2026-05",14.4],["2026-06",15.5],["2026-07",14.5],["2026-08",14.6],["2026-09",9.9]],"Urology":[["2025-10",11.5],["2025-11",12.2],["2025-12",12.5],["2026-01",13.7],["2026-02",12.9],["2026-03",12.5],["2026-04",13.4],["2026-05",14.2],["2026-06",13.9],["2026-07",12.5],["2026-08",13.1],["2026-09",13.0]],"Trauma and Orthopaedics":[["2025-10",17.0],["2025-11",16.4],["2025-12",16.7],["2026-01",17.5],["2026-02",18.2],["2026-03",18.2],["2026-04",18.1],["2026-05",16.8],["2026-06",16.1],["2026-07",15.3],["2026-08",14.7],["2026-09",13.6]],"Ear, Nose and Throat":[["2025-10",16.1],["2025-11",15.8],["2025-12",15.5],["2026-01",14.8],["2026-02",13.8],["2026-03",14.0],["2026-04",13.5],["2026-05",13.2],["2026-06",12.8],["2026-07",13.5],["2026-08",14.2],["2026-09",14.0]],"Ophthalmology":[["2025-10",11.5],["2025-11",11.0],["2025-12",10.9],["2026-01",11.4],["2026-02",10.8],["2026-03",9.3],["2026-04",9.8],["2026-05",10.3],["2026-06",9.5],["2026-07",9.4],["2026-08",10.0],["2026-09",9.7]],"Oral Surgery":[["2025-10",17.1],["2025-11",17.1],["2025-12",17.1],["2026-01",17.8],["2026-02",18.2],["2026-03",18.0],["2026-04",18.0],["2026-05",17.6],["2026-06",16.3],["2026-07",17.1],["2026-08",17.3],["2026-09",18.0]],"Plastic Surgery":[["2025-10",17.3],["2025-11",19.1],["2025-12",18.5],["2026-01",19.1],["2026-02",19.7],["2026-03",18.1],["2026-04",15.4],["2026-05",14.3],["2026-06",14.0],["2026-07",14.1],["2026-08",12.4],["2026-09",10.7]],"General Internal Medicine":[["2025-10",11.5],["2025-11",8.5],["2025-12",6.0],["2026-01",6.0],["2026-02",3.3],["2026-03",2.6],["2026-04",2.2],["2026-05",5.2],["2026-06",2.9],["2026-07",6.5],["2026-08",3.5],["2026-09",5.0]],"Gastroenterology":[["2025-10",9.9],["2025-11",10.4],["2025-12",11.1],["2026-01",11.9],["2026-02",10.8],["2026-03",9.5],["2026-04",8.5],["2026-05",10.2],["2026-06",10.0],["2026-07",10.8],["2026-08",11.1],["2026-09",11.9]],"Cardiology":[["2025-10",10.8],["2025-11",10.9],["2025-12",10.8],["2026-01",10.4],["2026-02",9.2],["2026-03",8.4],["2026-04",9.5],["2026-05",9.4],["2026-06",9.9],["2026-07",11.1],["2026-08",12.2],["2026-09",11.5]],"Dermatology":[["2025-10",6.3],["2025-11",6.2],["2025-12",6.7],["2026-01",3.8],["2026-02",4.1],["2026-03",3.8],["2026-04",4.3],["2026-05",3.7],["2026-06",3.9],["2026-07",4.6],["2026-08",4.2],["2026-09",4.9]],"Respiratory Medicine":[["2025-10",18.9],["2025-11",19.6],["2025-12",19.6],["2026-01",19.5],["2026-02",18.0],["2026-03",14.7],["2026-04",12.7],["2026-05",11.8],["2026-06",11.8],["2026-07",10.3],["2026-08",10.8],["2026-09",11.0]],"Neurology":[["2025-10",15.6],["2025-11",16.3],["2025-12",17.6],["2026-01",18.2],["2026-02",18.2],["2026-03",16.7],["2026-04",14.4],["2026-05",15.9],["2026-06",16.4],["2026-07",17.8],["2026-08",18.8],["2026-09",19.0]],"Rheumatology":[["2025-10",8.3],["2025-11",8.2],["2025-12",9.2],["2026-01",9.2],["2026-02",7.7],["2026-03",6.4],["2026-04",6.3],["2026-05",7.2],["2026-06",7.3],["2026-07",7.3],["2026-08",7.6],["2026-09",8.0]],"Elderly Medicine":[["2025-10",3.6],["2025-11",5.0],["2025-12",4.9],["2026-01",2.9],["2026-02",2.5],["2026-03",3.6],["2026-04",4.8],["2026-05",4.3],["2026-06",4.6],["2026-07",5.0],["2026-08",5.2],["2026-09",7.1]],"Gynaecology":[["2025-10",8.7],["2025-11",9.6],["2025-12",10.1],["2026-01",10.2],["2026-02",10.4],["2026-03",9.7],["2026-04",10.1],["2026-05",11.3],["2026-06",10.8],["2026-07",10.9],["2026-08",10.5],["2026-09",9.4]],"All":[["2025-10",12.4],["2025-11",12.2],["2025-12",12.7],["2026-01",12.9],["2026-02",12.6],["2026-03",11.1],["2026-04",11.3],["2026-05",11.6],["2026-06",10.9],["2026-07",11.3],["2026-08",11.4],["2026-09",11.3]]},"hdf":{"General Surgery":[["2025-10",11.0],["2025-11",10.9],["2025-12",12.3],["2026-01",11.0],["2026-02",10.0],["2026-03",9.1],["2026-04",9.7],["2026-05",10.2],["2026-06",9.7],["2026-07",10.3],["2026-08",10.5],["2026-09",9.6]],"Urology":[["2025-10",6.4],["2025-11",6.5],["2025-12",7.4],["2026-01",7.1],["2026-02",6.5],["2026-03",7.9],["2026-04",7.5],["2026-05",6.0],["2026-06",6.7],["2026-07",7.8],["2026-08",8.2],["2026-09",8.4]],"Trauma and Orthopaedics":[["2025-10",13.4],["2025-11",13.8],["2025-12",14.4],["2026-01",14.9],["2026-02",14.3],["2026-03",13.3],["2026-04",13.1],["2026-05",13.6],["2026-06",13.2],["2026-07",12.7],["2026-08",13.2],["2026-09",12.7]],"Ear, Nose and Throat":[["2025-10",10.3],["2025-11",10.9],["2025-12",11.2],["2026-01",11.0],["2026-02",11.1],["2026-03",10.1],["2026-04",11.0],["2026-05",11.5],["2026-06",11.9],["2026-07",13.4],["2026-08",15.4],["2026-09",15.0]],"Ophthalmology":[["2025-10",10.2],["2025-11",9.7],["2025-12",10.4],["2026-01",10.1],["2026-02",10.9],["2026-03",8.7],["2026-04",8.2],["2026-05",8.0],["2026-06",7.4],["2026-07",8.4],["2026-08",9.1],["2026-09",7.8]],"Oral Surgery":[["2025-10",11.0],["2025-11",11.5],["2025-12",10.6],["2026-01",10.7],["2026-02",10.3],["2026-03",9.9],["2026-04",11.8],["2026-05",12.9],["2026-06",11.5],["2026-07",12.3],["2026-08",13.6],["2026-09",14.3]],"Gastroenterology":[["2025-10",8.5],["2025-11",8.9],["2025-12",9.3],["2026-01",8.4],["2026-02",7.1],["2026-03",7.9],["2026-04",7.1],["2026-05",8.2],["2026-06",7.0],["2026-07",8.2],["2026-08",10.2],["2026-09",10.2]],"Cardiology":[["2025-10",8.7],["2025-11",9.7],["2025-12",11.2],["2026-01",11.3],["2026-02",11.1],["2026-03",9.1],["2026-04",9.7],["2026-05",11.4],["2026-06",13.5],["2026-07",12.6],["2026-08",12.5],["2026-09",12.4]],"Dermatology":[["2025-10",5.8],["2025-11",5.1],["2025-12",5.4],["2026-01",5.8],["2026-02",5.3],["2026-03",4.9],["2026-04",5.2],["2026-05",5.1],["2026-06",3.6],["2026-07",3.8],["2026-08",5.2],["2026-09",5.9]],"Respiratory Medicine":[["2025-10",6.8],["2025-11",8.0],["2025-12",7.7],["2026-01",6.8],["2026-02",5.9],["2026-03",6.7],["2026-04",7.1],["2026-05",5.9],["2026-06",7.8],["2026-07",6.8],["2026-08",4.3],["2026-09",4.7]],"Neurology":[["2025-10",12.2],["2025-11",13.9],["2025-12",14.7],["2026-01",16.2],["2026-02",16.6],["2026-03",16.0],["2026-04",14.7],["2026-05",15.1],["2026-06",14.9],["2026-07",15.7],["2026-08",17.6],["2026-09",17.0]],"Rheumatology":[["2025-10",6.7],["2025-11",5.5],["2025-12",5.5],["2026-01",5.6],["2026-02",4.8],["2026-03",5.5],["2026-04",5.8],["2026-05",5.7],["2026-06",6.3],["2026-07",5.6],["2026-08",6.5],["2026-09",6.8]],"Elderly Medicine":[["2025-10",3.1],["2025-11",3.2],["2025-12",3.6],["2026-01",4.4],["2026-02",5.8],["2026-03",7.9],["2026-04",8.8],["2026-05",8.7],["2026-06",6.3],["2026-07",4.9],["2026-08",5.2],["2026-09",6.5]],"Gynaecology":[["2025-10",9.2],["2025-11",9.7],["2025-12",10.2],["2026-01",9.3],["2026-02",8.7],["2026-03",8.5],["2026-04",8.6],["2026-05",8.7],["2026-06",8.7],["2026-07",8.0],["2026-08",9.1],["2026-09",10.2]],"All":[["2025-10",9.4],["2025-11",9.6],["2025-12",10.2],["2026-01",9.9],["2026-02",9.3],["2026-03",8.8],["2026-04",9.2],["2026-05",9.5],["2026-06",9.2],["2026-07",9.5],["2026-08",10.6],["2026-09",10.3]],"General Internal Medicine":[["2025-12",3.5],["2026-01",7.5],["2026-02",0.8],["2026-03",4.5],["2026-04",8.5],["2026-05",0.5],["2026-06",1.0],["2026-08",1.0],["2026-09",5.5]]},"air":{"General Surgery":[["2025-10",9.0],["2025-11",9.6],["2025-12",10.5],["2026-01",10.8],["2026-02",9.6],["2026-03",8.4],["2026-04",9.5],["2026-05",10.3],["2026-06",8.9],["2026-07",8.4],["2026-08",7.5],["2026-09",6.6]],"Urology":[["2025-10",7.1],["2025-11",7.5],["2025-12",7.3],["2026-01",6.0],["2026-02",7.8],["2026-03",8.3],["2026-04",9.2],["2026-05",10.1],["2026-06",9.1],["2026-07",8.0],["2026-08",8.1],["2026-09",8.1]],"Trauma and Orthopaedics":[["2025-10",13.0],["2025-11",12.8],["2025-12",13.3],["2026-01",13.4],["2026-02",13.5],["2026-03",11.7],["2026-04",12.8],["2026-05",13.2],["2026-06",11.8],["2026-07",10.4],["2026-08",10.5],["2026-09",11.1]],"Ear, Nose and Throat":[["2025-10",13.7],["2025-11",12.7],["2025-12",13.3],["2026-01",13.2],["2026-02",11.0],["2026-03",11.2],["2026-04",12.1],["2026-05",13.3],["2026-06",12.7],["2026-07",13.5],["2026-08",13.3],["2026-09",11.1]],"Ophthalmology":[["2025-10",7.3],["2025-11",6.9],["2025-12",7.4],["2026-01",7.9],["2026-02",7.9],["2026-03",6.9],["2026-04",6.7],["2026-05",8.0],["2026-06",7.8],["2026-07",5.8],["2026-08",5.9],["2026-09",5.4]],"Oral Surgery":[["2025-10",6.6],["2025-11",6.3],["2025-12",6.7],["2026-01",7.5],["2026-02",7.8],["2026-03",9.6],["2026-04",10.1],["2026-05",11.5],["2026-06",11.4],["2026-07",12.1],["2026-08",14.7],["2026-09",12.3]],"Plastic Surgery":[["2025-10",10.2],["2025-11",9.4],["2025-12",9.4],["2026-01",9.6],["2026-02",7.5],["2026-03",7.3],["2026-04",5.9],["2026-05",4.8],["2026-06",4.1],["2026-07",6.1],["2026-08",6.7],["2026-09",6.0]],"General Internal Medicine":[["2025-10",19.0],["2025-11",24.0],["2025-12",31.5],["2026-01",10.5],["2026-02",4.0],["2026-03",7.5],["2026-04",3.0],["2026-05",2.8],["2026-06",5.0],["2026-07",10.5],["2026-08",12.8],["2026-09",10.5]],"Gastroenterology":[["2025-10",10.9],["2025-11",10.6],["2025-12",10.1],["2026-01",10.4],["2026-02",11.4],["2026-03",8.5],["2026-04",8.8],["2026-05",10.1],["2026-06",9.8],["2026-07",8.5],["2026-08",9.9],["2026-09",9.7]],"Cardiology":[["2025-10",8.8],["2025-11",9.2],["2025-12",9.8],["2026-01",9.6],["2026-02",9.6],["2026-03",9.2],["2026-04",10.3],["2026-05",10.3],["2026-06",9.5],["2026-07",10.1],["2026-08",11.7],["2026-09",10.7]],"Dermatology":[["2025-10",2.0],["2025-11",3.0],["2025-12",3.5],["2026-01",1.9],["2026-02",2.6],["2026-03",2.7],["2026-04",2.5],["2026-05",4.3],["2026-06",3.0],["2026-07",4.5],["2026-08",6.4],["2026-09",5.0]],"Respiratory Medicine":[["2025-10",6.2],["2025-11",7.4],["2025-12",9.4],["2026-01",9.3],["2026-02",9.6],["2026-03",9.5],["2026-04",11.9],["2026-05",11.9],["2026-06",11.5],["2026-07",12.1],["2026-08",14.5],["2026-09",12.5]],"Neurology":[["2025-10",10.2],["2025-11",10.4],["2025-12",10.0],["2026-01",10.2],["2026-02",8.7],["2026-03",9.4],["2026-04",10.9],["2026-05",12.1],["2026-06",11.8],["2026-07",10.8],["2026-08",10.7],["2026-09",11.9]],"Rheumatology":[["2025-10",8.2],["2025-11",8.1],["2025-12",9.4],["2026-01",9.2],["2026-02",10.1],["2026-03",8.7],["2026-04",10.4],["2026-05",11.5],["2026-06",9.9],["2026-07",8.7],["2026-08",8.6],["2026-09",9.9]],"Elderly Medicine":[["2025-10",4.8],["2025-11",7.6],["2025-12",11.0],["2026-01",12.1],["2026-02",9.3],["2026-03",9.0],["2026-04",7.5],["2026-05",5.5],["2026-06",5.5],["2026-07",8.0],["2026-08",6.8],["2026-09",6.6]],"Gynaecology":[["2025-10",17.1],["2025-11",16.9],["2025-12",16.4],["2026-01",15.6],["2026-02",14.2],["2026-03",13.8],["2026-04",13.4],["2026-05",14.8],["2026-06",14.3],["2026-07",13.5],["2026-08",14.6],["2026-09",12.6]],"All":[["2025-10",10.3],["2025-11",9.9],["2025-12",10.3],["2026-01",10.6],["2026-02",10.1],["2026-03",9.2],["2026-04",10.2],["2026-05",11.0],["2026-06",10.3],["2026-07",10.0],["2026-08",10.4],["2026-09",9.9]]},"lth":{"General Surgery":[["2025-10",7.6],["2025-11",8.2],["2025-12",9.7],["2026-01",10.5],["2026-02",9.0],["2026-03",8.8],["2026-04",9.2],["2026-05",9.4],["2026-06",8.5],["2026-07",8.7],["2026-08",9.6],["2026-09",10.1]],"Urology":[["2025-10",8.9],["2025-11",9.3],["2025-12",10.0],["2026-01",11.1],["2026-02",11.6],["2026-03",10.7],["2026-04",11.3],["2026-05",11.5],["2026-06",11.4],["2026-07",11.2],["2026-08",11.5],["2026-09",12.7]],"Trauma and Orthopaedics":[["2025-10",17.1],["2025-11",16.1],["2025-12",15.7],["2026-01",16.1],["2026-02",15.1],["2026-03",15.2],["2026-04",14.7],["2026-05",15.4],["2026-06",15.3],["2026-07",14.9],["2026-08",15.6],["2026-09",15.9]],"Ear, Nose and Throat":[["2025-10",20.1],["2025-11",20.1],["2025-12",19.9],["2026-01",19.9],["2026-02",19.4],["2026-03",20.2],["2026-04",20.2],["2026-05",17.4],["2026-06",15.3],["2026-07",14.2],["2026-08",15.1],["2026-09",14.8]],"Ophthalmology":[["2025-10",8.1],["2025-11",8.0],["2025-12",8.7],["2026-01",8.9],["2026-02",7.1],["2026-03",6.8],["2026-04",7.1],["2026-05",7.5],["2026-06",7.3],["2026-07",7.6],["2026-08",8.1],["2026-09",7.7]],"Oral Surgery":[["2025-10",11.0],["2025-11",9.7],["2025-12",10.8],["2026-01",11.4],["2026-02",11.7],["2026-03",10.8],["2026-04",11.2],["2026-05",11.1],["2026-06",10.4],["2026-07",10.1],["2026-08",10.7],["2026-09",10.8]],"Neurosurgery":[["2025-10",8.9],["2025-11",8.8],["2025-12",9.7],["2026-01",10.2],["2026-02",10.8],["2026-03",9.4],["2026-04",9.5],["2026-05",10.2],["2026-06",10.7],["2026-07",11.1],["2026-08",11.1],["2026-09",11.1]],"Plastic Surgery":[["2025-10",15.5],["2025-11",15.3],["2025-12",16.5],["2026-01",16.9],["2026-02",17.3],["2026-03",16.8],["2026-04",13.3],["2026-05",13.6],["2026-06",14.2],["2026-07",13.9],["2026-08",14.0],["2026-09",14.6]],"Cardiothoracic Surgery":[["2025-10",8.1],["2025-11",7.3],["2025-12",7.6],["2026-01",8.3],["2026-02",7.6],["2026-03",7.3],["2026-04",7.3],["2026-05",7.8],["2026-06",7.4],["2026-07",8.6],["2026-08",7.7],["2026-09",7.2]],"General Internal Medicine":[["2025-10",1.1],["2025-11",1.3],["2025-12",1.6],["2026-01",1.3],["2026-02",0.9],["2026-03",1.1],["2026-04",1.4],["2026-05",1.0],["2026-06",0.9],["2026-07",1.1],["2026-08",1.9],["2026-09",1.8]],"Gastroenterology":[["2025-10",6.9],["2025-11",7.4],["2025-12",7.4],["2026-01",8.7],["2026-02",8.1],["2026-03",7.8],["2026-04",8.3],["2026-05",9.1],["2026-06",8.6],["2026-07",7.9],["2026-08",7.8],["2026-09",7.9]],"Cardiology":[["2025-10",4.8],["2025-11",4.8],["2025-12",5.6],["2026-01",5.0],["2026-02",4.7],["2026-03",4.4],["2026-04",5.2],["2026-05",4.8],["2026-06",4.4],["2026-07",4.9],["2026-08",4.9],["2026-09",4.7]],"Dermatology":[["2025-10",12.9],["2025-11",13.0],["2025-12",14.6],["2026-01",15.2],["2026-02",14.7],["2026-03",12.2],["2026-04",12.0],["2026-05",11.9],["2026-06",11.0],["2026-07",10.4],["2026-08",9.9],["2026-09",10.7]],"Respiratory Medicine":[["2025-10",11.5],["2025-11",10.1],["2025-12",10.4],["2026-01",9.6],["2026-02",7.8],["2026-03",7.3],["2026-04",7.7],["2026-05",6.6],["2026-06",5.0],["2026-07",4.6],["2026-08",4.9],["2026-09",4.6]],"Neurology":[["2025-10",11.2],["2025-11",10.7],["2025-12",11.1],["2026-01",11.7],["2026-02",11.7],["2026-03",9.9],["2026-04",10.4],["2026-05",11.5],["2026-06",11.1],["2026-07",11.4],["2026-08",12.2],["2026-09",12.7]],"Rheumatology":[["2025-10",12.1],["2025-11",11.8],["2025-12",12.7],["2026-01",13.2],["2026-02",12.4],["2026-03",10.8],["2026-04",11.7],["2026-05",12.8],["2026-06",13.7],["2026-07",13.3],["2026-08",13.1],["2026-09",13.6]],"Elderly Medicine":[["2025-10",3.4],["2025-11",3.6],["2025-12",4.0],["2026-01",2.6],["2026-02",3.8],["2026-03",4.2],["2026-04",3.6],["2026-05",4.2],["2026-06",3.8],["2026-07",5.4],["2026-08",4.4],["2026-09",4.5]],"Gynaecology":[["2025-10",14.9],["2025-11",14.6],["2025-12",14.9],["2026-01",14.8],["2026-02",13.4],["2026-03",11.3],["2026-04",12.2],["2026-05",12.7],["2026-06",13.2],["2026-07",13.3],["2026-08",13.8],["2026-09",14.2]],"All":[["2025-10",11.2],["2025-11",10.9],["2025-12",11.5],["2026-01",11.9],["2026-02",11.5],["2026-03",10.1],["2026-04",10.5],["2026-05",11.0],["2026-06",10.6],["2026-07",10.7],["2026-08",11.0],["2026-09",11.4]]},"chf":{"General Surgery":[["2025-10",8.5],["2025-11",9.0],["2025-12",9.5],["2026-01",9.7],["2026-02",9.3],["2026-03",8.6],["2026-04",9.4],["2026-05",9.8],["2026-06",9.2],["2026-07",8.9],["2026-08",9.5],["2026-09",9.7]],"Urology":[["2025-10",8.3],["2025-11",8.3],["2025-12",8.7],["2026-01",8.7],["2026-02",7.6],["2026-03",8.3],["2026-04",8.9],["2026-05",9.7],["2026-06",9.5],["2026-07",8.3],["2026-08",9.1],["2026-09",9.6]],"Trauma and Orthopaedics":[["2025-10",9.4],["2025-11",9.1],["2025-12",9.4],["2026-01",9.6],["2026-02",9.4],["2026-03",8.8],["2026-04",9.8],["2026-05",10.5],["2026-06",9.7],["2026-07",11.2],["2026-08",11.1],["2026-09",10.7]],"Ear, Nose and Throat":[["2025-10",18.0],["2025-11",16.8],["2025-12",15.3],["2026-01",14.9],["2026-02",14.7],["2026-03",14.5],["2026-04",13.9],["2026-05",14.2],["2026-06",13.4],["2026-07",13.3],["2026-08",13.9],["2026-09",13.6]],"Ophthalmology":[["2025-10",5.5],["2025-11",5.8],["2025-12",7.0],["2026-01",6.8],["2026-02",5.5],["2026-03",5.6],["2026-04",6.0],["2026-05",6.5],["2026-06",6.2],["2026-07",6.4],["2026-08",6.4],["2026-09",7.4]],"Oral Surgery":[["2025-10",17.1],["2025-11",15.9],["2025-12",15.7],["2026-01",16.6],["2026-02",16.4],["2026-03",16.3],["2026-04",15.6],["2026-05",15.7],["2026-06",14.0],["2026-07",14.2],["2026-08",13.8],["2026-09",12.8]],"Plastic Surgery":[["2025-10",15.4],["2025-11",15.7],["2025-12",14.6],["2026-01",15.4],["2026-02",16.5],["2026-03",16.1],["2026-04",14.3],["2026-05",14.7],["2026-06",15.0],["2026-07",12.2],["2026-08",12.7],["2026-09",13.8]],"General Internal Medicine":[["2025-10",10.2],["2025-11",8.2],["2025-12",7.4],["2026-01",10.3],["2026-02",12.3],["2026-03",9.6],["2026-04",9.7],["2026-05",10.2],["2026-06",8.1],["2026-07",6.4],["2026-08",8.5],["2026-09",11.7]],"Gastroenterology":[["2025-10",10.9],["2025-11",10.8],["2025-12",11.4],["2026-01",11.4],["2026-02",10.7],["2026-03",9.8],["2026-04",10.8],["2026-05",10.6],["2026-06",10.1],["2026-07",9.0],["2026-08",8.6],["2026-09",8.8]],"Cardiology":[["2025-10",10.1],["2025-11",9.3],["2025-12",10.3],["2026-01",10.4],["2026-02",9.1],["2026-03",7.9],["2026-04",8.8],["2026-05",9.4],["2026-06",9.0],["2026-07",8.6],["2026-08",9.3],["2026-09",9.0]],"Dermatology":[["2025-10",6.9],["2025-11",6.0],["2025-12",6.5],["2026-01",7.1],["2026-02",6.4],["2026-03",5.2],["2026-04",5.6],["2026-05",5.8],["2026-06",4.8],["2026-07",5.5],["2026-08",6.4],["2026-09",7.2]],"Respiratory Medicine":[["2025-10",8.8],["2025-11",7.8],["2025-12",8.7],["2026-01",9.2],["2026-02",9.5],["2026-03",8.4],["2026-04",9.0],["2026-05",10.3],["2026-06",8.2],["2026-07",7.6],["2026-08",8.7],["2026-09",8.5]],"Neurology":[["2025-10",7.5],["2025-11",7.7],["2025-12",5.7],["2026-01",5.9],["2026-02",5.7],["2026-03",5.2],["2026-04",5.9],["2026-05",6.9],["2026-06",6.5],["2026-07",7.5],["2026-08",7.2],["2026-09",6.6]],"Rheumatology":[["2025-10",13.1],["2025-11",11.4],["2025-12",10.2],["2026-01",10.8],["2026-02",11.4],["2026-03",10.3],["2026-04",10.7],["2026-05",11.2],["2026-06",11.0],["2026-07",9.2],["2026-08",9.5],["2026-09",10.9]],"Elderly Medicine":[["2025-10",9.8],["2025-11",9.6],["2025-12",9.6],["2026-01",9.1],["2026-02",8.2],["2026-03",9.6],["2026-04",9.8],["2026-05",10.6],["2026-06",9.2],["2026-07",7.8],["2026-08",9.6],["2026-09",10.4]],"Gynaecology":[["2025-10",8.6],["2025-11",8.6],["2025-12",10.1],["2026-01",11.3],["2026-02",11.7],["2026-03",9.8],["2026-04",10.7],["2026-05",11.2],["2026-06",10.1],["2026-07",9.1],["2026-08",10.0],["2026-09",9.9]],"All":[["2025-10",10.4],["2025-11",9.7],["2025-12",10.1],["2026-01",10.4],["2026-02",10.3],["2026-03",9.2],["2026-04",9.8],["2026-05",10.4],["2026-06",9.4],["2026-07",9.2],["2026-08",9.6],["2026-09",9.8]]},"myt":{"General Surgery":[["2025-10",15.1],["2025-11",14.6],["2025-12",15.6],["2026-01",16.2],["2026-02",14.9],["2026-03",12.7],["2026-04",12.1],["2026-05",13.0],["2026-06",11.8],["2026-07",11.8],["2026-08",12.4],["2026-09",12.7]],"Urology":[["2025-10",12.4],["2025-11",11.8],["2025-12",11.5],["2026-01",11.5],["2026-02",11.3],["2026-03",9.9],["2026-04",10.3],["2026-05",11.4],["2026-06",11.0],["2026-07",10.9],["2026-08",11.0],["2026-09",10.8]],"Trauma and Orthopaedics":[["2025-10",16.7],["2025-11",17.6],["2025-12",17.8],["2026-01",18.2],["2026-02",18.1],["2026-03",16.5],["2026-04",16.3],["2026-05",16.8],["2026-06",16.4],["2026-07",15.4],["2026-08",15.7],["2026-09",15.2]],"Ear, Nose and Throat":[["2025-10",16.1],["2025-11",16.0],["2025-12",14.7],["2026-01",14.9],["2026-02",14.0],["2026-03",13.6],["2026-04",13.5],["2026-05",14.6],["2026-06",15.4],["2026-07",15.4],["2026-08",15.7],["2026-09",15.4]],"Ophthalmology":[["2025-10",13.5],["2025-11",13.3],["2025-12",14.5],["2026-01",13.0],["2026-02",11.7],["2026-03",9.4],["2026-04",10.4],["2026-05",11.9],["2026-06",11.5],["2026-07",11.2],["2026-08",11.8],["2026-09",12.2]],"Oral Surgery":[["2025-10",12.8],["2025-11",11.9],["2025-12",12.2],["2026-01",11.9],["2026-02",11.6],["2026-03",10.9],["2026-04",9.7],["2026-05",10.2],["2026-06",10.1],["2026-07",10.5],["2026-08",11.2],["2026-09",12.0]],"Plastic Surgery":[["2025-10",13.8],["2025-11",12.9],["2025-12",13.9],["2026-01",13.2],["2026-02",11.5],["2026-03",8.9],["2026-04",9.4],["2026-05",10.4],["2026-06",10.0],["2026-07",8.5],["2026-08",9.0],["2026-09",9.5]],"General Internal Medicine":[["2025-10",3.4],["2025-11",3.8],["2025-12",4.0],["2026-01",3.9],["2026-02",4.5],["2026-03",5.2],["2026-04",6.8],["2026-05",6.8],["2026-06",4.0],["2026-07",4.7],["2026-08",4.9],["2026-09",2.0]],"Gastroenterology":[["2025-10",6.6],["2025-11",6.6],["2025-12",8.9],["2026-01",8.3],["2026-02",8.7],["2026-03",7.2],["2026-04",7.8],["2026-05",9.4],["2026-06",8.8],["2026-07",6.3],["2026-08",6.7],["2026-09",6.9]],"Cardiology":[["2025-10",9.0],["2025-11",9.0],["2025-12",7.9],["2026-01",7.8],["2026-02",6.1],["2026-03",6.4],["2026-04",6.4],["2026-05",6.0],["2026-06",6.3],["2026-07",5.7],["2026-08",6.0],["2026-09",6.0]],"Dermatology":[["2025-10",4.2],["2025-11",3.8],["2025-12",5.1],["2026-01",3.6],["2026-02",3.9],["2026-03",4.6],["2026-04",5.0],["2026-05",4.9],["2026-06",4.8],["2026-07",5.8],["2026-08",5.8],["2026-09",6.2]],"Respiratory Medicine":[["2025-10",12.0],["2025-11",10.8],["2025-12",11.4],["2026-01",11.1],["2026-02",9.9],["2026-03",9.0],["2026-04",10.1],["2026-05",10.7],["2026-06",10.5],["2026-07",9.0],["2026-08",8.5],["2026-09",9.5]],"Neurology":[["2025-10",14.1],["2025-11",12.8],["2025-12",13.4],["2026-01",14.2],["2026-02",13.5],["2026-03",13.2],["2026-04",14.1],["2026-05",15.7],["2026-06",16.3],["2026-07",14.6],["2026-08",16.0],["2026-09",16.5]],"Rheumatology":[["2025-10",15.4],["2025-11",14.5],["2025-12",13.8],["2026-01",13.5],["2026-02",11.5],["2026-03",9.2],["2026-04",9.2],["2026-05",10.0],["2026-06",9.4],["2026-07",6.8],["2026-08",8.5],["2026-09",7.8]],"Elderly Medicine":[["2025-10",9.9],["2025-11",9.6],["2025-12",11.8],["2026-01",12.7],["2026-02",12.9],["2026-03",14.5],["2026-04",15.1],["2026-05",15.9],["2026-06",13.8],["2026-07",11.8],["2026-08",11.8],["2026-09",11.9]],"Gynaecology":[["2025-10",14.3],["2025-11",12.8],["2025-12",13.4],["2026-01",13.5],["2026-02",14.1],["2026-03",13.2],["2026-04",13.2],["2026-05",13.7],["2026-06",14.3],["2026-07",14.2],["2026-08",14.9],["2026-09",15.7]],"All":[["2025-10",13.3],["2025-11",12.8],["2025-12",13.3],["2026-01",13.1],["2026-02",12.5],["2026-03",10.8],["2026-04",11.3],["2026-05",12.2],["2026-06",11.9],["2026-07",11.5],["2026-08",11.7],["2026-09",12.1]]}},"trend_scope":null,"cqc":{"lth":["","","","","","Requires improvement","24 Mar 2025"],"btf":["","","","","","Good","7 Aug 2025"],"myt":["Requires improvement","Requires improvement","Good","Good","Requires improvement","Good","16 Nov 2022"],"chf":["","","","","","Good","5 Nov 2025"],"hdf":["Good","Requires improvement","Good","Outstanding","Good","Good","14 Mar 2019"],"air":["Requires improvement","Requires improvement","Good","Good","Good","Requires improvement","14 Mar 2019"]},"deaths":{"name":"SHMI","period":"Jul25-Jun26","word":"expected","rows":[["lth",1.1409,0.8597,1.1631],["btf",1.1571,0.8556,1.1687],["myt",1.1172,0.8586,1.1647],["chf",1.1791,0.8576,1.1661],["hdf",1.0107,0.8515,1.1744],["air",0.9332,0.8522,1.1735]]}};
+</script>
+<script>
+// The host stores pages without the <html> skeleton, so lang is set here (C6); cy.js switches it to cy and back.
+document.documentElement.lang='en-GB';
+var M=DATA_META,F=DATA_FIND;
+var MLONG=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function fmt(n){return n.toLocaleString('en-GB');}
+function ymL(s){return MLONG[+s.slice(5,7)-1]+' '+s.slice(0,4);}
+function wk(x){return x==null?'n/a':x.toFixed(1);}
+var NAT=M.nation==='england'?null:M.benchmark.id;
+var ORG={};M.orgs.forEach(function(o){ORG[o.id]=o;});ORG[M.benchmark.id]={id:M.benchmark.id,name:M.benchmark.name,short:M.benchmark.name,national:true};
+var WORD=M.nation==='england'?'trust':'board',STD=F.std_weeks;
+var ICON={good:'✓',mid:'!',bad:'!',dist:'→'};
+
+$('meta').textContent=M.data_through?'Data through '+ymL(M.data_through):'Data date not available';
+$('tenT').textContent='"How many in 10 within '+STD+' weeks"';
+$('ckNote').textContent=M.nation==='england'?'Each trust\'s ticks and warnings come from its CQC inspection rating and from its hospital death rate compared with what is expected for its patients (SHMI). A warning does not rule a trust out, but it is worth knowing before a referral.'
+  :M.nation==='scotland'?'Each board\'s tick or warning comes from its hospital death rate compared with what is predicted for its patients (HSMR), using approximate limits. It is a screening tool, not a measure of avoidable deaths.'
+  :'Each board\'s tick or warning comes from its highest Welsh Government escalation level. Level 1 is routine and 5 is special measures.';
+$('siteNote').innerHTML=M.site_note||'';
+if(M.main_url)$('mainLink').innerHTML='<span>Every specialty, trend and quality measure is on the</span> <a href="'+esc(M.main_url)+'" rel="noopener" target="_blank">full referral waits page</a>.';
+
+var st={stage:F.stages[0][0],spec:null,table:false};
+$('stage').innerHTML=F.stages.map(function(s){return '<option value="'+s[0]+'">'+esc(s[1])+'</option>';}).join('');
+$('stageBox').hidden=F.stages.length<2;
+
+function rows(){return F.rows[st.stage]||[];}
+// Care groups for the specialty list (names as each nation publishes them); anything not listed is Medical.
+var GROUPS=['Surgical','Medical',"Women's health","Children's",'Dental and oral','Therapies and diagnostics'];
+var GROUP_OF={'Gynaecology':"Women's health",'Paediatrics':"Children's",'Paediatric Neurology':"Children's",'Paediatric Surgery':"Children's",'Community Child Health':"Children's",
+  'Oral Surgery':'Dental and oral','Orthodontics':'Dental and oral','Restorative Dentistry':'Dental and oral','Paediatric Dentistry':'Dental and oral','Dental Medicine':'Dental and oral','Oral Medicine':'Dental and oral','Community Dental Practice':'Dental and oral',
+  'Allied Health Profession Services':'Therapies and diagnostics','Diagnostic Services':'Therapies and diagnostics','Audiological Medicine':'Therapies and diagnostics','Clinical Neurophysiology':'Therapies and diagnostics','Chemical Pathology':'Therapies and diagnostics','Clinical Radiology':'Therapies and diagnostics',
+  'Trauma and Orthopaedics':'Surgical','Ear, Nose and Throat':'Surgical','Ophthalmology':'Surgical','Urology':'Surgical','Anaesthetics':'Surgical'};
+function groupOf(s){return GROUP_OF[s]||(/Surgery/.test(s)?'Surgical':'Medical');}
+function fillSpec(){
+  var c={};rows().forEach(function(r){if(r[1]!==NAT&&r[2]!=null)c[r[0]]=(c[r[0]]||0)+1;});
+  var specs=Object.keys(c).sort();
+  if(!st.spec||!c[st.spec])st.spec=c['Trauma and Orthopaedics']?'Trauma and Orthopaedics':specs[0];
+  $('spec').innerHTML=GROUPS.map(function(g){
+    var in_g=specs.filter(function(s){return groupOf(s)===g;});
+    return in_g.length?'<optgroup label="'+esc(g)+'">'+in_g.map(function(s){return '<option value="'+esc(s)+'">'+esc(s)+'</option>';}).join('')+'</optgroup>':'';
+  }).join('');
+  $('spec').value=st.spec;
+}
+function people(pct){
+  var on=Math.round(pct/10),h='';
+  for(var i=0;i<10;i++)h+='<svg viewBox="0 0 20 24" class="'+(i<on?'on':'off')+'"><use href="#person"/></svg>';
+  return '<div class="ppl" aria-hidden="true">'+h+'</div><p class="ppl-t"><b>'+on+' in 10</b> <span>within '+STD+' weeks</span></p>';
+}
+function badges(o){
+  var li=(F.checks[o.id]||[]).map(function(x){return '<li class="'+x[1]+'"><span class="ic" aria-hidden="true">'+ICON[x[1]]+'</span><span>'+esc(x[0])+'</span></li>';});
+  if(o.dist)li.push('<li class="dist"><span class="ic" aria-hidden="true">'+ICON.dist+'</span><span>'+esc(o.dist)+'</span></li>');
+  return li.length?'<ul class="badges">'+li.join('')+'</ul>':'';
+}
+// 2a. over the last year: arrow + words + a small line (lower is better for a wait)
+function trendHTML(id){
+  var T=(F.trend||{})[id]||{},whole=!T[st.spec],pts=T[st.spec]||T.All;
+  if(!pts||pts.length<3)return '';
+  var a=pts[0],b=pts[pts.length-1],d=b[1]-a[1],cls=Math.abs(d)<0.5?'same':d<0?'good':'bad';
+  var words=cls==='same'?'<span>About the same as in</span> '+ymL(a[0])
+    :'<b>'+Math.abs(d).toFixed(1)+' weeks</b> '+(d<0?'<span>shorter than in</span>':'<span>longer than in</span>')+' '+ymL(a[0]);
+  var ys=pts.map(function(p){return p[1];}),lo=Math.min.apply(null,ys),hi=Math.max.apply(null,ys),W=200,H=34;
+  var xy=pts.map(function(p,i){return [(6+i*(W-12)/(pts.length-1)).toFixed(1),(H-6-(hi===lo?0.5:(p[1]-lo)/(hi-lo))*(H-12)).toFixed(1)];});
+  return '<div class="sec"><h4>Over the last year</h4><div class="tr '+cls+'"><span class="ar" aria-hidden="true">'+(cls==='same'?'\u2192':d<0?'\u2193':'\u2191')+'</span><span>'+words
+    +(whole?'<small>'+esc(F.trend_scope||'all specialties')+'</small>':'')+'</span></div>'
+    +'<svg class="spark" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" aria-hidden="true"><polyline points="'+xy.map(function(p){return p.join(',');}).join(' ')+'"/><circle r="4" cx="'+xy[xy.length-1][0]+'" cy="'+xy[xy.length-1][1]+'"/></svg></div>';
+}
+// 2b. CQC report card (England): overall plus the five questions, with the inspection year up front
+var CQ_LEVEL={'Outstanding':'good','Good':'good','Requires improvement':'mid','Inadequate':'bad'};
+var CQ_Q=['Safe','Effective','Caring','Responsive','Well-led'];
+function cqcHTML(id){
+  var c=(F.cqc||{})[id];if(!c)return '';
+  var yr=(c[6]||'').slice(-4),age=yr?new Date().getFullYear()-(+yr):0;
+  function chip(q,r,ov){var l=CQ_LEVEL[r]||'mid';return r?'<div class="chip '+l+(ov?' ov':'')+'"><span class="ic" aria-hidden="true">'+(l==='good'?'\u2713':'!')+'</span><span>'+(ov?'<span>Overall</span>: ':'<span class="q">'+q+'</span>')+'<span>'+esc(r)+'</span></span></div>':'';}
+  return '<div class="sec cqc"><h4>CQC report card</h4>'
+    +(yr?'<p class="yr"><span>Inspected</span> <b>'+yr+'</b>'+(age>=3?' <span class="old">· '+age+' <span>years ago</span></span>':'')+'</p>':'')
+    +'<div class="chips">'+(c[0]?chip('',c[0],true):'<div class="chip mid ov"><span class="ic" aria-hidden="true">!</span><span><span>Overall</span>: <span>no current rating</span></span></div>')+CQ_Q.map(function(q,i){return chip(q,c[i+1]);}).join('')+'</div></div>';
+}
+function render(){
+  var all=rows().filter(function(r){return r[0]===st.spec&&r[2]!=null;});
+  var list=all.filter(function(r){return r[1]!==NAT;}).sort(function(a,b){return a[2]-b[2];});
+  var nat=all.filter(function(r){return r[1]===NAT;})[0];
+  var best=list[0],home=list.filter(function(r){return ORG[r[1]].home;})[0];
+  var stage=F.stages.filter(function(s){return s[0]===st.stage;})[0][1];
+  var gap=best&&home&&home!==best?Math.round(home[2]-best[2]):0;
+
+  // 1. the question and its answer
+  var h='<p class="q">Where is the shortest wait for <span>'+esc(st.spec)+'</span>?</p>';
+  if(!best)h+='<p class="say">No '+WORD+' publishes a wait for this specialty.</p>';
+  else{
+    h+='<div class="big">'+esc(ORG[best[1]].short)+'</div>';
+    if(gap>=1)h+='<p class="say"><b>'+gap+' weeks sooner</b> <span>than</span> '+esc(ORG[home[1]].short)+'</p>';
+    else if(home&&home!==best)h+='<p class="say"><span>About the same as</span> '+esc(ORG[home[1]].short)+'</p>';
+    else if(home)h+='<p class="say"><span>Your home '+WORD+' already has the shortest wait.</span></p>';
+    h+='<p class="fine"><span>Half of patients at</span> '+esc(ORG[best[1]].short)+' <span>have waited under</span> '+wk(best[2])+' <span>weeks</span>'
+      +(home&&home!==best?'; <span>at</span> '+esc(ORG[home[1]].short)+', <span>half have waited over</span> '+wk(home[2])+' <span>weeks</span>':'')+'.</p>';
+  }
+  $('hero').innerHTML=h;
+
+  // 2. the race track
+  var show=list.concat(nat?[nat]:[]);
+  var max=Math.max(STD+2,Math.ceil(Math.max.apply(null,show.map(function(r){return r[2];}).concat([1]))/5)*5);
+  function x(v){return (100*v/max).toFixed(2)+'%';}
+  $('trackHint').innerHTML='<span>'+esc(stage)+'</span>. <span>Each dot marks the point by which half of that '+WORD+'\'s patients have waited. Further left is a shorter wait.</span>';
+  var t='<div class="track"><div class="overlay" aria-hidden="true"><div></div><div><div class="std'+(STD/max>0.5?' r':'')+'" style="left:'+x(STD)+'"><span>'+STD+'-week standard</span></div></div></div>';
+  t+=show.map(function(r){
+    var o=ORG[r[1]],lab=o.short+': half have waited over '+wk(r[2])+' weeks';
+    return '<div class="trow'+(o.national?' nat':'')+'"><div class="tname">'+esc(o.short)+(o.home?'<span class="tag">your home '+WORD+'</span>':'')+(r===best&&list.length>1?'<span class="tag best">shortest</span>':'')+'</div>'
+      +'<div class="lane"><span class="dot'+(o.home?' home':'')+'" style="left:'+x(r[2])+'" tabindex="0" role="img" aria-label="'+esc(lab)+'" data-tip="'+esc(lab)+'"><span class="dv" aria-hidden="true">'+wk(r[2])+'</span></span></div></div>';
+  }).join('');
+  t+='</div>';
+  var ticks=[];for(var v=0;v<=max;v+=5)ticks.push('<span style="left:'+x(v)+'">'+v+'</span>');
+  t+='<div class="gaprow" aria-hidden="true"><div></div><div class="ticks">'+ticks.join('')+'</div></div><p class="hint" style="text-align:right;max-width:none;margin-top:2px">weeks</p>';
+  if(gap>=1)t+='<div class="gaprow" aria-hidden="true"><div></div><div class="gap"><i style="left:'+x(best[2])+';width:calc('+x(home[2]-best[2])+')"></i><span style="left:'+x((best[2]+home[2])/2)+'">'+gap+' weeks sooner</span></div></div>';
+  $('trackBox').innerHTML=t;
+
+  $('tableBox').innerHTML='<div class="tw" tabindex="0" role="region" aria-label="Table view"><table><caption class="vh"><span>'+esc(st.spec)+'</span> · <span>'+esc(stage)+'</span></caption><thead><tr><th scope="col">'+(WORD==='trust'?'Trust':'Board')+'</th><th scope="col">Half have waited over (weeks)</th><th scope="col">Within '+STD+' weeks</th><th scope="col">Waiting</th></tr></thead><tbody>'
+    +show.map(function(r){var o=ORG[r[1]];return '<tr><th scope="row">'+esc(o.short)+'</th><td class="n">'+wk(r[2])+'</td><td class="n">'+r[5]+'%</td><td class="n">'+fmt(r[4])+'</td></tr>';}).join('')+'</tbody></table></div>';
+
+  // 3. a card per provider, shortest first
+  $('cards').innerHTML=list.map(function(r){
+    var o=ORG[r[1]];
+    return '<article class="pc'+(o.home?' home':'')+'"><h3>'+esc(o.short)+(o.home?'<span class="hm">home</span>':'')+'</h3><p class="where">'+esc(o.sites||'')+'</p>'
+      +'<p class="wait">'+wk(r[2])+' <span>weeks</span><small>half have waited longer than this</small></p>'+people(r[5])+trendHTML(o.id)+cqcHTML(o.id)+badges(o)+'</article>';
+  }).join('');
+}
+$('spec').addEventListener('change',function(){st.spec=this.value;render();});
+$('stage').addEventListener('change',function(){st.stage=this.value;fillSpec();render();});
+$('tbtn').addEventListener('click',function(){st.table=!st.table;this.setAttribute('aria-pressed',st.table);this.textContent=st.table?'Show as chart':'Show as table';$('trackBox').hidden=st.table;$('tableBox').hidden=!st.table;});
+// hover and keyboard-focus tooltip on the dots
+function tipOn(e){var d=e.target.closest&&e.target.closest('[data-tip]');if(!d)return;var tp=$('tip'),r=d.getBoundingClientRect();tp.textContent=d.getAttribute('aria-label')||d.getAttribute('data-tip');tp.hidden=false;
+  tp.style.left=Math.max(8,Math.min(window.innerWidth-tp.offsetWidth-8,r.left+r.width/2-tp.offsetWidth/2))+'px';tp.style.top=Math.max(8,r.top-tp.offsetHeight-26)+'px';}
+function tipOff(){$('tip').hidden=true;}
+document.addEventListener('mouseover',tipOn);document.addEventListener('focusin',tipOn);
+document.addEventListener('mouseout',tipOff);document.addEventListener('focusout',tipOff);
+function renderAE(){
+  var A=F.ae;if(!A||!A.rows.length)return;
+  $('aeBox').hidden=false;$('s-urgent').hidden=false;
+  $('aeHint').innerHTML=(A.month?'<span>'+esc(ymL(A.month))+'</span>. ':'')+'<span>Out of every 10 people arriving at A&E, how many were dealt with within 4 hours. Most first.</span>';
+  // the national figure is a comparison line, so it goes last rather than being ranked among the providers
+  var nat=function(r){return ORG[r[0]]&&ORG[r[0]].national?1:0;};
+  $('aeRows').innerHTML=A.rows.slice().sort(function(a,b){return nat(a)-nat(b)||b[1]-a[1];}).map(function(r){
+    var o=ORG[r[0]]||{short:r[0]},on=Math.round(r[1]/10),h='';
+    for(var i=0;i<10;i++)h+='<svg viewBox="0 0 20 24" class="'+(i<on?'on':'off')+'"><use href="#person"/></svg>';
+    return '<div class="aer"><div class="nm">'+esc(o.short)+(o.home?'<span class="tag">your home '+WORD+'</span>':'')+'</div>'
+      +'<div class="ppl" aria-hidden="true">'+h+'</div>'
+      +'<div class="t"><b>'+on+' in 10</b> <span>within 4 hours</span> ('+r[1].toFixed(0)+'%)'
+      +(r[2]!=null?'<span class="lw">'+fmt(r[2])+' <span>'+esc(A.long)+'</span></span>':'')
+      +(r[3]!=null?'<span class="lw"><span>Half had left A&E within</span> '+Math.floor(r[3]/60)+' <span>hr</span> '+(r[3]%60)+' <span>min</span></span>':'')+'</div></div>';
+  }).join('');
+}
+// 3. deaths gauge
+function renderDeaths(){
+  var D=F.deaths;if(!D||!D.rows.length)return;$('dBox').hidden=false;
+  $('dHint').textContent='Deaths in or soon after hospital compared with the number '+D.word+' for each '+WORD+'\'s patients ('+D.name+(D.period?', '+D.period:'')+'). The needle shows where each '+WORD+' sits; the dashed line is exactly as '+D.word+'. A higher figure is a prompt to look closer, not proof of poor care.';
+  var lo=Math.min.apply(null,D.rows.map(function(r){return Math.min(r[1],r[2]);}).concat([0.8])),hi=Math.max.apply(null,D.rows.map(function(r){return Math.max(r[1],r[3]);}).concat([1.2]));
+  lo=Math.floor(lo*20)/20;hi=Math.ceil(hi*20)/20;
+  function x(v){return 100*(v-lo)/(hi-lo);}
+  $('dRows').innerHTML=D.rows.slice().sort(function(a,b){return b[1]-a[1];}).map(function(r){
+    var o=ORG[r[0]]||{short:r[0]},z=r[1]>r[3]?['bad','More than '+D.word]:r[1]<r[2]?['good','Fewer than '+D.word]:['same','As '+D.word];
+    var lab=o.short+': '+z[1]+' ('+D.name+' '+r[1].toFixed(2)+')';
+    return '<div class="drow"><div class="w"><b>'+esc(o.short)+'</b><span>'+esc(z[1])+'</span> ('+r[1].toFixed(2)+')</div>'
+      +'<div class="gauge" role="img" aria-label="'+esc(lab)+'" tabindex="0" data-tip="'+esc(lab)+'"><i class="zl" style="width:'+x(r[2]).toFixed(1)+'%"></i><i class="zm" style="width:'+(x(r[3])-x(r[2])).toFixed(1)+'%"></i><i class="zh" style="flex:1"></i>'
+      +'<span class="one" style="left:'+x(1).toFixed(1)+'%"></span><span class="nd" style="left:'+x(r[1]).toFixed(1)+'%"></span></div></div>';
+  }).join('');
+}
+// 4. A&E month by month (Scotland)
+function renderAECal(){
+  var T=F.ae_trend;if(!T||!$('aeBox')||$('aeBox').hidden)return;$('aeCal').hidden=false;
+  var rows=Object.keys(T.rows).filter(function(k){return ORG[k];}),all=[];rows.forEach(function(k){all=all.concat(T.rows[k].filter(function(v){return v!=null;}));});
+  var lo=Math.min.apply(null,all),hi=Math.max.apply(null,all);
+  function shade(v){return 'color-mix(in srgb,var(--accent) '+Math.round(15+85*(v-lo)/((hi-lo)||1))+'%,var(--surface))';}
+  $('aeCalRows').innerHTML=rows.map(function(k){
+    var v=T.rows[k],o=ORG[k],ok=v.map(function(x,i){return [x,T.months[i]];}).filter(function(p){return p[0]!=null;});
+    var mn=ok.reduce(function(a,b){return b[0]<a[0]?b:a;}),mx=ok.reduce(function(a,b){return b[0]>a[0]?b:a;});
+    var sum=o.short+': lowest '+mn[0].toFixed(0)+'% ('+mn[1]+'), highest '+mx[0].toFixed(0)+'% ('+mx[1]+')';
+    return '<div class="cal"><div class="nm">'+esc(o.short)+(o.home?'<span class="tag" style="display:block;font-size:0.75rem;font-weight:600;color:var(--accent)">your home '+WORD+'</span>':'')+'</div>'
+      +'<div class="sq" role="img" aria-label="'+esc(sum)+'">'+v.map(function(x,i){return x==null?'<span></span>':'<span style="background:'+shade(x)+'" data-tip="'+esc(T.months[i]+': '+x.toFixed(0)+'% within 4 hours')+'"></span>';}).join('')+'</div>'
+      +'<small><span>Lowest</span> '+mn[0].toFixed(0)+'% ('+mn[1]+'), <span>highest</span> '+mx[0].toFixed(0)+'% ('+mx[1]+')</small></div>';
+  }).join('')+'<div class="cal" aria-hidden="true"><div></div><div class="mo">'+T.months.map(function(m){return '<span>'+m.slice(0,1)+'</span>';}).join('')+'</div></div>';
+}
+// 5. escalation ladder (Wales)
+function renderLadder(){
+  var E=F.esc;if(!E)return;$('eBox').hidden=false;
+  var NAMES={1:'Routine',2:'Area of concern',3:'Enhanced monitoring',4:'Targeted intervention',5:'Special measures'};
+  var on={};Object.keys(E).forEach(function(b){E[b].forEach(function(x){(on[x[0]]=on[x[0]]||[]).push([b,x[1]]);});});
+  $('eRows').innerHTML=[5,4,3,2,1].map(function(l){
+    var b=on[l]||[];
+    return '<li class="rung l'+l+(b.length?'':' empty')+'"><div class="lv">'+l+'<small>level</small></div><div><h3>'+NAMES[l]+'</h3>'
+      +(b.length?'<ul>'+b.map(function(x){var o=ORG[x[0]]||{short:x[0]};return '<li><b>'+esc(o.short)+(o.home?' (your home board)':'')+'</b>: '+esc(x[1])+'</li>';}).join('')+'</ul>':'<span class="hint">No boards</span>')+'</div></li>';
+  }).join('');
+}
+// 6. inspection timeline (Scotland HIS, Wales HIW)
+var MON={jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,oct:9,nov:10,dec:11};
+function when(s){var m=/([A-Za-z]{3})[A-Za-z]* (\d{4})/.exec(s||'');return m&&MON[m[1].toLowerCase()]!=null?+m[2]+MON[m[1].toLowerCase()]/12:null;}
+function renderInsp(){
+  var I=F.insp;if(!I||!I.length)return;$('iBox').hidden=false;
+  var scot=M.nation==='scotland',by={},order=[];
+  I.forEach(function(r){var k=r[0];if(!by[k]){by[k]={org:r[1],ev:[]};order.push(k);}
+    if(scot)by[k].ev.push({t:when(r[3]),n:r[7],label:r[2]+', '+r[3]+(r[7]!=null?': '+r[7]+' requirements':''),mat:/Maternity/.test(r[2])});
+    else{by[k].ev.push({t:when(r[4]),label:r[3]+', published '+r[4]});if(r[5])by[k].ev.push({t:when(r[6]),label:r[5]+', published '+r[6]});}});
+  var ts=[];order.forEach(function(k){by[k].ev.forEach(function(e){if(e.t!=null)ts.push(e.t);});});
+  var y0=Math.floor(Math.min.apply(null,ts)),y1=Math.ceil(Math.max.apply(null,ts.concat([new Date().getFullYear()+0.9])));
+  function x(t){return (100*(t-y0)/(y1-y0)).toFixed(1)+'%';}
+  $('iHint').textContent=scot?'Each dot is a Healthcare Improvement Scotland report. The number is how many things the hospital was told it must put right; bigger dots mean more. Teal dots are acute care, grey dots maternity.'
+    :'Each dot is a Healthcare Inspectorate Wales report (the two most recent for each hospital). Hover or tab to a dot for what was inspected.';
+  order.sort(function(a,b){var ha=ORG[by[a].org]&&ORG[by[a].org].home?0:1,hb=ORG[by[b].org]&&ORG[by[b].org].home?0:1;return ha-hb||a.localeCompare(b);});
+  var ax=[];for(var y=y0;y<=y1;y++)ax.push('<span style="left:'+x(y)+'">'+y+'</span>');
+  $('iRows').innerHTML=order.map(function(k){
+    var o=ORG[by[k].org]||{short:by[k].org};
+    var seen=[];by[k].ev.sort(function(a,b){return a.t-b.t;}).forEach(function(e){  // nudge reports from the same month apart
+      while(e.t!=null&&seen.some(function(t){return Math.abs(t-e.t)<0.18;}))e.t+=0.18;if(e.t!=null)seen.push(e.t);});
+    return '<div class="irow"><div class="nm">'+esc(k)+'<small>'+esc(o.short)+(o.home?' · your home '+WORD:'')+'</small></div><div class="tl">'
+      +by[k].ev.filter(function(e){return e.t!=null;}).map(function(e){var d=e.n!=null?Math.round(20+Math.min(e.n,30)*0.5):14;
+        return '<span class="ev'+(e.mat?' mat':'')+'" style="left:'+x(e.t)+';width:'+d+'px;height:'+d+'px" tabindex="0" role="img" aria-label="'+esc(e.label)+'" data-tip="'+esc(e.label)+'">'+(e.n!=null?e.n:'')+'</span>';}).join('')
+      +'</div></div>';
+  }).join('')+'<div class="irow" aria-hidden="true"><div></div><div class="tlax">'+ax.join('')+'</div></div>';
+}
+function journey(){
+  var q=[['dBox','hospital deaths compared with expected'],['eBox','how closely each board is being watched'],['iBox','inspections over time']].filter(function(x){return !$(x[0]).hidden;});
+  if(q.length){$('s-quality').hidden=false;$('qLead').innerHTML='<span>Extra context, if you want it:</span> '+q.map(function(x){return '<span>'+x[1]+'</span>';}).join(', ')+'.';}
+  var steps=[].slice.call(document.querySelectorAll('section.step')).filter(function(x){return !x.hidden;});
+  $('stepNav').innerHTML=steps.map(function(x,i){var t=x.querySelector('.sh span:last-child').textContent;
+    x.querySelector('.num').textContent=i+1;
+    return '<li><a href="#'+x.id+'"><span class="n" aria-hidden="true">'+(i+1)+'</span><span>'+esc(t)+'</span></a></li>';}).join('');
+  steps.forEach(function(x,i){var nx=steps[i+1];if(!nx)return;
+    var d=document.createElement('p');d.className='next';
+    d.innerHTML='<a href="#'+nx.id+'"><span>Next:</span> <span>'+esc(nx.querySelector('.sh span:last-child').textContent)+'</span> <span aria-hidden="true">\u2193</span></a>';x.appendChild(d);});
+  // the quality step's "next" opens it when that is where you are going
+  document.querySelectorAll('a[href="#s-quality"]').forEach(function(a){a.addEventListener('click',function(){$('qDetails').open=true;});});
+  // mark the step in view in the step bar
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;
+    document.querySelectorAll('#stepNav a').forEach(function(a){if(a.getAttribute('href')==='#'+e.target.id)a.setAttribute('aria-current','step');else a.removeAttribute('aria-current');});});},{rootMargin:'-40% 0px -55% 0px'});
+    steps.forEach(function(x){io.observe(x);});}
+}
+fillSpec();render();renderAE();renderDeaths();renderAECal();renderLadder();renderInsp();journey();
+</script>
+
+</body></html>
