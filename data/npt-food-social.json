@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,15 +27,15 @@
  },
  "posts_fetched": {
   "oldest": "2026-11-27",
-  "newest": "2026-12-07"
+  "newest": "2026-12-08"
  },
  "counts": {
   "api_responses": 723,
-  "posts_kept": 2549,
-  "comments_read": 637,
-  "food_and_drink_posts": 1694,
+  "posts_kept": 2553,
+  "comments_read": 647,
+  "food_and_drink_posts": 1697,
   "listing_rows": 284,
-  "listing_rows_forward": 44,
+  "listing_rows_forward": 43,
   "recurring_fixtures": 10,
   "venues_ranked": 59,
   "closed_venues": 2,
@@ -43,23 +43,6 @@
   "facebook_pages": 109
  },
  "listings": [
-  {
-   "date": "2026-12-07",
-   "venue": "Glan Afan Coffee Co",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "9am",
-   "price": null,
-   "detail": "Our customers always give us the best compliments 🥰 Serving 💅 Monday - Saturday, 9am-4pm #porttalbot #glanafancoffeeco #smallbusiness #coffee",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/reel/1814345826516558/",
-   "posted": "2026-12-05",
-   "date_inferred": true,
-   "date_text": "Monday",
-   "recurring": false,
-   "needs_check": true
-  },
   {
    "date": "2026-12-08",
    "venue": "The Colliers Arms Pontrhydyfen",
@@ -1292,6 +1275,16 @@
    ]
   },
   {
+   "venue": "Old White Horse",
+   "total_mentions": 13,
+   "independent_mentions": 4,
+   "platforms": [
+    "Facebook",
+    "Google",
+    "TikTok"
+   ]
+  },
+  {
    "venue": "Green Dragon",
    "total_mentions": 4,
    "independent_mentions": 4,
@@ -1385,16 +1378,6 @@
    ]
   },
   {
-   "venue": "Old White Horse",
-   "total_mentions": 12,
-   "independent_mentions": 3,
-   "platforms": [
-    "Facebook",
-    "Google",
-    "TikTok"
-   ]
-  },
-  {
    "venue": "Afan Tavern",
    "total_mentions": 8,
    "independent_mentions": 3,
@@ -1461,7 +1444,7 @@
    ]
   },
   {
-   "venue": "Bryncoch Inn",
+   "venue": "The Bryncoch Inn",
    "total_mentions": 6,
    "independent_mentions": 3,
    "platforms": [
@@ -1470,7 +1453,7 @@
    ]
   },
   {
-   "venue": "The Bryncoch Inn",
+   "venue": "Bryncoch Inn",
    "total_mentions": 6,
    "independent_mentions": 3,
    "platforms": [
@@ -1504,6 +1487,11 @@
   }
  ],
  "feeds": [
+  {
+   "source": "https://www.facebook.com/groups/Eatoutveganwales",
+   "posts": 19,
+   "dated": 11
+  },
   {
    "source": "https://www.facebook.com/TheArchNeath",
    "posts": 12,
@@ -1567,11 +1555,6 @@
   {
    "source": "https://www.facebook.com/groups/1048348985663965",
    "posts": 18,
-   "dated": 8
-  },
-  {
-   "source": "https://www.facebook.com/groups/Eatoutveganwales",
-   "posts": 16,
    "dated": 8
   },
   {
