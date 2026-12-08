@@ -1,4 +1,4 @@
-<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-3ikZhWc4VO7dgcHvSJyB9aA0//N/cqYnp602s2u52Vg=' 'sha256-Lzf8FIaF3Z7LAetyTAGZKCkz+oCZRii1MXTEF2nMa0Q=' 'sha256-WvDw4mgITXrBCOkUGSNzxbmoSQFu8W0R9/8CT2LgvXE=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-dWWZYe7eqgC5mO77CYA0K+vwLBbAjyTnvGZVqcJG4UA=' 'sha256-u0R0IeBdlCcpbayBAICOp7bFVHw4Dyd9w8d78QYP5Qg=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
+<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-3ikZhWc4VO7dgcHvSJyB9aA0//N/cqYnp602s2u52Vg=' 'sha256-BQQ6WzByTGlZS5tq8d+SKt+DnVTPfeN+LlDN4S7EXEE=' 'sha256-WvDw4mgITXrBCOkUGSNzxbmoSQFu8W0R9/8CT2LgvXE=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-dWWZYe7eqgC5mO77CYA0K+vwLBbAjyTnvGZVqcJG4UA=' 'sha256-u0R0IeBdlCcpbayBAICOp7bFVHw4Dyd9w8d78QYP5Qg=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
 var SCHEME=/^\s*([a-z][a-z0-9+.\-]*):/i,HREF={http:1,https:1,mailto:1,tel:1},SRC={http:1,https:1,blob:1};
 function okUrl(v,isSrc){var c=String(v).replace(/[\u0000- ]/g,""),m=SCHEME.exec(c);if(!m)return true;var s=m[1].toLowerCase();
 if(isSrc&&s==="data")return /^data:image\//i.test(c);return !!(isSrc?SRC:HREF)[s];}
@@ -368,7 +368,7 @@ var TABS=[["ramsgate","Ramsgate","ramsgate"],["margate","Margate","margate"],["b
 var LOCK,LOC,LAT,LON,DAILY,HOURLY,BAKED_NOW;
 var AIR=window.__PD.AIR;
 var RIVERS=null;
-var FLOODS={"asofMs":1796736409531,"items":[],"g":{"1003SO":[1796731200000,0.233],"E3826":[1796731200000,1.496],"E3810":[1796731200000,1.904]}};
+var FLOODS={"asofMs":1796740007686,"items":[],"g":{"1003SO":[1796738400000,0.231],"E3826":[1796738400000,1.621],"E3810":[1796738400000,0.947]}};
 var SPILLS=window.__PD.SPILLS;
 var OUTLOOK=null;
 var SITE={"tablabel":"East Kent"};
