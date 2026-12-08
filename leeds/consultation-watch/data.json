@@ -1,0 +1,465 @@
+{
+ "generated_at": "2026-12-07T08:19:55Z",
+ "collected": "7 December 2026",
+ "watch_note": "Checked 7 December 2026. Not yet published: the council's initial 2027/28 budget proposals (last year's came on 9 December) and the Mayor's police budget survey (last year's ran to 20 January 2026).",
+ "empty_charity": "No charity or non-profit consultation was found open on 7 December 2026.",
+ "status": {
+  "little-woodhouse-np": "Waiting for a referendum date"
+ },
+ "items": [
+  {
+   "id": "mistress-lane-open-space",
+   "title": "Mistress Lane, Armley: plan to sell public open space for new homes",
+   "body": "Leeds City Council",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2027-01-10",
+   "time": "Objections must be made before 11 January 2027, so Sunday 10 January is the last full day; no closing time stated",
+   "topics": [
+    "homes",
+    "nature"
+   ],
+   "plain": "The council intends to sell land at Mistress Lane in Armley that is used as public open space, so that homes can be built on it. Anyone can object in writing.",
+   "detail": "This is a legal notice under Section 123(2A) of the Local Government Act 1972, dated 5 December 2026, on the council's open space notices page. The plan of the land can be seen at Merrion House reception, or a copy can be asked for by letter or email. The notice reference is PS-DN- 0598.",
+   "how": "Write to Peter Toothill, Asset Management and Regeneration, City Development, Merrion House, 110 Merrion Centre, Leeds, LS2 8BB, or email peter.toothill@leeds.gov.uk, quoting reference PS-DN- 0598, before 11 January 2027.",
+   "url": "https://www.leeds.gov.uk/open-space-notices",
+   "urlLabel": "See the notice",
+   "src": "https://www.leeds.gov.uk/open-space-notices",
+   "a": {
+    "people": [
+     [
+      "People who live near Mistress Lane, Armley",
+      0
+     ]
+    ],
+    "groups": [],
+    "wildlife": [],
+    "systems": [
+     [
+      "Public open space (green space) at Mistress Lane",
+      1
+     ],
+     [
+      "New homes built on the land",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "eastgate-quarter",
+   "title": "Eastgate Quarter: £1 billion plans for a new city-centre neighbourhood",
+   "body": "Khalbros (developer), with FCB Studios",
+   "sector": "private",
+   "status": "open",
+   "deadline": "2099-12-31",
+   "nodate": 1,
+   "time": "closing time not stated, and no closing date is published",
+   "topics": [
+    "homes",
+    "nature"
+   ],
+   "plain": "A developer's masterplan for 8.5 acres between Vicar Lane, Bridge Street, Lady Lane and the A64(M): homes, student living, workspace, shops, a hotel and a new public park.",
+   "detail": "This is a developer's own consultation before any planning application, not a council one. Drop-in sessions ran from 1 to 3 December 2026. The consultation site asks for views on the park's play, accessibility, wildlife and evening use; the Yorkshire Evening Post reports around 2,000 new homes.",
+   "how": "Use the 'Share your views' form on the consultation website.",
+   "url": "https://www.eastgateconsultation.com/",
+   "urlLabel": "See the consultation",
+   "src": "https://www.yorkshireeveningpost.co.uk/business/leeds-city-centre-first-images-released-of-ps1-billion-eastgate-quarter-development-9382027",
+   "a": {
+    "people": [
+     [
+      "People who live or work near Vicar Lane, Lady Lane and Bridge Street",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Leeds Civic Trust",
+      1
+     ]
+    ],
+    "wildlife": [],
+    "systems": [
+     [
+      "A new public park and green space",
+      1
+     ],
+     [
+      "Roads and traffic around new building",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "lcc-online-accounts",
+   "title": "Leeds City Council online accounts survey",
+   "body": "Leeds City Council",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2099-12-31",
+   "nodate": 1,
+   "time": "closing time not stated on the council's page, and no closing date is published",
+   "topics": [
+    "services"
+   ],
+   "plain": "If you have any Leeds City Council online account, the council wants to know how well it works for you.",
+   "detail": "The council says it is improving its online services and that the survey takes 5 to 10 minutes. Its consultations page gives no closing date.",
+   "how": "Fill in the online survey.",
+   "url": "https://surveys.leeds.gov.uk/s/L2FACU/",
+   "urlLabel": "Open the survey",
+   "src": "https://www.leeds.gov.uk/consultations-and-feedback",
+   "a": {
+    "people": [
+     [
+      "Anyone with a Leeds City Council online account",
+      1
+     ]
+    ],
+    "groups": [],
+    "wildlife": [],
+    "systems": []
+   }
+  },
+  {
+   "id": "city-centre-east-transport",
+   "title": "East side of the city centre: transport and public space changes",
+   "body": "Leeds City Council, with the West Yorkshire Combined Authority",
+   "sector": "local",
+   "status": "closed",
+   "deadline": "2026-11-17",
+   "closes": "23:59",
+   "time": "Closed at 11:59pm on Tuesday 17 November 2026",
+   "topics": [
+    "travel"
+   ],
+   "plain": "Early ideas to make the streets on the east side of the city centre easier and safer to walk, wheel, cycle and catch a bus.",
+   "detail": "Streets named: St Peter's Street, York Street, Eastgate, Duke Street, Kirkgate, Crown Point Road, Marsh Lane and East Street. The council plans further consultation and hopes to win Transport for City Regions funding for 2027 to 2032. No council web page for it was found on 6 December 2026, so the link is to the news report.",
+   "how": "Closed.",
+   "url": "https://www.yorkshireeveningpost.co.uk/news/traffic-and-travel/residents-asked-to-shape-major-transport-and-public-space-changes-in-city-centre-9285284",
+   "urlLabel": "Read the news report",
+   "src": "https://www.yorkshireeveningpost.co.uk/news/traffic-and-travel/residents-asked-to-shape-major-transport-and-public-space-changes-in-city-centre-9285284",
+   "a": {
+    "people": [
+     [
+      "Bus users on the 69 services through the east side",
+      1
+     ],
+     [
+      "People walking, wheeling and cycling across York Street",
+      1
+     ]
+    ],
+    "groups": [],
+    "wildlife": [],
+    "systems": [
+     [
+      "Roads, traffic and bus routes",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "little-woodhouse-np",
+   "title": "Little Woodhouse Neighbourhood Plan: going to a local referendum",
+   "body": "Leeds City Council and the Little Woodhouse Neighbourhood Forum",
+   "sector": "local",
+   "status": "decision",
+   "deadline": "2099-12-31",
+   "nodate": 1,
+   "time": "No referendum date has been published",
+   "topics": [
+    "homes"
+   ],
+   "plain": "A local plan for new building in Little Woodhouse has passed its examination. Local voters will be asked in a referendum whether it should be used for planning decisions.",
+   "detail": "The examiner's report was published in May 2026. On 26 August 2026 the council decided that the plan, as modified, can go to a local referendum. The council also publicised the forum's re-designation application from 15 September to 27 October 2026. The earlier consultation on the submission draft closed at 5pm on Monday 2 March 2026. The plan page still gave no referendum date on 7 December 2026.",
+   "how": "Nothing to respond to now. Watch the council's plan page for the referendum date.",
+   "url": "https://www.leeds.gov.uk/planning/planning-policy/neighbourhood-planning/little-woodhouse-neighbourhood-plan",
+   "urlLabel": "See the plan page",
+   "src": "https://www.leeds.gov.uk/planning/planning-policy/neighbourhood-planning/little-woodhouse-neighbourhood-plan",
+   "a": {
+    "people": [
+     [
+      "Voters and residents in Little Woodhouse",
+      0
+     ],
+     [
+      "Businesses and developers in Little Woodhouse",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Little Woodhouse Neighbourhood Forum",
+      1
+     ]
+    ],
+    "wildlife": [],
+    "systems": [
+     [
+      "Green space and new building in the neighbourhood",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "wy-mass-transit-sdf",
+   "title": "West Yorkshire Mass Transit: Spatial Development Framework (publication draft)",
+   "body": "Leeds City Council, with the West Yorkshire councils",
+   "sector": "local",
+   "status": "closed",
+   "deadline": "2026-09-27",
+   "time": "Ran until Sunday 27 September 2026; closing time not stated",
+   "topics": [
+    "travel",
+    "homes"
+   ],
+   "plain": "The last formal round of comments on the planning framework for West Yorkshire's planned mass transit system, before it goes to examination.",
+   "detail": "This was the Regulation 19 publication draft. The earlier Regulation 18 round ran until Thursday 12 March 2026. No outcome had been published on the council's page by 6 December 2026.",
+   "how": "Closed.",
+   "url": "https://www.leeds.gov.uk/planning/planning-policy/emerging-local-plan/west-yorkshire-mass-transit-plan-document",
+   "urlLabel": "See the consultation page",
+   "src": "https://www.leeds.gov.uk/planning/planning-policy/emerging-local-plan",
+   "a": {
+    "people": [
+     [
+      "People who live or work along the proposed routes",
+      0
+     ],
+     [
+      "Every resident who travels by bus or tram",
+      0
+     ]
+    ],
+    "groups": [],
+    "wildlife": [],
+    "systems": [
+     [
+      "Roads, traffic and public transport",
+      0
+     ]
+    ]
+   }
+  }
+ ],
+ "petitions": [
+  {
+   "date": "2026-09-09",
+   "to": "council",
+   "title": "Pause the plans to revamp Armley Town Street",
+   "sig": 1600,
+   "outcome": "The organiser's figure. Presented as a deputation to Full Council on 9 September 2026 and referred to the Director of City Development for a response.",
+   "url": "https://westleedsdispatch.com/councillors-hear-concerns-over-armley-town-street-traffic-plan/"
+  },
+  {
+   "date": "2026-03-25",
+   "to": "council",
+   "title": "Action on problem garages on Cecil Road, Armley",
+   "sig": null,
+   "outcome": "Signature count not published. The organisers said they would address Full Council on 25 March 2026; the minutes record a deputation on 'Enforcement Issues', referred to the Director of City Development.",
+   "url": "https://www.change.org/p/demand-action-on-problem-garages-on-cecil-rd-in-armley/u/34421927"
+  },
+  {
+   "date": "2025-07-09",
+   "to": "council",
+   "title": "Do not close Queensway Primary School, Yeadon",
+   "sig": 1000,
+   "outcome": "Passed 1,000 signatures on 21 January 2025. A deputation addressed Full Council on 9 July 2025 and was referred to the Director of Children and Families.",
+   "url": "https://you.38degrees.org.uk/petitions/save-queensway-primary-school-again"
+  },
+  {
+   "date": "2025-05-25",
+   "to": "parl",
+   "title": "Reinstate the full HS2 route to Manchester and Leeds",
+   "sig": 199,
+   "outcome": "Closed on the UK Parliament petitions site without reaching 10,000 signatures, so no government response was due.",
+   "url": "https://petition.parliament.uk/petitions/700734"
+  },
+  {
+   "date": "2025-02-04",
+   "to": "council",
+   "title": "Stop the closure of Abbey House Museum, Kirkstall",
+   "sig": null,
+   "outcome": "Final signature count not published (more than 200 on its first day). After the budget consultation, the council confirmed on 4 February 2025 that the museum would stay open.",
+   "url": "https://news.leeds.gov.uk/news/abbey-house-museum-to-remain-open-following-public-consultation"
+  },
+  {
+   "date": "2024-07-10",
+   "to": "council",
+   "title": "Save Little Owls nurseries",
+   "sig": 2000,
+   "outcome": "Around 2,000 signatures, as reported to the council's scrutiny board. A deputation addressed Full Council on 10 July 2024. The council went ahead with closing three nurseries (Chapel Allerton, Gipton North and Kentmere) on 30 August 2024.",
+   "url": "https://www.change.org/p/save-little-owls-nurseries"
+  },
+  {
+   "date": "2024-03-20",
+   "to": "council",
+   "title": "Save Knowle Manor care home, Morley",
+   "sig": 2000,
+   "outcome": "More than 2,000 signatures. A deputation addressed Full Council on 20 March 2024. The Executive Board approved the closure in July 2024; councillors called the decision in for scrutiny in August 2024.",
+   "url": "https://www.itv.com/news/calendar/2024-02-21/mum-wont-survive-families-fear-closure-of-council-run-care-home"
+  },
+  {
+   "date": "2023-01-28",
+   "to": "council",
+   "title": "No parking charges at Leeds parks",
+   "sig": 9000,
+   "outcome": "More than 9,000 signatures in three weeks. The council dropped the plans in January 2023. Charges at five parks (Golden Acre, Otley Chevin, Roundhay, Temple Newsam and Middleton's bike park) were later brought in on 10 February 2025.",
+   "url": "https://you.38degrees.org.uk/petitions/parking-charges-at-leeds-parks",
+   "nature": 1
+  },
+  {
+   "date": "2021-11-10",
+   "to": "council",
+   "title": "A Place to Sit: bring back the benches at Bramley Shopping Centre",
+   "sig": 1700,
+   "outcome": "More than 1,700 signatures. The group's deputation to Full Council on 10 November 2021 got a standing ovation. The council's planning officers told the owners to reinstate all 22 benches; eight had been put back by October 2021.",
+   "url": "https://westleedsdispatch.com/stand-up-for-a-place-to-sit-down-bramley-bench-campaigners-tell-council"
+  }
+ ],
+ "watch": [
+  [
+   "Leeds City Council consultations",
+   "https://www.leeds.gov.uk/consultations-and-feedback"
+  ],
+  [
+   "Leeds open space notices",
+   "https://www.leeds.gov.uk/open-space-notices"
+  ],
+  [
+   "Leeds City Council budget (initial proposals usually published in December)",
+   "https://news.leeds.gov.uk/news/t/council-budget"
+  ],
+  [
+   "West Yorkshire police budget survey (usually opens in December)",
+   "https://www.yourvoice.westyorks-ca.gov.uk/police-and-crime-hub"
+  ],
+  [
+   "Connecting Leeds transport consultations",
+   "https://engage.zencity.io/leeds-city-council/en-GB/projects/leedstransport"
+  ],
+  [
+   "West Yorkshire Combined Authority: Your Voice",
+   "https://www.yourvoice.westyorks-ca.gov.uk/"
+  ],
+  [
+   "Leeds planning policy",
+   "https://www.leeds.gov.uk/planning/planning-policy"
+  ],
+  [
+   "Little Woodhouse Neighbourhood Plan",
+   "https://www.leeds.gov.uk/planning/planning-policy/neighbourhood-planning/little-woodhouse-neighbourhood-plan"
+  ],
+  [
+   "GOV.UK open consultations",
+   "https://www.gov.uk/search/policy-papers-and-consultations?content_store_document_type=open_consultations"
+  ]
+ ],
+ "projects": {
+  "checked": "7 December 2026",
+  "source": [
+   "Connecting Leeds",
+   "https://engage.zencity.io/leeds-city-council/en-GB/projects/leedstransport"
+  ],
+  "items": [
+   {
+    "name": "Dawsons Corner",
+    "area": "West Leeds",
+    "what": "Major changes to one of Leeds's busiest junctions.",
+    "due": "Completion by early 2027",
+    "key": "dawsonscorner",
+    "url": "https://engage.zencity.io/leeds-city-council/en-GB/projects/dawsonscorner",
+    "thumb": "thumbs/dawsonscorner.jpg",
+    "credit": {
+     "title": "Dawsons Corner, Pudsey, Leeds - geograph.org.uk - 5150492.jpg",
+     "by": "Mark Stevenson",
+     "lic": "CC BY-SA 2.0",
+     "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Dawsons_Corner,_Pudsey,_Leeds_-_geograph.org.uk_-_5150492.jpg"
+    }
+   },
+   {
+    "name": "A660",
+    "area": "Headingley & north-west",
+    "what": "Final phase: better cycle links, more space for people walking and bus priority.",
+    "due": "No finish date published",
+    "key": "a660",
+    "url": "https://engage.zencity.io/leeds-city-council/en-GB/projects/a660",
+    "thumb": "thumbs/a660.jpg",
+    "credit": {
+     "title": "Otley Road, Headingley, Leeds - DSC07638.JPG",
+     "by": "Rept0n1x",
+     "lic": "CC BY-SA 3.0",
+     "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Otley_Road,_Headingley,_Leeds_-_DSC07638.JPG"
+    }
+   },
+   {
+    "name": "Lawnswood Roundabout",
+    "area": "North-west Leeds",
+    "what": "Rebuilding the roundabout to make it safer for everyone.",
+    "due": "Completion was planned for September 2026; no later update found",
+    "key": "lawnswoodroundabout",
+    "url": "https://engage.zencity.io/leeds-city-council/en-GB/projects/lawnswoodroundabout",
+    "thumb": "thumbs/lawnswoodroundabout.jpg",
+    "credit": {
+     "title": "Leeds ring road approaching Lawnswood roundabout - geograph.org.uk - 6822738.jpg",
+     "by": "Stephen Craven",
+     "lic": "CC BY-SA 2.0",
+     "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Leeds_ring_road_approaching_Lawnswood_roundabout_-_geograph.org.uk_-_6822738.jpg"
+    }
+   },
+   {
+    "name": "Leeds City Links",
+    "area": "City centre",
+    "what": "New cycle lanes linking the network, wider pavements, better crossings, space for outdoor dining and greenery.",
+    "due": "No finish date published",
+    "key": "leedscitylinks",
+    "url": "https://engage.zencity.io/leeds-city-council/en-GB/projects/leedscitylinks",
+    "thumb": "thumbs/leedscitylinks.jpg",
+    "credit": {
+     "title": "St George's Church, Great George Street, Leeds (5th May 2024).jpg",
+     "by": "Mtaylor848",
+     "lic": "CC BY-SA 4.0",
+     "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:St_George%27s_Church,_Great_George_Street,_Leeds_(5th_May_2024).jpg"
+    }
+   },
+   {
+    "name": "Leeds City Rail Station",
+    "area": "City centre",
+    "what": "Highways and gateway works around the station.",
+    "due": "Full completion was expected in summer 2026; no later update found",
+    "key": "leedscitystation",
+    "url": "https://engage.zencity.io/leeds-city-council/en-GB/projects/leedscitystation",
+    "thumb": "thumbs/leedscitystation.jpg",
+    "credit": {
+     "title": "Redevelopment of the New Station Street entrance to Leeds railway station (17th December 2025) 001.jpg",
+     "by": "Mtaylor848",
+     "lic": "CC BY-SA 4.0",
+     "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Redevelopment_of_the_New_Station_Street_entrance_to_Leeds_railway_station_(17th_December_2025)_001.jpg"
+    }
+   },
+   {
+    "name": "Connecting West Leeds Phase 2",
+    "area": "West Leeds",
+    "what": "Outer Ring Road work between Horsforth roundabout and Dawsons Corner is complete; plans for Calverley Lane footbridge are under review.",
+    "due": "Footbridge plans under review",
+    "key": "connectingwestleedstwo",
+    "url": "https://engage.zencity.io/leeds-city-council/en-GB/projects/connectingwestleedstwo",
+    "thumb": "thumbs/connectingwestleedstwo.jpg",
+    "credit": {
+     "title": "Horsforth roundabout on Leeds outer ring road (geograph 3443617).jpg",
+     "by": "SMJ",
+     "lic": "CC BY-SA 2.0",
+     "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Horsforth_roundabout_on_Leeds_outer_ring_road_(geograph_3443617).jpg"
+    }
+   }
+  ]
+ }
+}

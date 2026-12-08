@@ -1,0 +1,712 @@
+{
+ "generated_at": "2026-12-07T08:19:55Z",
+ "collected": "7 December 2026",
+ "watch_note": "Checked 7 December 2026. North Yorkshire Council's list is county-wide: only items naming Harrogate, Knaresborough, Ripon, Pateley Bridge or another place in the former Harrogate district, or covering the whole county, are kept.",
+ "empty_charity": "No charity or non-profit consultation was found open on 7 December 2026.",
+ "status": {},
+ "items": [
+  {
+   "id": "ny-local-plan-scoping",
+   "title": "North Yorkshire Local Plan: scoping consultation",
+   "body": "North Yorkshire Council",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2026-12-07",
+   "time": "Closes today, Monday 7 December 2026; closing time not stated",
+   "topics": [
+    "homes",
+    "nature"
+   ],
+   "plain": "Tell the council what its new Local Plan should cover and how people should be involved. The plan will guide building and conservation across the county until 2045.",
+   "detail": "The council's Local Plan page says the scoping consultation is open from Monday 26 October to Monday 7 December 2026; no closing time is given, so respond as early as you can today. The plan covers the whole county except the North York Moors and Yorkshire Dales national parks. It is the first consultation under the national plan-making system that came into force in March 2026, and feedback from last year's 'First Conversation' will still be used.",
+   "how": "Respond on the council's Local Plan page.",
+   "url": "https://www.northyorks.gov.uk/localplan",
+   "urlLabel": "See the Local Plan page",
+   "src": "https://www.northyorks.gov.uk/localplan",
+   "a": {
+    "people": [
+     [
+      "Residents of Harrogate",
+      1
+     ],
+     [
+      "Everyone in North Yorkshire outside the two national parks",
+      1
+     ]
+    ],
+    "groups": [
+     [
+      "Town and parish councils",
+      0
+     ]
+    ],
+    "wildlife": [],
+    "systems": [
+     [
+      "Green space, countryside and roads around new building",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ny-school-admissions-2028",
+   "title": "Proposed school admission arrangements, 2028 to 2029",
+   "body": "North Yorkshire Council",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2026-12-09",
+   "time": "Closes Wednesday 9 December 2026; closing time not stated",
+   "topics": [
+    "services"
+   ],
+   "plain": "The rules for allocating places at community and voluntary controlled schools in September 2028, including Ripon Grammar School's boarding places policy.",
+   "detail": "The package includes the coordinated scheme, admissions policies, timetables, published admission numbers and a draft in-year admissions scheme. Its catchment change affects Thorpe Willoughby CP and Hambleton CE, not schools in the Harrogate area. Academies, free schools, voluntary aided and foundation schools set their own rules, so comments on those go to the school.",
+   "how": "Comment through the council's online survey.",
+   "url": "https://survey.northyorks.gov.uk/t/UCAWZD/",
+   "urlLabel": "Open the survey",
+   "src": "https://www.northyorks.gov.uk/your-council/consultations-and-engagement/current-consultations/your-council/consultations-and-engagement/current-consultations/proposed-school-admission-arrangements-2028-2029",
+   "a": {
+    "people": [
+     [
+      "Families applying for places at community and voluntary controlled schools",
+      1
+     ],
+     [
+      "Families applying for boarding places at Ripon Grammar School",
+      1
+     ]
+    ],
+    "groups": [
+     [
+      "Schools and governing bodies",
+      0
+     ]
+    ],
+    "wildlife": [],
+    "systems": []
+   }
+  },
+  {
+   "id": "ny-supported-housing",
+   "title": "Supported Housing Strategy (draft)",
+   "body": "North Yorkshire Council",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2027-01-08",
+   "time": "Closes Friday 8 January 2027; closing time not stated",
+   "topics": [
+    "homes",
+    "services"
+   ],
+   "plain": "The council's draft plan for supported housing over the next several years: how it will meet local need, raise quality and prepare for national standards and licensing.",
+   "detail": "It answers a new duty under the Supported Housing (Regulatory Oversight) Act 2023. The page was published on 27 October 2026. Paper and easy read copies are available by email.",
+   "how": "Fill in the online survey, or email StrategicHousing@northyorks.gov.uk for a paper or easy read copy.",
+   "url": "https://survey.northyorks.gov.uk/t/3B3ASR/",
+   "urlLabel": "Open the survey",
+   "src": "https://www.northyorks.gov.uk/your-council/consultations-and-engagement/current-consultations/your-council/consultations-and-engagement/current-consultations/supported-housing-strategy-consultation",
+   "a": {
+    "people": [
+     [
+      "Older people",
+      1
+     ],
+     [
+      "Young people at risk and care leavers",
+      1
+     ],
+     [
+      "People with learning disabilities or autism",
+      1
+     ],
+     [
+      "People with physical disabilities or sensory impairments",
+      1
+     ],
+     [
+      "People facing homelessness, domestic abuse, mental ill-health, or alcohol or drug use",
+      1
+     ]
+    ],
+    "groups": [
+     [
+      "Supported housing providers",
+      1
+     ]
+    ],
+    "wildlife": [],
+    "systems": []
+   }
+  },
+  {
+   "id": "yny-precept-2027",
+   "title": "Police and fire budget survey 2027/28 (the 'precept')",
+   "body": "Mayor of York and North Yorkshire",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2027-01-04",
+   "closes": "10:00",
+   "time": "Closes at 10am on Monday 4 January 2027",
+   "topics": [
+    "services"
+   ],
+   "plain": "How much more, if anything, should households pay through council tax for North Yorkshire Police and for North Yorkshire Fire and Rescue Service next year?",
+   "detail": "The Mayor sets the policing and fire amounts early next year after this survey. This year the survey also asks about a new precept for local bus services. Drop-in sessions were held in Ripon and Masham on 23 November, at Ripon Bus Station on 26 November and at Knaresborough Bus Station on 2 December 2026.",
+   "how": "Fill in the online survey. A paper copy can be downloaded from the Mayor's precept page.",
+   "url": "https://www.smartsurvey.co.uk/t/Precept/",
+   "urlLabel": "Open the survey",
+   "src": "https://yorknorthyorks-ca.gov.uk/precept/",
+   "a": {
+    "people": [
+     [
+      "Every council tax payer in York and North Yorkshire",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "North Yorkshire Police",
+      1
+     ],
+     [
+      "North Yorkshire Fire and Rescue Service",
+      1
+     ]
+    ],
+    "wildlife": [],
+    "systems": []
+   }
+  },
+  {
+   "id": "camp-close-ripon",
+   "title": "Camp Close, Ripon: improvements to the open space",
+   "body": "North Yorkshire Council, with funding allocated by Ripon City Council",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2026-12-31",
+   "time": "Closes Thursday 31 December 2026; closing time not stated",
+   "topics": [
+    "nature"
+   ],
+   "plain": "Views on improving the Camp Close open space in Ripon, mainly on a proposed outdoor fitness rig or fitness trail.",
+   "detail": "Ripon City Council has allocated Community Infrastructure Levy money to the project, alongside Section 106 contributions from developers.",
+   "how": "Fill in the council's online survey.",
+   "url": "https://survey.northyorks.gov.uk/t/E9IILF/",
+   "urlLabel": "Open the survey",
+   "src": "https://www.northyorks.gov.uk/your-council/consultations-and-engagement/current-consultations/your-council/consultations-and-engagement/current-consultations/camp-close-consultation",
+   "a": {
+    "people": [
+     [
+      "People in Ripon who use Camp Close",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Ripon City Council",
+      1
+     ]
+    ],
+    "wildlife": [],
+    "systems": [
+     [
+      "Green space at Camp Close open space",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "masham-investment-plan",
+   "title": "Vision for Masham: Town Investment Plan",
+   "body": "North Yorkshire Council, funded by the York and North Yorkshire Combined Authority",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2027-01-15",
+   "time": "Closes Friday 15 January 2027; closing time not stated",
+   "topics": [
+    "services",
+    "homes"
+   ],
+   "plain": "What should Masham's Town Investment Plan spend on? Ideas include community transport, the town centre, affordable housing, heritage, business skills and access to services.",
+   "detail": "Masham is in the former Harrogate district. The consultation opened on Friday 4 December 2026 and is part of a regeneration programme across 32 towns. A drop-in was held at Masham Community Office on Saturday 5 December 2026.",
+   "how": "Fill in the council's online survey.",
+   "url": "https://survey.northyorks.gov.uk/t/X0MCI5/",
+   "urlLabel": "Open the survey",
+   "src": "https://www.northyorks.gov.uk/your-council/consultations-and-engagement/current-consultations/your-council/consultations-and-engagement/current-consultations/vision-masham",
+   "a": {
+    "people": [
+     [
+      "Residents of Masham",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Masham businesses",
+      0
+     ]
+    ],
+    "wildlife": [],
+    "systems": [
+     [
+      "Community transport and the town centre",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ny-stop-smoking-lgbtq",
+   "title": "Stop smoking support for LGBTQ+ people",
+   "body": "North Yorkshire Council",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2026-12-24",
+   "time": "Closes Thursday 24 December 2026; closing time not stated",
+   "topics": [
+    "services"
+   ],
+   "plain": "If you are LGBTQ+ and smoke or used to smoke, the council wants to hear what stop smoking support would work for you.",
+   "detail": "This survey covers the whole of North Yorkshire, including the Harrogate area. It will shape the council's stop smoking service offer.",
+   "how": "Fill in the council's online survey.",
+   "url": "https://survey.northyorks.gov.uk/t/GH6FAY/",
+   "urlLabel": "Open the survey",
+   "src": "https://www.northyorks.gov.uk/your-council/consultations-and-engagement/current-consultations/stop-smoking-support-lgbtq-people-north-yorkshire",
+   "a": {
+    "people": [
+     [
+      "LGBTQ+ people in North Yorkshire who smoke or have smoked",
+      1
+     ]
+    ],
+    "groups": [
+     [
+      "Stop smoking service providers",
+      0
+     ]
+    ],
+    "wildlife": [],
+    "systems": []
+   }
+  },
+  {
+   "id": "htc-heat-network",
+   "title": "Harrogate heat network feasibility study: Fairfax",
+   "body": "Harrogate Town Council, with Buro Happold",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2099-12-31",
+   "nodate": 1,
+   "time": "closing time not stated, and no closing date is published",
+   "topics": [
+    "energy",
+    "homes"
+   ],
+   "plain": "Could a shared low-carbon heat network be a cheaper, greener way to heat homes in Fairfax? The town council is asking residents before any decision is made.",
+   "detail": "The study began with Bilton, Fairfax and Jennyfield and now covers Fairfax only. A network could reach Harrogate District Hospital, social housing and about 80% of homes in the study area, from the St Andrews estate towards Walworth Avenue and Stonefall Drive. No decision to build has been made. Two drop-in sessions were held on Thursday 19 November 2026.",
+   "how": "Fill in the survey (it has a prize draw), or email admin@harrogatetowncouncil.gov.uk.",
+   "url": "https://forms.cloud.microsoft/e/MSm5vF9U48",
+   "urlLabel": "Open the survey",
+   "src": "https://harrogatetowncouncil.gov.uk/2026/11/have-your-say-on-harrogates-heat-network-feasibility-study/",
+   "a": {
+    "people": [
+     [
+      "Households in Fairfax, from the St Andrews estate towards Walworth Avenue and Stonefall Drive",
+      1
+     ],
+     [
+      "Social housing tenants in the study area",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Harrogate District Hospital",
+      1
+     ]
+    ],
+    "wildlife": [],
+    "systems": [
+     [
+      "Home heating and carbon emissions",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "htc-events-survey",
+   "title": "Have your say on events in Harrogate",
+   "body": "Harrogate Town Council",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2099-12-31",
+   "nodate": 1,
+   "time": "closing time not stated, and no closing date is published",
+   "topics": [
+    "services"
+   ],
+   "plain": "What events would you like in Harrogate, what matters most to your community, and how can events be more welcoming and accessible?",
+   "detail": "Posted on 13 October 2026, with drop-in sessions on 19 and 27 October. The notice gives no closing date, so the survey may already have closed: check the form before relying on it.",
+   "how": "Fill in the online form, or email admin@harrogatetowncouncil.gov.uk.",
+   "url": "https://forms.cloud.microsoft/e/vSjK6kMyiE",
+   "urlLabel": "Open the form",
+   "src": "https://harrogatetowncouncil.gov.uk/2026/10/have-your-say-on-events-in-harrogate/",
+   "a": {
+    "people": [
+     [
+      "Harrogate residents who go to local events",
+      0
+     ],
+     [
+      "Disabled people and others who find events hard to reach",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Event organisers and community groups",
+      0
+     ]
+    ],
+    "wildlife": [],
+    "systems": []
+   }
+  },
+  {
+   "id": "ny-budget-2026",
+   "title": "Let's Talk Money 2026: the council's budget",
+   "body": "North Yorkshire Council",
+   "sector": "local",
+   "status": "closed",
+   "deadline": "2026-11-26",
+   "time": "Closed on 26 November 2026; closing time not stated",
+   "topics": [
+    "services"
+   ],
+   "plain": "The yearly budget survey: how the council should spend money on services, and what people think of council tax rises and the second homes premium.",
+   "detail": "It covered social care, education, housing, leisure, roads and waste collection. The council sets its budget in the new year; no outcome had been published by 6 December 2026.",
+   "how": "Closed.",
+   "url": "https://www.northyorks.gov.uk/letstalk",
+   "urlLabel": "See Let's Talk",
+   "src": "https://harrogatetowncouncil.gov.uk/2026/10/residents-invited-to-help-shape-north-yorkshires-future-spending-plans/",
+   "a": {
+    "people": [
+     [
+      "Every council tax payer in North Yorkshire",
+      0
+     ],
+     [
+      "Owners of second homes",
+      1
+     ]
+    ],
+    "groups": [],
+    "wildlife": [],
+    "systems": [
+     [
+      "Roads and waste collection",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "knaresborough-np",
+   "title": "Knaresborough Neighbourhood Plan: at examination",
+   "body": "Knaresborough Town Council and North Yorkshire Council",
+   "sector": "local",
+   "status": "decision",
+   "deadline": "2099-12-31",
+   "nodate": 1,
+   "time": "No examiner's report or referendum date published yet",
+   "topics": [
+    "homes"
+   ],
+   "plain": "The town's own plan for where homes, offices and shops should go is with an independent examiner. If it passes, local voters get a referendum.",
+   "detail": "On 12 October 2026 the consultation responses and the town council's reply to them were passed to the examiner. Both councils answered the examiner's questions in October 2026.",
+   "how": "Nothing to respond to now. Watch the council's plan page for the examiner's report.",
+   "url": "https://www.northyorks.gov.uk/knaresboroughneighbourhoodplan",
+   "urlLabel": "See the plan page",
+   "src": "https://www.northyorks.gov.uk/knaresboroughneighbourhoodplan",
+   "a": {
+    "people": [
+     [
+      "Voters and residents in Knaresborough",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Knaresborough Town Council",
+      1
+     ]
+    ],
+    "wildlife": [],
+    "systems": [
+     [
+      "Green space and new building in the town",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ny-polling-review",
+   "title": "Polling districts and polling places review 2026",
+   "body": "North Yorkshire Council",
+   "sector": "local",
+   "status": "closed",
+   "deadline": "2026-10-12",
+   "time": "Closed on Monday 12 October 2026; closing time not stated",
+   "topics": [
+    "services"
+   ],
+   "plain": "Proposed changes to where people across North Yorkshire go to vote.",
+   "detail": "The council planned to publish the revised register of electors, using the outcome, on Tuesday 1 December 2026.",
+   "how": "Closed.",
+   "url": "https://www.northyorks.gov.uk/PollingPlacesReview",
+   "urlLabel": "See the review",
+   "src": "https://www.northyorks.gov.uk/PollingPlacesReview",
+   "a": {
+    "people": [
+     [
+      "Voters across North Yorkshire",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Town and parish councils",
+      0
+     ]
+    ],
+    "wildlife": [],
+    "systems": []
+   }
+  }
+ ],
+ "petitions": [
+  {
+   "date": "2026-11-11",
+   "to": "council",
+   "title": "Challenge North Yorkshire Council's two-tier leisure membership (county-wide)",
+   "sig": 512,
+   "outcome": "Referred to the Skipton and Ripon Area Committee, meeting 3 December 2026.",
+   "url": "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
+  },
+  {
+   "date": "2026-09-22",
+   "to": "council",
+   "title": "Urgently repair Viaduct Terrace, Knaresborough",
+   "sig": 1590,
+   "outcome": "Debated by the Harrogate and Knaresborough Area Committee on 24 September 2026. The day before, the council awarded a £350,000 contract to rebuild the collapsed wall; the committee asked for a progress report at every meeting until it is repaired.",
+   "url": "https://harrogatelive.co.uk/knaresborough-viaduct-terrace-contract-350000/"
+  },
+  {
+   "date": "2026-09-14",
+   "to": "council",
+   "title": "Make Brierley Homes pay up what they owe to the Kirby Malzeard community",
+   "sig": 615,
+   "outcome": "Referred to the Skipton and Ripon Area Committee, meeting 1 October 2026.",
+   "url": "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
+  },
+  {
+   "date": "2026-05-27",
+   "to": "council",
+   "title": "Pedestrianisation of Kirkgate, Ripon",
+   "sig": 868,
+   "outcome": "Referred to the Skipton and Ripon Area Committee, meeting 1 October 2026.",
+   "url": "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
+  },
+  {
+   "date": "2026-05-14",
+   "to": "council",
+   "title": "Repairs to Knaresborough Viaduct",
+   "sig": 610,
+   "outcome": "610 provisional signatures. Referred to the Harrogate and Knaresborough Area Committee.",
+   "url": "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
+  },
+  {
+   "date": "2026-03-12",
+   "to": "council",
+   "title": "Save Knaresborough Castle",
+   "sig": 935,
+   "outcome": "935 signatures when received; local news reported more than 4,500 by the time it was presented on 4 June 2026. The council said it was preparing a plan to improve the castle's maintenance.",
+   "url": "https://www.yourharrogate.co.uk/local-news/harrogate/plan-to-improve-maintenance-of-knaresborough-castle-amid-claims-of-neglect/"
+  },
+  {
+   "date": "2025-01-20",
+   "to": "council",
+   "title": "Rethink North Yorkshire school transport cuts (county-wide)",
+   "sig": 2129,
+   "outcome": "Electronic and paper signatures combined. Considered by the Richmond (Yorks) Area Committee in January and March 2025.",
+   "url": "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
+  },
+  {
+   "date": "2024-10-04",
+   "to": "council",
+   "title": "Save Ripon Market",
+   "sig": 2865,
+   "outcome": "Subject to verification. Considered by the Skipton and Ripon Area Committee on 21 November 2024, which made recommendations including actively marketing the space on Ripon Market Place.",
+   "url": "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
+  },
+  {
+   "date": "2024-09-02",
+   "to": "council",
+   "title": "Reconsider plans to make Knaresborough market traders put up their own stalls",
+   "sig": 1165,
+   "outcome": "529 of the signatures were verified. Considered by the Harrogate and Knaresborough Area Committee on 12 September 2024.",
+   "url": "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
+  },
+  {
+   "date": "2024-06-17",
+   "to": "council",
+   "title": "Save Ripon's Military Heritage",
+   "sig": 925,
+   "outcome": "Verified signatures. Considered by the Skipton and Ripon Area Committee.",
+   "url": "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
+  },
+  {
+   "date": "2024-04-26",
+   "to": "council",
+   "title": "Stop school bus cuts (county-wide)",
+   "sig": 378,
+   "outcome": "Referred to Children and Young People's Services as part of the home to school travel policy consultation.",
+   "url": "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
+  },
+  {
+   "date": "2024-02-09",
+   "to": "council",
+   "title": "Keep the land known as H2 (Land North of Knox Lane, Harrogate) out of the new Local Plan",
+   "sig": 2248,
+   "outcome": "Referred to the Harrogate and Knaresborough Area Constituency Committee.",
+   "url": "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received",
+   "nature": 1
+  },
+  {
+   "date": "2023-12-11",
+   "to": "council",
+   "title": "Investigate the leadership of the Upper Nidderdale Federation",
+   "sig": 1103,
+   "outcome": "572 of the signatories have a North Yorkshire address. Considered by the Skipton and Ripon Area Constituency Committee.",
+   "url": "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
+  },
+  {
+   "date": "2023-11-13",
+   "to": "council",
+   "title": "Fully resurface Roecliffe Lane, Boroughbridge",
+   "sig": 150,
+   "outcome": "Forwarded to the Highways Service.",
+   "url": "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
+  },
+  {
+   "date": "2023-10-06",
+   "to": "council",
+   "title": "Reinstate taxi licensing zones in the county (county-wide)",
+   "sig": 238,
+   "outcome": "Forwarded to the Executive ahead of its 17 October 2023 meeting.",
+   "url": "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
+  },
+  {
+   "date": "2023-09-01",
+   "to": "council",
+   "title": "Recognise Rachel Daly in her home town",
+   "sig": 704,
+   "outcome": "Debated by the Harrogate and Knaresborough Area Constituency Committee.",
+   "url": "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
+  },
+  {
+   "date": "2023-08-25",
+   "to": "council",
+   "title": "Free up electric vehicle parking spaces in Fisher Street car park, Knaresborough",
+   "sig": 699,
+   "outcome": "Debated by the Harrogate and Knaresborough Area Constituency Committee.",
+   "url": "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
+  },
+  {
+   "date": "2023-06-08",
+   "to": "council",
+   "title": "A 20mph limit on roads in south and west Harrogate",
+   "sig": 920,
+   "outcome": "Received in May 2023. The committee endorsed it on 8 June 2023 and referred it to the executive member for highways.",
+   "url": "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
+  },
+  {
+   "date": "2023-05-25",
+   "to": "council",
+   "title": "Harrogate Station Gateway opposition",
+   "sig": 2081,
+   "outcome": "The committee asked for a full engagement schedule and a working group, with a report due in September 2023.",
+   "url": "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
+  }
+ ],
+ "watch": [
+  [
+   "North Yorkshire Council current consultations",
+   "https://www.northyorks.gov.uk/current-consultations"
+  ],
+  [
+   "North Yorkshire petitions received",
+   "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
+  ],
+  [
+   "Harrogate Town Council news",
+   "https://www.harrogatetowncouncil.gov.uk/news"
+  ],
+  [
+   "York and North Yorkshire Mayor: police, fire and bus budget",
+   "https://yorknorthyorks-ca.gov.uk/precept/"
+  ],
+  [
+   "North Yorkshire Local Plan",
+   "https://www.northyorks.gov.uk/localplan"
+  ],
+  [
+   "North Yorkshire Council news",
+   "https://www.northyorks.gov.uk/news"
+  ],
+  [
+   "GOV.UK open consultations",
+   "https://www.gov.uk/search/policy-papers-and-consultations?content_store_document_type=open_consultations"
+  ]
+ ],
+ "projects": {
+  "checked": "7 December 2026",
+  "items": [
+   {
+    "name": "A59 Kex Gill realignment",
+    "area": "A59 near Blubberhouses",
+    "what": "A new 4.2 km stretch of the Harrogate to Skipton road, replacing a section hit by repeated landslips. Most of it opened on 25 August 2026; finishing work (walls, fencing, bridleways, landscaping) followed.",
+    "due": "Traffic management was due to be removed in early December 2026, weather permitting",
+    "url": "https://www.northyorks.gov.uk/news/2026/new-road-kex-gill-opens-traffic-key-highways-project",
+    "key": "kexgill",
+    "thumb": "thumbs/kexgill.jpg",
+    "credit": {
+     "title": "Kex Gill showing reinforced section.jpg",
+     "by": "The joy of all things",
+     "lic": "CC BY-SA 4.0",
+     "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Kex_Gill_showing_reinforced_section.jpg"
+    }
+   },
+   {
+    "name": "Harrogate Station Gateway",
+    "area": "Harrogate",
+    "what": "Station Parade bus lane and cycle lane, a new Station Square, an improved One Arch tunnel, new paving and better traffic signals.",
+    "due": "The council said in May 2026 that work would start that summer; completion was expected in autumn 2027 when the contract was approved",
+    "url": "https://www.northyorks.gov.uk/news/2025/final-approvals-secured-harrogate-station-gateway-project",
+    "key": "stationgateway",
+    "thumb": "thumbs/stationgateway.jpg",
+    "credit": {
+     "title": "Station Parade, Harrogate (7th August 2021).jpg",
+     "by": "Mtaylor848",
+     "lic": "CC BY-SA 4.0",
+     "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Station_Parade,_Harrogate_(7th_August_2021).jpg"
+    }
+   }
+  ]
+ }
+}

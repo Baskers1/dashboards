@@ -711,6 +711,46 @@
    "aliases": [
     "bbbb1fc5-fe2d-4130-bd97-87752501be6e"
    ]
+  },
+  {
+   "id": "72o4Be8iaoRnTsfh6YksAB",
+   "area": "leeds",
+   "slug": "community-watch",
+   "name": "Community Watch",
+   "blurb": "Local news and updates that matter to your neighbourhood, gathered in one spot so you can stay in the loop.",
+   "aliases": [
+    "30d6f543-9677-467a-9419-b53d05578be4"
+   ]
+  },
+  {
+   "id": "KJfGEDfFRryZL3jnZdfYs8",
+   "area": "leeds",
+   "slug": "consultation-watch",
+   "name": "Consultation Watch",
+   "blurb": "Have your say. Find open consultations from your council and public bodies, with closing dates clearly shown, so your voice is heard while it still counts.",
+   "aliases": [
+    "943bb858-bd87-4d1b-bdcd-92d52083a127"
+   ]
+  },
+  {
+   "id": "FLjwZmbmBNZYVNHa3a1kgX",
+   "area": "harrogate",
+   "slug": "community-watch",
+   "name": "Community Watch",
+   "blurb": "Local news and updates that matter to your neighbourhood, gathered in one spot so you can stay in the loop.",
+   "aliases": [
+    "7421893b-6d4e-4398-9b25-03be0cb38790"
+   ]
+  },
+  {
+   "id": "FZS1xrM4guKdLRC1SyisFb",
+   "area": "harrogate",
+   "slug": "consultation-watch",
+   "name": "Consultation Watch",
+   "blurb": "Have your say. Find open consultations from your council and public bodies, with closing dates clearly shown, so your voice is heard while it still counts.",
+   "aliases": [
+    "75e728ae-4111-483d-8c60-d6eb7820765e"
+   ]
   }
  ],
  "intros": {

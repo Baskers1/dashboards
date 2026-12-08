@@ -1,0 +1,546 @@
+<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-aeAHCYDjkLKQ27zDwV4oiBwUZXGpsbj9heixkrccZdY=' 'sha256-mYJf2cD1ARvzNBmdzQDZtHDJl/lSX9+ZtQT1EkzbjCI=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
+var SCHEME=/^\s*([a-z][a-z0-9+.\-]*):/i,HREF={http:1,https:1,mailto:1,tel:1},SRC={http:1,https:1,blob:1};
+function okUrl(v,isSrc){var c=String(v).replace(/[\u0000- ]/g,""),m=SCHEME.exec(c);if(!m)return true;var s=m[1].toLowerCase();
+if(isSrc&&s==="data")return /^data:image\//i.test(c);return !!(isSrc?SRC:HREF)[s];}
+function fixOne(n){if(n.nodeType!==1)return;var a=n.attributes;
+for(var j=a.length-1;j>=0;j--){var k=a[j].name.toLowerCase(),v=a[j].value;
+if(k.slice(0,2)==="on"){if(!(k==="onerror"&&v==="this.remove()"))n.removeAttribute(a[j].name);}
+else if((k==="href"||k==="xlink:href"||k==="action"||k==="formaction")&&!okUrl(v,false))n.removeAttribute(a[j].name);
+else if((k==="src"||k==="srcset"||k==="poster")&&!okUrl(v,true))n.removeAttribute(a[j].name);}
+if(n.tagName==="A"&&n.getAttribute("target")==="_blank"&&n.getAttribute("rel")!=="noopener noreferrer")n.setAttribute("rel","noopener noreferrer");}
+function fixTree(n){if(n.nodeType!==1)return;fixOne(n);var all=n.getElementsByTagName("*");for(var i=0;i<all.length;i++)fixOne(all[i]);}
+new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];if(m.type==="attributes")fixOne(m.target);
+else for(var j=0;j<m.addedNodes.length;j++)fixTree(m.addedNodes[j]);}}).observe(document.documentElement,{childList:true,subtree:true,attributes:true});
+})();</script><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<a class="skip" href="#main">Skip to the list</a>
+<noscript><p style="margin:16px;padding:14px;border:2px solid currentColor;border-radius:12px;font-size:1.05rem">This page needs JavaScript to show the current listings and deadlines. Please turn it on, or use the official websites linked from the "places to watch" section.</p></noscript>
+
+<title>Leeds · Community Watch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@600;800&display=swap">
+<style>
+:root{
+  --bg:#EEF3F5; --surface:#FFFFFF; --surface2:#E3ECEF; --ink:#12303F; --muted:#4A6572; --line:#C6D5DB;
+  --accent:#0B6F7A; --accent-ink:#FFFFFF; --focus:#0B4FD1;
+  --urgent:#B3261E; --urgent-bg:#FCE9E7; --soon:#8A5A00; --soon-bg:#FBF0D6; --ok:#2F6B3F; --ok-bg:#E2F1E5; --done:#5B6B73; --done-bg:#E6EBED; --evt:#0B5A8A; --evt-bg:#E0EEF8;
+  --f-body:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-head:"Bricolage Grotesque","Atkinson Hyperlegible",system-ui,sans-serif;
+  --base:16px;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#0D1B22; --surface:#15272F; --surface2:#1C333D; --ink:#E7F0F3; --muted:#9FB6C0; --line:#2C4652;
+    --accent:#4FC3CF; --accent-ink:#06222A; --focus:#8DB6FF;
+    --urgent:#FF9A92; --urgent-bg:#3A1B19; --soon:#F2C56B; --soon-bg:#372A0B; --ok:#8FD09F; --ok-bg:#16301D; --done:#9FB0B8; --done-bg:#1F313A; --evt:#8CC8F2; --evt-bg:#142B3C;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0D1B22; --surface:#15272F; --surface2:#1C333D; --ink:#E7F0F3; --muted:#9FB6C0; --line:#2C4652;
+  --accent:#4FC3CF; --accent-ink:#06222A; --focus:#8DB6FF;
+  --urgent:#FF9A92; --urgent-bg:#3A1B19; --soon:#F2C56B; --soon-bg:#372A0B; --ok:#8FD09F; --ok-bg:#16301D; --done:#9FB0B8; --done-bg:#1F313A; --evt:#8CC8F2; --evt-bg:#142B3C;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:var(--base);line-height:1.5;padding-inline:16px;padding-block:0 48px}
+body.big{--base:22px;line-height:1.55}
+.wrap{max-width:1080px;margin-inline:auto}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:4px}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;margin:0;line-height:1.15}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between;padding-block:24px 16px}
+.brand h1{font-size:clamp(1.7rem,4vw,2.5rem);font-weight:800;letter-spacing:-.01em}
+.brand p{margin:6px 0 0;color:var(--muted);max-width:62ch}
+.asof{font-size:.85rem;color:var(--muted);margin-top:4px}
+.mode{display:inline-flex;border:2px solid var(--ink);border-radius:999px;overflow:hidden;background:var(--surface)}
+.mode button{border:0;background:transparent;padding:10px 18px;font-weight:700;min-height:44px}
+.mode button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+
+/* hero banner: photos are heroes/*.webp (1100x440), chosen per place below; credits in HERO_CREDIT. */
+.hero{position:relative;margin-top:16px;border-radius:16px;overflow:hidden;background:#1b1a22 center 55%/cover no-repeat;color:#fff}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,16,22,.15) 0%,rgba(8,16,22,.78) 100%)}
+.hero .top{position:relative;padding:clamp(24px,9vw,120px) clamp(16px,3vw,28px) 18px}
+.hero .brand p,.hero .asof{color:rgba(255,255,255,.92)}
+.hero .mode{position:relative}
+.hero .mode button{color:var(--ink)}
+.hero .mode button[aria-pressed="true"]{color:var(--bg)}
+.hero h1{text-shadow:0 1px 12px rgba(0,0,0,.45)}
+.hero{background-image:url("heroes/cc.jpg")}
+.hero[data-place="city-centre"],.hero[data-place="south"],.hero[data-place="outer"]{background-image:url("heroes/cc.jpg")}
+.hero[data-place="headingley-kirkstall"]{background-image:url("heroes/hd.jpg")}
+.hero[data-place="west"]{background-image:url("heroes/ks.jpg")}
+.hero[data-place="north"],.hero[data-place="east"]{background-image:url("heroes/rh.jpg")}
+.hero-credit{margin:0}
+.hero-credit a{color:var(--accent)}
+
+.alert{display:flex;gap:16px;align-items:center;flex-wrap:wrap;border-radius:12px;padding:16px 20px;margin-block:8px 20px;border:2px solid}
+.alert.urgent{background:var(--urgent-bg);border-color:var(--urgent);color:var(--urgent)}
+.alert.soon{background:var(--soon-bg);border-color:var(--soon);color:var(--soon)}
+.alert.calm{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
+.alert strong{font-family:var(--f-head);font-size:1.25em;display:block}
+.alert span{color:var(--ink)}
+.alert .sym{font-size:2em;line-height:1;font-weight:800}
+
+.runway{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:20px}
+.runway h2{font-size:1.1rem;margin-bottom:12px}
+.rw-row{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,2fr) auto;gap:8px 16px;align-items:center;padding-block:8px;border-top:1px solid var(--line)}
+.rw-row:first-of-type{border-top:0}
+a.rw-row{color:inherit;text-decoration:none;padding-inline:10px;margin-inline:-10px;border-radius:10px}
+a.rw-row:hover,a.rw-row:focus-visible{background:var(--surface2)}
+a.rw-row:hover .rw-title,a.rw-row:focus-visible .rw-title{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+.rw-go{display:block;font-weight:700;font-size:.8rem;color:var(--accent)}
+.rw-title{font-weight:700;overflow-wrap:anywhere}
+.rw-title small{display:block;font-weight:400;color:var(--muted);font-size:.8rem}
+.rw-bar{height:12px;border-radius:999px;background:var(--surface2);position:relative;overflow:hidden}
+.rw-bar i{position:absolute;inset:0 auto 0 0;border-radius:999px;background:var(--accent)}
+.rw-bar.urgent i{background:var(--urgent)} .rw-bar.soon i{background:var(--soon)} .rw-bar.event i{background:var(--evt)}
+.rw-days{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.rw-note{font-size:.8rem;color:var(--muted);margin:10px 0 0}
+@media(max-width:620px){.rw-row{grid-template-columns:1fr auto}.rw-bar{grid-column:1/-1;order:3}}
+
+.viewtabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;border-bottom:2px solid var(--line);padding-bottom:12px}
+.viewtabs button{border:2px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 18px;min-height:44px;font-weight:700}
+.viewtabs button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.controls{display:grid;gap:12px;margin-bottom:16px}
+.ctl-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ctl-label{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;min-width:5.5rem}
+.ctl-row>span:last-child{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 14px;min-height:40px;font-weight:700}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.chip .n{opacity:.75;font-weight:400;margin-left:4px}
+.search{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.search input{flex:1 1 260px;min-height:44px;padding:8px 14px;border:2px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink)}
+
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:24px;align-items:start}
+.grid>main{min-width:0}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.list{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.sect{font-size:1.25rem;margin-top:8px}
+.sect small{font-family:var(--f-body);font-weight:400;color:var(--muted);font-size:.8rem;margin-left:8px}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.card.done{opacity:.94}
+.card-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tag{font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:6px;background:var(--surface2);color:var(--muted)}
+.tag.rec{background:var(--ok-bg);color:var(--ok)}
+.tag.chk{background:var(--soon-bg);color:var(--soon)}
+.card h3{font-size:1.3rem;font-weight:800}
+.body-org{color:var(--muted);font-size:.9rem;margin-top:-4px}
+.dl{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:10px 14px;border-radius:10px;font-weight:700}
+.dl.urgent{background:var(--urgent-bg);color:var(--urgent)}
+.dl.soon{background:var(--soon-bg);color:var(--soon)}
+.dl.later{background:var(--ok-bg);color:var(--ok)}
+.dl.event{background:var(--evt-bg);color:var(--evt)}
+.dl.done,.dl.ongoing,.dl.decision{background:var(--done-bg);color:var(--done)}
+.dl .big{font-family:var(--f-head);font-size:1.4em;font-variant-numeric:tabular-nums}
+.plain{margin:0;font-size:1.05em;overflow-wrap:anywhere}
+.meta{margin:0;color:var(--muted);font-size:.92em;overflow-wrap:anywhere}
+.meta strong{color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:10px;border:2px solid var(--accent);font-weight:700;text-decoration:none;background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn[aria-expanded="true"]{background:var(--surface2)}
+.more{display:grid;gap:14px;padding-top:4px}
+.more p{margin:0}
+.more ul{margin:0;padding-left:20px;display:grid;gap:4px}
+.more h4{margin:0 0 6px;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lensrow{display:flex;flex-wrap:wrap;gap:6px}
+.lensrow .chip{padding:4px 10px;min-height:32px;font-size:.85rem}
+.src{font-size:.85rem;color:var(--muted);overflow-wrap:anywhere}
+
+.side{position:sticky;top:12px;display:grid;gap:12px}
+@media(max-width:900px){.side{position:static}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.panel h2{font-size:1.05rem;margin-bottom:4px}
+.panel p.hint{margin:0 0 10px;color:var(--muted);font-size:.85rem}
+.group{margin-top:12px}
+.group h3{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-family:var(--f-body);font-weight:700;margin-bottom:6px}
+.ent{display:flex;flex-wrap:wrap;gap:6px}
+.ent .chip{padding:5px 10px;min-height:34px;font-size:.85rem;font-weight:400;text-align:left}
+.ent .chip[aria-pressed="true"]{font-weight:700}
+.panel ul{margin:0;padding-left:18px;display:grid;gap:6px}
+.empty-msg{background:var(--surface);border:1px dashed var(--line);border-radius:12px;padding:20px;color:var(--muted)}
+.foot{margin-top:28px;color:var(--muted);font-size:.85rem;display:grid;gap:8px;max-width:78ch}
+
+.bigbar,.bigarea{display:none}
+body.big .bigbar{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:16px}
+body.big .bigarea{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:20px}
+.bigbar button{min-height:76px;border:3px solid var(--accent);border-radius:16px;background:var(--surface);font-weight:800;font-size:1.05em;padding:12px}
+.bigbar button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.bigarea button{min-height:60px;border:2px solid var(--ink);border-radius:14px;background:var(--surface);font-weight:700;padding:10px}
+.bigarea button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.bigarea .lbl{grid-column:1/-1;font-weight:700;color:var(--muted);font-size:.8em;text-transform:uppercase;letter-spacing:.08em}
+body.big .brand p,body.big .asof{font-size:.8em}
+body.big .grid{grid-template-columns:minmax(0,1fr)}
+body.big .side,body.big .runway,body.big .ctl-standard,body.big .viewtabs{display:none}
+body.big .card{padding:24px;gap:16px;border-width:2px}
+body.big .card h3{font-size:1.45rem}
+body.big .btn{min-height:64px;padding:14px 26px;font-size:1.05em;border-radius:14px;width:100%}
+body.big .actions{display:grid;grid-template-columns:minmax(0,1fr)}
+body.big .dl{font-size:1.05em;padding:14px 18px}
+body.big .mode button{min-height:56px;padding:12px 22px}
+body.big .lensrow .chip{min-height:44px}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.back-to-top{position:fixed;right:20px;bottom:20px;z-index:40;width:48px;height:48px;border-radius:50%;border:2px solid var(--accent);background:var(--accent);color:var(--accent-ink);font-size:1.3rem;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.25);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s}
+.back-to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+body.big .back-to-top{width:60px;height:60px;font-size:1.6rem;right:16px;bottom:16px}
+@media(prefers-reduced-motion:reduce){.back-to-top{transition:none}}
+</style>
+
+<div class="wrap">
+  <div class="hero" data-place="all">
+  <header class="top">
+    <div class="brand">
+      <h1>Leeds Community Watch</h1>
+      <p>Who is doing what across Leeds: community groups, volunteering and support services, plus the council and government plans that affect local people. Deadlines are flagged as they get close.</p>
+      <div class="asof" id="asof">Information not yet collected</div>
+    </div>
+    <div class="mode" role="group" aria-label="Choose display">
+      <button type="button" id="m-std" aria-pressed="true">Standard</button>
+      <button type="button" id="m-big" aria-pressed="false">Big buttons</button>
+    </div>
+  </header>
+  </div>
+
+  <div class="controls ctl-standard" id="ctl-where">
+    <div class="ctl-row" role="group" aria-label="Choose your area"><span class="ctl-label">Choose your area</span><span id="areas"></span></div>
+  </div>
+
+  <div id="alert" role="status" aria-live="polite"></div>
+
+  <div class="bigbar" id="bigbar" role="group" aria-label="What would you like to see?"></div>
+  <div class="bigarea" id="bigarea" role="group" aria-label="Which area?"></div>
+
+  <section class="runway" id="runway" aria-labelledby="rw-h"></section>
+
+  <div class="viewtabs" role="group" aria-label="Choose a section">
+    <button type="button" data-view="deadlines">Deadlines and decisions</button>
+    <button type="button" data-view="groups">Groups and volunteering</button>
+    <button type="button" data-view="nature">Nature and wildlife</button>
+  </div>
+
+  <div class="controls ctl-standard" id="ctl-items">
+    <div class="ctl-row" role="group" aria-label="Status"><span class="ctl-label">Show</span><span id="tabs"></span></div>
+    <div class="ctl-row" role="group" aria-label="Who is running it"><span class="ctl-label">Run by</span><span id="levels"></span></div>
+  </div>
+  <div class="controls ctl-standard" id="ctl-groups">
+    <div class="search"><label class="ctl-label" for="q">Search</label><input id="q" type="search" placeholder="Name, town or what they do" autocomplete="off"></div>
+    <div class="ctl-row" role="group" aria-label="Type of group"><span class="ctl-label">Type</span><span id="gcats"></span></div>
+    <div class="ctl-row"><span class="ctl-label">Volunteers</span><span id="recruit"></span></div>
+  </div>
+
+  <div class="grid">
+    <main id="main">
+      <div id="lensbar"></div>
+      <div class="list" id="list"></div>
+    </main>
+    <aside class="side">
+      <section class="panel" id="lens-panel" aria-labelledby="lens-h">
+        <h2 id="lens-h">Who and what is affected</h2>
+        <p class="hint">Pick a group of people or a kind of place to see only the items that touch it.</p>
+        <div id="lenses"></div>
+      </section>
+      <section class="panel" aria-labelledby="soon-h">
+        <h2 id="soon-h">Expected soon, not yet dated</h2>
+        <p class="hint">My reading of what may appear next. None of these has an announced date.</p>
+        <ul id="soonlist"></ul>
+      </section>
+      <section class="panel" aria-labelledby="w-h">
+        <h2 id="w-h">Places to watch</h2>
+        <ul id="watch"></ul>
+      </section>
+    </aside>
+  </div>
+
+  <div class="foot">
+    <p class="hero-credit" id="hero-credit"></p>
+    <p><strong>How to read this.</strong> Days left are counted from today's date in London. "Closes" is the last day to reply, apply or sign up. "Happens" is the day of an event. Red means 7 days or fewer, amber 21 days or fewer. A group marked "Check before you go" was found in a search result or an older article, so confirm it is still running before you travel or hand over money.</p>
+    <p><strong>What is not here.</strong> Small groups that only use Facebook or word of mouth will be missing, and some group sites block automated reading.</p>
+    <p><strong>Sources.</strong> <a href="https://www.leeds.gov.uk/consultations-and-feedback" target="_blank" rel="noopener">Leeds City Council</a>, <a href="https://news.leeds.gov.uk/" target="_blank" rel="noopener">Leeds City Council news</a>, <a href="https://doinggoodleeds.org.uk/" target="_blank" rel="noopener">Voluntary Action Leeds</a>, <a href="https://www.leedscf.org.uk/" target="_blank" rel="noopener">Leeds Community Foundation</a>, <a href="https://www.yourvoice.westyorks-ca.gov.uk/" target="_blank" rel="noopener">West Yorkshire Combined Authority</a> and group websites. Always confirm dates and times on the linked page before you rely on them.</p>
+  </div>
+</div>
+
+<button type="button" id="backtotop" class="back-to-top" aria-label="Back to top">↑</button>
+
+<script type="text/plain" id="cw-main">
+const LEVELS = {local:"Leeds City Council", county:"West Yorkshire and public bodies", central:"UK Government", funder:"Funders and companies", community:"Community and charity"};
+const GCATS = {hub:"Volunteer hubs, funders and support", se:"Social enterprises and CICs", food:"Food and family support", care:"Older people, health and disability", nature:"Nature, parks and gardens", culture:"Arts, heritage, clubs and centres", camp:"Campaign and residents' groups"};
+const GCAT_EMOJI = {hub:"👥", se:"💼", food:"🍲", care:"❤️", nature:"🌿", culture:"🎨", camp:"📢"};
+const KIND_EMOJI = {Consultation:"📋", Funding:"💰", Event:"📅", Decision:"🏛️", Programme:"🔁"};
+const AREAS = {"city-centre": "City centre", "headingley-kirkstall": "Headingley and Kirkstall", "north": "North Leeds", "east": "East Leeds", "south": "South Leeds", "west": "West Leeds", "outer": "Outer towns"};
+const AREAL = Object.assign({borough:"Whole city"}, AREAS);
+/* Hero photo credits: CC BY-SA 2.0 needs them shown with the photo. */
+const HC = {"cc": "Photo: River Aire and Crown Point Bridge, Leeds city centre, by Chemical Engineer, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0<\/a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Crown_Point_Bridge_Leeds_11_August_2018_6.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons<\/a>", "hd": "Photo: St Michael&#x27;s Church, Headingley, by Stephen Craven, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" target=\"_blank\" rel=\"noopener\">CC BY-SA 2.0<\/a>, via <a href=\"https://commons.wikimedia.org/wiki/File:St_Michael%27s_Church,_Headingley.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons<\/a>", "ks": "Photo: Kirkstall Abbey, by Andy Li, <a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\" target=\"_blank\" rel=\"noopener\">CC0<\/a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Kirkstall_Abbey_-_Church.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons<\/a>", "rh": "Photo: Upper Lake, Roundhay Park, by Mark Anderson, <a href=\"https://creativecommons.org/licenses/by-sa/2.0\" target=\"_blank\" rel=\"noopener\">CC BY-SA 2.0<\/a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Upper_Lake,_Roundhay_Park_-_geograph.org.uk_-_3614724.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons<\/a>"};
+const HERO_CREDIT = {all: HC.cc, "city-centre": HC.cc, "headingley-kirkstall": HC.hd, "north": HC.rh, "east": HC.rh, "south": HC.cc, "west": HC.ks, "outer": HC.cc};
+const LENSES = [
+  {cat:"People", id:"old", label:"Older and disabled people"},
+  {cat:"People", id:"young", label:"Young people and families"},
+  {cat:"People", id:"home", label:"Renters, homeless and housing need"},
+  {cat:"People", id:"dog", label:"Dog owners and walkers"},
+  {cat:"People", id:"res", label:"Every resident"},
+  {cat:"People", id:"biz", label:"Local businesses"},
+  {cat:"Organisations", id:"vcse", label:"Charities and voluntary groups"},
+  {cat:"Organisations", id:"se", label:"Social enterprises"},
+  {cat:"Wildlife and places", id:"parks", label:"Parks, woods and green space"},
+  {cat:"Wildlife and places", id:"river", label:"Rivers, canals and wetlands"},
+  {cat:"Wildlife and places", id:"wild", label:"Birds and wildlife"},
+  {cat:"Wildlife and places", id:"moor", label:"Moors, farmland and countryside"},
+  {cat:"Wildlife and places", id:"air", label:"Air, water and pollution"}
+];
+
+/* status: open (has a future date), decision (waiting on a decision, watch), ongoing (running, no closing date), closed.
+   kind: Consultation, Funding, Decision, Programme, Event. */
+const ITEMS = window.__CW.ITEMS;
+
+/* Groups. roles:1 = advertises volunteer roles. v:1 = a primary source for this group was read directly on a refresh run; v:0 = search result or older article only. */
+const GROUPS = window.__CW.GROUPS;
+
+const SOON = window.__CW.SOON;
+const WATCH = window.__CW.WATCH;
+const COLLECTED = "7 December 2026";  /* set to e.g. "3 November 2026" by each refresh */
+const BIG = [{"k":"deadlines","label":"📅 Dates coming up"},{"k":"volunteer","label":"👥 Volunteer near me"},{"k":"help","label":"🍲 Food and support"},{"k":"nature","label":"🌿 Nature and wildlife"},{"k":"money","label":"💰 Money for groups"},{"k":"all","label":"🔎 Everything"}];
+
+const st = {mode:"std", view:"deadlines", tab:"open", level:"all", lens:null, gcat:"all", area:"all", recruit:false, q:"", big:"deadlines", open:{}};
+try { if (localStorage.getItem("tcwatch-mode") === "big") st.mode = "big"; } catch (e) {}
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => { u = String(u ?? "").trim(); return /^https?:\/\//i.test(u) ? esc(u) : "#"; };  /* data-supplied urls: block non-http(s) schemes AND escape, so a quote cannot break out of the attribute */
+
+let todayStr = new Intl.DateTimeFormat("en-CA", {timeZone:"Europe/London"}).format(new Date());
+const utc = s => { const [y,m,d] = s.split("-").map(Number); return Date.UTC(y, m-1, d); };
+const fmt = s => new Intl.DateTimeFormat("en-GB", {weekday:"short", day:"numeric", month:"short", year:"numeric", timeZone:"UTC"}).format(utc(s));
+const fmtShort = s => new Intl.DateTimeFormat("en-GB", {weekday:"short", day:"numeric", month:"short", timeZone:"UTC"}).format(utc(s));
+const daysTo = s => Math.round((utc(s) - utc(todayStr)) / 86400000);
+
+function info(it) {
+  if (it.status === "closed") return {phase:"closed", d: it.deadline ? daysTo(it.deadline) : null, level:"done"};
+  if (it.status === "open") {
+    const d = daysTo(it.deadline);
+    if (d < 0) return {phase:"closed", d, level:"done"};
+    const ev = it.kind === "Event";
+    return {phase:"open", d, level: ev ? "event" : d <= 7 ? "urgent" : d <= 21 ? "soon" : "later"};
+  }
+  return {phase:it.status, d:null, level:it.status};
+}
+function daysText(it) {
+  const d = it.i.d;
+  if (it.kind === "Event") return d === 0 ? "Today" : d === 1 ? "Tomorrow" : "In " + d + " days";
+  return d === 0 ? "Closes today" : d === 1 ? "1 day left" : d + " days left";
+}
+const withInfo = ITEMS.map(it => Object.assign({}, it, {i: info(it)}));
+const RANK = {open:0, decision:1, ongoing:2, closed:3};
+function orderItems(arr) {
+  return arr.slice().sort((a, b) => RANK[a.i.phase] - RANK[b.i.phase] ||
+    (a.i.phase === "closed" ? utc(b.deadline) - utc(a.deadline) : a.i.phase === "open" ? utc(a.deadline) - utc(b.deadline) : 0));
+}
+function matchLens(it) { return !st.lens || it.lenses.includes(st.lens); }
+function itemAreaOk(it) { return st.area === "all" || !it.at || it.at.includes(st.area); }
+function areaOk(g) { return st.area === "all" || g.area === st.area || g.area === "borough"; }
+
+function itemsView() {
+  let arr = withInfo.filter(itemAreaOk);
+  if (st.tab !== "all") arr = arr.filter(x => x.i.phase === st.tab);
+  if (st.level !== "all") arr = arr.filter(x => x.level === st.level);
+  return orderItems(arr.filter(matchLens));
+}
+function groupsView() {
+  const q = st.q.trim().toLowerCase();
+  return GROUPS.filter(g => (st.gcat === "all" || g.cat === st.gcat) && areaOk(g) && (!st.recruit || g.roles) &&
+    (!q || (g.n + " " + g.what + " " + AREAL[g.area] + " " + GCATS[g.cat]).toLowerCase().includes(q)));
+}
+function bigView() {
+  const live = withInfo.filter(x => x.i.phase !== "closed" && itemAreaOk(x));
+  const k = st.big;
+  let items = [], groups = [];
+  if (k === "deadlines") items = live.filter(x => x.i.phase === "open");
+  else if (k === "volunteer") groups = GROUPS.filter(g => g.roles && areaOk(g));
+  else if (k === "help") groups = GROUPS.filter(g => (g.cat === "food" || g.cat === "care") && areaOk(g));
+  else if (k === "nature") { items = live.filter(x => x.topics.includes("nature")); groups = GROUPS.filter(g => g.cat === "nature" && areaOk(g)); }
+  else if (k === "money") { items = live.filter(x => x.kind === "Funding"); groups = GROUPS.filter(g => g.cat === "hub" && areaOk(g)); }
+  else { items = live; groups = GROUPS.filter(areaOk); }
+  return {items: orderItems(items), groups};
+}
+
+function renderAlert() {
+  const open = withInfo.filter(x => x.i.phase === "open" && x.kind !== "Event" && itemAreaOk(x)).sort((a, b) => a.i.d - b.i.d);
+  const urgent = open.filter(x => x.i.d <= 7), soon = open.filter(x => x.i.d <= 21);
+  let cls, sym, head, sub, linkSub = [];
+  if (urgent.length) {
+    cls = "urgent"; sym = "!";
+    head = urgent.length + (urgent.length === 1 ? " deadline falls" : " deadlines fall") + " within 7 days";
+    sub = urgent.map(x => x.title + " (" + fmtShort(x.deadline) + ")").join("; ") + ".";
+    linkSub = urgent;
+  } else if (soon.length) {
+    cls = "soon"; sym = "!";
+    head = soon.length + (soon.length === 1 ? " deadline falls" : " deadlines fall") + " within 3 weeks";
+    sub = "Next: " + soon[0].title + ", " + fmtShort(soon[0].deadline) + " (" + soon[0].i.d + " days).";
+    linkSub = [soon[0]];
+  } else if (open.length) {
+    cls = "calm"; sym = "✓"; head = "Nothing closes in the next 3 weeks"; sub = "Next: " + open[0].title + ", " + fmtShort(open[0].deadline) + ".";
+  } else { cls = "calm"; sym = "✓"; head = "No open deadlines recorded"; sub = ITEMS.length ? "Check the places to watch." : "Nothing has been collected yet. The first weekly refresh fills this page."; }
+  const more = soon.length > urgent.length && urgent.length ? " " + (soon.length - urgent.length) + " more within 3 weeks." : "";
+  const links = linkSub.length ? '<span style="display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px">' + linkSub.map(x => '<a href="' + safeUrl(x.url) + '" target="_blank" rel="noopener" style="color:var(--ink);font-weight:700">' + esc(x.urlLabel + ": " + x.title) + ' ↗</a>').join("") + '</span>' : "";
+  $("alert").innerHTML = '<div class="alert ' + cls + '"><div class="sym" aria-hidden="true">' + sym + '</div><div><strong>' + esc(head) + '</strong><span>' + esc(sub + more) + '</span>' + links + '</div></div>';
+}
+function renderRunway() {
+  const open = withInfo.filter(x => x.i.phase === "open" && itemAreaOk(x)).sort((a, b) => a.i.d - b.i.d);
+  let h = '<h2 id="rw-h">Dates coming up' + (st.area === "all" ? "" : ' <small style="font-family:var(--f-body);font-weight:400;color:var(--muted)">for ' + esc(AREAS[st.area]) + ' and the whole borough</small>') + '</h2>';
+  if (!open.length) h += '<p class="rw-note">Nothing dated is recorded.</p>';
+  open.forEach(x => {
+    const w = Math.max(4, Math.round(100 - Math.min(x.i.d, 70) / 70 * 100));
+    h += '<a class="rw-row" href="' + safeUrl(x.url) + '" target="_blank" rel="noopener" aria-label="' + esc(x.title + ", " + daysText(x) + ". " + x.urlLabel + " (opens in a new tab)") + '"><div class="rw-title">' + esc(x.title) + '<small>' + esc(x.kind) + ' · ' + esc(x.body) + '</small></div><div class="rw-bar ' + x.i.level + '" aria-hidden="true"><i style="width:' + w + '%"></i></div><div class="rw-days">' + esc(daysText(x)) + ' <span style="font-weight:400;color:var(--muted)">' + esc(fmtShort(x.deadline)) + '</span><span class="rw-go">' + esc(x.urlLabel) + ' ↗</span></div></a>';
+  });
+  h += '<p class="rw-note">Select any row to open the consultation, grant, event or report itself. Bars fill as the date gets closer: red is 7 days or fewer, amber 21 days or fewer, blue an event.</p>';
+  $("runway").innerHTML = h;
+}
+function chips(obj, key, cur, extra) {
+  return Object.keys(obj).map(k => '<button type="button" class="chip" data-' + key + '="' + k + '" aria-pressed="' + (cur === k) + '">' + esc(obj[k]) + (extra ? '<span class="n">' + extra(k) + '</span>' : '') + '</button>').join(" ");
+}
+function renderControls() {
+  document.querySelectorAll(".viewtabs button").forEach(b => b.setAttribute("aria-pressed", st.view === b.dataset.view));
+  const std = st.mode === "std";
+  $("ctl-items").hidden = !(std && st.view === "deadlines");
+  $("ctl-groups").hidden = !(std && st.view === "groups");
+  $("lens-panel").hidden = st.view === "groups";
+  const cnt = f => withInfo.filter(f).length;
+  const tabs = {open:"Dates coming up", decision:"Decisions and watch", ongoing:"Ongoing", closed:"Recently closed", all:"All"};
+  $("tabs").innerHTML = chips(tabs, "tab", st.tab, k => k === "all" ? ITEMS.length : cnt(x => x.i.phase === k));
+  $("levels").innerHTML = chips(Object.assign({all:"Everyone"}, LEVELS), "level", st.level, k => k === "all" ? ITEMS.length : cnt(x => x.level === k));
+  $("gcats").innerHTML = chips(Object.assign({all:"All types"}, GCATS), "gcat", st.gcat, k => k === "all" ? GROUPS.length : GROUPS.filter(g => g.cat === k).length);
+  $("areas").innerHTML = chips(Object.assign({all:"Whole city"}, AREAS), "area", st.area);
+  $("ctl-where").hidden = st.mode !== "std";
+  $("recruit").innerHTML = '<button type="button" class="chip" data-recruit="1" aria-pressed="' + st.recruit + '">Looking for volunteers</button>';
+  let lh = "";
+  ["People", "Organisations", "Wildlife and places"].forEach(c => {
+    lh += '<div class="group"><h3>' + c + '</h3><div class="ent">';
+    LENSES.filter(l => l.cat === c).forEach(l => {
+      const n = withInfo.filter(it => it.lenses.includes(l.id)).length;
+      if (n) lh += '<button type="button" class="chip" data-lens="' + l.id + '" aria-pressed="' + (st.lens === l.id) + '">' + esc(l.label) + '<span class="n">' + n + '</span></button>';
+    });
+    lh += '</div></div>';
+  });
+  $("lenses").innerHTML = lh;
+  $("soonlist").innerHTML = SOON.map(s => "<li>" + esc(s) + "</li>").join("");
+  $("watch").innerHTML = WATCH.map(w => '<li><a href="' + safeUrl(w[1]) + '" target="_blank" rel="noopener">' + esc(w[0]) + '</a></li>').join("");
+  $("bigbar").innerHTML = BIG.map(b => '<button type="button" data-big="' + b.k + '" aria-pressed="' + (st.big === b.k) + '">' + b.label + '</button>').join("");
+  const showArea = st.mode === "big";
+  $("bigarea").hidden = !showArea;
+  $("bigarea").innerHTML = showArea ? '<div class="lbl">Which area?</div>' + ['all'].concat(Object.keys(AREAS)).map(k => '<button type="button" data-area="' + k + '" aria-pressed="' + (st.area === k) + '">' + (k === "all" ? "Whole city" : AREAS[k]) + '</button>').join("") : "";
+  const lens = LENSES.find(l => l.id === st.lens);
+  $("lensbar").innerHTML = lens && st.mode !== "big" && st.view !== "groups" ? '<p style="margin:0 0 12px">Showing only items touching <strong>' + esc(lens.label) + '</strong>. <button type="button" class="chip" data-lens="' + lens.id + '">Clear</button></p>' : "";
+}
+function cardHtml(it) {
+  const p = it.i, open = !!st.open[it.id], ev = it.kind === "Event";
+  const statusTxt = {open: ev ? "Coming up" : "Open", decision:"Decision pending", ongoing:"Ongoing", closed:"Closed"}[p.phase];
+  let dl;
+  if (p.phase === "open") dl = '<div class="dl ' + p.level + '"><span class="big">' + esc(daysText(it)) + '</span><span>' + (ev ? "Happens " : "Closes ") + esc(fmt(it.deadline)) + ', ' + esc(it.time) + '</span></div>';
+  else if (p.phase === "closed") dl = '<div class="dl done"><span>' + (it.deadline ? esc(fmt(it.deadline)) + '. ' : "") + esc(it.time) + '</span></div>';
+  else dl = '<div class="dl ' + p.phase + '"><span>' + esc(it.time) + '</span></div>';
+  const lensBtns = it.lenses.map(id => { const l = LENSES.find(x => x.id === id); return l ? '<button type="button" class="chip" data-lens="' + id + '" aria-pressed="' + (st.lens === id) + '">' + esc(l.label) + '</button>' : ""; }).join("");
+  return '<article class="card ' + (p.phase === "closed" ? "done" : "") + '" id="c-' + it.id + '">' +
+    '<div class="card-top"><span class="tag">' + esc(statusTxt) + '</span><span class="tag">' + (KIND_EMOJI[it.kind] || "") + ' ' + esc(it.kind) + '</span><span class="tag">' + esc(LEVELS[it.level]) + '</span><span class="tag">' + esc(it.at ? it.at.map(a => AREAS[a]).join(", ") : "Whole city") + '</span></div>' +
+    '<h3>' + (KIND_EMOJI[it.kind] || "") + ' ' + esc(it.title) + '</h3><div class="body-org">' + esc(it.body) + '</div>' + dl +
+    '<p class="plain">' + esc(it.plain) + '</p>' +
+    '<div class="actions"><a class="btn" href="' + safeUrl(it.url) + '" target="_blank" rel="noopener">' + esc(it.urlLabel) + '</a>' +
+    '<button type="button" class="btn ghost" data-more="' + it.id + '" aria-expanded="' + open + '" aria-controls="m-' + it.id + '">' + (open ? "Hide details" : "Who and what is affected") + '</button></div>' +
+    '<div class="more" id="m-' + it.id + '"' + (open ? "" : " hidden") + '>' +
+    '<div><h4>Who and what it touches</h4><ul>' + it.aff.map(a => "<li>" + esc(a) + "</li>").join("") + '</ul></div>' +
+    (st.mode === "std" ? '<div><h4>Filter by</h4><div class="lensrow">' + lensBtns + '</div></div>' : "") +
+    '<p>' + esc(it.detail) + '</p><p><strong>How to respond:</strong> ' + esc(it.how) + '</p>' +
+    '<p class="src">Source: <a href="' + safeUrl(it.src) + '" target="_blank" rel="noopener">' + esc(it.src.replace(/^https?:\/\//, "").slice(0, 70)) + '</a></p></div></article>';
+}
+function groupHtml(g) {
+  return '<article class="card"><div class="card-top"><span class="tag">' + (GCAT_EMOJI[g.cat] || "") + ' ' + esc(GCATS[g.cat]) + '</span><span class="tag">' + esc(AREAL[g.area]) + '</span>' +
+    (g.roles ? '<span class="tag rec">👋 Volunteers wanted</span>' : "") +
+    '<span class="tag ' + (g.v ? "" : "chk") + '">' + (g.v ? "Source recently confirmed" : "Check before you go") + '</span></div>' +
+    '<h3>' + (GCAT_EMOJI[g.cat] || "") + ' ' + esc(g.n) + '</h3><p class="plain">' + esc(g.what) + '</p>' +
+    '<p class="meta"><strong>How to get involved:</strong> ' + esc(g.get) + '</p>' +
+    (g.dates ? '<p class="meta"><strong>Dates and notes:</strong> ' + esc(g.dates) + '</p>' : "") +
+    '<div class="actions"><a class="btn" href="' + safeUrl(g.url) + '" target="_blank" rel="noopener">' + esc(g.label) + '</a></div></article>';
+}
+function sect(title, n, html) { return '<h2 class="sect">' + esc(title) + '<small>' + n + ' shown</small></h2>' + html; }
+function empty(msg) { if (!ITEMS.length && !GROUPS.length) msg = "Nothing has been recorded yet. This page fills in at its first weekly refresh."; return '<div class="empty-msg"><strong>Nothing to show here.</strong><br>' + esc(msg) + '</div>'; }
+function renderList() {
+  let h = "";
+  if (st.mode === "big") {
+    const v = bigView();
+    if (v.items.length) h += sect("Dates and plans", v.items.length, v.items.map(cardHtml).join(""));
+    if (v.groups.length) h += sect("Groups", v.groups.length, v.groups.map(groupHtml).join(""));
+    if (!h) h = empty("Try another button or town.");
+  } else if (st.view === "deadlines") {
+    const arr = itemsView();
+    h = arr.length ? arr.map(cardHtml).join("") : empty("Try a different filter.");
+  } else if (st.view === "groups") {
+    const arr = groupsView();
+    h = arr.length ? '<p class="meta" style="margin:0">' + arr.length + ' of ' + GROUPS.length + ' groups. Groups that cover the whole city appear under every place.</p>' + arr.map(groupHtml).join("") : empty("No group matches. Clear the search or a filter.");
+  } else {
+    const items = orderItems(withInfo.filter(x => x.i.phase !== "closed" && itemAreaOk(x) && x.topics.includes("nature") && matchLens(x)));
+    const gs = GROUPS.filter(g => g.cat === "nature");
+    h = sect("Plans, decisions and events", items.length, items.length ? items.map(cardHtml).join("") : empty("Nothing matches that filter.")) + (st.lens ? "" : sect("Groups you can join", gs.length, gs.map(groupHtml).join("")));
+  }
+  $("list").innerHTML = h;
+}
+function render() {
+  document.body.classList.toggle("big", st.mode === "big");
+  $("m-std").setAttribute("aria-pressed", st.mode === "std");
+  $("m-big").setAttribute("aria-pressed", st.mode === "big");
+  $("asof").textContent = "Today in Leeds: " + fmt(todayStr) + (COLLECTED ? ". Information collected " + COLLECTED + "." : ". " + "Information not yet collected" + ".");
+  document.querySelector(".hero").dataset.place = st.area;
+  $("hero-credit").innerHTML = HERO_CREDIT[st.area] || HERO_CREDIT.all;
+  renderAlert(); renderRunway(); renderControls(); renderList();
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const d = b.dataset;
+  if (b.id === "m-std" || b.id === "m-big") {
+    st.mode = b.id === "m-big" ? "big" : "std";
+    try { localStorage.setItem("tcwatch-mode", st.mode); } catch (x) {}
+  } else if (d.view) st.view = d.view;
+  else if (d.tab) st.tab = d.tab;
+  else if (d.level) st.level = d.level;
+  else if (d.lens) { st.lens = st.lens === d.lens ? null : d.lens; if (st.view === "deadlines" && st.lens) st.tab = "all"; }
+  else if (d.gcat) st.gcat = d.gcat;
+  else if (d.area) st.area = d.area;
+  else if (d.recruit) st.recruit = !st.recruit;
+  else if (d.big) st.big = d.big;
+  else if (d.more) st.open[d.more] = !st.open[d.more];
+  else return;
+  render();
+  if (d.more) { const t = document.querySelector('[data-more="' + d.more + '"]'); if (t) t.focus(); }
+});
+$("q").addEventListener("input", e => { st.q = e.target.value; renderList(); });
+render();
+
+/* The London date is printed in words and drives every countdown, so a page left
+   open past midnight must not keep yesterday's. Re-check each minute and whenever
+   the tab is shown again; re-render only when the day actually changed. */
+const londonDay = () => new Intl.DateTimeFormat("en-CA", {timeZone:"Europe/London"}).format(new Date());
+function checkDay() { const d = londonDay(); if (d !== todayStr) { todayStr = d; render(); } }
+setInterval(checkDay, 60000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) checkDay(); });
+
+const btt = $("backtotop");
+window.addEventListener("scroll", () => { btt.classList.toggle("show", window.scrollY > 400); }, {passive:true});
+btt.addEventListener("click", () => window.scrollTo({top:0, behavior:"smooth"}));
+</script>
+
+
+
+<script>
+/* cw-loader */
+(function(){
+var s=document.getElementById("cw-main");
+fetch("data.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error("data.json returned HTTP "+r.status);return r.json();}).then(function(j){
+if(!j||!Array.isArray(j.ITEMS))throw new Error("data.json has no ITEMS");
+window.__CW=j;var n=document.createElement("script");n.textContent=s.textContent;document.body.appendChild(n);
+}).catch(function(e){var b=document.createElement("div");b.setAttribute("role","alert");
+b.style.cssText="margin:16px;padding:16px;border:2px solid #b00020;border-radius:8px;background:#fff4f4;color:#000;font-size:16px";
+b.textContent="This board could not load its list ("+e.message+"). Try reloading the page.";document.body.prepend(b);});
+})();
+</script>
+</body></html>
