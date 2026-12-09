@@ -1,4 +1,4 @@
-<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-5vy1sKW2CFLAEy+xZcOPw4uSLHUk0ue4107Ajd7kkQ4=' 'sha256-IkRJMSQDfTCuSOcfQFpCOBkSsJXFu3eRdQ3kHFmhGpQ=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-xYdC1uTpLCHfO0qziR2X3lk9iOeNntDOlAJpunpZdOI=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
+<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-BbVua6KrLQQv+EdB4pggWUcoYlld95Y4tJhCNKrZM0c=' 'sha256-MhcnkKqZOhFAB1Kxf+RmnP2QTWUP+PsXzXqQTk903Wg=' 'sha256-S51jqP6zfJPh1fGHN/TRJj9NR9yrReAMBnYLV1xHbjo=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-yT0mm7qbFwCSs6sJ+AUvuNTkXczl05kCCDQbvkOnKE4=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
 var SCHEME=/^\s*([a-z][a-z0-9+.\-]*):/i,HREF={http:1,https:1,mailto:1,tel:1},SRC={http:1,https:1,blob:1};
 function okUrl(v,isSrc){var c=String(v).replace(/[\u0000- ]/g,""),m=SCHEME.exec(c);if(!m)return true;var s=m[1].toLowerCase();
 if(isSrc&&s==="data")return /^data:image\//i.test(c);return !!(isSrc?SRC:HREF)[s];}
@@ -12,579 +12,912 @@ function fixTree(n){if(n.nodeType!==1)return;fixOne(n);var all=n.getElementsByTa
 new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var m=ms[i];if(m.type==="attributes")fixOne(m.target);
 else for(var j=0;j<m.addedNodes.length;j++)fixTree(m.addedNodes[j]);}}).observe(document.documentElement,{childList:true,subtree:true,attributes:true});
 })();</script><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Tayside · Menu Watch</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
+<script>document.documentElement.lang="en";</script>
+<script>try{(function(){var p=location.hash.slice(1).split("&");if(p.indexOf("big")>=0||(p.indexOf("std")<0&&localStorage.getItem("lt-bigtext")==="1"))document.documentElement.classList.add("big")})()}catch(e){}</script>
 <style>
+/* Layout: one calm reading column (max 1040px). Headline number first, one sticky town switch, then
+New menus > Places > What people say > Complaints > Most-shared posts. Large type for readers over 60. */
 :root{
-  --bg:#F2F6F6; --surface:#FFFFFF; --surface-2:#E8EFEF; --line:#D3DEDF;
-  --ink:#10262D; --ink-2:#4A6168; --ink-3:#6B8087;
-  --accent:#0F7C86; --accent-text:#0A626B; --accent-ink:#FFFFFF; --accent-soft:#D6EEF0;
-  --new:#8F4A00; --new-soft:#FBE8CC;
-  --fest:#7A3B78; --fest-soft:#F0DDF0;
-  --warn:#7A5300; --warn-soft:#F7ECC8;
-  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
-  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+--bg:#EEF3F4; --surface:#FFFFFF; --sunk:#E3EBED; --line:#C9D6DA;
+--ink:#132A33; --ink-2:#425A63; --accent:#0B6672; --accent-ink:#FFFFFF; --accent-soft:#D3EBEE;
+--new:#8A4300; --new-soft:#FFE7C4; --good:#1E6B3A; --good-soft:#DCF0E2;
+--warn:#7A4E00; --warn-soft:#FBEBC6; --bad:#9B2C22; --bad-soft:#F8E0DC;
+--display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+--body:"Atkinson Hyperlegible Next","Atkinson Hyperlegible","Segoe UI",system-ui,-apple-system,sans-serif;
+--r:14px;
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#0D1A1E; --surface:#13252A; --surface-2:#1B3238; --line:#26424A;
-    --ink:#E7F0F0; --ink-2:#A9BFC4; --ink-3:#86A0A6;
-    --accent:#4CC3CC; --accent-text:#4CC3CC; --accent-ink:#06282C; --accent-soft:#17444A;
-    --new:#F0A93B; --new-soft:#4A3510;
-    --fest:#DDA6DB; --fest-soft:#3F2440;
-    --warn:#E5C15A; --warn-soft:#41360F;
-    color-scheme:dark;
-  }
-}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+--bg:#0D1B20; --surface:#14262C; --sunk:#1B3138; --line:#2B454D;
+--ink:#E8F1F2; --ink-2:#AFC4C9; --accent:#5CC6D2; --accent-ink:#062A30; --accent-soft:#18414A;
+--new:#FFC071; --new-soft:#4A3214; --good:#86D9A0; --good-soft:#173A25;
+--warn:#F1C66B; --warn-soft:#3F3212; --bad:#FF9C90; --bad-soft:#47201C; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#0D1A1E; --surface:#13252A; --surface-2:#1B3238; --line:#26424A;
-  --ink:#E7F0F0; --ink-2:#A9BFC4; --ink-3:#86A0A6;
-  --accent:#4CC3CC; --accent-text:#4CC3CC; --accent-ink:#06282C; --accent-soft:#17444A;
-  --new:#F0A93B; --new-soft:#4A3510;
-  --fest:#DDA6DB; --fest-soft:#3F2440;
-  --warn:#E5C15A; --warn-soft:#41360F;
-  color-scheme:dark;
-}
+--bg:#0D1B20; --surface:#14262C; --sunk:#1B3138; --line:#2B454D;
+--ink:#E8F1F2; --ink-2:#AFC4C9; --accent:#5CC6D2; --accent-ink:#062A30; --accent-soft:#18414A;
+--new:#FFC071; --new-soft:#4A3214; --good:#86D9A0; --good-soft:#173A25;
+--warn:#F1C66B; --warn-soft:#3F3212; --bad:#FF9C90; --bad-soft:#47201C; color-scheme:dark}
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5;padding-inline:16px}
-.wrap{max-width:1080px;margin-inline:auto;padding-block:28px 56px;display:flex;flex-direction:column;gap:28px}
-a{color:var(--accent-text)}
-a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:150px}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.6 var(--body);padding-inline:16px}
+:root.big{font-size:122.2%}
+.wrap{max-width:1240px;margin-inline:auto;padding-block:20px 64px;display:flex;flex-direction:column;gap:40px}
+.wrap>*{min-width:0}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,6vw,2.9rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(1.5rem,3.6vw,1.9rem);font-weight:800;letter-spacing:-.01em}
+h3{font-size:1.2rem;font-weight:600}
+p{margin:0}
+.sub{color:var(--ink-2);max-width:62ch}
+button,select,input{font:inherit;color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:10px 20px;border-radius:999px;
+border:2px solid var(--accent);background:var(--surface);color:var(--accent);font-weight:700;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--accent-soft)}
+.btn.solid{background:var(--accent);color:var(--accent-ink)}
+.btn.solid:hover{filter:brightness(1.08)}
+.ic{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-header.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between}
-h1{font-family:var(--display);font-weight:700;font-size:clamp(30px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
-.sub{color:var(--ink-2);margin:6px 0 0;max-width:60ch}
-.stamp{font-family:var(--mono);font-size:12.5px;color:var(--ink-2);display:flex;flex-direction:column;gap:2px;text-align:right}
-.stamp b{color:var(--ink);font-weight:500}
-@media (max-width:640px){.stamp{text-align:left}}
+.top{display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:space-between;align-items:flex-start}
+.top>div{min-width:0}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.langs{display:inline-flex;gap:6px}.btn.lang{min-width:6.5em}.btn.lang[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.eyebrow{font-weight:700;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.stamp{margin-top:8px;color:var(--ink-2)}
+.stamp b{color:var(--ink)}
+.late{display:inline-block;margin-top:6px;padding:4px 12px;border-radius:999px;background:var(--warn-soft);color:var(--warn);font-weight:700}
+.hero{height:150px;margin:0;border-radius:var(--r);background:linear-gradient(180deg,transparent 35%,rgba(10,30,36,.7)),url("img/3521e3a508fc.jpg") center/cover,var(--sunk);background-color:var(--sunk);display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.hero .htown{font-family:var(--display);font-weight:800;font-size:1.7rem;line-height:1.1;color:#fff;padding:10px 16px;text-shadow:0 2px 6px rgba(0,0,0,.6)}
+.hero span{color:#fff;font-size:.9rem;padding:10px 14px;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.hero a{color:#fff}
+@media (max-width:640px){.hero{height:auto;min-height:130px;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:0}.hero .htown{font-size:1.35rem;padding:0 14px}.hero #hcred{font-size:.875rem;padding:2px 14px 8px}}
 
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
-.kpi{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
-button.kpi{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%}
-button.kpi:hover{border-color:var(--accent)}
-button.kpi[aria-pressed="true"]{border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
-button.kpi:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.kpi .n{font-family:var(--display);font-size:38px;font-weight:700;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.kpi .l{font-size:13px;font-weight:600;margin-top:6px}
-.kpi .d{font-size:12.5px;color:var(--ink-2)}
-.kpi.hot{border-color:var(--new)}
-.kpi.hot .n{color:var(--new)}
+.headline{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px}
+@media (max-width:760px){.headline{grid-template-columns:minmax(0,1fr)}.minis{grid-template-rows:none;grid-template-columns:1fr 1fr}.mini{flex-direction:column;align-items:flex-start;gap:6px}}
+.bignew{background:var(--surface);border:2px solid var(--new);border-radius:var(--r);padding:22px 24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 20px;align-items:end}
+.bignew .n{font-family:var(--display);font-weight:800;font-size:clamp(4rem,12vw,5.6rem);line-height:.9;color:var(--new);font-variant-numeric:tabular-nums}
+.bignew .l{font-size:1.35rem;font-weight:700;margin-top:6px}
+.bignew .d{color:var(--ink-2)}
+.bignew .btn{grid-column:1/-1;justify-self:start;margin-top:8px;border-color:var(--new);color:var(--new)}
+.bignew .btn:hover{background:var(--new-soft)}
+.weeks{display:block;width:280px;height:auto;max-width:100%}
+:root.big .weeks{width:340px}
+.weekstable{font-size:1rem;margin-top:6px}
+.weekstable summary{cursor:pointer;color:var(--accent);min-height:48px;display:flex;align-items:center}
+.weekstable table{border-collapse:collapse}
+.weekstable th,.weekstable td{text-align:left;padding:4px 14px 4px 0;border-bottom:1px solid var(--line)}
+@media (max-width:480px){.bignew{grid-template-columns:minmax(0,1fr)}.weeks{width:100%;max-width:320px}}
+.minis{display:grid;gap:16px;grid-template-rows:1fr 1fr}
+@media (max-width:760px){.minis{grid-template-rows:none}}
+.mini{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 20px;display:flex;align-items:center;gap:16px}
+.mini .n{font-family:var(--display);font-weight:800;font-size:2.4rem;line-height:1;font-variant-numeric:tabular-nums;min-width:3ch}
+.mini .l{font-weight:700}
+.mini .d{color:var(--ink-2);font-size:.95rem}
 
-.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
-.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px}
-.panel h2{font-family:var(--display);font-size:17px;margin:0 0 12px;letter-spacing:-.01em}
-.bars{display:flex;flex-direction:column;gap:7px}
-.bar{display:grid;grid-template-columns:170px 1fr 34px;gap:10px;align-items:center;font-size:13px}
-.bar .t{height:9px;background:var(--surface-2);border-radius:5px;overflow:hidden}
-.bar .t i{display:block;height:100%;background:var(--accent);border-radius:5px}
-.bar .v{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right;color:var(--ink-2)}
-.hist{font-size:13px;color:var(--ink-2)}
-.hist svg{display:block;width:100%;max-width:340px;height:auto;margin-top:8px}
-.hist details{margin-top:6px}
-.hist summary{cursor:pointer;color:var(--accent-text,var(--accent));min-height:44px;display:flex;align-items:center}
-.hist table{border-collapse:collapse}.hist th,.hist td{text-align:left;padding:4px 14px 4px 0;border-bottom:1px solid var(--line)}
+.filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);padding-block:12px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.towns{display:flex;flex-wrap:wrap;gap:8px;padding:2px}
+.tbtn{flex:none;min-height:52px;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:var(--surface);font-weight:700;cursor:pointer;max-width:100%}
+.tbtn:hover{border-color:var(--accent)}
+.tbtn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.more{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.more label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.more select,.more input{min-height:52px;padding:8px 14px;border-radius:12px;border:2px solid var(--line);background:var(--surface);min-width:0}
+.more input{flex:1 1 220px}
+.more select{flex:0 1 auto}
+.reset{background:none;border:0;color:var(--accent);font-weight:700;text-decoration:underline;text-underline-offset:3px;min-height:48px;padding:0 6px;cursor:pointer}
+.showing{color:var(--ink-2);font-size:1rem}
+.fchips{display:flex;flex-wrap:wrap;gap:8px}.fchips:empty{display:none}
+.fchip{min-height:48px;padding:6px 14px;border-radius:999px;border:2px solid var(--accent);background:var(--surface);color:var(--ink);font:inherit;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.fchip:hover{background:var(--line)}
+.whenpick{display:flex;flex-wrap:wrap;gap:10px}
+.whenpick[hidden]{display:none}
+.more .whenpick input{flex:0 1 auto}
+.hrs{margin:0;padding:0;list-style:none;font-size:.95rem}
+.hrs li[aria-current]{font-weight:700}
+@media (max-width:640px){.more select{flex:1 1 45%}}
 
-@media (max-height:600px),(max-width:760px){.controls{position:static!important}}
-.controls{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:10px;display:flex;flex-direction:column;gap:10px;border-bottom:1px solid var(--line)}
-.tabs{display:flex;gap:6px}
-.tab{font:600 14px var(--body);padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
-.tab[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.tabrow{justify-content:space-between;gap:10px 16px}
-.tabs{align-items:center}
-.tab.sm{font-size:13px;padding:9px 14px}
-.sortlbl{font:500 13px var(--body);color:var(--ink-2);margin-right:2px}
-.thead{font:700 15px var(--display);padding:16px 0 6px;border-bottom:1px solid var(--line);color:var(--ink);display:flex;justify-content:space-between}
-.thead span{font:500 13px var(--mono);color:var(--ink-2)}
-.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.chip{font:500 13px var(--body);padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
-.chip.new[aria-pressed="true"]{background:var(--new);border-color:var(--new);color:var(--bg)}
-input[type=search],select{font:400 14px var(--body);padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);min-width:0}
-input[type=search]{flex:1 1 200px}
-.count{font-family:var(--mono);font-size:12.5px;color:var(--ink-2)}
+section[hidden]{display:none}
+.qrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.qrow>input{flex:1 1 200px;min-width:0;min-height:52px;padding:8px 14px;border-radius:12px;border:2px solid var(--line);background:var(--surface)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.fmore>summary{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:8px 16px;border:2px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;cursor:pointer;list-style:none}
+.fmore>summary::-webkit-details-marker{display:none}
+.fmore[open]>summary{border-color:var(--accent)}
+.fmore>.fbody{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.fmore[open]{flex-basis:100%}
+.factions{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+.fstate{display:flex;flex-direction:column;gap:8px}
+@media (max-width:760px){.filters:has(.fmore[open]){position:static}}
+@media (min-width:761px){.fmore>summary{display:none}.fmore>.fbody{margin-top:0}.fmore{flex-basis:100%}}
+.layout{display:flex;flex-direction:column;gap:40px}
+.colmain{display:flex;flex-direction:column;gap:24px;min-width:0}
+.colmain .headline{grid-template-columns:minmax(0,1fr)}
+.colmain .minis{grid-template-rows:none;grid-template-columns:1fr 1fr}
+.colmain .glance{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.feature{background:var(--surface);border:2px solid var(--new);border-radius:var(--r);padding:20px 22px}
+.feature .bignew{border:0;padding:0;background:none}
+.feature .cards{grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
+.feature .mcard{background:var(--bg)}
+@media (min-width:1000px){
+.layout{display:grid;grid-template-columns:minmax(320px,380px) minmax(0,1fr);gap:28px;align-items:start}
+.feature{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow-y:auto}
+.feature .bignew{grid-template-columns:minmax(0,1fr)}
+.feature .cards{grid-template-columns:minmax(0,1fr)}
+.headline{grid-template-columns:minmax(0,1fr)}
+.minis{grid-template-rows:none;grid-template-columns:1fr 1fr}
+}
+@media (max-height:600px),(max-width:760px){.filters{position:static}.feature{position:static;max-height:none;overflow:visible}}
+.plist.pcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px;background:none;border:0}
+article.place{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+article.place h3.pname{font-size:1.2rem;scroll-margin-top:170px}
+article.place h3.pname:focus{outline:3px solid var(--accent);outline-offset:3px}
+.ptoday{font-weight:700}
+.ptoday.shut{color:var(--ink-2);font-weight:600}
+.psay{font-size:1rem}
+.psay b{font-weight:700}
+.pfold>summary{display:inline-flex;align-items:center;gap:8px;min-height:48px;color:var(--accent);font-weight:700;cursor:pointer;list-style:none}
+.pfold>summary::-webkit-details-marker{display:none}
+.pfold>summary .chev{width:22px;height:22px}
+.pfold[open]>summary .chev{transform:rotate(180deg)}
+.pfold ul{margin:4px 0 0;padding-left:1.1em;display:flex;flex-direction:column;gap:6px}
+.pfold li{overflow-wrap:anywhere}
+.pfold li a{display:inline-flex;align-items:center;min-height:44px}
+.pfold>div{display:flex;flex-direction:column;gap:8px;padding-top:4px}
+.viewbtn{min-height:44px;margin-left:8px;padding:4px 12px;border-radius:999px;border:2px solid var(--accent);background:var(--surface);color:var(--accent);font-weight:700;cursor:pointer}
+.mcard .viewbtn{margin:0;align-self:flex-start;min-height:52px;padding:10px 20px}
+.rate small.old{font-weight:700}
+dialog.viewer{max-width:min(960px,96vw);width:100%;max-height:94vh;border:0;border-radius:var(--r);padding:16px;background:var(--surface);color:var(--ink)}
+dialog.viewer::backdrop{background:rgba(0,0,0,.7)}
+.viewer .vbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
+.viewer h2{font-size:1.2rem}
+.viewer img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:8px;background:var(--sunk)}
+.viewer p{margin-top:10px}
+.mixfold>summary{display:flex;align-items:center;gap:10px;min-height:52px;cursor:pointer;list-style:none}
+.mixfold>summary::-webkit-details-marker{display:none}
+.mixfold[open] .chev{transform:rotate(180deg)}
+.mixrows{display:flex;flex-direction:column;gap:10px;margin:12px 0}
+.mixrow{display:grid;grid-template-columns:9em minmax(0,1fr) 3em;gap:10px;align-items:center}
+.mixbar{display:flex;height:26px;border-radius:6px;overflow:hidden;background:var(--sunk)}
+.mixbar i{display:block;height:100%}
+.mixrow .n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.mixkey{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:1rem;color:var(--ink-2);margin:0;padding:0;list-style:none}
+.mixkey li{display:inline-flex;align-items:center;gap:6px}
+.mixkey i{display:inline-block;width:16px;height:16px;border-radius:4px}
+.k0{background:var(--new)}.k1{background:var(--accent)}.k2{background:var(--good)}.k3{background:var(--ink-2)}
+.mixtable{border-collapse:collapse;font-size:1rem;margin-top:8px}
+.mixtable th,.mixtable td{text-align:left;padding:6px 12px 6px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.mixtable td.num,.mixtable th.num{text-align:right;font-variant-numeric:tabular-nums}
+.mixwrap{overflow-x:auto}
+section{display:flex;flex-direction:column;gap:16px;scroll-margin-top:150px}
+.gfold{margin:12px 0 18px}.gfold>summary{display:flex;align-items:center;min-height:48px;padding:8px 16px;border:2px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;cursor:pointer}
+.gfold[open]>summary{margin-bottom:12px}
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px}
+.gpanel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.gpanel h3{margin:0 0 8px;font-size:1.05rem}
+.gbar{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(48px,1fr) 3.2em;align-items:center;gap:10px;width:100%;min-height:44px;padding:4px 8px;margin:0;border:2px solid transparent;border-radius:10px;background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.gbar:hover{border-color:var(--line)}
+.gbar[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.gbar[disabled]{cursor:default;opacity:.55}
+.gbar .gt{height:10px;border-radius:999px;background:var(--sunk);overflow:hidden}
+.gbar .gt i{display:block;height:100%;border-radius:999px;background:var(--accent)}
+.gbar .gn{text-align:right;font-variant-numeric:tabular-nums}
+.shead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px}
+.shead .count{color:var(--ink-2)}
+.skip{position:absolute;left:-9999px;top:8px;z-index:20;padding:12px 16px;background:var(--surface);color:var(--ink);border-radius:8px;font-weight:700}
+.skip:focus{left:8px}
+.empty{padding:20px;border-radius:var(--r);background:var(--sunk);color:var(--ink-2)}
+.moreBtn{align-self:flex-start}
 
-.list{display:flex;flex-direction:column}
-.mrow{display:grid;grid-template-columns:104px 1fr auto;gap:6px 14px;padding:11px 2px;border-bottom:1px solid var(--line);align-items:start}
-.mrow .who{font-weight:600}
-.mrow .what{color:var(--ink);overflow-wrap:anywhere}
-.meta{font-size:12.5px;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:2px 10px;margin-top:2px}
-.pill{display:inline-block;font:500 11.5px var(--mono);padding:5px 10px;border-radius:5px;background:var(--surface-2);color:var(--ink-2);white-space:nowrap;letter-spacing:.01em}
-.pill.rec{background:var(--accent-soft);color:var(--accent-text)}
-.pill.fest{background:var(--fest-soft);color:var(--fest)}
-.pill.new{background:var(--new-soft);color:var(--new)}
-.pill.warn{background:var(--warn-soft);color:var(--warn)}
-.pill.hyg-ok{background:var(--accent-soft);color:var(--accent-text)}
-.pill.hyg-bad{background:var(--new-soft);color:var(--new)}
-.pill.hyg-na{background:var(--surface-2);color:var(--ink-2)}
-.open{font:600 13px var(--body);white-space:nowrap;text-decoration:none;padding:8px 14px;border:1px solid var(--accent);border-radius:7px}
-.open:hover{background:var(--accent-soft)}
-@media (max-width:640px){.mrow{grid-template-columns:1fr auto}.mrow .k{grid-column:1/-1}}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.mcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.mcard .venue{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.2}
+.mcard .title{overflow-wrap:anywhere}
+.mcard .where{color:var(--ink-2);font-size:1rem}
+.mcard .when{color:var(--ink-2);font-size:1rem}
+.mcard .btn{margin-top:auto;align-self:flex-start}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{display:inline-flex;align-items:center;gap:4px;padding:3px 10px;border-radius:999px;background:var(--sunk);color:var(--ink-2);font-size:.95rem;font-weight:600;white-space:nowrap}
+.tag.new{background:var(--new-soft);color:var(--new)}
+.tag.fest{background:var(--accent-soft);color:var(--accent)}
 
-details.v{border-bottom:1px solid var(--line)}
-details.v summary{list-style:none;cursor:pointer;padding:11px 2px;display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center}
-details.v summary::-webkit-details-marker{display:none}
-.vname{font-weight:600}
-.vbody{padding:0 2px 14px;display:flex;flex-direction:column;gap:8px}
-.vbody .links{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13.5px}
-.vbody ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:5px;font-size:14px}
-.hygl{font-size:13px;color:var(--ink-2)}
-:root.big .hygl{font-size:18px}
-.empty{padding:28px 0;color:var(--ink-2)}
+.rates{display:flex;flex-wrap:wrap;gap:6px}
+.rate{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;min-height:48px;border-radius:8px;font-size:.95rem;font-weight:700;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--surface)}
+.rate.good{background:var(--good-soft);border-color:transparent;color:var(--good)}
+.rate.bad{background:var(--bad-soft);border-color:transparent;color:var(--bad)}
+.rate.mid{background:var(--warn-soft);border-color:transparent;color:var(--warn)}
+.rate small{font-weight:400;font-size:.875rem}
 
-.notes{font-size:13.5px;color:var(--ink-2);display:flex;flex-direction:column;gap:8px;max-width:80ch}
-.notes h2{font-family:var(--display);font-size:17px;color:var(--ink);margin:0}
-.notes p{margin:0}
-details.ann{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
-details.ann summary{cursor:pointer;font-weight:600}
-details.ann ul{margin:10px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:14px}
-.say{display:flex;flex-direction:column;gap:12px}
-.say>h2{font-family:var(--display);font-size:24px;margin:0;letter-spacing:-.01em}
-.say ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:10px;font-size:14px}
-.say li b{color:var(--ink)}
-.say li .meta a{overflow-wrap:anywhere}
-:root.big .say>h2{font-size:30px}
-:root.big .say ul{font-size:19px}
-@media (prefers-reduced-motion:no-preference){.kpi,.chip,.tab,.open{transition:background .15s,border-color .15s}}
-.switch{font-size:13.5px}
-.hero{position:relative;margin:0;border-radius:14px;overflow:hidden;background:#262626;aspect-ratio:8/3;max-height:340px;width:100%}
-.hero img{display:block;width:100%;height:100%;object-fit:cover}
-.hero figcaption{position:absolute;right:8px;bottom:8px;font:500 11.5px var(--body);color:#fff;background:rgba(0,0,0,.55);padding:3px 8px;border-radius:5px}
-.hero figcaption a{color:#fff}
-@media (max-width:640px){.hero{aspect-ratio:16/9}}
-:root.big .hero figcaption{font-size:15px}
+.sortrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sortrow select{min-height:48px;padding:6px 12px;border-radius:12px;border:2px solid var(--line);background:var(--surface)}
+.plist{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+details.place{border-bottom:1px solid var(--line)}
+details.place:last-child{border-bottom:0}
+details.place>summary{list-style:none;cursor:pointer;padding:16px 18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:center;min-height:56px}
+details.place>summary::-webkit-details-marker{display:none}
+details.place>summary:hover{background:var(--sunk)}
+.pname{font-family:var(--display);font-weight:600;font-size:1.2rem}
+.pmeta{color:var(--ink-2);font-size:1rem}
+.chev{width:28px;height:28px;color:var(--accent);transition:transform .2s}
+details[open] .chev{transform:rotate(180deg)}
+.summ-r{grid-column:1/-1}
+.pbody{padding:4px 18px 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.pbox{background:var(--sunk);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.pbox h4{margin:0;font-size:1rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2)}
+.pbox ul{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:6px}
+.pbox li{overflow-wrap:anywhere}
+.say{font-style:italic}
+.dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0}
+.dl dt{font-weight:700}
+.dl dd{margin:0;color:var(--ink-2)}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px}
+.links a,.pbox ul a{display:inline-flex;align-items:center;min-height:48px}
 
-/* Large-print / big-button version: same page, built with class "big" on <html> */
-:root.big body{font-size:20px;line-height:1.55}
-:root.big .wrap{max-width:900px}
-:root.big .switch{font-size:18px}
-:root.big .sub{font-size:20px;max-width:none}
-:root.big .stamp{font-size:16px}
-:root.big .tab,:root.big .tab.sm{font-size:21px;padding:14px 26px;min-height:56px;border-width:2px;border-radius:12px}
-:root.big .tabrow{flex-direction:column;align-items:stretch;gap:14px}
-:root.big .tabs{flex-wrap:wrap;gap:10px}
-:root.big .tab{flex:1 1 140px}
-:root.big .sortlbl{font-size:19px;flex:0 0 100%}
-:root.big .chip{font-size:19px;padding:12px 20px;min-height:52px;border-width:2px}
-:root.big input[type=search],:root.big select{font-size:20px;padding:14px 14px;min-height:56px;border-width:2px;border-radius:12px;flex:1 1 100%}
-:root.big .count{font-size:17px}
-:root.big .controls{position:static}
-:root.big .mrow{grid-template-columns:1fr;padding:20px 2px;gap:10px}
-:root.big .mrow .k{grid-column:auto}
-:root.big .meta{font-size:17px}
-:root.big .pill{font-size:16px;padding:6px 12px}
-:root.big .open{display:block;text-align:center;font-size:20px;padding:14px 20px;min-height:56px;border-width:2px;border-radius:12px;background:var(--accent);color:var(--accent-ink)}
-:root.big .open:hover{background:var(--accent-text)}
-:root.big details.v summary{padding:20px 2px;grid-template-columns:1fr}
-:root.big .vbody .links,:root.big .vbody ul,:root.big details.ann ul{font-size:19px}
-:root.big .vbody .links a{padding:8px 0}
-:root.big .thead{font-size:26px;padding:26px 0 8px;border-bottom-width:3px}
-:root.big .thead span{font-size:17px}
-:root.big .notes{font-size:19px}
-:root.big .kpi .n{font-size:52px}
-:root.big .kpis{grid-template-columns:1fr 1fr}
-:root.big .bar{font-size:18px}
+.summary{font-size:1.2rem;max-width:62ch}
+.themes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.theme{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.theme .meaning{font-size:1.05rem}
+.theme .ev{color:var(--ink-2);font-size:1rem;overflow-wrap:anywhere}
+.loved{display:flex;flex-wrap:wrap;gap:8px}
+.lchip{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:6px 14px;border-radius:999px;background:var(--good-soft);color:var(--good);font-weight:700;border:0;cursor:pointer;text-align:left}
+span.lchip{cursor:default;background:var(--sunk);color:var(--ink)}
+.lwhy{display:inline-block;vertical-align:top}.lwhy>summary{list-style:none;background:var(--sunk);color:var(--ink)}.lwhy>summary::-webkit-details-marker{display:none}.lwhy>p{margin:6px 0 0;max-width:40ch}
+.lchip:hover{filter:brightness(.97)}
+.complaints{display:flex;flex-direction:column;gap:10px}
+.comp{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--bad);border-radius:var(--r);padding:14px 18px;display:flex;flex-direction:column;gap:4px}
+.comp b{font-family:var(--display);font-size:1.15rem;font-weight:600}
+.comp .town{color:var(--ink-2);font-size:.95rem}
+.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
+.post{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px;display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;text-decoration:none;color:var(--ink)}
+.post:hover{border-color:var(--accent)}
+.thumb{width:88px;height:110px;border-radius:10px;background:var(--sunk);overflow:hidden;display:grid;place-items:center;color:var(--accent)}
+.thumb>*{grid-area:1/1}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;position:relative}
+.post .num{font-family:var(--display);font-weight:800;font-size:1.6rem;line-height:1;font-variant-numeric:tabular-nums}
+.post .num small{font-family:var(--body);font-weight:600;font-size:.95rem;color:var(--ink-2);margin-left:4px}
+.post .pt{font-weight:700;color:var(--accent);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.post .why{color:var(--ink-2);font-size:1rem}
+.post .plat{font-size:.9rem;color:var(--ink-2);font-weight:600}
+.notes{color:var(--ink-2);font-size:1rem;display:flex;flex-direction:column;gap:10px;max-width:75ch;border-top:1px solid var(--line);padding-top:20px}
+.notes h2{font-size:1.3rem;color:var(--ink)}
+.badge{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex:none;background:var(--accent-soft);color:var(--accent)}
+.badge .ic{width:26px;height:26px}
+.badge.sm{width:40px;height:40px;border-radius:12px}.badge.sm .ic{width:22px;height:22px}
+.badge.bad{background:var(--bad-soft);color:var(--bad)}
+.badge.good{background:var(--good-soft);color:var(--good)}
+.vhead{display:flex;align-items:center;gap:12px;min-width:0}
+.vhead>div{min-width:0}
+.pwho{display:flex;align-items:center;gap:14px;min-width:0}
+.pbox h4{display:flex;align-items:center;gap:8px}
+.comp{flex-direction:row!important;gap:14px!important;align-items:flex-start}
+.comp .icol{display:flex;flex-direction:column;gap:8px;flex:none}
+.comp>div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.totop{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:30;display:inline-flex;align-items:center;gap:8px;min-height:56px;padding:0 20px 0 16px;border-radius:999px;border:0;background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer;transition:opacity .2s,transform .2s}
+body{padding-bottom:88px}
+.totop .ic{width:24px;height:24px}
+.totop[hidden]{display:inline-flex;opacity:0;transform:translateY(12px);pointer-events:none;visibility:hidden}
+.totop:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-ext" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></symbol>
+<symbol id="c-cafe" viewBox="0 0 24 24"><path d="M17 8h1a4 4 0 1 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><path d="M6 2v2M10 2v2M14 2v2"/></symbol>
+<symbol id="c-pub" viewBox="0 0 24 24"><path d="M7 3h10l-1.2 17a1 1 0 0 1-1 1H9.2a1 1 0 0 1-1-1z"/><path d="M7.4 8h9.2"/></symbol>
+<symbol id="c-flame" viewBox="0 0 24 24"><path d="M12 21c-3.9 0-6.5-2.6-6.5-6.2 0-3.6 3-5.6 3.5-9.3 2.4 1.3 3.6 3.4 3.8 5.4 1-.7 1.6-1.9 1.7-3.1 2.3 1.8 4 4.3 4 7 0 3.6-2.6 6.2-6.5 6.2z"/></symbol>
+<symbol id="c-pizza" viewBox="0 0 24 24"><path d="M12 3 3 19c5.5 3 12.5 3 18 0z"/><path d="M6 14c3.8 1.6 8.2 1.6 12 0M10 11h.01M14 13h.01M12 8h.01"/></symbol>
+<symbol id="c-bowl" viewBox="0 0 24 24"><path d="M3 11h18a9 9 0 0 1-18 0zM8 21h8"/><path d="m9 8 3-6M13 8l3-6"/></symbol>
+<symbol id="c-chilli" viewBox="0 0 24 24"><path d="M16 6c-1.5 0-2.5 1-2.5 2.5C13.5 14 9 19 3 19c5 3.5 15 2 15-8 0-2.5-.8-4-2-5z"/><path d="M16 6c0-2 1.2-3.5 3.5-3.5"/></symbol>
+<symbol id="c-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></symbol>
+<symbol id="c-plate" viewBox="0 0 24 24"><circle cx="12" cy="13" r="6.5"/><circle cx="12" cy="13" r="3"/><path d="M3 4v6M3 7h1.5M21 4v16"/></symbol>
+<symbol id="c-fish" viewBox="0 0 24 24"><path d="M6.5 12c.9-4.5 6.4-7 11.5-5 1.5.6 2.9 2.2 4 5-1.1 2.8-2.5 4.4-4 5-5.1 2-10.6-.5-11.5-5z"/><path d="M18 12h.01M2 10v4l4.5-2z"/></symbol>
+<symbol id="c-tapas" viewBox="0 0 24 24"><path d="M3 21 21 3"/><path d="m7.5 12.5 4 4 2.5-2.5-4-4zM12.5 7.5l4 4 2.5-2.5-4-4z"/></symbol>
+<symbol id="c-taco" viewBox="0 0 24 24"><path d="M3 14a9 9 0 0 1 18 0"/><path d="M3 14h18"/><path d="M7 14c0 2 .8 3.5 1.8 4.6M12 14c0 2.4.9 4 2 5M17 14c0 1.7-.6 3-1.4 4"/></symbol>
+<symbol id="c-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z"/></symbol>
+<symbol id="c-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+<symbol id="t-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></symbol>
+<symbol id="t-trophy" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></symbol>
+<symbol id="t-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="t-wave" viewBox="0 0 24 24"><path d="M2 12c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2M2 18c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2M12 3v4M9 6l3-3 3 3"/></symbol>
+<symbol id="t-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l-2-4M15 21l2-4M9 14h.01M15 14h.01"/></symbol>
+<symbol id="t-ice" viewBox="0 0 24 24"><path d="M8 11a4 4 0 1 1 8 0z"/><path d="m8 11 4 10 4-10"/></symbol>
+<symbol id="t-alert" viewBox="0 0 24 24"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+<symbol id="t-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+<symbol id="t-menu" viewBox="0 0 24 24"><path d="M6 2h12v20H6z"/><path d="M9 7h6M9 11h6M9 15h4"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+<symbol id="t-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+</defs></svg>
+
+<a class="skip" href="#main">Skip to the menus</a>
 <div class="wrap">
-  <p class="switch"><a id="sw" href="#big">Switch to the large-print, big-button version</a></p>
-  <script>
-  // Two versions in one page: open the address ending #big for large print.
-  (function(){
-    var sw=document.getElementById("sw");
-    function apply(){ var big=location.hash==="#big";
-      document.documentElement.className=big?"big":"";
-      sw.textContent=big?"Switch to the standard version":"Switch to the large-print, big-button version";
-      sw.setAttribute("href",big?"#std":"#big"); }
-    addEventListener("hashchange",apply); apply();
-  })();
-  </script>
-  <figure class="hero">
-    <img src="img/3521e3a508fc.jpg" alt="V&amp;A Dundee's layered concrete facade beside the masts of RRS Discovery on the Tay waterfront" width="1600" height="600">
-    <figcaption>Photo: <a href="https://unsplash.com/@taycany?utm_source=menu_watch&amp;utm_medium=referral" target="_blank" rel="noopener">Tianqi Yang</a> on <a href="https://unsplash.com/photos/Z_thm4bCdAU?utm_source=menu_watch&amp;utm_medium=referral" target="_blank" rel="noopener">Unsplash</a></figcaption>
-  </figure>
-  <header class="top">
-    <div>
-      <h1>Dundee &amp; Tayside Menu Watch</h1>
-      <p class="sub">Pubs, restaurants and cafés serving food across Dundee, Perth, St Andrews and the Angus and north Fife towns, with the menus they publish, where to read them, each venue's food hygiene inspection result, its Tripadvisor rating and whether you can book on OpenTable.</p>
-    </div>
-    <div class="stamp" id="stamp"></div>
-  </header>
 
-  <section class="kpis" id="kpis" aria-label="Summary"></section>
+<header class="top">
+<div>
+<div class="eyebrow">Dundee · Perth · St Andrews · Arbroath · Montrose · Forfar · Carnoustie &amp; villages</div>
+<h1>Dundee &amp; Tayside Menu Watch</h1>
+<p class="sub">New menus from pubs, restaurants and cafés across Dundee, Perth, St Andrews and the Angus and north Fife towns, with hygiene inspection results, review scores and what people are saying online.</p>
+<div class="stamp" id="stamp"></div>
+</div>
+<button type="button" class="btn" id="aa" aria-pressed="false"><span aria-hidden="true" style="font-family:var(--display);font-weight:800">Aa</span><span id="aa-l">Larger text</span></button>
+</header>
+<main id="main">
 
-  <section class="split" aria-label="Breakdown">
-    <div class="panel"><h2>By type</h2><div class="bars" id="bars-type"></div></div>
-    <div class="panel"><h2>By town</h2><div class="bars" id="bars-town"></div></div>
-    <div class="panel"><h2>Food hygiene result</h2><div class="bars" id="bars-hyg"></div></div>
-    <div class="panel"><h2>Tripadvisor rating</h2><div class="bars" id="bars-ta"></div></div>
-    <div class="panel hist" id="hist"></div>
-  </section>
+<figure class="hero" id="hero" aria-labelledby="htown"><span class="htown" id="htown">All of Tayside</span><span id="hcred"></span></figure>
 
-  <section>
-    <div class="controls">
-      <div class="row tabrow">
-        <div class="tabs" role="group" aria-label="View">
-          <button class="tab" id="tab-menus" aria-pressed="true">Menus</button>
-          <button class="tab" id="tab-venues" aria-pressed="false">Venues</button>
-        </div>
-        <div class="tabs" role="group" aria-label="Sort order">
-          <span class="sortlbl">Sort</span>
-          <button class="tab sm" id="sort-default" aria-pressed="true">Default</button>
-          <button class="tab sm" id="sort-town" aria-pressed="false">By town</button>
-        </div>
-      </div>
-      <div class="row" id="f-kind" role="group" aria-label="Menu kind"></div>
-      <div class="row">
-        <input type="search" id="q" placeholder="Search venue or menu" aria-label="Search venue or menu">
-        <select id="f-type" aria-label="Venue type">
-          <option value="all">All types</option><option value="pub">Pubs</option><option value="restaurant">Restaurants</option><option value="cafe">Cafés</option>
-        </select>
-        <select id="f-town" aria-label="Town"></select>
-        <select id="f-cuisine" aria-label="Cuisine"></select>
-        <select id="f-hyg" aria-label="Food hygiene rating"></select>
-        <select id="f-ta" aria-label="Tripadvisor rating"></select>
-        <select id="f-ot" aria-label="OpenTable booking"></select>
-        <select id="f-when" aria-label="When open"><option value="any">Any time</option><option value="now">Open now</option><option value="pick">Open on a day and time…</option></select>
-        <span class="whenpick" id="whenpick" hidden><select id="f-day" aria-label="Day"><option value="0">Monday</option><option value="1">Tuesday</option><option value="2">Wednesday</option><option value="3">Thursday</option><option value="4">Friday</option><option value="5">Saturday</option><option value="6">Sunday</option></select><input type="time" id="f-time" value="19:00" step="900" aria-label="Time"></span>
-        <span class="count" id="count" aria-live="polite"></span>
-      </div>
-    </div>
-    <div class="list" id="list"></div>
-  </section>
+<div class="layout">
+<section id="new" class="feature" aria-labelledby="h-new">
+<div class="shead"><h2 id="h-new">New menus this week</h2><span class="count" id="c-new"></span></div>
+<div class="bignew">
+<div><div class="n" id="k-new">0</div><div class="l" id="k-new-l">new menus this week</div><div class="d" id="k-new-d"></div></div>
+<div><svg class="weeks" id="weeks" role="img" aria-labelledby="weeks-t"><title id="weeks-t">New menus each week</title></svg><details class="weekstable"><summary>Show the numbers</summary><table><thead><tr><th scope="col">Week starting</th><th scope="col">New menus</th></tr></thead><tbody id="weeks-rows"></tbody></table></details></div>
+</div>
+<div class="cards" id="newcards"></div>
+<button type="button" class="btn moreBtn" id="more-new" hidden></button>
+</section>
 
-  <details class="ann" id="ann"></details>
-
-  <section class="say" id="saying" aria-labelledby="say-h"></section>
-
-  <section class="notes">
-    <h2>How this is compiled</h2>
-    <p>Venues come from local listings, tourism guides and web research, then each venue's own website is read for menu pages and PDFs. A menu is called new when its link was not in the previous Monday's snapshot. The first snapshot is the baseline, so week-on-week counts start the following Monday.</p>
-    <p>Limits: Facebook and Instagram cannot be read automatically, so venues that only post there show no menus. Menus published as images or PDFs are linked but not read, and their dates come from file names and page text. Chain-managed and dynamically loaded menu pages may be incomplete. Confirm hours and dishes with the venue.</p>
-    <p>Food hygiene results come from the Food Standards Agency's public register at <a href="https://ratings.food.gov.uk/" target="_blank" rel="noopener">ratings.food.gov.uk</a>. Scotland uses the Food Hygiene Information Scheme (FHIS), so results are <b>Pass</b>, <b>Pass and Eat Safe</b>, <b>Improvement Required</b>, <b>Awaiting Inspection</b> or <b>Exempt</b> rather than 0 to 5 stars. Each venue was matched to the register by name and postcode; hotels and shared premises carry one result for the whole building. "No record found" means we could not confidently match the venue, not that it is unrated. Check the linked FSA page for the current result. The register is published as open data under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">Open Government Licence</a>.</p>
-    <p>Ratings and booking links come from <a href="https://www.tripadvisor.co.uk/" target="_blank" rel="noopener">Tripadvisor</a> (traveller rating out of 5 and review count) and <a href="https://www.opentable.co.uk/" target="_blank" rel="noopener">OpenTable</a> (online table booking, with diners' rating where shown). Venues were matched by name and town and figures are re-checked each Monday, so they may lag the live sites slightly. "Rating not shown" means we found the listing but could not read its score; most pubs and cafés do not take OpenTable bookings.</p>
-    <p>Cuisine labels are a best guess from each venue's name, menu and website, with one main cuisine per venue. Venues we could not judge show as "Not classified".</p>
-  </section>
+<div class="colmain">
+<div class="headline" aria-label="This week in numbers">
+<div class="minis">
+<div class="mini"><div class="n" id="k-places">0</div><div><div class="l">places serving food</div><div class="d" id="k-places-d"></div></div></div>
+<div class="mini"><div class="n" id="k-menus">0</div><div><div class="l">menus you can open</div><div class="d">links to each venue's own menu</div></div></div>
+</div>
 </div>
 
-<script type="text/plain" id="pd-main">
-const DATA = window.__PD.DATA;
-const V = DATA.venues;
-const KIND = {main:"Main",seasonal:"Seasonal",weekly:"Weekly",monthly:"Monthly",specials:"Specials","sunday-roast":"Sunday roast","set-menu":"Set menu",festive:"Festive",event:"Event",other:"Other"};
-const KIND_FILTERS = [["all","All menus"],["new","New this week"],["signal","New or announced"],["recurring","Seasonal, weekly, monthly, specials"],["sunday-roast","Sunday roast"],["festive","Festive"],["main","Main menus"]];
-const RECUR = new Set(["seasonal","weekly","monthly","specials"]);
-const TYPE_LABEL = {pub:"Pub",restaurant:"Restaurant",cafe:"Café",takeaway:"Takeaway"};
-const M = V.flatMap(v => v.menus.map(m => ({...m, v})));
-const state = {tab:"menus", kind: DATA.baseline ? "signal" : "new", type:"all", town:"all", cuisine:"all", hyg:"all", ta:"all", ot:"all", when:"any", day:"5", time:"19:00", q:"", sort:"default", food:false};
-// Opening hours: v.hours = {mon:[["12:00","22:00"]], ...} in UK local time; missing = not known (never hidden by the filter).
-const DAYS=["mon","tue","wed","thu","fri","sat","sun"], DAYN=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
-const mins = s => { const [h,m]=s.split(":"); return +h*60 + +m; };
-function nowLondon(){
-  const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/London",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date());
-  const g=t=>p.find(x=>x.type===t).value;
-  return {d:DAYS.indexOf(g("weekday").toLowerCase().slice(0,3)), m:+g("hour")*60 + +g("minute")};
+<details class="gfold" id="gfold"><summary>At a glance: narrow the list by type, town, hygiene or rating</summary><div class="glance" id="glance" role="group" aria-label="Press a bar to show only those places"></div></details>
+<div class="filters" role="region" aria-label="Choose what to show">
+<div class="qrow">
+<label for="q" class="vh">Search places and menus</label>
+<input type="search" id="q" placeholder="Search names, food and menus" autocomplete="off">
+<details class="fmore" id="fmore"><summary><span>Town and filters</span><span id="fmore-n"></span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+<div class="fbody">
+<div class="towns" role="group" aria-label="Town" id="towns"></div>
+<div class="more">
+<label for="f-type">Type of place</label>
+<select id="f-type"><option value="all">All places</option><option value="pub">Pubs</option><option value="restaurant">Restaurants</option><option value="cafe">Cafés</option></select>
+<label for="f-cuisine">Cuisine</label>
+<select id="f-cuisine"></select>
+<label for="f-when">When</label>
+<select id="f-when"><option value="any">Any time</option><option value="now">Open now</option><option value="pick">Open on a day and time…</option></select>
+<span class="whenpick" id="whenpick" hidden><label for="f-day">Day</label><select id="f-day"><option value="0">Monday</option><option value="1">Tuesday</option><option value="2">Wednesday</option><option value="3">Thursday</option><option value="4">Friday</option><option value="5">Saturday</option><option value="6">Sunday</option></select><label for="f-time">Time</label><input type="time" id="f-time" value="19:00" step="900"></span>
+</div>
+<div class="factions">
+<button type="button" class="reset" id="reset" hidden>Show everything</button>
+<button type="button" class="reset" id="copylink">Copy a link to this view</button>
+<input type="text" id="linkbox" readonly hidden aria-label="Link to this view">
+</div>
+</div>
+</details>
+</div>
+</div>
+<div class="fstate">
+<div class="showing" id="showing" aria-live="polite"></div>
+<div class="fchips" id="fchips" role="group" aria-label="Filters in use. Press one to remove it"></div>
+</div>
+
+<section id="places" aria-labelledby="h-places">
+<div class="shead"><h2 id="h-places">Places and their ratings</h2><span class="count" id="c-places"></span></div>
+<div class="sortrow"><label for="sort">Order by</label>
+<select id="sort"><option value="ta">Best reviewed first</option><option value="name">Name, A to Z</option><option value="menus">Most menus first</option></select></div>
+<div class="plist pcards" id="plist"></div>
+<button type="button" class="btn moreBtn" id="more-places" hidden></button>
+</section>
+</div>
+</div>
+
+<section id="buzz" aria-labelledby="h-buzz">
+<div class="shead"><h2 id="h-buzz">What people are saying</h2><span class="count" id="c-buzz"></span></div>
+<p class="summary" id="summary"></p>
+<div class="themes" id="themes"></div>
+<h3>Best-liked places</h3>
+<div class="loved" id="loved"></div>
+</section>
+
+<section id="complaints" aria-labelledby="h-comp">
+<div class="shead"><h2 id="h-comp">Main complaints</h2></div>
+<div class="complaints" id="comps"></div>
+</section>
+
+<section id="posts" aria-labelledby="h-posts">
+<div class="shead"><h2 id="h-posts">Most-shared posts</h2><span class="count">Most viewed first</span></div>
+<div class="posts" id="postlist"></div>
+<button type="button" class="btn moreBtn" id="more-posts" hidden></button>
+</section>
+
+<section id="eastkent" aria-labelledby="h-ek">
+<div class="shead"><h2 id="h-ek">Further afield</h2><span class="count" id="c-ek"></span></div>
+<p class="summary" id="ek-summary"></p>
+<div class="themes" id="ek-themes"></div>
+<h3>Best-liked places</h3>
+<div class="loved" id="ek-loved"></div>
+<h3>Complaints</h3>
+<div class="complaints" id="ek-comps"></div>
+<h3>Most-shared posts</h3>
+<div class="posts" id="ek-posts"></div>
+</section>
+
+<section id="mixs" aria-labelledby="h-mix">
+<details class="mixfold" id="mixfold"><summary><h2 id="h-mix">Menu mix by month</h2><svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+<div id="mix"></div>
+</details>
+</section>
+
+</main>
+<footer class="notes">
+<h2>How this is put together</h2>
+<p>Every Monday each venue's own website is checked for menus. A menu counts as new when its link was not there at the previous check. Menus shown as pictures or PDFs are linked but not read, so check dates and dishes with the venue.</p>
+<p><b>Hygiene</b> is the result of the last council inspection under Scotland's Food Hygiene Information Scheme: Pass, or Improvement Required. Scotland gives a result, not a score out of 5. It reflects the last inspection, which may be some time ago. <b>TripAdvisor</b> scores are out of 5, with the number of reviews in brackets; a score from only a few reviews means less. <b>OpenTable</b> shows the place takes online bookings there.</p>
+<p>Hygiene results come from Food Standards Scotland's Food Hygiene Information Scheme, published on the Food Standards Agency's ratings site and used under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">Open Government Licence</a>. The month of the last inspection is shown with each result.</p>
+<p id="buzznote"></p>
+</footer>
+</div>
+
+<dialog class="viewer" id="viewer" aria-labelledby="viewer-t">
+<div class="vbar"><h2 id="viewer-t">Menu</h2><button type="button" class="btn" id="viewer-x">Close</button></div>
+<img id="viewer-img" alt="">
+<p id="viewer-err" hidden>The picture could not be shown here.</p>
+<p><a id="viewer-a" href="#" target="_blank" rel="noopener">Open the original</a></p>
+</dialog>
+
+<button type="button" class="totop" id="totop" hidden><svg class="ic" aria-hidden="true"><use href="#i-up"/></svg>Back to top</button>
+<script>
+(function(){
+var K="lt-bigtext",h=document.documentElement,b=document.getElementById("aa");
+function put(v){try{localStorage.setItem(K,v?"1":"0")}catch(e){}}
+function apply(on){h.classList.toggle("big",on);b.setAttribute("aria-pressed",String(on));document.getElementById("aa-l").textContent=on?"Standard text":"Larger text";}
+apply(h.classList.contains("big"));
+b.addEventListener("click",function(){var on=!h.classList.contains("big");apply(on);put(on);});
+addEventListener("hashchange",function(){var p=location.hash.slice(1).split("&");if(p.indexOf("big")>=0){apply(true);put(true);}else if(p.indexOf("std")>=0){apply(false);put(false);}});
+})();
+</script>
+<script type="module">
+let DATA, BUZZ, RAW;
+try {
+const r = await fetch("data.json", {cache: "no-cache"});
+if (!r.ok) throw new Error("data.json returned HTTP " + r.status);
+const j = await r.json();
+if (!j || !j.data || !Array.isArray(j.data.venues) || !j.buzz) throw new Error("data.json is missing its venues or buzz");
+DATA = j.data; BUZZ = j.buzz; RAW = j;
+} catch (e) {
+const box = document.createElement("div");
+box.setAttribute("role", "alert");
+box.style.cssText = "margin:16px;padding:16px;border:2px solid #b00020;border-radius:8px;background:#fff4f4;color:#000;font-size:16px";
+box.textContent = "The menu list could not be loaded. This page reads its venues from data.json, which did not load (" + e.message + "). Try reloading the page.";
+document.body.prepend(box);
+throw e;
 }
-// true/false, or null when hours are not known. A slot closing at or before it opens runs past midnight.
-function openAt(h,d,m){
-  if(!h) return null;
-  for(const [o,c] of h[DAYS[d]]||[]){ const a=mins(o), b=mins(c); if(b>a ? m>=a&&m<b : m>=a) return true; }
-  for(const [o,c] of h[DAYS[(d+6)%7]]||[]){ const a=mins(o), b=mins(c); if(b<=a && m<b) return true; }
-  return false;
-}
-let W=null; // the moment the When filter asks about, set in render()
-const whenAt = () => state.when==="now" ? nowLondon() : state.when==="pick" ? {d:+state.day, m:mins(state.time||"19:00")} : null;
-const whenLabel = () => state.when==="now" ? "open now" : `open ${DAYN[+state.day]} ${state.time}`;
-const shut = v => W && openAt(v.hours,W.d,W.m)===false;
-function hoursLine(v){
-  if(!v.hours) return `<div class="hygl">Opening hours: not known.</div>`;
-  const today=nowLondon().d;
-  return `<div class="hygl">Opening hours${v.hours_checked?` (checked ${esc(fmtDate(v.hours_checked))}`:" ("}${v.hours_source&&safeUrl(v.hours_source)?`, <a href="${esc(safeUrl(v.hours_source))}" target="_blank" rel="noopener">source</a>`:""}; check before travelling):<ul class="hrs">${DAYS.map((k,i)=>`<li${i===today?' aria-current="date"':""}>${DAYN[i].slice(0,3)}: ${(v.hours[k]||[]).length?v.hours[k].map(s=>esc(s[0])+"–"+esc(s[1])).join(", "):"Closed"}</li>`).join("")}</ul></div>`;
-}
-const cuisineOf = v => v.cuisine || "Not classified";
-const HYG_ORDER = ["Pass and Eat Safe","Pass","Improvement Required","Awaiting Inspection","Exempt","No record found"];
-const hygOf = v => (v.hygiene && v.hygiene.rating) || "No record found";
-const hygCls = r => r==="Pass"||r==="Pass and Eat Safe" ? "hyg-ok" : r==="Improvement Required" ? "hyg-bad" : "hyg-na";
-const TA_BANDS = [["4.5","4.5 and above",r=>r>=4.5],["4.0","4.0 to 4.4",r=>r>=4&&r<4.5],["3.5","3.5 to 3.9",r=>r>=3.5&&r<4],["low","Below 3.5",r=>r<3.5]];
-const taBand = v => { const t=v.tripadvisor; if(!t) return "none"; if(t.rating==null) return "norating"; return TA_BANDS.find(b=>b[2](t.rating))[0]; };
-const TA_LABEL = {...Object.fromEntries(TA_BANDS.map(b=>[b[0],b[1]])), norating:"Listed, rating not shown", none:"Not found on Tripadvisor"};
-const fmtN = n => n==null ? "" : n.toLocaleString("en-GB");
-const scoreTxt = (x, site) => x.rating!=null ? `${site} ${x.rating.toFixed(1)}/5${x.reviews!=null?` (${fmtN(x.reviews)})`:""}` : site;
-const extPills = v => (v.tripadvisor?`<span class="pill" title="Tripadvisor rating and review count">${esc(scoreTxt(v.tripadvisor,"Tripadvisor"))}</span>`:"") + (v.opentable?`<span class="pill rec" title="Bookable on OpenTable">OpenTable</span>`:"");
-const hygPill = v => `<span class="pill ${hygCls(hygOf(v))}" title="Food hygiene (FHIS)">Hygiene: ${esc(hygOf(v))}</span>`;
-try{ const h = location.hash.replace("#",""); if(h==="venues") state.tab="venues"; }catch(e){}
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const safeUrl = u => /^https?:\/\//i.test(u||"") ? u : null;
-const fmtDate = iso => new Date(iso+"T12:00:00").toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",year:"numeric"});
-function nextMonday(iso){ const d=new Date(iso+"T12:00:00"); const add=((8-d.getDay())%7)||7; d.setDate(d.getDate()+add); return d.toISOString().slice(0,10); }
+const safe = u => /^https?:\/\//i.test(u||"") ? u : null;
+const ext = (u, t, cls) => safe(u) ? `<a ${cls?`class="${cls}" `:""}href="${esc(u)}" target="_blank" rel="noopener">${t}</a>` : t;
+const fmtDate = iso => new Date(iso+"T12:00:00").toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"});
+const fmtLong = iso => new Date(iso+"T12:00:00").toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"});
+function nextMonday(iso){ const d=new Date(iso+"T12:00:00"); d.setDate(d.getDate()+(((8-d.getDay())%7)||7)); return d.toISOString().slice(0,10); }
 
-const isNew = m => !!m.is_new_this_week;
-const isSignal = m => m.signal || isNew(m);
-const foodYes = V.filter(v => v.serves_food==="yes");
+const LX = null;
+let LANG = "en";
+if(LX){ let w="en"; try{ w=localStorage.getItem(LX.store)||"en"; }catch(e){} const hp=location.hash.slice(1).split("&");
+if(hp.includes(LX.code)) w=LX.code; else if(hp.includes("en")) w="en"; LANG = w===LX.code ? w : "en"; }
+const LMAP = LX ? (RAW[LX.code]||{}) : {};
+const LESC = s => s.replace(/[.*+?^$()|[\]\\]/g,"\\$&");
+const LPAT = LX ? Object.keys(LX.ui).filter(k=>/\{[nt]\}/.test(k)).map(k=>[new RegExp("^"+LESC(k).replace(/\{n\}/g,"(\\d[\\d,.]*)").replace(/\{t\}/g,"(.+?)")+"$"), LX.ui[k]]) : [];
+const EN_D=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], EN_M=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const LDATE = new RegExp("^(?:("+EN_D.join("|")+"|"+EN_D.map(d=>d.slice(0,3)).join("|")+") )?(?:(\\d{1,2}) )?("+EN_M.join("|")+"|"+EN_M.map(m=>m.slice(0,3)).join("|")+"|Sept)(?: (\\d{4}))?$");
+const LDAY = new RegExp("^("+EN_D.map(d=>d.slice(0,3)).join("|")+"): (.+)$");
+function trDate(s){
+const m=LDATE.exec(s); if(!m||!(m[2]||m[4])) return null; const D=LX.dates;
+const di=m[1]?EN_D.findIndex(d=>d.startsWith(m[1])):-1, mi=EN_M.findIndex(x=>x.startsWith(m[3].slice(0,3)));
+const long=EN_M.includes(m[3]);
+return [di<0?"":(m[1].length>3?D.dayLong.replace("{d}",D.days[di]):D.daysShort[di]), m[2]||"", long?D.months[mi]:D.monthsShort[mi], m[4]||""].filter(String).join(" ");
+}
+function tr(s, d=0){
+if(!s || d>3) return null;
+const x = Object.prototype.hasOwnProperty.call(LX.ui,s) ? LX.ui[s] : Object.prototype.hasOwnProperty.call(LMAP,s) ? LMAP[s] : null;
+if(x!=null) return x;
+const pm=/^(.+?)([,.;:])$/.exec(s); if(pm){ const y=tr(pm[1],d+1); if(y!=null) return y+pm[2]; }
+if(s.includes(" · ")){ const p=s.split(" · "), q=p.map(y=>tr(y,d+1)); return q.some(v=>v!=null) ? p.map((y,i)=>q[i]??y).join(" · ") : null; }
+const dt=trDate(s); if(dt) return dt;
+const hd=LDAY.exec(s); if(hd){ const i=EN_D.findIndex(z=>z.startsWith(hd[1])); return LX.dates.days[i]+": "+(tr(hd[2],d+1)??hd[2]); }
+for(const [re,w] of LPAT){ const m=re.exec(s); if(m){ const v=m.slice(1).map(y=>/^\d[\d,.]*$/.test(y)?y:(tr(y,d+1)??y)); let i=0; return w.replace(/\{(?:n|t|(\d))\}/g,(_,k)=>v[k!=null?+k:i++]); } }
+return null;
+}
+const LORIG = new WeakMap(), LOATT = new WeakMap(), LATTS = ["aria-label","title","placeholder"];
+function trAll(){
+if(!LX || LANG==="en") return;
+const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT); let n;
+while((n=w.nextNode())){ const p=n.parentNode; if(!p||p.nodeName==="SCRIPT"||p.nodeName==="STYLE"||p.closest(".langs")) continue;
+const v=n.nodeValue, t=v.trim(); if(!t) continue; const x=tr(t); if(x!=null && x!==t){ LORIG.set(n,v); n.nodeValue=v.replace(t,x); } }
+document.body.querySelectorAll("[aria-label],[title],[placeholder]").forEach(e=>{ if(e.closest(".langs")) return; LATTS.forEach(a=>{ const v=e.getAttribute(a); if(!v) return;
+const x=tr(v.trim()); if(x!=null && x!==v){ const o=LOATT.get(e)||{}; o[a]=v; LOATT.set(e,o); e.setAttribute(a,x); } }); });
+}
+function untrAll(){
+const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT); let n;
+while((n=w.nextNode())){ if(LORIG.has(n)){ n.nodeValue=LORIG.get(n); LORIG.delete(n); } }
+document.body.querySelectorAll("[aria-label],[title],[placeholder]").forEach(e=>{ const o=LOATT.get(e); if(o){ for(const a in o) e.setAttribute(a,o[a]); LOATT.delete(e); } });
+}
+const hasBuzz = !!(BUZZ.pulled && BUZZ.pulled["Area"]);
+const V = DATA.venues.map(v => ({serves_food:"yes", trading:"confirmed", ...v, menus:(v.menus||[]).map(m => ({format:"html", ...m}))})).map(v => v.serves_food===true ? {...v, serves_food:"yes"} : v);
+const BYID = Object.fromEntries(V.map(v=>[v.id,v]));
+const MAIN = ["Dundee", "St Andrews", "Perth", "Arbroath", "Montrose", "Forfar", "Carnoustie"];
+const GROUP = {};
+const townKey = t => GROUP[t] || (MAIN.includes(t) ? t : "villages");
+const TOWNS = [["all", "All of Tayside"], ["Dundee", "Dundee"], ["St Andrews", "St Andrews"], ["Perth", "Perth"], ["Arbroath", "Arbroath"], ["Montrose", "Montrose"], ["Forfar", "Forfar"], ["Carnoustie", "Carnoustie"], ["villages", "Smaller towns & villages"]].filter(([k])=>k==="all"||DATA.venues.some(v=>townKey(v.town)===k));
+const PLACE = {};
+const place = t => Object.prototype.hasOwnProperty.call(PLACE, t) ? PLACE[t] : t;
+const KIND = {main:"Main menu",seasonal:"Seasonal",weekly:"Weekly",monthly:"Monthly",specials:"Specials","sunday-roast":"Sunday roast","set-menu":"Set menu",festive:"Christmas & festive",event:"Event",other:"Other"};
+const TYPE = {pub:"Pub",restaurant:"Restaurant",cafe:"Café"};
+const FMT = {pdf:"PDF",image:"Picture",social:"Social media post"};
+const SAY = {};
+(BUZZ.places||[]).forEach(p=>{ if(p.venue) SAY[p.venue]=p; });
 
-function kpis(){
-  const recur = M.filter(m=>RECUR.has(m.type)).length;
-  const festive = M.filter(m=>m.type==="festive").length;
-  const signals = M.filter(isSignal).length;
-  const newCount = M.filter(isNew).length;
-  const withMenus = V.filter(v=>v.menus.length).length;
-  // Each tile is a button: the 5th field is the view it opens (tab, menu kind, food-only).
-  const cards = [
-    [foodYes.length, "Venues serving food", `${V.length} tracked; ${V.length-foodYes.length} not yet confirmed`, false, {tab:"venues",kind:"all",food:true}],
-    [M.length, "Menus with a source link", `across ${withMenus} venues`, false, {tab:"menus",kind:"all",food:false}],
-    [recur, "Seasonal, weekly, monthly and specials", "recurring menus and boards", false, {tab:"menus",kind:"recurring",food:false}],
-    [festive, "Festive menus announced", "Christmas and New Year", false, {tab:"menus",kind:"festive",food:false}],
-  ];
-  if(DATA.baseline){
-    cards.push([signals, "New or announced now", "flagged on venue sites this week", true, {tab:"menus",kind:"signal",food:false}]);
-  } else {
-    cards.push([newCount, "New since last Monday", `vs ${fmtDate(DATA.history[DATA.history.length-2].date)}`, true, {tab:"menus",kind:"new",food:false}]);
-  }
-  KPI_VIEWS = cards.map(c=>c[4]);
-  $("kpis").innerHTML = cards.map((c,i)=>`<button type="button" class="kpi${c[3]?" hot":""}" data-i="${i}" aria-pressed="false" title="Show these below"><div class="n">${c[0]}</div><div class="l">${esc(c[1])}</div><div class="d">${esc(c[2])}</div></button>`).join("");
-  $("kpis").querySelectorAll("button").forEach(b=>b.onclick=()=>{
-    const w=KPI_VIEWS[+b.dataset.i];
-    Object.assign(state,{tab:w.tab,kind:w.kind,food:w.food,type:"all",town:"all",cuisine:"all",hyg:"all",ta:"all",ot:"all",q:""});
-    $("q").value=""; $("f-type").value="all";
-    controls(); render();
-    $("tab-menus").closest(".tabrow").scrollIntoView({block:"start"});
-  });
+const CUI = {"Cafe & breakfast":"c-cafe","British pub food":"c-pub","Burgers, BBQ & American":"c-flame","Italian":"c-pizza","Thai":"c-bowl","Japanese":"c-bowl","Indian, Sri Lankan & Nepalese":"c-chilli","Anglo-Indian":"c-chilli","Mediterranean & Middle Eastern":"c-leaf","Turkish":"c-leaf","Vegan & vegetarian":"c-leaf","Modern British & European":"c-plate","Seafood & fish and chips":"c-fish","Spanish & tapas":"c-tapas","Latin American":"c-taco","Mexican & Tex-Mex":"c-taco","Global small plates":"c-globe"};
+const TYPEI = {pub:"c-pub",cafe:"c-cafe",restaurant:"c-plate"};
+const ico = (id, cls) => `<span class="badge${cls?" "+cls:""}" aria-hidden="true"><svg class="ic"><use href="#${id}"/></svg></span>`;
+const vIcon = (v, cls) => ico(CUI[v.cuisine] || TYPEI[v.type] || "c-pin", cls);
+const THEMEI = [[/open/i,"t-spark"],[/best/i,"t-trophy"],[/fish|sea ?food/i,"c-fish"],[/weekend/i,"t-sun"],[/bbq|grill|platter/i,"c-flame"],[/turk|med|kebab/i,"c-leaf"],[/brunch|caf/i,"c-cafe"],[/treat|street|ice|dessert/i,"t-ice"],[/seafront|beach|harbour|view/i,"t-wave"],[/spoon|pub|pint/i,"c-pub"],[/london|day trip|train/i,"t-train"],[/portion|indie/i,"c-plate"]];
+const themeIcon = t => (THEMEI.find(([r])=>r.test(t))||[0,"i-chat"])[1];
+const norm = t => String(t).toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9 ]/g,"").replace(/\s+/g," ").trim();
+const COMPK = [[/fish|chip|oyster|lobster|seafood/i,"c-fish","Seafood & fish and chips"],[/spoons|pub|pint/i,"c-pub","Pub food"],[/caf|coffee|brunch/i,"c-cafe","Cafés"],[/season|mood|town|traffic|parking/i,"c-pin","The town itself"]];
+function compKind(c){
+const n=norm(c.title.split(",")[0]);
+const v=V.find(v=>{const vn=norm(v.name.split(" (")[0]); return vn.length>3 && (n.startsWith(vn)||vn.startsWith(n));});
+if(v) return {i:CUI[v.cuisine]||TYPEI[v.type]||"c-plate", l:v.cuisine||TYPE[v.type]||"Restaurant"};
+const k=COMPK.find(([r])=>r.test(c.title+" "+c.text));
+return k?{i:k[1],l:k[2]}:{i:"c-plate",l:"Restaurant"};
 }
-let KPI_VIEWS = [];
-function kpiState(){
-  const clean = state.type==="all" && state.town==="all" && state.cuisine==="all" && state.hyg==="all" && state.ta==="all" && state.ot==="all" && !state.q;
-  $("kpis").querySelectorAll("button").forEach((b,i)=>{
-    const w=KPI_VIEWS[i];
-    b.setAttribute("aria-pressed", clean && state.tab===w.tab && !!state.food===w.food && (w.tab==="venues" || state.kind===w.kind));
-  });
-}
+const mini = id => `<svg class="ic" aria-hidden="true"><use href="#${id}"/></svg>`;
+const st = {town:"all", type:"all", hyg:"all", tab:"all", cuisine:"all", when:"any", day:"5", time:"19:00", q:"", sort:"ta", nNew:0, nPlaces:12, nPosts:6};
+const NNEW = matchMedia("(min-width:761px)").matches ? 6 : 3; st.nNew = NNEW;
+const DEF = {...st};
+try{ const t=localStorage.getItem("tymw-town"); if(TOWNS.some(x=>x[0]===t)) st.town=t; }catch(e){}
 
-function bars(el, entries){
-  const max = Math.max(...entries.map(e=>e[1]),1);
-  $(el).innerHTML = entries.map(([k,n])=>`<div class="bar"><span>${esc(k)}</span><span class="t"><i style="width:${(n/max*100).toFixed(1)}%"></i></span><span class="v">${n}</span></div>`).join("");
+const DAYS=["mon","tue","wed","thu","fri","sat","sun"], DAYN=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
+const mins = s => { const [h,m]=s.split(":"); return +h*60 + +m; };
+function nowLondon(){
+const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/London",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date());
+const g=t=>p.find(x=>x.type===t).value;
+return {d:DAYS.indexOf(g("weekday").toLowerCase().slice(0,3)), m:+g("hour")*60 + +g("minute")};
 }
-function count(arr, f){ const c={}; arr.forEach(x=>{const k=f(x); c[k]=(c[k]||0)+1}); return Object.entries(c).sort((a,b)=>b[1]-a[1]); }
-
-function history(){
-  const h = DATA.history;
-  if(h.length<2){
-    $("hist").innerHTML = `<h2>Week on week</h2><p>Baseline recorded ${fmtDate(DATA.generated)}: ${V.length} venues and ${M.length} menus. New menus are counted from ${fmtDate(nextMonday(DATA.generated))} onward.</p>`;
-    return;
-  }
-  const by={};
-  h.slice(1).forEach(x=>{ const d=new Date(x.date+"T12:00:00"), m=new Date(d); m.setDate(d.getDate()-((d.getDay()+6)%7)); const k=m.toISOString().slice(0,10); by[k]=(by[k]||0)+(+x.new_menus||0); });
-  const wk=Object.keys(by).sort().map(d=>({d,n:by[d]})), hh=wk.slice(-6), W=280, L=8, R=272, slot=(R-L)/6, bw=26, max=Math.max(...hh.map(x=>x.n),1);
-  const lab = d => new Date(d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short"});
-  const before=wk.slice(0,-1).slice(-4).map(x=>x.n).sort((a,b)=>a-b);
-  const usual = before.length>=2 ? (before.length%2?before[(before.length-1)/2]:Math.round((before[before.length/2-1]+before[before.length/2])/2)) : null;
-  const now=h[h.length-1].new_menus, lw=wk.length>1?wk[wk.length-2].n:null;
-  const bars = hh.map((x,i)=>{ const last=i===hh.length-1, cx=L+(6-hh.length+i)*slot+slot/2, bh=x.n>0?Math.max(3,x.n/max*60):0;
-    return (x.n>0?`<rect x="${(cx-bw/2).toFixed(1)}" y="${(92-bh).toFixed(1)}" width="${bw}" height="${bh.toFixed(1)}" rx="3" fill="${last?"var(--new)":"var(--line)"}" stroke="${last?"var(--new)":"var(--ink-2)"}" stroke-width="1"/>`:`<line x1="${(cx-bw/2).toFixed(1)}" x2="${(cx+bw/2).toFixed(1)}" y1="91" y2="91" stroke="var(--ink-2)" stroke-width="2"/>`)+
-    `<text x="${cx.toFixed(1)}" y="${(86-bh).toFixed(1)}" text-anchor="middle" font-size="16" font-weight="700" fill="var(--ink)">${x.n}</text>`; }).join("");
-  const ends = hh.length ? `<text x="${(L+(6-hh.length)*slot+slot/2-bw/2).toFixed(1)}" y="112" text-anchor="start" font-size="14" fill="var(--ink-2)">${lab(hh[0].d)}</text><text x="${R}" y="112" text-anchor="end" font-size="14" fill="var(--ink-2)">This week</text>` : "";
-  $("hist").innerHTML = `<h2>New menus per week</h2><div>${now} this week.${usual!==null?` Usually about ${usual} a week. Last week: ${lw}.`:""}</div>`+
-    (hh.length>=2?`<svg viewBox="0 0 ${W} 120" role="img" aria-labelledby="hist-t"><title id="hist-t">New menus each week, last ${hh.length} weeks: ${hh.map(x=>`${lab(x.d)} ${x.n}`).join(", ")}</title><line x1="${L}" x2="${R}" y1="92" y2="92" stroke="var(--ink-2)" stroke-width="1"/>${bars}${ends}</svg>`:"")+
-    `<details><summary>Show the numbers</summary><table><thead><tr><th scope="col">Week starting</th><th scope="col">New menus</th></tr></thead><tbody>${wk.slice().reverse().map(x=>`<tr><td>${esc(fmtDate(x.d))}</td><td>${x.n}</td></tr>`).join("")}</tbody></table></details>`;
+function openAt(h,d,m){
+if(!h) return null;
+for(const [o,c] of h[DAYS[d]]||[]){ const a=mins(o), b=mins(c); if(b>a ? m>=a&&m<b : m>=a) return true; }
+for(const [o,c] of h[DAYS[(d+6)%7]]||[]){ const a=mins(o), b=mins(c); if(b<=a && m<b) return true; }
+return false;
 }
-
-function controls(){
-  $("f-kind").innerHTML = KIND_FILTERS.filter(k=>!(DATA.baseline && k[0]==="new")).map(([k,l])=>`<button class="chip${k==="new"||k==="signal"?" new":""}" data-k="${k}" aria-pressed="${state.kind===k}">${esc(l)}</button>`).join("");
-  $("f-kind").querySelectorAll("button").forEach(b=>b.onclick=()=>{state.kind=b.dataset.k;controls();render();});
-  const towns = count(V, v=>v.town).map(t=>t[0]);
-  $("f-town").innerHTML = `<option value="all">All towns</option>` + towns.map(t=>`<option>${esc(t)}</option>`).join("");
-  $("f-town").value = state.town;
-  const cu = count(V, cuisineOf).map(c=>c[0]).sort((a,b)=> (a==="Not classified")-(b==="Not classified") || a.localeCompare(b));
-  $("f-cuisine").innerHTML = `<option value="all">All cuisines</option>` + cu.map(c=>`<option>${esc(c)}</option>`).join("");
-  $("f-cuisine").value = state.cuisine;
-  const hc = Object.fromEntries(count(V, hygOf));
-  $("f-hyg").innerHTML = `<option value="all">All hygiene results</option>` + HYG_ORDER.filter(h=>hc[h]).map(h=>`<option value="${esc(h)}">${esc(h)} (${hc[h]})</option>`).join("");
-  $("f-hyg").value = state.hyg;
-  const tc = Object.fromEntries(count(V, taBand));
-  $("f-ta").innerHTML = `<option value="all">All Tripadvisor ratings</option>` + Object.keys(TA_LABEL).filter(k=>tc[k]).map(k=>`<option value="${k}">${esc(TA_LABEL[k])} (${tc[k]})</option>`).join("");
-  $("f-ta").value = state.ta;
-  const oc = V.filter(v=>v.opentable).length;
-  $("f-ot").innerHTML = `<option value="all">OpenTable: any</option><option value="yes">Bookable on OpenTable (${oc})</option><option value="no">Not on OpenTable (${V.length-oc})</option>`;
-  $("f-ot").value = state.ot;
-  $("tab-menus").setAttribute("aria-pressed", state.tab==="menus");
-  $("tab-venues").setAttribute("aria-pressed", state.tab==="venues");
-  $("f-kind").hidden = state.tab!=="menus";
-  $("sort-default").setAttribute("aria-pressed", state.sort==="default");
-  $("sort-town").setAttribute("aria-pressed", state.sort==="town");
-  kpiState();
-}
-
-function kindPill(m){
-  const cls = RECUR.has(m.type)?"rec":m.type==="festive"?"fest":"";
-  return `<span class="pill ${cls}">${esc(KIND[m.type]||m.type)}</span>`;
-}
-const FMT = {pdf:"PDF",image:"Image",html:"Web",social:"Social"};
-
-function menuMatches(m){
-  const v=m.v;
-  if(shut(v)) return false;
-  if(state.type!=="all" && v.type!==state.type) return false;
-  if(state.town!=="all" && v.town!==state.town) return false;
-  if(state.cuisine!=="all" && cuisineOf(v)!==state.cuisine) return false;
-  if(state.hyg!=="all" && hygOf(v)!==state.hyg) return false;
-  if(state.ta!=="all" && taBand(v)!==state.ta) return false;
-  if(state.ot!=="all" && !!v.opentable!==(state.ot==="yes")) return false;
-  const k=state.kind;
-  if(k==="new" && !isNew(m)) return false;
-  if(k==="signal" && !isSignal(m)) return false;
-  if(k==="recurring" && !RECUR.has(m.type)) return false;
-  if((k==="sunday-roast"||k==="festive"||k==="main") && m.type!==k) return false;
-  if(state.q){ const q=state.q.toLowerCase(); if(!(v.name+" "+m.title+" "+v.town).toLowerCase().includes(q)) return false; }
-  return true;
-}
-function venueMatches(v){
-  if(state.food && v.serves_food!=="yes") return false;
-  if(shut(v)) return false;
-  if(state.type!=="all" && v.type!==state.type) return false;
-  if(state.town!=="all" && v.town!==state.town) return false;
-  if(state.cuisine!=="all" && cuisineOf(v)!==state.cuisine) return false;
-  if(state.hyg!=="all" && hygOf(v)!==state.hyg) return false;
-  if(state.ta!=="all" && taBand(v)!==state.ta) return false;
-  if(state.ot!=="all" && !!v.opentable!==(state.ot==="yes")) return false;
-  if(state.q){ const q=state.q.toLowerCase(); if(!(v.name+" "+v.town+" "+v.menus.map(m=>m.title).join(" ")).toLowerCase().includes(q)) return false; }
-  return true;
+let W=null; // the moment the When filter asks about, set in render()
+const whenAt = () => st.when==="now" ? nowLondon() : st.when==="pick" ? {d:+st.day, m:mins(st.time||"19:00")} : null;
+const whenLabel = () => st.when==="now" ? "Open now" : `Open ${DAYN[+st.day]} ${st.time}`;
+function hoursBox(v){
+if(!v.hours) return `<p class="pmeta">Hours not known.</p>`;
+const today=nowLondon().d;
+const rows=DAYS.map((k,i)=>`<li${i===today?' aria-current="date"':""}>${DAYN[i].slice(0,3)}: ${(v.hours[k]||[]).length?v.hours[k].map(s=>esc(s[0])+"–"+esc(s[1])).join(", "):"Closed"}</li>`).join("");
+return `<ul class="hrs">${rows}</ul><p class="pmeta">${v.hours_checked?"Checked "+new Date(v.hours_checked+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long"}):""}${v.hours_source?" · "+ext(v.hours_source,"Source"):""}. Check before travelling.</p>`;
 }
 
-function menuRow(m, showVenue=true){
-  const u = safeUrl(m.url);
-  const flags = isNew(m)?`<span class="pill new">New</span>`: m.signal?`<span class="pill new">Announced</span>`:"";
-  return `<div class="mrow"><div class="k">${kindPill(m)}</div>
-    <div><div class="what">${showVenue?`<span class="who">${esc(m.v.name)}</span> · `:""}${esc(m.title)} ${flags}</div>
-    <div class="meta"><span>${esc(m.v.town)}</span><span>${esc(TYPE_LABEL[m.v.type]||m.v.type)}</span>${m.valid_dates?`<span>${esc(m.valid_dates)}</span>`:""}<span>${esc(FMT[m.format]||m.format)}</span><span>Hygiene: ${esc(hygOf(m.v))}</span>${m.v.tripadvisor&&m.v.tripadvisor.rating!=null?`<span>Tripadvisor ${m.v.tripadvisor.rating.toFixed(1)}</span>`:""}${m.v.opentable?`<span>OpenTable</span>`:""}</div></div>
-    ${u?`<a class="open" href="${esc(u)}" target="_blank" rel="noopener">Open menu</a>`:"<span></span>"}</div>`;
+const HYG = [["5","5 out of 5"],["4","4 out of 5"],["3-","3 or below"],["eatsafe","Pass and Eat Safe"],["pass","Pass"],["improve","Improvement required"],["await","Awaiting inspection"],["exempt","Exempt"],["none","No record found"]];
+const FHIS = {"Pass and Eat Safe":"eatsafe","Pass":"pass","Improvement Required":"improve","Exempt":"exempt"};
+const isFHIS = r => Object.prototype.hasOwnProperty.call(FHIS, r);
+const isAwait = r => r==="Awaiting" || r==="Awaiting Inspection";
+const hygBand = v => !v.fsa ? "none" : isAwait(v.fsa.r) ? "await" : isFHIS(v.fsa.r) ? FHIS[v.fsa.r] : +v.fsa.r>=5 ? "5" : +v.fsa.r>=4 ? "4" : "3-";
+const hygCls = r => isAwait(r)||r==="Exempt" ? "" : r==="Improvement Required" ? "bad" : isFHIS(r) ? "good" : +r>=4 ? "good" : +r>=3 ? "mid" : "bad";
+const TAB = [["45","4.5 and above"],["40","4.0 to 4.4"],["35","3.5 to 3.9"],["lt35","Below 3.5"],["none","Not rated or not found"]];
+const taUrl = a => safe(a.u) || (a.i ? `https://www.tripadvisor.co.uk/${a.a?"Attraction":"Restaurant"}_Review-${a.i}-Reviews-x.html` : null);
+const taBand = v => !(v.ta && !v.ta.closed && v.ta.r) ? "none" : v.ta.r>=4.5 ? "45" : v.ta.r>=4 ? "40" : v.ta.r>=3.5 ? "35" : "lt35";
+const fold = s => String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const HAY = new Map();
+const lword = x => LX && x ? x+" "+(LX.ui[x]||LMAP[x]||"") : x;
+const hay = v => { if(!HAY.has(v)) HAY.set(v, fold([v.name, v.town, place(v.town), TYPE[v.type]||v.type, v.cuisine, ...v.menus.map(m=>[m.title, m.valid_dates, KIND[m.type]].map(lword).join(" ")), ...(v.notices||[]).map(n=>n.text||n.note), SAY[v.id]&&SAY[v.id].why].map(lword).join(" \n "))); return HAY.get(v); };
+const matchQ = v => fold(st.q).split(/\s+/).filter(Boolean).every(w=>hay(v).includes(w));
+function inScope(v, skip){
+if(W && openAt(v.hours,W.d,W.m)===false) return false; // unknown hours stay visible
+if(skip!=="town" && st.town!=="all" && townKey(v.town)!==st.town) return false;
+if(skip!=="type" && st.type!=="all" && v.type!==st.type) return false;
+if(skip!=="hyg" && st.hyg!=="all" && hygBand(v)!==st.hyg) return false;
+if(skip!=="tab" && st.tab!=="all" && taBand(v)!==st.tab) return false;
+if(st.cuisine!=="all" && (v.cuisine||"Not classified")!==st.cuisine) return false;
+if(st.q && !matchQ(v)) return false;
+return true;
+}
+const townLabel = () => TOWNS.find(t=>t[0]===st.town)[1];
+
+const oldInsp = v => !!(v.fsa && v.fsa.d && (new Date(DATA.generated+"T12:00:00") - new Date(v.fsa.d+"T12:00:00")) > 365*864e5);
+function rates(v, big, plain){
+const out=[];
+if(v.fsa){ const r=v.fsa.r, n=+r;
+const cls = hygCls(r);
+out.push(`<a class="rate ${cls}" href="https://ratings.food.gov.uk/business/${+v.fsa.id}" target="_blank" rel="noopener" title="Food Hygiene Information Scheme inspection result${v.fsa.d?", inspected "+new Date(v.fsa.d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}):""}">${isAwait(r)?"Hygiene: awaiting inspection":isFHIS(r)?"Hygiene: "+esc(r):"Hygiene "+esc(r)+" out of 5"}${v.fsa.d?` <small${oldInsp(v)?' class="old"':""}>inspected ${new Date(v.fsa.d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}${oldInsp(v)?", over a year ago":""}</small>`:""}</a>`); }
+if(v.ta && !v.ta.closed && v.ta.r){ const a=v.ta;
+out.push(`<a class="rate${a.r>=4.5&&a.n>=10?" good":""}" href="${esc(taUrl(a)||"#")}" target="_blank" rel="noopener">TripAdvisor ${a.r.toFixed(1)}${a.n!=null?` <small>(${a.n.toLocaleString("en-GB")} reviews)</small>`:""}</a>`); }
+if(v.ta && v.ta.closed) out.push(`<span class="rate bad">TripAdvisor says closed</span>`);
+if(v.ot && safe(v.ot.u)) out.push(`<a class="rate" href="${esc(v.ot.u)}" target="_blank" rel="noopener">OpenTable${v.ot.r?" "+v.ot.r.toFixed(1):""}</a>`);
+const h = plain ? out.join("").replace(/<a (class="[^"]*")[^>]*>/g,"<span $1>").replace(/<\/a>/g,"</span>") : out.join("");
+return out.length ? `<div class="rates">${h}</div>` : (big?`<div class="rates"><span class="rate">No ratings found yet</span></div>`:"");
 }
 
-function venueRow(v){
-  const web = safeUrl(v.website), soc = safeUrl(v.social);
-  const status = v.serves_food==="yes" ? `<span class="pill rec">Serves food</span>` : `<span class="pill warn">Food not confirmed</span>`;
-  const trade = v.trading!=="confirmed" ? `<span class="pill warn">Check hours</span>` : "";
-  const items = v.menus.map(m=>{ const u=safeUrl(m.url); return `<li>${kindPill(m)} ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(m.title)}</a>`:esc(m.title)}${m.valid_dates?` <span class="meta">${esc(m.valid_dates)}</span>`:""}${isNew(m)?` <span class="pill new">New</span>`:m.signal?` <span class="pill new">Announced</span>`:""}</li>`; }).join("");
-  const notes = (v.notices||[]).map(n=>{const u=safeUrl(n.url);return `<li>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n.text)}</a>`:esc(n.text)}</li>`}).join("");
-  return `<details class="v"><summary><div><span class="vname">${esc(v.name)}</span><div class="meta"><span>${esc(v.town)}</span><span>${esc(TYPE_LABEL[v.type]||v.type)}</span><span>${v.menus.length} menu${v.menus.length===1?"":"s"} linked</span>${W&&!v.hours?"<span>Hours not known</span>":""}</div></div><div class="row">${hygPill(v)}${extPills(v)}${status}${trade}</div></summary>
-   <div class="vbody"><div class="links">${web?`<a href="${esc(web)}" target="_blank" rel="noopener">Website</a>`:""}${soc?`<a href="${esc(soc)}" target="_blank" rel="noopener">Social page</a>`:""}${!web&&!soc?`<span class="meta">No official page found</span>`:""}<span class="meta">${esc(v.address)}</span></div>
-   <div class="hygl">${v.hygiene ? `Food hygiene: <b>${esc(v.hygiene.rating)}</b>${v.hygiene.date?`, inspected ${esc(fmtDate(v.hygiene.date))}`:""} · <a href="https://ratings.food.gov.uk/business/${encodeURIComponent(v.hygiene.fhrsid)}" target="_blank" rel="noopener">FSA record${v.hygiene.fsa_name && v.hygiene.fsa_name!==v.name?` (listed as ${esc(v.hygiene.fsa_name)})`:""}</a>` : `Food hygiene: no record found on <a href="https://ratings.food.gov.uk/" target="_blank" rel="noopener">ratings.food.gov.uk</a>`}</div>
-   <div class="hygl">${v.tripadvisor?`<a href="${esc(safeUrl(v.tripadvisor.url)||"")}" target="_blank" rel="noopener">Tripadvisor</a>${v.tripadvisor.rating!=null?`: ${v.tripadvisor.rating.toFixed(1)} out of 5`:""}${v.tripadvisor.reviews!=null?` from ${fmtN(v.tripadvisor.reviews)} reviews`:""}`:"Not found on Tripadvisor"} · ${v.opentable?`<a href="${esc(safeUrl(v.opentable.url)||"")}" target="_blank" rel="noopener">Book on OpenTable</a>${v.opentable.rating!=null?` (diners rate it ${v.opentable.rating.toFixed(1)} out of 5${v.opentable.reviews!=null?`, ${fmtN(v.opentable.reviews)} reviews`:""})`:""}`:"Not on OpenTable"}</div>
-   ${hoursLine(v)}
-   ${items?`<ul>${items}</ul>`:`<span class="meta">No readable menu found on the venue's own pages.</span>`}${notes?`<ul>${notes}</ul>`:""}</div></details>`;
+function towns(){
+$("towns").innerHTML = TOWNS.map(([k,l])=>`<button type="button" class="tbtn" data-t="${k}" aria-pressed="${st.town===k}">${esc(l)}</button>`).join("");
+$("towns").querySelectorAll("button").forEach(b=>b.onclick=()=>{ st.town=b.dataset.t; st.q=""; $("q").value=""; st.nNew=NNEW; st.nPlaces=12; st.nPosts=6; try{localStorage.setItem("tymw-town",st.town)}catch(e){} render(); });
 }
 
-// Render rows, adding a town heading before each town when sorted by town.
-function grouped(rows, town, html, noun){
-  if(state.sort!=="town") return rows.map(html).join("");
-  const n={}; rows.forEach(r=>{const t=town(r); n[t]=(n[t]||0)+1;});
-  let last=null;
-  return rows.map(r=>{ const t=town(r), h=t!==last?`<div class="thead">${esc(t)}<span>${n[t]} ${noun}${n[t]===1?"":"s"}</span></div>`:""; last=t; return h+html(r); }).join("");
+function weeks(){
+const h=DATA.history||[], by={}, cu={};
+h.forEach((x,i)=>{ const kind=x.kind||(i===0?"baseline":"weekly"); if(kind==="baseline") return;
+const d=new Date(x.date+"T12:00:00"), m=new Date(d); m.setDate(d.getDate()-((d.getDay()+6)%7)); const k=m.toISOString().slice(0,10);
+by[k]=(by[k]||0)+(+x.new_menus||0); if(kind==="backfill") cu[k]=(cu[k]||0)+(+x.new_menus||0); });
+return Object.keys(by).sort().map(d=>({d, n:by[d], c:cu[d]||0}));
+}
+function weeklyNote(){
+const wk=weeks(), before=wk.slice(0,-1).slice(-4).map(x=>x.n-x.c).sort((a,b)=>a-b);
+if(before.length>=2){ const m=before.length%2?before[(before.length-1)/2]:Math.round((before[before.length/2-1]+before[before.length/2])/2);
+const lw=wk.length>1?wk[wk.length-2]:null, tw=wk[wk.length-1];
+return `${tw&&tw.c?`Includes ${tw.c} from a catch-up search. `:""}Usually about ${m} a week. Last week: ${lw?lw.n:0}${lw&&lw.c?` (${lw.c} from a catch-up search)`:""}.`; }
+const h=DATA.history||[], prev=h.length>1?h[h.length-2]:null;
+return prev ? `${prev.new_menus} the week before (${fmtDate(prev.date)})` : "";
+}
+function headline(){
+const h=DATA.history, prev=h.length>1?h[h.length-2]:null;
+const newM = V.flatMap(v=>v.menus).filter(m=>m.is_new_this_week).length;
+$("k-new").textContent = DATA.baseline ? "–" : newM;
+$("k-new-l").textContent = newM===1 ? "new menu this week" : "new menus this week";
+$("k-new-d").textContent = DATA.baseline ? `Counting starts today — first additions show on ${fmtLong(nextMonday(DATA.generated))}` : weeklyNote();
+$("k-places").textContent = V.filter(v=>v.serves_food==="yes").length;
+$("k-places-d").textContent = "in "+new Set(V.map(v=>v.town)).size+" towns and villages";
+$("k-menus").textContent = V.reduce((s,v)=>s+v.menus.length,0);
+const wk = weeks(), hh = wk.slice(-6), W=280, H=120, L=8, R=272, slot=(R-L)/6, bw=26, max=Math.max(...hh.map(x=>x.n),1);
+const lab = d => new Date(d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short"});
+$("weeks").setAttribute("viewBox",`0 0 ${W} ${H}`);
+$("weeks").innerHTML = `<title id="weeks-t">New menus each week, last ${hh.length} weeks: ${hh.map(x=>`${lab(x.d)} ${x.n}${x.c?` including ${x.c} from a catch-up search`:""}`).join(", ")}</title><line x1="${L}" x2="${R}" y1="92" y2="92" stroke="var(--ink-2)" stroke-width="1"/>`+hh.map((x,i)=>{ const last=i===hh.length-1, cx=L+(6-hh.length+i)*slot+slot/2, bh=x.n>0?Math.max(3,x.n/max*60):0;
+return (x.n>0?`<rect x="${(cx-bw/2).toFixed(1)}" y="${(92-bh).toFixed(1)}" width="${bw}" height="${bh.toFixed(1)}" rx="3" fill="${last?"var(--new)":"var(--line)"}" stroke="${last?"var(--new)":"var(--ink-2)"}" stroke-width="1"/>`:`<line x1="${(cx-bw/2).toFixed(1)}" x2="${(cx+bw/2).toFixed(1)}" y1="91" y2="91" stroke="var(--ink-2)" stroke-width="2"/>`)+
+`<text x="${cx.toFixed(1)}" y="${(86-bh).toFixed(1)}" text-anchor="middle" font-size="16" font-weight="700" fill="var(--ink)">${x.n}</text>`; }).join("")+
+(hh.length?`<text x="${(L+(6-hh.length)*slot+slot/2-bw/2).toFixed(1)}" y="112" text-anchor="start" font-size="14" fill="var(--ink-2)">${lab(hh[0].d)}</text><text x="${R}" y="112" text-anchor="end" font-size="14" fill="var(--ink-2)">This week</text>`:"");
+$("weeks").hidden = hh.length < 2;
+$("weeks-rows").innerHTML = wk.slice().reverse().map(x=>`<tr><td>${fmtDate(x.d)}</td><td>${x.n}${x.c?` (${x.c} from a catch-up search)`:""}</td></tr>`).join("");
+const next=nextMonday(DATA.generated), today=new Date().toISOString().slice(0,10);
+$("stamp").innerHTML = `Menus checked <b>${fmtLong(DATA.generated)}</b>. `+(today>next?`<br><span class="late">This week's check is running late</span>`:`Next check <b>${fmtLong(next)}</b>.`);
+}
+
+function cuisines(){
+const c=[...new Set(V.map(v=>v.cuisine||"Not classified"))].sort((a,b)=>(a==="Not classified")-(b==="Not classified")||a.localeCompare(b));
+$("f-cuisine").innerHTML = `<option value="all">All cuisines</option>`+c.map(x=>`<option>${esc(x)}</option>`).join("");
+}
+
+function newCards(){
+const rows = V.filter(inScope).flatMap(v=>v.menus.filter(m=>m.is_new_this_week).map(m=>({m,v})))
+.sort((a,b)=>(b.m.type==="festive")-(a.m.type==="festive")||a.v.name.localeCompare(b.v.name));
+$("c-new").textContent = `${rows.length} in ${townLabel()}`;
+$("newcards").innerHTML = rows.length ? rows.slice(0,st.nNew).map(({m,v})=>`<article class="mcard">
+<div class="tags"><span class="tag new">New</span><span class="tag${m.type==="festive"?" fest":""}">${esc(KIND[m.type]||m.type)}</span>${FMT[m.format]?`<span class="tag">${FMT[m.format]}</span>`:""}</div>
+<div class="vhead">${vIcon(v)}<div><div class="venue">${esc(v.name)}</div><div class="title">${esc(m.title)}</div></div></div>
+<div class="where">${esc(place(v.town))} · ${esc(TYPE[v.type]||v.type)} · ${esc(v.cuisine||"")}</div>
+${m.valid_dates?`<div class="when">${esc(m.valid_dates)}</div>`:""}
+${rates(v)}
+${m.format==="image"&&safe(m.url)?viewBtn(m):safe(m.url)?ext(m.url,`Open the menu <svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg>`,"btn solid"):""}
+</article>`).join("") : `<div class="empty">No new menus in ${esc(townLabel())} this week${(st.type!=="all"||st.hyg!=="all"||st.tab!=="all"||st.cuisine!=="all"||st.when!=="any"||st.q)?" with these choices":""}. Try “All of Tayside” or “Show everything”.</div>`;
+const b=$("more-new"); b.hidden = rows.length<=st.nNew; b.textContent=`Show all ${rows.length} new menus`;
+}
+
+const viewBtn = m => `<button type="button" class="viewbtn" data-img="${esc(m.url)}" data-title="${esc(m.title)}">View the menu</button>`;
+function todayLine(v){
+if(!v.hours) return "";
+const d=nowLondon().d, s=v.hours[DAYS[d]]||[];
+return s.length ? `<p class="ptoday">Open today ${s.map(x=>esc(x[0])+"–"+esc(x[1])).join(", ")}</p>` : `<p class="ptoday shut">Closed today</p>`;
+}
+const reportUrl = v => "mailto:support@baskers.net?subject="+encodeURIComponent(`Menu Watch: wrong detail, ${v.name} (${v.town})`);
+function placeRow(v){
+const say=SAY[v.id], menus=v.menus;
+const ml = menus.map(m=>`<li>${ext(m.url,esc(m.title))}${m.format==="image"&&safe(m.url)?viewBtn(m):""}${m.is_new_this_week?` <span class="tag new">New</span>`:""}${m.valid_dates?`<br><span class="pmeta">${esc(m.valid_dates)}</span>`:""}</li>`).join("");
+const notes = (v.notices||[]).map(n=>`<li>${ext(n.url, esc(n.text||n.note||""))}</li>`).join("");
+return `<article class="place" data-v="${esc(v.id)}">
+<div class="pwho">${vIcon(v,"sm")}<div><h3 class="pname" tabindex="-1">${esc(v.name)}</h3><div class="pmeta">${esc(place(v.town))} · ${esc(TYPE[v.type]||v.type)} · ${esc(v.cuisine||"Not classified")} · ${menus.length} menu${menus.length===1?"":"s"}${v.trading!=="confirmed"?" · check it's open":""}${W&&!v.hours?" · Hours not known":""}</div></div></div>
+${todayLine(v)}
+${rates(v,true)}
+${say?`<p class="psay"><b>What people say:</b> ${esc(say.why)}.</p>`:""}
+${ml?`<details class="pfold"><summary>Menus (${menus.length})<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><ul>${ml}</ul></details>`:`<p class="pmeta">No menu found on its own pages.</p>`}
+<details class="pfold"><summary>Hours, address and news<svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div>${hoursBox(v)}<p class="pmeta">${esc(v.address)}</p>${notes?`<ul>${notes}</ul>`:""}</div></details>
+<div class="links">${safe(v.website)?ext(v.website,"Website"):""}${safe(v.social)?ext(v.social,"Social page"):""}<a href="${reportUrl(v)}">Report a wrong detail</a></div>
+</article>`;
+}
+function places(){
+const rows=V.filter(v=>v.serves_food!=="no" && inScope(v));
+const taS=v=>v.ta&&!v.ta.closed&&v.ta.r?(v.ta.r*v.ta.n+4*25)/(v.ta.n+25):0;
+rows.sort(st.sort==="name"?(a,b)=>a.name.localeCompare(b.name):st.sort==="menus"?(a,b)=>b.menus.length-a.menus.length||a.name.localeCompare(b.name):(a,b)=>taS(b)-taS(a)||a.name.localeCompare(b.name));
+$("c-places").textContent=`${rows.length} in ${townLabel()}`;
+$("plist").innerHTML = rows.length ? rows.slice(0,st.nPlaces).map(placeRow).join("") : `<div class="empty">No places match. Try “Show everything”.</div>`;
+const b=$("more-places"); b.hidden=rows.length<=st.nPlaces; b.textContent=`Show all ${rows.length} places`;
+}
+
+function buzz(){
+const scoped = st.town==="all"||MAIN.includes(st.town);
+const t = scoped && st.town!=="all" ? st.town : "Area";
+$("summary").textContent = !hasBuzz ? "Social media research has not been gathered for this area yet." : !scoped ? `No social media research covers ${st.town==="villages"?"the smaller towns and villages":place(st.town)} yet, so this part shows the whole area.` : BUZZ.summary[t] ? BUZZ.summary[t] : (t!=="Area" && BUZZ.summary["Area"] ? `There is no separate round-up for ${place(st.town)} yet, so this is the summary for the whole area. ${BUZZ.summary["Area"]}` : "");
+let th = BUZZ.themes.filter(x=>x.scope===t);
+if(!th.length) th = BUZZ.themes.filter(x=>x.scope==="Area" && x.towns.includes(t));
+$("themes").innerHTML = th.map(x=>`<article class="theme"><div class="vhead">${ico(themeIcon(x.title),"sm")}<h3>${esc(x.title)}</h3></div><p class="meaning">${esc(x.meaning)}</p><p class="ev">${x.evidence.map(e=>ext(e.u,esc(e.t))+(e.n?` (${esc(e.n)})`:"")).join(", ")}</p></article>`).join("");
+const lp = BUZZ.places.filter(p=>t==="Area"||p.town===t);
+$("loved").innerHTML = lp.map(p=>p.venue&&BYID[p.venue]?`<button type="button" class="lchip" data-v="${esc(p.venue)}" title="${esc(p.why)}">${mini(CUI[BYID[p.venue].cuisine]||"i-heart")}${esc(p.name)}</button>`:`<details class="lwhy"><summary class="lchip">${mini("i-heart")}${esc(p.name)}</summary><p>${esc(p.why)}</p></details>`).join("");
+$("loved").querySelectorAll("button").forEach(b=>b.onclick=()=>openPlace(b.dataset.v));
+$("c-buzz").textContent = "From TikTok, Reddit, YouTube, Instagram and Facebook";
+const cs = BUZZ.complaints.filter(c=>t==="Area"||c.towns.includes(t));
+$("comps").innerHTML = cs.length ? cs.map(c=>`<div class="comp">${(k=>`<div class="icol">${ico("t-alert","sm bad")}${ico(k.i,"sm")}</div><div><b>${esc(c.title)}</b><span class="town">${esc(c.towns.map(place).join(", "))} · ${esc(k.l)}</span>`)(compKind(c))}<p>${esc(c.text)}${c.link?" "+ext(c.link,"See the post"):""}</p></div></div>`).join("") : `<div class="empty">${hasBuzz?`No complaints turned up for ${esc(t==='Area'?'this area':place(t))} in the posts we read.`:`Social media research has not been gathered yet; the first round-up arrives with the Monday refresh.`}</div>`;
+const num = p => { const m=/^([\d.]+)(k?)$/i.exec(p.n||""); const v=m?parseFloat(m[1])*(m[2]?1000:1):0; return /view|like/.test(p.unit)?v:v/100; };
+const ps = BUZZ.posts.filter(p=>t==="Area"||p.towns.includes(t)).sort((a,b)=>num(b)-num(a));
+const icon = p => p.platform==="Reddit"||p.platform==="Facebook" ? "i-chat" : "i-play";
+$("postlist").innerHTML = ps.slice(0,st.nPosts).map(p=>`<a class="post" href="${esc(safe(p.url)||"#")}" target="_blank" rel="noopener">
+<span class="thumb"><svg class="ic" aria-hidden="true" style="width:32px;height:32px"><use href="#${icon(p)}"/></svg>${p.thumb?`<img src="${esc(p.thumb)}" alt="" loading="lazy" width="88" height="110" onerror="this.remove()">`:""}</span>
+<span style="display:flex;flex-direction:column;gap:6px;min-width:0"><span class="num">${esc(p.n)}<small>${esc(p.unit)}</small></span><span class="pt">${esc(p.title)}</span><span class="why">${esc(p.why)}</span><span class="plat">${esc(p.platform)} · ${esc(p.towns.map(place).join(", "))}</span></span></a>`).join("");
+const b=$("more-posts"); b.hidden=ps.length<=st.nPosts; b.textContent=`Show all ${ps.length} posts`;
+const PK = Object.keys(BUZZ.pulled||{});
+function pulledText(){ const by={}; PK.forEach(k=>{ (by[BUZZ.pulled[k]]=by[BUZZ.pulled[k]]||[]).push(k==="Area"?"the whole area":k); }); const ds=Object.keys(by); return ds.length===1 ? "read on "+esc(ds[0]) : "read on "+ds.map(d=>`${esc(d)} for ${esc(by[d].join(", "))}`).join(" and "); }
+$("buzznote").innerHTML = `<b>What people are saying</b> comes from public posts on TikTok, Reddit, YouTube, Instagram and Facebook, ${PK.length ? pulledText() : "not gathered yet; the first round-up arrives with the Monday refresh"}. Results about places with the same name abroad were left out. It is a snapshot of public talk, not a survey.${BUZZ.eastkent?` <b>Further afield</b> covers ${"".replace(/, ([^,]*)$/," and $1")}, from posts read on ${esc(BUZZ.eastkent.pulled)}.`:""}`;
+}
+
+function eastKent(){
+const E=BUZZ.eastkent; if(!E){ $("eastkent").hidden=true; return; }
+$("c-ek").textContent = "";
+$("ek-summary").textContent = E.summary;
+$("ek-themes").innerHTML = E.themes.map(x=>`<article class="theme"><div class="vhead">${ico(themeIcon(x.title),"sm")}<h3>${esc(x.title)}</h3></div><p class="meaning">${esc(x.meaning)}</p><p class="ev">${x.evidence.map(e=>ext(e.u,esc(e.t))+(e.n?` (${esc(e.n)})`:"")).join(", ")}</p><span class="town">${esc(x.towns.map(place).join(", "))}</span></article>`).join("");
+$("ek-loved").innerHTML = E.places.map(p=>`<span class="lchip" title="${esc(p.why)}">${mini("i-heart")}${esc(p.name)} · ${esc(p.town)}</span>`).join("");
+$("ek-comps").innerHTML = E.complaints.map(c=>`<div class="comp"><div><b>${esc(c.title)}</b> <span class="town">${esc(c.towns.map(place).join(", "))}</span><p>${esc(c.text)}${c.link?" "+ext(c.link,"See the post"):""}</p></div></div>`).join("");
+$("ek-posts").innerHTML = E.posts.map(p=>`<a class="post" href="${esc(safe(p.url)||"#")}" target="_blank" rel="noopener">
+<span class="thumb"><svg class="ic" aria-hidden="true" style="width:32px;height:32px"><use href="#${p.platform==="Reddit"||p.platform==="Facebook"?"i-chat":"i-play"}"/></svg>${p.thumb?`<img src="${esc(p.thumb)}" alt="" loading="lazy" width="88" height="110" onerror="this.remove()">`:""}</span>
+<span style="display:flex;flex-direction:column;gap:6px;min-width:0"><span class="num">${esc(p.n)}<small>${esc(p.unit)}</small></span><span class="pt">${esc(p.title)}</span><span class="why">${esc(p.why)}</span><span class="plat">${esc(p.platform)} · ${esc(p.towns.map(place).join(", "))}</span></span></a>`).join("");
+}
+
+function openPlace(id){
+const v=BYID[id]; if(!v) return;
+Object.assign(st,{town:townKey(v.town),type:"all",hyg:"all",tab:"all",cuisine:"all",when:"any",q:v.name,nPlaces:1e4});
+syncControls();
+render();
+const a=$("plist").querySelector(`article[data-v="${CSS.escape(id)}"]`)||$("plist").querySelector("article.place"); if(a){ const h=a.querySelector("h3"); a.scrollIntoView({block:"start"}); h.focus({preventScroll:true}); }
+}
+
+const HERO = {
+all:{f:"img/3521e3a508fc.jpg",alt:"V&A Dundee's layered concrete facade beside the masts of RRS Discovery on the Tay waterfront",n:"Tianqi Yang",u:"taycany"},
+};
+function hero(){
+const h=HERO[st.town]||HERO.all, q="utm_source=tayside-menu-watch&amp;utm_medium=referral";
+$("hero").style.backgroundImage=`linear-gradient(180deg,transparent 35%,rgba(10,30,36,.7)),url("${h.f}")`;
+$("hero").setAttribute("title",h.alt);
+$("htown").textContent=townLabel();
+$("hcred").innerHTML=`Photo: <a href="https://unsplash.com/@${h.u}?${q}" target="_blank" rel="noopener">${esc(h.n)}</a> / <a href="https://unsplash.com/?${q}" target="_blank" rel="noopener">Unsplash</a>`;
+}
+function glance(){
+const base = V.filter(v=>v.serves_food!=="no");
+const types = [...new Set(base.map(v=>v.type))].map(k=>[k, TYPE[k]||(k.charAt(0).toUpperCase()+k.slice(1))]);
+const P = [["type","Type of place",types,v=>v.type],["town","Town",TOWNS.filter(x=>x[0]!=="all"),v=>townKey(v.town)],["hyg","Food hygiene",HYG,hygBand],["tab","TripAdvisor rating",TAB,taBand]];
+$("glance").innerHTML = P.map(([key,title,opts,of])=>{
+const pool = base.filter(v=>inScope(v,key));
+const rows = opts.map(([k,l])=>[k,l,pool.filter(v=>of(v)===k).length]).filter(r=>r[2]>0||st[key]===r[0]);
+const max = Math.max(1,...rows.map(r=>r[2]));
+return `<div class="gpanel"><h3>${esc(title)}</h3>${rows.map(([k,l,n])=>`<button type="button" class="gbar" data-g="${key}" data-k="${esc(k)}" aria-pressed="${st[key]===k}"${n||st[key]===k?"":" disabled"}><span>${esc(l)}</span><span class="gt" aria-hidden="true"><i style="width:${Math.round(n/max*100)}%"></i></span><span class="gn">${n}</span></button>`).join("")}</div>`;
+}).join("");
+$("glance").querySelectorAll(".gbar").forEach(b=>b.onclick=()=>{
+const g=b.dataset.g, k=b.dataset.k; st[g] = st[g]===k ? "all" : k;
+if(g==="type") $("f-type").value = [...$("f-type").options].some(o=>o.value===st.type) ? st.type : "all";
+if(g==="town") try{localStorage.setItem("tymw-town",st.town)}catch(e){}
+st.nNew=NNEW; st.nPlaces=12; render();
+const again = $("glance").querySelector(`.gbar[data-g="${g}"][data-k="${CSS.escape(k)}"]`); if(again) again.focus({preventScroll:true});
+});
+}
+const LINKK = ["town","type","hyg","tab","cuisine","when","day","time","q","sort"];
+const LINKOK = {town:v=>TOWNS.some(x=>x[0]===v), type:v=>/^[a-z-]{1,20}$/.test(v), hyg:v=>HYG.some(x=>x[0]===v), tab:v=>TAB.some(x=>x[0]===v),
+cuisine:v=>v.length<=60, when:v=>["any","now","pick"].includes(v), day:v=>/^[0-6]$/.test(v), time:v=>/^([01]\d|2[0-3]):[0-5]\d$/.test(v), q:v=>v.length<=80, sort:v=>["ta","name","menus"].includes(v)};
+function fromHash(){
+const got={};
+for(const s of location.hash.slice(1).split("&")){ const i=s.indexOf("="); if(i<1) continue; const k=s.slice(0,i); if(!LINKK.includes(k)) continue;
+let v; try{ v=decodeURIComponent(s.slice(i+1)); }catch(e){ continue; } if(LINKOK[k](v)) got[k]=v; }
+if(!Object.keys(got).length) return false;
+LINKK.forEach(k=>{ st[k]=DEF[k]; }); Object.assign(st, got); st.nNew=NNEW; st.nPlaces=12;
+return true;
+}
+function toHash(){
+const keep=location.hash.slice(1).split("&").filter(s=>s==="big"||s==="std"); if(LX && LANG!=="en") keep.push(LANG);
+const parts=LINKK.filter(k=>k==="day"||k==="time" ? st.when==="pick" : st[k]!==DEF[k]).map(k=>k+"="+encodeURIComponent(st[k]));
+const h=keep.concat(parts).join("&");
+if(location.hash.slice(1)===h) return;
+try{ history.replaceState(null, "", h ? "#"+h : location.pathname+location.search); }catch(e){}
+}
+function syncControls(){
+const has=(id,v)=>[...$(id).options].some(o=>o.value===v);
+$("f-type").value = has("f-type",st.type) ? st.type : "all";
+$("f-cuisine").value = has("f-cuisine",st.cuisine) ? st.cuisine : "all";
+$("f-when").value=st.when; $("f-day").value=st.day; $("f-time").value=st.time; $("q").value=st.q; $("sort").value=st.sort;
 }
 function render(){
-  W = whenAt();
-  $("whenpick").hidden = state.when!=="pick";
-  const when = W ? ` ${whenLabel()} (places with unknown hours still shown)` : "";
-  const byTown = (a,b,ta,tb)=> state.sort==="town" ? ta.localeCompare(tb) : 0;
-  if(state.tab==="menus"){
-    const rows = M.filter(menuMatches).sort((a,b)=> byTown(a,b,a.v.town,b.v.town) || (isNew(b)-isNew(a)) || (+!!b.signal - +!!a.signal) || a.v.name.localeCompare(b.v.name));
-    $("count").textContent = `${rows.length} menus${when}`;
-    $("list").innerHTML = rows.length ? grouped(rows, m=>m.v.town, m=>menuRow(m), "menu") : `<div class="empty">No menus match these filters.</div>`;
-  } else {
-    const rows = V.filter(venueMatches).sort((a,b)=> byTown(a,b,a.town,b.town) || a.name.localeCompare(b.name));
-    $("count").textContent = `${rows.length} venues${when}`;
-    $("list").innerHTML = rows.length ? grouped(rows, v=>v.town, venueRow, "venue") : `<div class="empty">No venues match these filters.</div>`;
-  }
+hero();
+towns();
+W = whenAt();
+$("whenpick").hidden = st.when!=="pick";
+const filtered = st.type!=="all"||st.hyg!=="all"||st.tab!=="all"||st.cuisine!=="all"||st.q||W;
+$("reset").hidden=!filtered && st.town==="all";
+const bits=[townLabel()]; if(st.type!=="all") bits.push((TYPE[st.type]||st.type)+"s"); if(st.hyg!=="all") bits.push("Hygiene: "+HYG.find(x=>x[0]===st.hyg)[1]); if(st.tab!=="all") bits.push("TripAdvisor: "+TAB.find(x=>x[0]===st.tab)[1]); if(st.cuisine!=="all") bits.push(st.cuisine); if(W) bits.push(whenLabel()+" (places with unknown hours still shown)"); if(st.q) bits.push(`“${st.q}”`);
+const pool=V.filter(v=>v.serves_food!=="no"), shown=pool.filter(v=>inScope(v)).length;
+$("showing").textContent = `Showing ${shown} of ${pool.length} places: `+bits.join(" · ");
+const chips=[]; if(st.type!=="all") chips.push(["type",(TYPE[st.type]||st.type)+"s"]); if(st.hyg!=="all") chips.push(["hyg","Hygiene: "+HYG.find(x=>x[0]===st.hyg)[1]]);
+if(st.tab!=="all") chips.push(["tab","TripAdvisor: "+TAB.find(x=>x[0]===st.tab)[1]]); if(st.cuisine!=="all") chips.push(["cuisine",st.cuisine]);
+if(W) chips.push(["when",whenLabel()]); if(st.q) chips.push(["q",`“${st.q}”`]);
+$("fchips").innerHTML = chips.map(([k,l])=>`<button type="button" class="fchip" data-f="${k}" aria-label="Remove filter: ${esc(l)}">${esc(l)} <span aria-hidden="true">✕</span></button>`).join("");
+$("fchips").querySelectorAll("button").forEach((b,i)=>b.onclick=()=>{ st[b.dataset.f]=DEF[b.dataset.f]; st.nNew=NNEW; st.nPlaces=12; syncControls(); render();
+const nb=$("fchips").querySelectorAll("button"); (nb[Math.min(i,nb.length-1)]||$("q")).focus(); });
+const non=[st.town!=="all",st.type!=="all",st.cuisine!=="all",!!W].filter(Boolean).length; $("fmore-n").textContent = non ? `(${non} on)` : "";
+newCards(); places(); glance(); buzz();
+toHash();
 }
 
-function announcements(){
-  const items = V.flatMap(v=>(v.notices||[]).map(n=>({...n,v})));
-  $("ann").innerHTML = `<summary>Announcements found on venue sites and local news (${items.length})</summary><ul>${items.map(n=>{const u=safeUrl(n.url);return `<li><b>${esc(n.v.name)}</b>: ${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n.text)}</a>`:esc(n.text)}</li>`}).join("")}</ul>`;
+if(V.filter(v=>v.hours).length < V.length/4){ const w=$("f-when"); w.hidden=true; const l=document.querySelector('label[for="f-when"]'); if(l) l.hidden=true; }
+if(matchMedia("(min-width:761px)").matches) $("gfold").open=true;
+{ const mq=matchMedia("(min-width:761px)"), f=()=>{ if(mq.matches) $("fmore").open=true; }; f(); mq.addEventListener("change",f); }
+const MIXK = [["Christmas & festive",["festive"]],["Main and specials",["main","specials","weekly","monthly","seasonal"]],["Sunday roast",["sunday-roast"]],["Set menus, events and other",null]];
+function mix(){
+const by={};
+(DATA.history||[]).forEach(h=>{ if(h.kind!=="weekly"||!h.new_by_type) return; const k=h.date.slice(0,7); const m=by[k]=by[k]||[0,0,0,0];
+Object.entries(h.new_by_type).forEach(([t,n])=>{ const i=MIXK.findIndex(x=>x[1]&&x[1].includes(t)); m[i<0?3:i]+=+n||0; }); });
+const ks=Object.keys(by).sort().slice(-12).reverse();
+const mon = k => new Date(k+"-15T12:00:00").toLocaleDateString("en-GB",{month:"long",year:"numeric"});
+if(!ks.length){ $("mix").innerHTML=`<p class="pmeta">The monthly mix starts with the next weekly check.</p>`; return; }
+const max=Math.max(1,...ks.map(k=>by[k].reduce((a,b)=>a+b,0)));
+const next=new Date(ks[0]+"-15T12:00:00"); next.setMonth(next.getMonth()+1);
+$("mix").innerHTML = `<ul class="mixkey">${MIXK.map((x,i)=>`<li><i class="k${i}" aria-hidden="true"></i>${esc(x[0])}</li>`).join("")}</ul>
+<div class="mixrows" aria-hidden="true">${ks.map(k=>{ const m=by[k], t=m.reduce((a,b)=>a+b,0); return `<div class="mixrow"><span>${esc(mon(k))}</span><span class="mixbar" style="width:${Math.max(2,Math.round(t/max*100))}%">${m.map((n,i)=>n?`<i class="k${i}" style="width:${n/(t||1)*100}%"></i>`:"").join("")}</span><span class="n">${t}</span></div>`; }).join("")}</div>
+${ks.length<2?`<p class="pmeta">The change from one month to the next starts once there are two months of weekly checks (from ${esc(mon(next.toISOString().slice(0,7)))}).</p>`:""}
+<div class="mixwrap"><table class="mixtable"><thead><tr><th scope="col">Month</th>${MIXK.map(x=>`<th scope="col" class="num">${esc(x[0])}</th>`).join("")}<th scope="col" class="num">All new menus</th><th scope="col" class="num">Change from the month before</th></tr></thead><tbody>${ks.map((k,i)=>{ const m=by[k], t=m.reduce((a,b)=>a+b,0), p=ks[i+1]?by[ks[i+1]].reduce((a,b)=>a+b,0):null;
+return `<tr><th scope="row">${esc(mon(k))}</th>${m.map(n=>`<td class="num">${n}</td>`).join("")}<td class="num">${t}</td><td class="num">${p==null?"–":(t-p>0?"+":"")+(t-p)}</td></tr>`; }).join("")}</tbody></table></div>`;
 }
-
-// "What people are saying": public social posts, refreshed each Monday. Data only; keep every item linked to its source.
-const SAYING = window.__PD.SAYING;
-function saying(){
-  const S=SAYING, L=a=>(a||[]).map(l=>{const u=safeUrl(l.u);return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l.t)}</a>`:""}).join("");
-  const tone={loved:"rec",liked:"rec",mixed:"warn",viral:"new",new:"new"};
-  $("saying").innerHTML = `<h2 id="say-h">What people are saying</h2><p class="sub">${esc(S.intro)} Pulled ${esc(S.pulled)}.</p>
-  <div class="split">
-   <div class="panel"><h2>Main themes</h2><ul>${S.themes.map(x=>`<li><b>${esc(x.title)}.</b> ${esc(x.text)}<div class="meta">${L(x.links)}</div></li>`).join("")}</ul></div>
-   <div class="panel"><h2>Best-liked places</h2><ul>${S.places.map(p=>`<li><b>${esc(p.name)}</b> <span class="pill ${tone[p.tone]||""}">${esc(p.tone)}</span><div class="meta"><span>${esc(p.town)}</span></div>${esc(p.why)}<div class="meta">${L(p.links)}</div></li>`).join("")}</ul></div>
-   <div class="panel"><h2>Complaints</h2><ul>${S.complaints.map(c=>`<li><b>${esc(c.title)}.</b> ${esc(c.text)}<div class="meta">${L(c.links)}</div></li>`).join("")}</ul></div>
-   <div class="panel"><h2>Notable posts</h2><ul>${S.posts.map(p=>{const u=safeUrl(p.u);return `<li>${u?`<a href="${esc(u)}" target="_blank" rel="noopener"><b>${esc(p.title)}</b></a>`:`<b>${esc(p.title)}</b>`}<div class="meta"><span>${esc(p.meta)}</span></div>${esc(p.why)}</li>`}).join("")}</ul></div>
-  </div>`;
+{ const dlg=$("viewer"), img=$("viewer-img"), err=$("viewer-err");
+img.addEventListener("error",()=>{ img.hidden=true; err.hidden=false; });
+document.addEventListener("click",e=>{ const b=e.target.closest("[data-img]"); if(!b) return; const u=safe(b.dataset.img); if(!u) return;
+err.hidden=true; img.hidden=false; img.src=u; img.alt=b.dataset.title||""; $("viewer-t").textContent=b.dataset.title||"Menu"; $("viewer-a").href=u;
+if(typeof dlg.showModal==="function") dlg.showModal(); else window.open(u,"_blank","noopener"); });
+$("viewer-x").onclick=()=>dlg.close();
+dlg.addEventListener("click",e=>{ if(e.target===dlg) dlg.close(); });
+dlg.addEventListener("close",()=>{ img.removeAttribute("src"); }); }
+headline(); cuisines(); if(fromHash()) syncControls(); render(); eastKent(); mix();
+function setLang(l){
+LANG = LX && l===LX.code ? l : "en";
+try{ localStorage.setItem(LX.store, LANG); }catch(e){}
+document.documentElement.lang = LANG;
+document.title = LANG==="en" ? LX.title_en : LX.title;
+document.querySelectorAll(".btn.lang").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.l===LANG)));
+if(LANG==="en") untrAll();
+headline(); render(); eastKent(); trAll();
 }
-$("stamp").innerHTML = `<span>Updated <b>${fmtDate(DATA.generated)}</b></span><span>Next refresh <b>${fmtDate(nextMonday(DATA.generated))}</b></span><span>Snapshot ${DATA.run_number}${DATA.baseline?" (baseline)":""}</span>`;
-kpis();
-bars("bars-type", count(V, v=>TYPE_LABEL[v.type]||v.type));
-bars("bars-town", count(V, v=>v.town));
-bars("bars-ta", Object.keys(TA_LABEL).map(k=>[TA_LABEL[k], V.filter(v=>taBand(v)===k).length]).filter(e=>e[1]));
-bars("bars-hyg", HYG_ORDER.map(h=>[h, V.filter(v=>hygOf(v)===h).length]).filter(e=>e[1]));
-history(); controls(); render(); announcements(); saying();
-$("tab-menus").onclick=()=>{state.tab="menus";state.food=false;controls();render();};
-$("tab-venues").onclick=()=>{state.tab="venues";state.food=false;controls();render();};
-$("sort-default").onclick=()=>{state.sort="default";controls();render();};
-$("sort-town").onclick=()=>{state.sort="town";controls();render();};
-$("q").oninput=e=>{state.q=e.target.value.trim();kpiState();render();};
-$("f-type").onchange=e=>{state.type=e.target.value;kpiState();render();};
-$("f-town").onchange=e=>{state.town=e.target.value;kpiState();render();};
-$("f-cuisine").onchange=e=>{state.cuisine=e.target.value;kpiState();render();};
-$("f-hyg").onchange=e=>{state.hyg=e.target.value;kpiState();render();};
-$("f-ta").onchange=e=>{state.ta=e.target.value;kpiState();render();};
-$("f-ot").onchange=e=>{state.ot=e.target.value;kpiState();render();};
-$("f-when").onchange=e=>{state.when=e.target.value;render();};
-$("f-day").onchange=e=>{state.day=e.target.value;render();};
-$("f-time").onchange=e=>{if(e.target.value){state.time=e.target.value;render();}};
-$("f-day").value=state.day;
+if(LX){
+const aa=$("aa"), box=document.createElement("div"); box.className="tools"; aa.replaceWith(box);
+box.innerHTML=`<div class="langs" role="group" aria-label="Language / ${esc(LX.group)}"><button type="button" class="btn lang" data-l="en" lang="en" aria-pressed="true">English</button><button type="button" class="btn lang" data-l="${esc(LX.code)}" lang="${esc(LX.code)}" aria-pressed="false">${esc(LX.name)}</button></div>`;
+box.append(aa);
+box.querySelectorAll(".btn.lang").forEach(b=>b.onclick=()=>{ setLang(b.dataset.l); toHash(); });
+let lq=0; new MutationObserver(()=>{ if(LANG!=="en" && !lq){ lq=1; queueMicrotask(()=>{ lq=0; trAll(); }); } })
+.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:LATTS});
+if(LANG!=="en") setLang(LANG);
+addEventListener("hashchange",()=>{ const p=location.hash.slice(1).split("&"); if(p.includes(LX.code)&&LANG==="en") setLang(LX.code); else if(p.includes("en")&&LANG!=="en") setLang("en"); });
+}
+$("f-type").onchange=e=>{st.type=e.target.value;render();};
+$("f-cuisine").onchange=e=>{st.cuisine=e.target.value;render();};
+$("q").oninput=e=>{st.q=e.target.value.trim();render();};
+$("f-when").onchange=e=>{st.when=e.target.value;render();};
+$("f-day").onchange=e=>{st.day=e.target.value;render();};
+$("f-time").onchange=e=>{if(e.target.value){st.time=e.target.value;render();}};
+$("f-day").value=st.day;
+$("sort").onchange=e=>{st.sort=e.target.value;places();toHash();};
+addEventListener("hashchange",()=>{ if(fromHash()){ syncControls(); render(); } });
+$("copylink").onclick=async()=>{ toHash(); const b=$("copylink"), u=location.href;
+try{ await navigator.clipboard.writeText(u); b.textContent="Link copied"; setTimeout(()=>{ b.textContent="Copy a link to this view"; },3000); }
+catch(e){ const x=$("linkbox"); x.value=u; x.hidden=false; x.focus(); x.select(); } };
+$("reset").onclick=()=>{Object.assign(st,{town:"all",type:"all",hyg:"all",tab:"all",cuisine:"all",when:"any",q:""});$("q").value="";$("f-when").value="any";$("f-type").value="all";$("f-cuisine").value="all";try{localStorage.setItem("tymw-town","all")}catch(e){}render();};
+$("more-new").onclick=()=>{st.nNew=1e4;newCards();};
+$("more-places").onclick=()=>{st.nPlaces=1e4;places();};
+$("more-posts").onclick=()=>{st.nPosts=1e4;buzz();};
+{ const t=$("totop"); const f=()=>{t.hidden=scrollY<700;}; addEventListener("scroll",f,{passive:true}); f();
+t.onclick=()=>{scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"}); const h=document.querySelector("h1"); if(h){h.setAttribute("tabindex","-1"); h.focus({preventScroll:true});}}; }
 </script>
 
-<style id="a11y-patch">
-/* 60+ accessibility patch (additive); large-print mode (:root.big) is left as it was */
-:root:not(.big) body{font-size:18px;line-height:1.6}
-:root:not(.big) .switch{font-size:16px}
-:root:not(.big) .switch a{display:inline-flex;align-items:center;min-height:44px}
-:root:not(.big) .sub{font-size:18px}
-:root:not(.big) .stamp,:root:not(.big) .count,:root:not(.big) .kpi .d,:root:not(.big) .thead span,:root:not(.big) .sortlbl,:root:not(.big) .hist{font-size:15px}
-:root:not(.big) .kpi .l,:root:not(.big) .bar,:root:not(.big) .hygl,:root:not(.big) .notes,:root:not(.big) .vbody .links,:root:not(.big) .vbody ul,:root:not(.big) details.ann ul{font-size:16px}
-:root:not(.big) .meta{font-size:16px}
-:root:not(.big) .meta span,:root:not(.big) .meta b{font-size:inherit}
-:root:not(.big) .pill{font-size:15px;padding:6px 10px}
-:root:not(.big) .hero figcaption{font-size:14px}
-:root:not(.big) .tabs,:root:not(.big) .row{gap:8px}
-:root:not(.big) .tab,:root:not(.big) .tab.sm{font-size:16px;min-height:48px;min-width:44px;padding:10px 16px}
-:root:not(.big) .chip{font-size:16px;min-height:44px;min-width:44px;padding:8px 16px}
-:root:not(.big) .topbtn{font-size:16px;min-height:48px;min-width:44px;padding:10px 16px}
-:root:not(.big) .open{font-size:16px;min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;padding:8px 16px}
-:root:not(.big) input[type=search],:root:not(.big) select{font-size:16px;min-height:48px;padding:8px 12px}
-:root:not(.big) details.v summary,:root:not(.big) details.ann summary{min-height:48px;display:grid;align-content:center}
-:root:not(.big) .vbody .links a,:root:not(.big) .meta a,:root:not(.big) .mrow a:not(.open){display:inline-flex;align-items:center;min-height:44px;padding-block:6px;box-sizing:border-box}
-button.kpi,.kpi{min-height:44px}
-.whenpick{display:inline-flex;flex-wrap:wrap;gap:8px}
-.whenpick[hidden]{display:none}
-:root:not(.big) input[type=time]{font-size:16px;min-height:48px;padding:8px 12px}
-.hrs{margin:4px 0 0;padding-left:1.1em}
-.hrs li[aria-current]{font-weight:700}
-a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--accent);outline-offset:2px;box-shadow:0 0 0 2px var(--bg)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
-.hygl a,.vbody li a,.hero figcaption a,.notes a,.switch a,li>a{display:inline-flex;align-items:center;min-height:44px;padding-block:6px;box-sizing:border-box}
-.pill{white-space:normal;max-width:100%}
-.row{flex-wrap:wrap;min-width:0}
-:root.big .kpi .l{font-size:18px}
-:root.big .kpi .d,:root.big .hist{font-size:16px}
-
-</style>
-<script>
-/* pd-loader */
-(function(){
-var s=document.getElementById("pd-main");
-fetch("data.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error("data.json returned HTTP "+r.status);return r.json();}).then(function(j){
-if(!j||typeof j!=="object"||!j._pd)throw new Error("data.json is not this page's data");
-window.__PD=j;var n=document.createElement("script");n.textContent=s.textContent;document.body.appendChild(n);
-}).catch(function(e){var b=document.createElement("div");b.setAttribute("role","alert");
-b.style.cssText="margin:16px;padding:16px;border:2px solid #b00020;border-radius:8px;background:#fff4f4;color:#000;font-size:16px";
-b.textContent="This page could not load its listings ("+e.message+"). Try reloading the page.";document.body.prepend(b);});
-})();
-</script>
 </body></html>
