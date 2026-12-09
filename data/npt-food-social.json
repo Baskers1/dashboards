@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,7 +27,7 @@
  },
  "posts_fetched": {
   "oldest": "2026-11-27",
-  "newest": "2026-12-08"
+  "newest": "2026-12-09"
  },
  "counts": {
   "api_responses": 723,
@@ -35,7 +35,7 @@
   "comments_read": 647,
   "food_and_drink_posts": 1697,
   "listing_rows": 284,
-  "listing_rows_forward": 43,
+  "listing_rows_forward": 42,
   "recurring_fixtures": 10,
   "venues_ranked": 59,
   "closed_venues": 2,
@@ -43,23 +43,6 @@
   "facebook_pages": 109
  },
  "listings": [
-  {
-   "date": "2026-12-08",
-   "venue": "The Colliers Arms Pontrhydyfen",
-   "towns": [
-    "Pontrhydyfen"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "Date For The Diary / December 8th All Welcome To St Teilo’s Christmas Doo, Xmas Dinner & Entertainment 🎄 Tuesday 8th December At The Colliers Arms Pontrhydyfen. Tickets And A Preorder Needed Before This Event Many Thanks",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/thecolliersarms/posts/pfbid08LPDCMeE6mUgZ9VfYTfML6arxWAHVRh2fpVP1ZV39nNjaL82EQdCinEfkModWXcCl",
-   "posted": "2026-11-16",
-   "date_inferred": false,
-   "date_text": "December 8th",
-   "recurring": false,
-   "needs_check": false
-  },
   {
    "date": "2026-12-09",
    "venue": "Le Bistro The Crown Skewen",
@@ -1444,7 +1427,7 @@
    ]
   },
   {
-   "venue": "The Bryncoch Inn",
+   "venue": "Bryncoch Inn",
    "total_mentions": 6,
    "independent_mentions": 3,
    "platforms": [
@@ -1453,7 +1436,7 @@
    ]
   },
   {
-   "venue": "Bryncoch Inn",
+   "venue": "The Bryncoch Inn",
    "total_mentions": 6,
    "independent_mentions": 3,
    "platforms": [
