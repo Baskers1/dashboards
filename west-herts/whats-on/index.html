@@ -808,18 +808,6 @@ html.bigtext .mi :is(.md,.mv,.ib){font-size:18px!important}
 html.bigtext .mi{grid-template-columns:78px minmax(0,1fr)!important}
 html.bigtext .mi .ib{grid-column:2}
 </style>
-<script>
-/* pd-loader */
-(function(){
-var s=document.getElementById("pd-main");
-fetch("data.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error("data.json returned HTTP "+r.status);return r.json();}).then(function(j){
-if(!j||typeof j!=="object"||!j._pd)throw new Error("data.json is not this page's data");
-window.__PD=j;var n=document.createElement("script");n.textContent=s.textContent;document.body.appendChild(n);
-}).catch(function(e){var b=document.createElement("div");b.setAttribute("role","alert");
-b.style.cssText="margin:16px;padding:16px;border:2px solid #b00020;border-radius:8px;background:#fff4f4;color:#000;font-size:16px";
-b.textContent="This page could not load its listings ("+e.message+"). Try reloading the page.";document.body.prepend(b);});
-})();
-</script>
 </body></html>
 <style id="wh-fit">
 /* An `auto` grid track is sized by its widest unbreakable child, so the masthead
@@ -849,4 +837,16 @@ aside>*,.mgrid>*,.twocol>*,.cols>*{min-width:0}
 </style>
 
 
+<script>
+/* pd-loader */
+(function(){
+var s=document.getElementById("pd-main");
+fetch("data.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error("data.json returned HTTP "+r.status);return r.json();}).then(function(j){
+if(!j||typeof j!=="object"||!j._pd)throw new Error("data.json is not this page's data");
+window.__PD=j;var n=document.createElement("script");n.textContent=s.textContent;document.body.appendChild(n);
+}).catch(function(e){var b=document.createElement("div");b.setAttribute("role","alert");
+b.style.cssText="margin:16px;padding:16px;border:2px solid #b00020;border-radius:8px;background:#fff4f4;color:#000;font-size:16px";
+b.textContent="This page could not load its listings ("+e.message+"). Try reloading the page.";document.body.prepend(b);});
+})();
+</script>
 </body></html>
