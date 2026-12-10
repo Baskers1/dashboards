@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,7 +27,7 @@
  },
  "posts_fetched": {
   "oldest": "2026-11-27",
-  "newest": "2026-12-09"
+  "newest": "2026-12-10"
  },
  "counts": {
   "api_responses": 723,
@@ -35,7 +35,7 @@
   "comments_read": 647,
   "food_and_drink_posts": 1697,
   "listing_rows": 284,
-  "listing_rows_forward": 42,
+  "listing_rows_forward": 40,
   "recurring_fixtures": 10,
   "venues_ranked": 59,
   "closed_venues": 2,
@@ -43,40 +43,6 @@
   "facebook_pages": 109
  },
  "listings": [
-  {
-   "date": "2026-12-09",
-   "venue": "Le Bistro The Crown Skewen",
-   "towns": [
-    "Skewen"
-   ],
-   "time": "9:30",
-   "price": null,
-   "detail": "Whilst for many December brings laughter, fun and Christmas Cheer there are many families who only feel worried and stressed about how they will feed their little ones over the Christmas Holidays. This Christmas Le Bistr",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/LeBistroTheCrownSkewen/posts/pfbid0ZLUY5P1izPAKDZHEq1n8SfcQx4RZY1tJRmqfSZzGHdGU2Xr1BSF4N75bxyt8xN4nl",
-   "posted": "2026-12-02",
-   "date_inferred": false,
-   "date_text": "9th Dec.",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-09",
-   "venue": "The Ranch Breakfast Bar And Grill",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "Hi everyone just a reminder that our Christmas midweek carvery is starting this Wednesday And a reminder that this Wednesday will be the last in the evenings as our Supper with Santa goes right through every evening thro",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/darrenandemmascafe/posts/pfbid02N8TNieHt4bDRztM749bCQHgKU9jFrBdkXUxsJJimQZAw16hwUBGxYw1YtAFyrmhgl",
-   "posted": "2026-12-06",
-   "date_inferred": true,
-   "date_text": "this Wednesday",
-   "recurring": true,
-   "needs_check": true
-  },
   {
    "date": "2026-12-12",
    "venue": "The Bryncoch Inn",
@@ -1427,7 +1393,7 @@
    ]
   },
   {
-   "venue": "Bryncoch Inn",
+   "venue": "The Bryncoch Inn",
    "total_mentions": 6,
    "independent_mentions": 3,
    "platforms": [
@@ -1436,7 +1402,7 @@
    ]
   },
   {
-   "venue": "The Bryncoch Inn",
+   "venue": "Bryncoch Inn",
    "total_mentions": 6,
    "independent_mentions": 3,
    "platforms": [
