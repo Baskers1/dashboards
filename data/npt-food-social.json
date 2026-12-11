@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,7 +27,7 @@
  },
  "posts_fetched": {
   "oldest": "2026-11-27",
-  "newest": "2026-12-10"
+  "newest": "2026-12-11"
  },
  "counts": {
   "api_responses": 723,
@@ -1393,7 +1393,7 @@
    ]
   },
   {
-   "venue": "The Bryncoch Inn",
+   "venue": "Bryncoch Inn",
    "total_mentions": 6,
    "independent_mentions": 3,
    "platforms": [
@@ -1402,7 +1402,7 @@
    ]
   },
   {
-   "venue": "Bryncoch Inn",
+   "venue": "The Bryncoch Inn",
    "total_mentions": 6,
    "independent_mentions": 3,
    "platforms": [
