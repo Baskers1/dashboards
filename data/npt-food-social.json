@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,7 +27,7 @@
  },
  "posts_fetched": {
   "oldest": "2026-12-04",
-  "newest": "2026-12-12"
+  "newest": "2026-12-13"
  },
  "counts": {
   "api_responses": 723,
@@ -35,7 +35,7 @@
   "comments_read": 647,
   "food_and_drink_posts": 1697,
   "listing_rows": 282,
-  "listing_rows_forward": 40,
+  "listing_rows_forward": 36,
   "recurring_fixtures": 10,
   "venues_ranked": 59,
   "closed_venues": 2,
@@ -43,74 +43,6 @@
   "facebook_pages": 109
  },
  "listings": [
-  {
-   "date": "2026-12-12",
-   "venue": "The Bryncoch Inn",
-   "towns": [
-    "Bryncoch"
-   ],
-   "time": "11am",
-   "price": "£35.95",
-   "detail": "POV: Your December plans just got sorted. 🥂✨ ​Gather the group chat and join us on Saturday, 12th December from 11am–3pm for our Festive Bottomless Brunch from just £35.95pp. Endless fizz, festive plates, and the best vi",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/reel/1783780180415918/",
-   "posted": "2026-12-02",
-   "date_inferred": false,
-   "date_text": "12th December",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-12",
-   "venue": "The Colliers Arms Pontrhydyfen",
-   "towns": [
-    "Pontrhydyfen"
-   ],
-   "time": null,
-   "price": "£20",
-   "detail": "🎤 SOUL & MOTOWN NIGHT AT THE COLLIERS ARMS!🎶 Get ready for a fantastic night of classic Soul & Motown with the brilliant Leroy “Badboy” Brown!🕺 Join us for a night of great music, dancing and all those timeless classics ",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/thecolliersarms/posts/pfbid0U5nA3wJWqaEP4wwrYchKKoRek1DceXnAaD6GkZgWMx7pf4pYLpuZssXHAVtN7Vitl",
-   "posted": "2026-11-19",
-   "date_inferred": false,
-   "date_text": "12th December",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-12",
-   "venue": "The Colliers Arms Pontrhydyfen",
-   "towns": [
-    "Pontrhydyfen"
-   ],
-   "time": null,
-   "price": "£20",
-   "detail": "🎄🎉 CHRISTMAS JOIN THE PARTY AT THE COLLIERS ARMS! 🎉🎄💃🕺🪩🍾 Christmas is coming, and we’re getting ready for two fantastic nights of live music and festive fun!🎅🍻 📅 Saturday 12th December** 🎶 Leroy Brown 🎤 Soul • Motown • R",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/thecolliersarms/posts/pfbid02uV2Gchn57XyM45uP38uvFEBLzfFxtGsMDW85A6e42WA7hpxWR7uZ1TCAWCoXnryTl",
-   "posted": "2026-10-07",
-   "date_inferred": false,
-   "date_text": "12th December",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-12",
-   "venue": "Treats cafe and wine bar",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "3pm",
-   "price": null,
-   "detail": "🎄 A LITTLE EARLY CHRISTMAS CELEBRATION! 🎄 Or Last-minute plans? We’ve got you covered! We’re delighted to announce that the amazing Sam Freeman will be joining us next Saturday, 12th December, from 3pm–5pm! 🎶 We’ll have ",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/TreatsofOldMarketStreet/posts/pfbid0Pcx7NNwYmAoEjEiZrT38hCF3EcyPiGtaG6FK23Cmjk6s2b8LVTzSa2QCRWX2VmiXl",
-   "posted": "2026-12-02",
-   "date_inferred": false,
-   "date_text": "12th December",
-   "recurring": false,
-   "needs_check": false
-  },
   {
    "date": "2026-12-13",
    "venue": "Bar 98",
@@ -1393,7 +1325,7 @@
    ]
   },
   {
-   "venue": "The Bryncoch Inn",
+   "venue": "Bryncoch Inn",
    "total_mentions": 6,
    "independent_mentions": 3,
    "platforms": [
@@ -1402,7 +1334,7 @@
    ]
   },
   {
-   "venue": "Bryncoch Inn",
+   "venue": "The Bryncoch Inn",
    "total_mentions": 6,
    "independent_mentions": 3,
    "platforms": [
