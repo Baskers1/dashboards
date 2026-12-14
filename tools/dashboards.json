@@ -527,7 +527,9 @@
     "west-herts": "west-herts",
     "ammanford": "south-wales",
     "neath-port-talbot": "south-wales",
-    "plymouth": "plymouth"
+    "plymouth": "plymouth",
+    "leeds": "leeds",
+    "harrogate": "harrogate"
    },
    "refresh_tasks": [],
    "blurb": "Will the Northern Lights put on a show for you tonight? Check solar activity and aurora alerts before you grab your coat."
