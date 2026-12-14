@@ -753,6 +753,20 @@
    "aliases": [
     "75e728ae-4111-483d-8c60-d6eb7820765e"
    ]
+  },
+  {
+   "id": "N42eFqArJHScwpR7BmJCNq",
+   "area": "leeds",
+   "slug": "menu-watch",
+   "name": "Menu Watch",
+   "blurb": "Fancy eating out? See what local cafés, pubs and restaurants are serving up, so you can pick somewhere before your stomach starts rumbling."
+  },
+  {
+   "id": "D3BVp44nKWgWKGWYMVUfmC",
+   "area": "harrogate",
+   "slug": "menu-watch",
+   "name": "Menu Watch",
+   "blurb": "Fancy eating out? See what local cafés, pubs and restaurants are serving up, so you can pick somewhere before your stomach starts rumbling."
   }
  ],
  "intros": {
