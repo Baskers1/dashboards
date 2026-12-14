@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,7 +27,7 @@
  },
  "posts_fetched": {
   "oldest": "2026-12-04",
-  "newest": "2026-12-13"
+  "newest": "2026-12-14"
  },
  "counts": {
   "api_responses": 723,
@@ -35,7 +35,7 @@
   "comments_read": 647,
   "food_and_drink_posts": 1697,
   "listing_rows": 282,
-  "listing_rows_forward": 36,
+  "listing_rows_forward": 32,
   "recurring_fixtures": 10,
   "venues_ranked": 59,
   "closed_venues": 2,
@@ -43,74 +43,6 @@
   "facebook_pages": 109
  },
  "listings": [
-  {
-   "date": "2026-12-13",
-   "venue": "Bar 98",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "5pm",
-   "price": null,
-   "detail": "🎄 On Sunday 13th December, we have a secret singer performing from 5pm! This is not a ticketed event, but space is limited, so it will be first come first serve. Can you guess who it is 👀 Answers below 👇",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02P7gWk5QtNDWKSDf4oWwiWw7kHjsJiHxWZTCFwT7bEzeVkg36ysTsh1xwowp2KY1jl&id=61558407041109",
-   "posted": "2026-12-01",
-   "date_inferred": false,
-   "date_text": "13th December",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-13",
-   "venue": "Cadno Lounge",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "9am",
-   "price": "£13",
-   "detail": "🎅🎄 BREAKFAST WITH SANTA AT CADNO! 🎄🎅 Join us on Sunday 13th December, 9am–10:30am, for a magical festive morning at Cadno! ❤️ Little ones can enjoy a delicious breakfast, get creative with some Christmas colouring and ac",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/cadnolounge/posts/pfbid034j8mNN8cdyykn1fhPfALgkJkW5aDr6toGXRM7yLA45k1i5pngKxZCz44xTb3F4vFl",
-   "posted": "2026-11-07",
-   "date_inferred": false,
-   "date_text": "13th December",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-13",
-   "venue": "Portablo Coffi",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "10am",
-   "price": null,
-   "detail": "All I want for Christmas is… a coffi after my 5K 🎄☕️ First Run Portablo of December. A run down the beach and back with this lot is a tidy way to start the run-up to Christmas ⚓️ Same again next Sunday, 10am outside Port",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/portablocoffi/posts/pfbid0o1ZNZvFxy9Gj1NK6zGq4g3XJEg6PwdqiPosx8Pmk1zuiWLfaW2u8fg6DeocnYyHnl",
-   "posted": "2026-12-06",
-   "date_inferred": true,
-   "date_text": "next Sunday",
-   "recurring": false,
-   "needs_check": true
-  },
-  {
-   "date": "2026-12-13",
-   "venue": "Treats cafe and wine bar",
-   "towns": [
-    "Neath"
-   ],
-   "time": "5:00pm",
-   "price": "£19.95",
-   "detail": "💚 THE GRINCH THAT TRIED TO STEAL TREATS! 🎄 On this cosy winter’s evening, amongst the Neath area, lies the little town of Whoville, home of all the WHO’s… As we count down the sleeps to that one special day, our WHO’s of",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/TreatsofOldMarketStreet/posts/pfbid02NsV3YVf5qoDcRMe5UzWNsTnF58Een8DTobDoggEf1RAwxPeZSuYGjW84fV3SSewUl",
-   "posted": "2026-11-05",
-   "date_inferred": false,
-   "date_text": "December 13th",
-   "recurring": false,
-   "needs_check": false
-  },
   {
    "date": "2026-12-14",
    "venue": "Oakwood Inn",
@@ -1325,7 +1257,7 @@
    ]
   },
   {
-   "venue": "Bryncoch Inn",
+   "venue": "The Bryncoch Inn",
    "total_mentions": 6,
    "independent_mentions": 3,
    "platforms": [
@@ -1334,7 +1266,7 @@
    ]
   },
   {
-   "venue": "The Bryncoch Inn",
+   "venue": "Bryncoch Inn",
    "total_mentions": 6,
    "independent_mentions": 3,
    "platforms": [
