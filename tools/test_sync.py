@@ -170,6 +170,50 @@ try:
 finally:
     s.ROOT = real_root; shutil.rmtree(root); shutil.rmtree(src)
 
+# --- chunk files (Leeds Menu Watch): root venues-N.json is published like data.json ---
+assert s.is_public_data("venues-1.json") and s.is_public_data("venues-12.json")
+for bad in ("venues-0.json", "venues-.json", "venues-backup.json", "venues-1.json.bak", "Venues-1.json", "other.json"):
+    assert not s.is_public_data(bad), bad
+tmp = tempfile.mkdtemp()
+try:
+    chunk = '{"venues":[{"name":"Cafe","how":"contact chair Anna on 07700 900123."}]}'
+    for rel, text in {"index.html": "<html><head><title>t</title></head><body>x</body></html>",
+                      "data.json": '{"chunks":["venues-1.json","venues-3.json"]}',
+                      "venues-1.json": chunk, "venues-3.json": chunk,
+                      "nested/venues-3.json": "{}", "venues-backup.json": "{}"}.items():
+        os.makedirs(os.path.dirname(os.path.join(tmp, rel)) or tmp, exist_ok=True)
+        open(os.path.join(tmp, rel), "w").write(text)
+    removed = s.fix_pages(tmp)
+    assert sorted(removed) == sorted(["nested/venues-3.json", "venues-backup.json"]), removed
+    for n in ("venues-1.json", "venues-3.json"):
+        kept = open(os.path.join(tmp, n)).read()
+        assert "07700 900123" not in kept, "a published chunk MUST be redacted like data.json"
+        _j.loads(kept)
+    assert s.check_data(tmp) is None
+    open(os.path.join(tmp, "venues-3.json"), "w").write('{"venues":[')
+    assert "venues-3.json is not valid JSON" in s.check_data(tmp)
+finally:
+    shutil.rmtree(tmp)
+
+# sync_one: a corrupt chunk stops the page and leaves the live copy; good chunks are published
+root, src = tempfile.mkdtemp(), tempfile.mkdtemp()
+real_root, s.ROOT = s.ROOT, root
+try:
+    dst = s.folder(known); os.makedirs(dst)
+    open(os.path.join(dst, "index.html"), "w").write("live page")
+    a = os.path.join(src, known["id"]); os.makedirs(a)
+    open(os.path.join(a, "index.html"), "w").write("<html><head><title>t</title></head><body>" + "x" * 10_000 + "</body></html>")
+    open(os.path.join(a, "data.json"), "w").write('{"chunks":["venues-1.json","venues-2.json"]}')
+    open(os.path.join(a, "venues-1.json"), "w").write('{"venues":[]}')
+    open(os.path.join(a, "venues-2.json"), "w").write('{oops')
+    assert "venues-2.json is not valid JSON" in s.sync_one(src, known)
+    assert open(os.path.join(dst, "index.html")).read() == "live page", "live page must be untouched"
+    open(os.path.join(a, "venues-2.json"), "w").write('{"venues":[]}')
+    assert s.sync_one(src, known) is None
+    assert sorted(os.listdir(dst)) == ["data.json", "index.html", "venues-1.json", "venues-2.json"], os.listdir(dst)
+finally:
+    s.ROOT = real_root; shutil.rmtree(root); shutil.rmtree(src)
+
 print("ok")
 
 # hub + area pages (build_hub writes into the repo, so check the result in place)

@@ -40,6 +40,14 @@ PUBLIC_EXT = {".html", ".htm", ".css", ".js", ".jpg", ".jpeg", ".png", ".gif", "
 # carries the same "how"/"get" contact text that redact.json strips from the HTML,
 # so it must never be published unredacted.
 PUBLIC_DATA = {"data.json"}
+# A large board splits its places into numbered chunk files beside data.json
+# (Leeds Menu Watch: venues-1.json ... venues-8.json). Same rules: root only,
+# redacted, must parse. Any other .json name is still dropped.
+CHUNK_DATA = re.compile(r"^venues-[1-9][0-9]?\.json$")
+
+
+def is_public_data(name):
+    return name in PUBLIC_DATA or bool(CHUNK_DATA.match(name))
 
 
 def folder(d):
@@ -144,9 +152,9 @@ def check(page):
 
 def check_data(dst):
     """A published data file must parse, or the page fetches it and renders nothing."""
-    for n in sorted(PUBLIC_DATA):
+    for n in sorted(x for x in os.listdir(dst) if is_public_data(x)):
         p = os.path.join(dst, n)
-        if os.path.exists(p):
+        if os.path.isfile(p):
             try:
                 with open(p, encoding="utf-8") as f:
                     json.load(f)
@@ -200,7 +208,7 @@ def fix_pages(dst):
         for n in names:
             p = os.path.join(dirpath, n)
             ext = os.path.splitext(n)[1].lower()
-            if dirpath == dst and n in PUBLIC_DATA:
+            if dirpath == dst and is_public_data(n):
                 with open(p, encoding="utf-8", newline="") as f:
                     t = f.read()
                 t2 = redact(drop_dead(apply_swaps(rewrite_links(t))))
