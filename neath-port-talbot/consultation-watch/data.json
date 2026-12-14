@@ -211,15 +211,15 @@
    "title": "Swansea Bay and West Wales Metro: rail proposals",
    "body": "Transport for Wales (with Neath Port Talbot and neighbouring councils)",
    "sector": "central",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-12-13",
-   "time": "closing time not published; the Transport for Wales survey page still gives no closing date and was still open on 7 December. The 3 November to 13 December dates come from local news reports (Nation.Cymru and others, 3 November 2026). All listed drop-in events (10 to 26 November) have passed.",
+   "time": "Closed 13 December 2026, the date given in local news reports (Nation.Cymru and others, 3 November 2026). The Transport for Wales page itself never published a closing date and still showed the survey link on 14 December 2026, so check the page if you still want to respond.",
    "topics": [
     "travel"
    ],
    "plain": "Plans for more frequent trains and possible new stations across the region, including a new service running through Neath with connections there to Cardiff. No funding is guaranteed yet.",
-   "detail": "Names Neath Port Talbot: Transport for Wales says it is developing the metro with Neath Port Talbot, Swansea, Carmarthenshire and Pembrokeshire councils, and the second phase would run new services via Neath, with a public drop-in at Neath Railway Station on 20 November. Proposed new stations include Llandarcy, Landore, Winsh-wen, Morriston, Felindre, Pont-lliw and Cockett. Delivery depends on UK Government funding. A separate possible light rail or tram-train between Swansea and Neath is not part of this consultation. The closing date is from a news report, not the TfW page; check the survey page.",
-   "how": "Take the online survey on the Transport for Wales Have Your Say page before 13 December 2026 (date from news reports).",
+   "detail": "Names Neath Port Talbot: Transport for Wales says it is developing the metro with Neath Port Talbot, Swansea, Carmarthenshire and Pembrokeshire councils, and the second phase would run new services via Neath, with a public drop-in at Neath Railway Station on 20 November. Proposed new stations include Llandarcy, Landore, Winsh-wen, Morriston, Felindre, Pont-lliw and Cockett. Delivery depends on UK Government funding. A separate possible light rail or tram-train between Swansea and Neath is not part of this consultation. The closing date is from news reports, not the TfW page. No outcome has been published yet (checked 14 December 2026).",
+   "how": "The closing date reported in the news (13 December 2026) has passed. Transport for Wales says it will publish a summary of the feedback once the consultation closes.",
    "url": "https://haveyoursay.tfw.wales/westwalesmetro",
    "urlLabel": "Read the consultation",
    "src": "https://nation.cymru/news/consulation-launched-on-plans-for-eight-new-railway-stations/",
@@ -583,7 +583,7 @@
    "sector": "local",
    "status": "decision",
    "deadline": "2026-11-25",
-   "time": "Full council considered the Replacement Local Development Plan Delivery Agreement (item 9) at 1pm on 25 November 2026. No decision or minutes had been published by 7 December 2026.",
+   "time": "Full council considered the Replacement Local Development Plan Delivery Agreement (item 9) at 1pm on 25 November 2026. No decision or minutes had been published by 14 December 2026.",
    "topics": [
     "homes",
     "nature"
@@ -731,6 +731,96 @@
      ]
     ]
    }
+  },
+  {
+   "id": "npt-dan-y-bryn",
+   "title": "Dan y Bryn care home: future running of the service",
+   "body": "Neath Port Talbot Council",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2027-02-05",
+   "time": "closing time not published; the council consultations page gives a closing date of 5 February 2027.",
+   "topics": [
+    "services",
+    "homes"
+   ],
+   "plain": "The council wants your views on who should run Dan y Bryn residential care home near Pontardawe from April 2027: Codi Group, as now, or the council itself.",
+   "detail": "Names a Neath Port Talbot place: Dan y Bryn Residential Care Home is in Ynysmeudwy on the outskirts of Pontardawe (location from Codi Group's own care home page). It is run by Codi Group on behalf of the council, and that agreement is due for renewal in April 2027. The council is reviewing the arrangement under the Welsh Government's Rebalancing Care and Support Programme, and is considering both continuing with Codi Group and bringing the service back in-house. The review will also look at ways to improve the service.",
+   "how": "Complete the online survey by 5 February 2027 (choose English on the first screen).",
+   "url": "https://online1.snapsurveys.com/danybryn",
+   "urlLabel": "Take the survey",
+   "src": "https://www.npt.gov.uk/consultations",
+   "a": {
+    "people": [
+     [
+      "Residents of Dan y Bryn and their families",
+      0
+     ],
+     [
+      "People with social care and support needs",
+      1
+     ],
+     [
+      "Care home staff",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Codi Group, the current provider",
+      1
+     ]
+    ],
+    "wildlife": [],
+    "systems": [
+     [
+      "Council-commissioned residential and dementia care",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "npt-rhos-crossing",
+   "title": "New pedestrian crossing on the A474 New Road, Rhos",
+   "body": "Neath Port Talbot Council",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2027-01-08",
+   "time": "closing time not published. The public notice dated 7 December 2026 says objections must reach the council by \"the 8th January 2026\", which appears to be a misprint for 8 January 2027 (the South Wales Guardian, 9 December 2026, also reads it as 8 January 2027). Check with the council if in doubt.",
+   "topics": [
+    "travel"
+   ],
+   "plain": "The council plans a new pedestrian crossing on the busy A474 New Road in Rhos, near Pontardawe. If you object, you must write in with your reasons.",
+   "detail": "Names a Neath Port Talbot place: the crossing would be about 125 metres north of the junction with Pen Yr Alltwen on the A474 New Road, Rhos, Pontardawe. This is a formal notice under section 23 of the Road Traffic Regulation Act 1984. The draft notice, plan and statement of reasons are on the council's Traffic Regulation Orders page (reference D58-3305). The type of crossing has not been confirmed in the notice.",
+   "how": "Write to the Head of Engineering and Transport, The Quays, Baglan Energy Park SA11 2GG, setting out your reasons, so it arrives by 8 January 2027. Questions: environment@npt.gov.uk.",
+   "url": "https://www.npt.gov.uk/parking-roads-and-travel/roadworks-and-closures/traffic-regulation-orders",
+   "urlLabel": "See the notice and plan",
+   "src": "https://publicnoticeportal.uk/notice/traffic-and-roads/6b11512de100e56e538ab639",
+   "a": {
+    "people": [
+     [
+      "People walking along or crossing the A474 in Rhos",
+      1
+     ],
+     [
+      "Drivers and bus passengers on the A474",
+      0
+     ]
+    ],
+    "groups": [],
+    "wildlife": [],
+    "systems": [
+     [
+      "A474 New Road traffic",
+      1
+     ],
+     [
+      "Pedestrian links between housing in Rhos",
+      0
+     ]
+    ]
+   }
   }
  ],
  "petitions": [],
@@ -778,13 +868,21 @@
   [
    "Upper Afan Valley Pride in Place survey",
    "https://survey.sqw.co.uk/t/PrideinPlaceUpperAfanValleyConsultation/"
+  ],
+  [
+   "Neath Port Talbot traffic regulation orders",
+   "https://www.npt.gov.uk/parking-roads-and-travel/roadworks-and-closures/traffic-regulation-orders"
+  ],
+  [
+   "Dan y Bryn consultation survey",
+   "https://online1.snapsurveys.com/danybryn"
   ]
  ],
  "status": {
   "npt-ldp-timetable": "Council met 25 Nov, decision not yet published"
  },
- "collected": "7 December 2026",
- "watch_note": "Checked on 7 December 2026. The 25 November Council decisions on the local development plan were still not published.",
- "empty_charity": "No charity or non-profit consultation was found open on 7 December 2026. Try the places to watch.",
- "generated_at": "2026-12-07T08:38:24Z"
+ "collected": "14 December 2026",
+ "watch_note": "Checked on 14 December 2026. The 25 November Council decision on the local development plan timetable was still not published.",
+ "empty_charity": "No charity or non-profit consultation was found open on 14 December 2026. Try the places to watch.",
+ "generated_at": "2026-12-14T08:38:28Z"
 }

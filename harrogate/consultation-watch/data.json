@@ -1,25 +1,27 @@
 {
- "generated_at": "2026-12-07T08:19:55Z",
- "collected": "7 December 2026",
- "watch_note": "Checked 7 December 2026. North Yorkshire Council's list is county-wide: only items naming Harrogate, Knaresborough, Ripon, Pateley Bridge or another place in the former Harrogate district, or covering the whole county, are kept.",
- "empty_charity": "No charity or non-profit consultation was found open on 7 December 2026.",
- "status": {},
+ "generated_at": "2026-12-14T08:18:30Z",
+ "collected": "14 December 2026",
+ "watch_note": "Checked 14 December 2026. North Yorkshire Council's list is county-wide: only items naming Harrogate, Knaresborough, Ripon, Pateley Bridge or another place in the former Harrogate district, or covering the whole county, are kept. Watch for the Kettlesing Felliscliffe school decision on 15 December.",
+ "empty_charity": "No charity or non-profit consultation was found open on 14 December 2026.",
+ "status": {
+  "kettlesing-felliscliffe-school": "Decision on consulting: 15 December"
+ },
  "items": [
   {
    "id": "ny-local-plan-scoping",
    "title": "North Yorkshire Local Plan: scoping consultation",
    "body": "North Yorkshire Council",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-12-07",
-   "time": "Closes today, Monday 7 December 2026; closing time not stated",
+   "time": "Closed on Monday 7 December 2026; closing time not stated",
    "topics": [
     "homes",
     "nature"
    ],
    "plain": "Tell the council what its new Local Plan should cover and how people should be involved. The plan will guide building and conservation across the county until 2045.",
-   "detail": "The council's Local Plan page says the scoping consultation is open from Monday 26 October to Monday 7 December 2026; no closing time is given, so respond as early as you can today. The plan covers the whole county except the North York Moors and Yorkshire Dales national parks. It is the first consultation under the national plan-making system that came into force in March 2026, and feedback from last year's 'First Conversation' will still be used.",
-   "how": "Respond on the council's Local Plan page.",
+   "detail": "The consultation ran from Monday 26 October to Monday 7 December 2026. The council's Local Plan page now says the scoping consultation and the consultation on the draft Engagement Strategy have closed, and that it will say when the next consultation will take place. The plan covers the whole county except the North York Moors and Yorkshire Dales national parks.",
+   "how": "Closed.",
    "url": "https://www.northyorks.gov.uk/localplan",
    "urlLabel": "See the Local Plan page",
    "src": "https://www.northyorks.gov.uk/localplan",
@@ -54,15 +56,15 @@
    "title": "Proposed school admission arrangements, 2028 to 2029",
    "body": "North Yorkshire Council",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-12-09",
-   "time": "Closes Wednesday 9 December 2026; closing time not stated",
+   "time": "Closed on Wednesday 9 December 2026; closing time not stated",
    "topics": [
     "services"
    ],
    "plain": "The rules for allocating places at community and voluntary controlled schools in September 2028, including Ripon Grammar School's boarding places policy.",
-   "detail": "The package includes the coordinated scheme, admissions policies, timetables, published admission numbers and a draft in-year admissions scheme. Its catchment change affects Thorpe Willoughby CP and Hambleton CE, not schools in the Harrogate area. Academies, free schools, voluntary aided and foundation schools set their own rules, so comments on those go to the school.",
-   "how": "Comment through the council's online survey.",
+   "detail": "The package includes the coordinated scheme, admissions policies, timetables, published admission numbers and a draft in-year admissions scheme. Its catchment change affects Thorpe Willoughby CP and Hambleton CE, not schools in the Harrogate area. Academies, free schools, voluntary aided and foundation schools set their own rules, so comments on those go to the school. No outcome had been published by 14 December 2026.",
+   "how": "Closed.",
    "url": "https://survey.northyorks.gov.uk/t/UCAWZD/",
    "urlLabel": "Open the survey",
    "src": "https://www.northyorks.gov.uk/your-council/consultations-and-engagement/current-consultations/your-council/consultations-and-engagement/current-consultations/proposed-school-admission-arrangements-2028-2029",
@@ -336,6 +338,44 @@
    }
   },
   {
+   "id": "kettlesing-felliscliffe-school",
+   "title": "Kettlesing Felliscliffe school: decision on whether to consult on its future",
+   "body": "North Yorkshire Council",
+   "sector": "local",
+   "status": "decision",
+   "deadline": "2026-12-15",
+   "time": "An executive member decides on Tuesday 15 December 2026 whether a public consultation should be held. If approved, it would begin in January 2027 and last five weeks; no exact dates are published.",
+   "topics": [
+    "services"
+   ],
+   "plain": "The council is deciding whether to ask the public about the future of the small primary school at Kettlesing, near Harrogate, which has six pupils on roll.",
+   "detail": "The council's news release of 7 December 2026 says the school is near Harrogate in the Nidderdale National Landscape and has six pupils on roll. If a consultation is approved it would include a public meeting. The council's meetings calendar lists a Children and Young People's Service executive members meeting at 1pm on 15 December 2026.",
+   "how": "Nothing to respond to yet. If the consultation is approved, it is due to open in January 2027.",
+   "url": "https://www.northyorks.gov.uk/news/2026/council-set-consider-future-kettlesing-felliscliffe-school",
+   "urlLabel": "Read the council's news release",
+   "src": "https://www.northyorks.gov.uk/news/2026/council-set-consider-future-kettlesing-felliscliffe-school",
+   "a": {
+    "people": [
+     [
+      "Families of the six pupils on roll",
+      1
+     ],
+     [
+      "Families in Kettlesing and nearby villages with young children",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "School staff and governors",
+      0
+     ]
+    ],
+    "wildlife": [],
+    "systems": []
+   }
+  },
+  {
    "id": "htc-events-survey",
    "title": "Have your say on events in Harrogate",
    "body": "Harrogate Town Council",
@@ -464,7 +504,7 @@
     "services"
    ],
    "plain": "Proposed changes to where people across North Yorkshire go to vote.",
-   "detail": "The council planned to publish the revised register of electors, using the outcome, on Tuesday 1 December 2026.",
+   "detail": "On 8 December 2026 the council announced that a new polling district schedule had been approved and will be used for the local elections in North Yorkshire in May 2027. It says more than 80 polling stations will change. The final schedule is on the council's polling review page.",
    "how": "Closed.",
    "url": "https://www.northyorks.gov.uk/PollingPlacesReview",
    "urlLabel": "See the review",
@@ -653,7 +693,7 @@
   ],
   [
    "Harrogate Town Council news",
-   "https://www.harrogatetowncouncil.gov.uk/news"
+   "https://harrogatetowncouncil.gov.uk/news-and-notices/"
   ],
   [
    "York and North Yorkshire Mayor: police, fire and bus budget",
@@ -662,6 +702,10 @@
   [
    "North Yorkshire Local Plan",
    "https://www.northyorks.gov.uk/localplan"
+  ],
+  [
+   "North Yorkshire Council meetings calendar",
+   "https://edemocracy.northyorks.gov.uk/mgCalendarMonthView.aspx"
   ],
   [
    "North Yorkshire Council news",
@@ -673,7 +717,7 @@
   ]
  ],
  "projects": {
-  "checked": "7 December 2026",
+  "checked": "14 December 2026",
   "items": [
    {
     "name": "A59 Kex Gill realignment",

@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-07T08:19:55Z",
- "collected": "7 December 2026",
- "watch_note": "Checked 7 December 2026. Not yet published: the council's initial 2027/28 budget proposals (last year's came on 9 December) and the Mayor's police budget survey (last year's ran to 20 January 2026).",
- "empty_charity": "No charity or non-profit consultation was found open on 7 December 2026.",
+ "generated_at": "2026-12-14T08:18:30Z",
+ "collected": "14 December 2026",
+ "watch_note": "Checked 14 December 2026. The council published its initial 2027/28 budget proposals on 8 December; the public consultation is due after the Executive Board on 16 December. The Mayor's 2027/28 police budget survey was not yet listed on Your Voice.",
+ "empty_charity": "No charity or non-profit consultation was found open on 14 December 2026.",
  "status": {
-  "little-woodhouse-np": "Waiting for a referendum date"
+  "little-woodhouse-np": "Waiting for a referendum date",
+  "leeds-budget-2027": "Consultation to follow"
  },
  "items": [
   {
@@ -122,6 +123,39 @@
    }
   },
   {
+   "id": "leeds-budget-2027",
+   "title": "Leeds City Council budget 2027/28: initial proposals, consultation to follow",
+   "body": "Leeds City Council",
+   "sector": "local",
+   "status": "decision",
+   "deadline": "2026-12-16",
+   "time": "The Executive Board considers the initial proposals on Wednesday 16 December 2026. The public consultation is due to follow; no opening or closing date has been published.",
+   "topics": [
+    "services"
+   ],
+   "plain": "The council has published its first budget plans for April 2027 onwards. After the Executive Board on 16 December, the plans are due to go out for public consultation before the final budget is set in the new year.",
+   "detail": "The council's news release of 8 December 2026 says the proposals will go out for consultation with the public and stakeholders in the coming weeks. The Yorkshire Post (9 December 2026) reports a proposed council tax rise of 4.99 per cent (£95.14 a year for a Band D home) and £23.6 million of savings. No consultation page or closing date had been published by 14 December 2026.",
+   "how": "Nothing to respond to yet. Watch the council's budget news page and consultations page for the survey.",
+   "url": "https://news.leeds.gov.uk/news/supporting-vulnerable-residents-and-community-focus-at-the-heart-of-leeds-city-council-budget-plans-for-next-year",
+   "urlLabel": "Read the council's announcement",
+   "src": "https://news.leeds.gov.uk/news/supporting-vulnerable-residents-and-community-focus-at-the-heart-of-leeds-city-council-budget-plans-for-next-year",
+   "a": {
+    "people": [
+     [
+      "Every council tax payer in Leeds",
+      1
+     ],
+     [
+      "People who use council services",
+      0
+     ]
+    ],
+    "groups": [],
+    "wildlife": [],
+    "systems": []
+   }
+  },
+  {
    "id": "city-centre-east-transport",
    "title": "East side of the city centre: transport and public space changes",
    "body": "Leeds City Council, with the West Yorkshire Combined Authority",
@@ -173,7 +207,7 @@
     "homes"
    ],
    "plain": "A local plan for new building in Little Woodhouse has passed its examination. Local voters will be asked in a referendum whether it should be used for planning decisions.",
-   "detail": "The examiner's report was published in May 2026. On 26 August 2026 the council decided that the plan, as modified, can go to a local referendum. The council also publicised the forum's re-designation application from 15 September to 27 October 2026. The earlier consultation on the submission draft closed at 5pm on Monday 2 March 2026. The plan page still gave no referendum date on 7 December 2026.",
+   "detail": "The examiner's report was published in May 2026. On 26 August 2026 the council decided that the plan, as modified, can go to a local referendum. The council also publicised the forum's re-designation application from 15 September to 27 October 2026. The earlier consultation on the submission draft closed at 5pm on Monday 2 March 2026. The plan page still gave no referendum date when checked on 14 December 2026 (the copy read was dated 29 November 2026).",
    "how": "Nothing to respond to now. Watch the council's plan page for the referendum date.",
    "url": "https://www.leeds.gov.uk/planning/planning-policy/neighbourhood-planning/little-woodhouse-neighbourhood-plan",
    "urlLabel": "See the plan page",
@@ -329,11 +363,15 @@
    "https://www.leeds.gov.uk/open-space-notices"
   ],
   [
-   "Leeds City Council budget (initial proposals usually published in December)",
+   "Leeds City Council budget news (2027/28 consultation due after 16 December)",
    "https://news.leeds.gov.uk/news/t/council-budget"
   ],
   [
-   "West Yorkshire police budget survey (usually opens in December)",
+   "Leeds council meetings calendar",
+   "https://democracy.leeds.gov.uk/mgCalendarMonthView.aspx"
+  ],
+  [
+   "West Yorkshire police budget survey (2027/28 not yet open)",
    "https://www.yourvoice.westyorks-ca.gov.uk/police-and-crime-hub"
   ],
   [
@@ -358,7 +396,7 @@
   ]
  ],
  "projects": {
-  "checked": "7 December 2026",
+  "checked": "14 December 2026",
   "source": [
    "Connecting Leeds",
    "https://engage.zencity.io/leeds-city-council/en-GB/projects/leedstransport"
@@ -368,7 +406,7 @@
     "name": "Dawsons Corner",
     "area": "West Leeds",
     "what": "Major changes to one of Leeds's busiest junctions.",
-    "due": "Completion by early 2027",
+    "due": "Completion by early 2027 (the project page says winter 2026); the new road layout has been in use since 27 April",
     "key": "dawsonscorner",
     "url": "https://engage.zencity.io/leeds-city-council/en-GB/projects/dawsonscorner",
     "thumb": "thumbs/dawsonscorner.jpg",
@@ -400,7 +438,7 @@
     "name": "Lawnswood Roundabout",
     "area": "North-west Leeds",
     "what": "Rebuilding the roundabout to make it safer for everyone.",
-    "due": "Completion was planned for September 2026; no later update found",
+    "due": "Construction in its final stages; the project page gives August 2025 to autumn 2026",
     "key": "lawnswoodroundabout",
     "url": "https://engage.zencity.io/leeds-city-council/en-GB/projects/lawnswoodroundabout",
     "thumb": "thumbs/lawnswoodroundabout.jpg",
@@ -426,22 +464,6 @@
      "lic": "CC BY-SA 4.0",
      "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
      "page": "https://commons.wikimedia.org/wiki/File:St_George%27s_Church,_Great_George_Street,_Leeds_(5th_May_2024).jpg"
-    }
-   },
-   {
-    "name": "Leeds City Rail Station",
-    "area": "City centre",
-    "what": "Highways and gateway works around the station.",
-    "due": "Full completion was expected in summer 2026; no later update found",
-    "key": "leedscitystation",
-    "url": "https://engage.zencity.io/leeds-city-council/en-GB/projects/leedscitystation",
-    "thumb": "thumbs/leedscitystation.jpg",
-    "credit": {
-     "title": "Redevelopment of the New Station Street entrance to Leeds railway station (17th December 2025) 001.jpg",
-     "by": "Mtaylor848",
-     "lic": "CC BY-SA 4.0",
-     "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Redevelopment_of_the_New_Station_Street_entrance_to_Leeds_railway_station_(17th_December_2025)_001.jpg"
     }
    },
    {
