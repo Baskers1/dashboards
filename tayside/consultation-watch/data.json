@@ -59,17 +59,17 @@
    "title": "Local governance reform: public questionnaire",
    "body": "Scottish Government (Local Government and Housing Directorate)",
    "sector": "central",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-12-11",
-   "time": "closes Friday 11 December 2026 (date from the Scottish Government announcement; the Comhairle page checked on 30 November shows it as open but states no closing date or time)",
+   "time": "closed 11 December 2026 (the date the Scottish Government announced; the Comhairle page checked on 14 December 2026 still shows the conversation but gives no closing date); no outcome published",
    "topics": [
     "services"
    ],
    "plain": "The Scottish Government has opened an online questionnaire asking the public how councils are organised now, what matters most in reforming local government, and any concerns or opportunities. Its earlier proposal would replace Scotland's 32 councils with 6 to 10 regional authorities and 120 to 160 community authorities, and local news reports say Dundee, Angus and Perth and Kinross could be merged into one Tayside authority.",
    "detail": "The questionnaire was launched on 13 November 2026 as part of a three-month dialogue on local governance reform; ministers are also talking to all 32 councils, COSLA and trade unions. The government's September discussion paper says regional authorities would handle strategic matters such as economic development, housing, strategic planning, transport, waste and education, and community authorities would handle local decisions such as householder planning applications, licensing, green spaces, town centre regeneration and local leisure and culture. The paper does not name the regions; the possible Tayside merger comes from reports in The Courier, not from the government. The government says any future changes would need further assessment of workforce, assets and service delivery.",
-   "how": "Answer the online questionnaire on the Scottish Government's Comhairle platform by 11 December 2026. You can also read the September discussion paper first.",
+   "how": "The questionnaire has closed. The Scottish Government says ministers are also talking to all 32 councils, COSLA and trade unions; watch gov.scot for the outcome of the dialogue.",
    "url": "https://comhairle.scot/conversations/local-governance-reform",
-   "urlLabel": "Have your say",
+   "urlLabel": "Read the consultation page",
    "src": "https://www.gov.scot/news/public-urged-to-share-views-on-local-government-reform/",
    "a": {
     "people": [
@@ -895,17 +895,17 @@
    "title": "Angus Council rent review 2027/28: stage two, choose a rent rise",
    "body": "Angus Council",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-12-13",
-   "time": "open from 9am on 11 November to 13 December 2026; closing time not stated",
+   "time": "stage two closed 13 December 2026; no result published when checked on 14 December 2026",
    "topics": [
     "homes"
    ],
    "plain": "Angus Council tenants, including in Carnoustie and Monifieth, are asked to pick next year's rent rise from three options: 6.5%, 7% or 7.5%, from 1 April 2027.",
    "detail": "Stage two opened at 9am on 11 November 2026. The council says the average weekly increase would be £5.96 at 6.5%, £6.42 at 7% and £6.88 at 7.5%. In stage one (September 2026) 283 tenants took part: 59.9% said they would support higher rents for improvements to existing homes, 49.1% prioritised repairs and maintenance and 47.7% energy efficiency, and rent affordability remained a key concern. Rent income can only be spent on council housing, including repairs, improvements, estate work, compliance, empty homes and building or buying new council homes. Tenants' views will shape the recommendations to the Housing Committee in February 2027. Tenants who complete the survey can enter a prize draw for a £50 shopping voucher.",
-   "how": "Read the rent options booklet and complete the survey on Engage Angus. If you cannot go online, call the Customer Contact Centre on 03452 777 778 or email tenantparticipation@angus.gov.uk to book help from a Tenant Participation Officer.",
+   "how": "This consultation has closed. Tenants' views go to the Housing Committee in February 2027.",
    "url": "https://engage.angus.gov.uk/embeds/projects/33779/survey-tools/61897",
-   "urlLabel": "Have your say",
+   "urlLabel": "Read the survey page",
    "src": "https://www.angus.gov.uk/news/angus_council_launches_second_stage_of_rent_review_consultation_for_202728",
    "a": {
     "people": [
@@ -984,21 +984,21 @@
   },
   {
    "id": "carnoustie-golf",
-   "title": "Carnoustie Golf Links: phase two consultation expected this month",
+   "title": "Carnoustie Golf Links phase two: long-term deal and investment masterplan",
    "body": "Angus Council / Carnoustie Golf Links Management Committee",
    "sector": "local",
-   "status": "decision",
-   "deadline": "2099-12-31",
-   "time": "The Courier (5 December 2026) reports a public consultation should begin later in December 2026 and run until late January 2027; no dates have been published by Angus Council yet",
+   "status": "open",
+   "deadline": "2027-01-24",
+   "time": "opens at 5pm on Monday 14 December 2026 and closes on Sunday 24 January 2027 (Angus Council report 345/26 and The Scotsman, 14 December 2026); closing time not stated. One Angus Council social media post gave 11 January 2027; the council report and its other posts say 24 January",
    "topics": [
     "services"
    ],
-   "plain": "Angus Council plans to consult on phase two of the Carnoustie Golf Links deal: long-term agreements for running the courses, an investment package for the courses, hotel and land near the station, course rent paid to the council, and protection for local golfers on access and prices.",
-   "detail": "The Courier reports that papers for a full Angus Council meeting in the week of 7 December 2026 set out phase two with Carnoustie Golf Heritage and Hospitality (CGHH), which already runs the links and owns the Carnoustie Golf Hotel. Angus Council would keep ownership of the land and courses. New elements include an investment package covering the courses, hotel, hospitality facilities and land between Carnoustie railway station and the hotel, and course rent paid to the council for the first time (a base payment plus an amount linked to trading; no figure published). The council says the plan must show a credible prospect of regular major championships, acceptable local access and prices, financially sustainable investment and a financial return to the council. The agreement could run for 100 years or more. Councillors would decide around March 2027. Carnoustie will host The Open in 2029. Phase one (2024 consultation) covered day-to-day running to March 2033 with a Golf Access Rights Agreement for local golfers. I have not seen the council report itself.",
-   "how": "No consultation is open yet. Watch Engage Angus and Carnoustie Community Council for the survey later in December.",
+   "plain": "Angus Council wants views on a long-term agreement letting Carnoustie Golf Heritage and Hospitality (CGHH) run the Carnoustie links for the long term, so CGHH can carry out a £30 million to £50 million masterplan for the courses, the golf hotel and land near the station. The council would keep ownership of the land and courses, and local golfers' access rights would continue.",
+   "detail": "Angus Council approved the consultation on 10 December 2026 (Report 345/26). CGHH has run the courses day to day since early 2025 under phase one, which was consulted on in 2024 and runs to March 2033. Phase two would replace that with long-term legal agreements so CGHH can deliver its investment plans for the golf courses, the Carnoustie Golf Hotel, hospitality and much of the land between Carnoustie railway station and the hotel. The Scotsman reports the masterplan could include a landscaped walking route inspired by the Barry Burn, a family par-3 course and a hospitality venue in the renovated Pavilion. For the first time the council would be paid a rent for the golf courses, made up of a base amount and an amount linked to trading. The Golf Access Rights Agreement for local golfers set up in phase one would carry over, with the council and CGLMC keeping a role in setting season ticket costs. The consultation is open to everyone and asks whether you live locally or hold a season ticket. The report says it is not a referendum, but councillors must consider the results; a decision is due by the Council meeting on 11 March 2027. Any building work would also need planning permission, which would be consulted on separately. The R&A has chosen Carnoustie to host The Open in 2029.",
+   "how": "From 5pm on 14 December, read the documents and complete the survey on Engage Angus (if the project page still shows the 2024 consultation, look for the phase two project on the Engage Angus home page). Print copies will be in Angus libraries, including Carnoustie. The council plans two public drop-in sessions in Carnoustie; its social media posts mention the Carnoustie Hotel (12 noon to 2pm and 5pm to 6pm), but check Engage Angus for the dates.",
    "url": "https://engage.angus.gov.uk/carnoustie-golf",
-   "urlLabel": "See the project page",
-   "src": "https://www.thecourier.co.uk/fp/news/5632971/carnoustie-golf-agreement-consultation/",
+   "urlLabel": "Have your say",
+   "src": "https://www.angus.gov.uk/media/agenda_item_no_11_report_no_34526_carnoustie_golf_provision_future_arrangements_proposed_public",
    "a": {
     "people": [
      [
@@ -1007,7 +1007,7 @@
      ],
      [
       "Carnoustie residents",
-      0
+      1
      ]
     ],
     "groups": [
@@ -1016,7 +1016,17 @@
       1
      ],
      [
+      "Carnoustie Golf Links Management Committee (CGLMC), a charity",
+      1
+     ],
+     [
       "Local hospitality businesses",
+      0
+     ]
+    ],
+    "wildlife": [
+     [
+      "Links land and the Barry Burn corridor",
       0
      ]
     ],
@@ -1038,8 +1048,7 @@
       1
      ]
     ]
-   },
-   "nodate": true
+   }
   },
   {
    "id": "angus-montrose-golf",
@@ -1473,7 +1482,7 @@
    "sector": "community",
    "status": "decision",
    "deadline": "2026-10-16",
-   "time": "stage one survey closed 16 October 2026; Bield has published an early consultation report and says a consultation on proposed rent options will follow later in the year, date not announced (checked 7 December 2026)",
+   "time": "stage one survey closed 16 October 2026; Bield says a consultation on proposed rent options will follow later in the year, date not announced (checked 14 December 2026)",
    "topics": [
     "homes"
    ],
@@ -1666,17 +1675,17 @@
    "title": "Sustainable transport corridors: Arbroath Road and Lochee Road",
    "body": "Dundee City Council and Tactran (designs by Sweco)",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-12-13",
-   "time": "the council says the concept design surveys are open until Sunday 13 December 2026; closing time not stated",
+   "time": "the concept design surveys closed on Sunday 13 December 2026 (project hub checked 14 December 2026); no results published",
    "topics": [
     "travel"
    ],
    "plain": "Dundee is drawing up plans to make travel along Arbroath Road (towards Broughty Ferry) and Lochee Road easier, safer and more sustainable, looking at bus services, walking, wheeling and cycling. It wants local people, businesses and visitors to share their views and experiences.",
    "detail": "Dundee City Council and Tactran, working with the engineering consultancy Sweco, have finished concept designs (stage 2) for bus priority and walking, wheeling and cycling improvements along Arbroath Road and Lochee Road, which carry around 20,000 vehicle movements a day. The council's news release of 2 December 2026 says the survey on the concept designs is open until Sunday 13 December; an earlier social media post had given 29 November, which this card previously recorded. Drop-in events were held in November at Ancrum, Glebelands and Claypotts primary schools, Westgait Church in Lochee and the Wellgate Centre. There are separate surveys for each road. The design work is fully funded by Transport Scotland and is meant to lead to construction-ready designs. What the changes would mean for parking, traffic lanes or bus stops is shown in the 2D drawings on the project hub; I did not read the drawings themselves.",
-   "how": "Take the Arbroath Road or Lochee Road survey on the project hub. Paper copies can be collected and returned at Arthurstone Library and Douglas Community Centre and Library (Arbroath Road), Lochee Library (Lochee Road) and Central Library (both).",
+   "how": "The surveys have closed. The project hub says the feedback will help confirm the final proposals taken into detailed design; watch the hub for the next stage.",
    "url": "https://dundee-sustainable-transport-corridors-swecouk.hub.arcgis.com/",
-   "urlLabel": "Have your say",
+   "urlLabel": "See the project hub",
    "src": "https://www.dundeecity.gov.uk/news/article?article_ref=5177",
    "a": {
     "people": [
@@ -1724,17 +1733,17 @@
    "title": "Help shape adult learning in Angus",
    "body": "Angus Council (Adult Learning Team)",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-12-11",
-   "time": "closes 11 December 2026; closing time not stated on the page",
+   "time": "closed 11 December 2026; no results published when checked on 14 December 2026",
    "topics": [
     "services"
    ],
    "plain": "Angus Council wants to know what adults across Angus, including Carnoustie and Monifieth, would like to learn, how they prefer to learn and which days and times suit them, so it can plan community courses and groups.",
    "detail": "Adult learning here means flexible, often free or low-cost learning in local communities, not school or college. The short survey is open to anyone aged 16 or over who lives in Angus, whether or not they are learning now. You can stay anonymous or leave contact details to hear about future opportunities. The council says answers will help it plan future courses, groups and activities, make learning easier to access and provide the right support. The page does not say which courses might change or be cut.",
-   "how": "Take the online survey on Engage Angus, or pick up a paper copy at Learning Shops, libraries and selected GP surgeries. For help, contact the Adult Learning Team at BSCommunities@angus.gov.uk or (number on group website).",
+   "how": "The survey has closed. For adult learning courses, contact the Adult Learning Team at BSCommunities@angus.gov.uk or (number on group website).",
    "url": "https://engage.angus.gov.uk/adult-learning-in-angus",
-   "urlLabel": "Have your say",
+   "urlLabel": "Read the survey page",
    "src": "https://engage.angus.gov.uk/adult-learning-in-angus",
    "a": {
     "people": [
@@ -1776,16 +1785,17 @@
    "sector": "local",
    "status": "open",
    "deadline": "2026-12-18",
-   "time": "the council says the survey closes on 18 December 2026; closing time not stated (one council social media post gives 20 December, so go by the council's own pages)",
+   "closes": "12:00",
+   "time": "the council says the survey closes at midday on Friday 18 December 2026 (news release of 11 December 2026)",
    "topics": [
     "services"
    ],
    "plain": "Dundee City Council faces a gap of at least £12.7 million next year and wants your views on specific savings options put forward by officers, and on the level of Council Tax for 2027/28.",
-   "detail": "Launched 17 November 2026. The council says each 1% on Council Tax raises just over £700,000 a year, so closing the whole gap with Council Tax alone would mean a rise of about 16.1%. It is also looking at reducing, changing or stopping some services and raising fees and charges. News reports of the officers' options (BBC, STV and The National, 10 to 19 November 2026) include less frequent bin collections, cuts to Christmas lights and the City Square tree, closing all 20 council-run public toilets from April 2027 (£81,000 a year, including Castle Green, the Esplanade and the Windmill car park in Broughty Ferry), ending council funding for the RNLI lifeguard service at Broughty Ferry beach (£32,000 a year), reviewing grounds maintenance and reducing grants to third-party organisations. No decisions have been taken; councillors will set the budget in early 2027. The council especially wants to hear from people with protected characteristics, such as older and disabled people. News reports (STV, 30 November 2026) list seven organisations whose council funding could be cut or reduced, including Boomerang Community Centre, Dundee International Women’s Centre, Lead Scotland, Discovery Credit Union and Creative Dundee. The Courier (6 December 2026) reports Broughty Ferry businesses warning about the proposed cuts.",
-   "how": "Complete the online survey (you can answer as many or as few options as you like). Paper forms are in libraries and community centres, and libraries offer free internet access with help from staff. The council's FAQ page explains the process.",
+   "detail": "Launched 17 November 2026. The council said on 11 December 2026 that nearly 2,000 people had responded so far and that the funding gap for next year is at least £12.7 million. The council says each 1% on Council Tax raises just over £700,000 a year, so closing the whole gap with Council Tax alone would mean a rise of about 16.1%. It is also looking at reducing, changing or stopping some services and raising fees and charges. News reports of the officers' options (BBC, STV and The National, 10 to 19 November 2026) include less frequent bin collections, cuts to Christmas lights and the City Square tree, closing all 20 council-run public toilets from April 2027 (£81,000 a year, including Castle Green, the Esplanade and the Windmill car park in Broughty Ferry), ending council funding for the RNLI lifeguard service at Broughty Ferry beach (£32,000 a year), reviewing grounds maintenance and reducing grants to third-party organisations. No decisions have been taken; councillors will set the budget in early 2027. The council especially wants to hear from people with protected characteristics, such as older and disabled people. News reports (STV, 30 November 2026) list seven organisations whose council funding could be cut or reduced, including Boomerang Community Centre, Dundee International Women’s Centre, Lead Scotland, Discovery Credit Union and Creative Dundee. The Courier (6 December 2026) reports Broughty Ferry businesses warning about the proposed cuts.",
+   "how": "Complete the online survey (you can answer as many or as few options as you like) before midday on 18 December. Paper forms are in libraries and community centres, and libraries offer free internet access with help from staff. Council staff can help at drop-in sessions including Broughty Ferry Library on Monday 14 December (10am to noon), Ardler Complex (14 December, 4pm to 6pm), Fleming Gardens, Charleston Community Centre and Blackness Library (15 December) and Menzieshill Community Hub (17 December, 5pm to 7pm).",
    "url": "https://bit.ly/BudgetConsultation27-28",
    "urlLabel": "Have your say",
-   "src": "https://www.dundeecity.gov.uk/news/article?article_ref=5167",
+   "src": "https://www.dundeecity.gov.uk/news/article?article_ref=5181",
    "a": {
     "people": [
      [
@@ -1886,12 +1896,12 @@
    "sector": "local",
    "status": "open",
    "deadline": "2026-12-23",
-   "time": "open 2 November to 23 December 2026; closing time not stated",
+   "time": "open 2 November to 23 December 2026; closing time not stated (checked 14 December 2026)",
    "topics": [
     "homes"
    ],
    "plain": "Dundee City Council tenants, including in Broughty Ferry, are asked to choose next year's rent rise from three options: 7%, 8% or 9%. The council also asks about the sheltered housing service charge and other housing charges.",
-   "detail": "The council's news release of 22 October 2026 says the three options would mean average increases of between £6.89 and £8.85 a week. It says a 7% rise would keep existing service levels, while 8% or 9% would let the council borrow more to improve energy efficiency and modernise kitchens and bathrooms. The consultation runs for about two months, from 2 November to 23 December 2026, and a report is due to councillors in January 2027. Staff at the budget consultation drop-in sessions in December, including at Broughty Ferry Library on 8 and 14 December, can also help with this survey. The consultation page does not set out the sheltered service charge proposal; read the council's rent consultation information before you respond.",
+   "detail": "The council's news release of 22 October 2026 says the three options would mean average increases of between £6.89 and £8.85 a week. It says a 7% rise would keep existing service levels, while 8% or 9% would let the council borrow more to improve energy efficiency and modernise kitchens and bathrooms. The consultation runs for about two months, from 2 November to 23 December 2026, and a report is due to councillors in January 2027. Staff at the budget consultation drop-in sessions in December, including at Broughty Ferry Library on 14 December (10am to noon) and at Ardler, Fleming Gardens, Charleston, Blackness and Menzieshill up to 17 December, can also help with this survey. The consultation page does not set out the sheltered service charge proposal; read the council's rent consultation information before you respond.",
    "how": "Complete the online survey linked from the council's consultation page, or get help at one of the council's budget consultation drop-in sessions between 2 and 17 December 2026.",
    "url": "https://www.surveymonkey.com/r/MC-RENTC-2026",
    "urlLabel": "Have your say",
@@ -1936,7 +1946,7 @@
    "sector": "local",
    "status": "open",
    "deadline": "2026-12-14",
-   "time": "open 23 November to 14 December 2026; closing time not stated",
+   "time": "open 23 November to 14 December 2026, so today is the last day (Engage Angus checked 14 December 2026); closing time not stated",
    "topics": [
     "schools"
    ],
@@ -2036,7 +2046,7 @@
    "sector": "local",
    "status": "open",
    "deadline": "2026-12-20",
-   "time": "The Courier reports comments are open until Sunday 20 December 2026; I could not confirm the date on the council's planning portal, and no closing time is stated",
+   "time": "the council's planning portal (checked 14 December 2026) shows the consultation date as Sunday 20 December 2026, matching The Courier; no closing time is stated",
    "topics": [
     "travel"
    ],
@@ -2088,6 +2098,65 @@
      ]
     ]
    }
+  },
+  {
+   "id": "angus-ijb-budget",
+   "title": "Angus health and social care budget 2027/28: priorities survey",
+   "body": "Angus Integration Joint Board (Angus Health and Social Care Partnership)",
+   "sector": "health",
+   "status": "open",
+   "deadline": "2099-12-31",
+   "nodate": 1,
+   "time": "open when checked on 14 December 2026; Engage Angus gives no opening or closing date, so check the page before you rely on it",
+   "topics": [
+    "health"
+   ],
+   "plain": "The board that plans health and social care in Angus, including Carnoustie and Monifieth, wants to know which priorities and principles should guide how it spends a limited budget in 2027/28 and beyond.",
+   "detail": "The Angus Integration Joint Board says demand is growing, people are living longer with more complex needs and the cost of care is rising, while resources are limited. It says it may not be able to keep providing every service in exactly the same way, and that some savings may mean difficult choices about where resources go. The survey asks how important each broad priority is to you and which should come first where choices have to be made. It builds on the Strategic Framework 2026 to 2036 (independence, care closer to home, wellbeing, reducing inequalities and prevention). Duties set in law, such as assessing needs, protecting adults at risk, supporting unpaid carers and supporting people with significant care needs, must continue. Responses are anonymous and will inform, not decide, the board's choices. When checked, the page still showed the funding gap as '£X million', a placeholder, so no figure is published.",
+   "how": "Complete the anonymous survey on Engage Angus. For another format, email Tay.angushscp@nhs.scot or phone 01307 492560 (office hours).",
+   "url": "https://engage.angus.gov.uk/angus-ijb-budget-consultation",
+   "urlLabel": "Have your say",
+   "src": "https://engage.angus.gov.uk/angus-ijb-budget-consultation",
+   "a": {
+    "people": [
+     [
+      "People in Angus who use health and social care services, including in Carnoustie and Monifieth",
+      1
+     ],
+     [
+      "Unpaid carers",
+      1
+     ],
+     [
+      "Older and disabled people living with complex needs",
+      1
+     ],
+     [
+      "Adults at risk of harm",
+      1
+     ]
+    ],
+    "groups": [
+     [
+      "Health and social care staff",
+      1
+     ],
+     [
+      "Care providers and third sector organisations",
+      0
+     ]
+    ],
+    "systems": [
+     [
+      "Health and social care budget for 2027/28",
+      1
+     ],
+     [
+      "Care closer to home and prevention services",
+      1
+     ]
+    ]
+   }
   }
  ],
  "watch": [
@@ -2124,6 +2193,6 @@
    "https://www.nhstayside.scot.nhs.uk/YourHealthBoard/TheBoardanditsCommittees/TaysideNHSBoard/index.htm"
   ]
  ],
- "collected": "7 December 2026",
- "generated_at": "2026-12-07T09:25:55Z"
+ "collected": "14 December 2026",
+ "generated_at": "2026-12-14T09:25:21Z"
 }
