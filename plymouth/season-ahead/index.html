@@ -1,4 +1,4 @@
-<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-12bt35jjta/HLxvClnH+14DggQGE7FB8Yw2su97oVlQ=' 'sha256-5vy1sKW2CFLAEy+xZcOPw4uSLHUk0ue4107Ajd7kkQ4=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-u0R0IeBdlCcpbayBAICOp7bFVHw4Dyd9w8d78QYP5Qg=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
+<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-5vy1sKW2CFLAEy+xZcOPw4uSLHUk0ue4107Ajd7kkQ4=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-d2Cyhn+BKGnU8NfKCFpPL5b5bmsWaNOL/FAItLls07w=' 'sha256-u0R0IeBdlCcpbayBAICOp7bFVHw4Dyd9w8d78QYP5Qg=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
 var SCHEME=/^\s*([a-z][a-z0-9+.\-]*):/i,HREF={http:1,https:1,mailto:1,tel:1},SRC={http:1,https:1,blob:1};
 function okUrl(v,isSrc){var c=String(v).replace(/[\u0000- ]/g,""),m=SCHEME.exec(c);if(!m)return true;var s=m[1].toLowerCase();
 if(isSrc&&s==="data")return /^data:image\//i.test(c);return !!(isSrc?SRC:HREF)[s];}
@@ -288,6 +288,7 @@ progress.run-bar::-moz-progress-bar{background:var(--accent);border-radius:999px
 .flag{display:inline-block;font-size:12.5px;font-weight:700;color:var(--warn);margin-top:3px}
 .flag a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 /*SOCIAL-CSS-END*/
+
 
 
 
@@ -756,6 +757,8 @@ const DATA=window.__PD.DATA;
 
 
 
+
+
 /*SOCIAL-DATA*/
 const SOCIAL=window.__PD.SOCIAL;
 /*SOCIAL-DATA-END*/
@@ -860,6 +863,7 @@ html.bigtext .mi{grid-template-columns:78px minmax(0,1fr)!important}
 html.bigtext .mi .ib{grid-column:2}
 </style>
 
+
 <script>
 /* pd-loader */
 (function(){
@@ -872,5 +876,4 @@ b.style.cssText="margin:16px;padding:16px;border:2px solid #b00020;border-radius
 b.textContent="This page could not load its listings ("+e.message+"). Try reloading the page.";document.body.prepend(b);});
 })();
 </script>
-
 </body></html>
