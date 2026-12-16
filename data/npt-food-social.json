@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,7 +27,7 @@
  },
  "posts_fetched": {
   "oldest": "2026-12-04",
-  "newest": "2026-12-15"
+  "newest": "2026-12-16"
  },
  "counts": {
   "api_responses": 740,
@@ -35,7 +35,7 @@
   "comments_read": 676,
   "food_and_drink_posts": 1825,
   "listing_rows": 244,
-  "listing_rows_forward": 48,
+  "listing_rows_forward": 47,
   "recurring_fixtures": 8,
   "venues_ranked": 73,
   "closed_venues": 2,
@@ -43,23 +43,6 @@
   "facebook_pages": 109
  },
  "listings": [
-  {
-   "date": "2026-12-15",
-   "venue": "The Rock & Fountain Skewen",
-   "towns": [
-    "Skewen"
-   ],
-   "time": "5pm",
-   "price": null,
-   "detail": "🌮 TACO TUESDAY IS COMING TO THE ROCK! 💚 We're excited to announce that this week we are bringing you TACO TUESDAY! 🎉 Join us for some tasty tacos tomorrow from Papa’s Tacos Tuesday 15th December ⏰ 5pm – 8pm Get it in you",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0K7WKHYW6eFJmktWMMXhh31VwHp8JYehp7VvZJnGn5nMcUabgRnJBp8rCxTQr2PsDl&id=61596195569034",
-   "posted": "2026-12-14",
-   "date_inferred": false,
-   "date_text": "15th December",
-   "recurring": false,
-   "needs_check": false
-  },
   {
    "date": "2026-12-16",
    "venue": "The Brit Public House & Restaurant",
