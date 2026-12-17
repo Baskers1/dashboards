@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,7 +27,7 @@
  },
  "posts_fetched": {
   "oldest": "2026-12-04",
-  "newest": "2026-12-16"
+  "newest": "2026-12-17"
  },
  "counts": {
   "api_responses": 740,
@@ -35,7 +35,7 @@
   "comments_read": 676,
   "food_and_drink_posts": 1825,
   "listing_rows": 244,
-  "listing_rows_forward": 47,
+  "listing_rows_forward": 46,
   "recurring_fixtures": 8,
   "venues_ranked": 73,
   "closed_venues": 2,
@@ -43,23 +43,6 @@
   "facebook_pages": 109
  },
  "listings": [
-  {
-   "date": "2026-12-16",
-   "venue": "The Brit Public House & Restaurant",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "7PM",
-   "price": null,
-   "detail": "🎄🎶 CHRISTMAS CHOIR EVENING AT THE BRIT! 🎶🎄 One of our favourite festive traditions is back! Join us on Wednesday 16th December from 7PM for our annual Christmas Choir Evening, as we welcome back our wonderful local ladie",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/thebritpubcwmavon/posts/pfbid0mngjUjqErXL2gBxhkzo4JmYACKXbmz9Wz3kw3xh9PcNwQnRVtAM6goedPaC2gNfql",
-   "posted": "2026-12-11",
-   "date_inferred": false,
-   "date_text": "16th December",
-   "recurring": false,
-   "needs_check": false
-  },
   {
    "date": "2026-12-17",
    "venue": "Castell-Nedd Arms",
@@ -1247,8 +1230,8 @@
    ]
   },
   {
-   "venue": "Le Bistro",
-   "total_mentions": 12,
+   "venue": "The Crown Skewen",
+   "total_mentions": 18,
    "independent_mentions": 5,
    "platforms": [
     "Facebook",
@@ -1257,8 +1240,8 @@
    ]
   },
   {
-   "venue": "The Crown Skewen",
-   "total_mentions": 18,
+   "venue": "Le Bistro",
+   "total_mentions": 12,
    "independent_mentions": 5,
    "platforms": [
     "Facebook",
@@ -1612,7 +1595,7 @@
    ]
   },
   {
-   "venue": "Bryncoch Inn",
+   "venue": "The Bryncoch Inn",
    "total_mentions": 5,
    "independent_mentions": 3,
    "platforms": [
@@ -1621,7 +1604,7 @@
    ]
   },
   {
-   "venue": "The Bryncoch Inn",
+   "venue": "Bryncoch Inn",
    "total_mentions": 5,
    "independent_mentions": 3,
    "platforms": [
