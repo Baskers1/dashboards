@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,7 +27,7 @@
  },
  "posts_fetched": {
   "oldest": "2026-12-04",
-  "newest": "2026-12-17"
+  "newest": "2026-12-18"
  },
  "counts": {
   "api_responses": 740,
@@ -35,7 +35,7 @@
   "comments_read": 676,
   "food_and_drink_posts": 1825,
   "listing_rows": 244,
-  "listing_rows_forward": 46,
+  "listing_rows_forward": 42,
   "recurring_fixtures": 8,
   "venues_ranked": 73,
   "closed_venues": 2,
@@ -43,74 +43,6 @@
   "facebook_pages": 109
  },
  "listings": [
-  {
-   "date": "2026-12-17",
-   "venue": "Castell-Nedd Arms",
-   "towns": [
-    "Neath"
-   ],
-   "time": "6PM",
-   "price": null,
-   "detail": "TIME FOR OUR REGULARS’ CHRISTMAS PARTY! Christmas wouldn’t be Christmas without the people who make the Castell what it is! This Thursday, we’re putting on a little something to say THANK YOU to all our amazing regulars ",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/CastellNeddArms/posts/pfbid0346LR9epg1n7pg54oujjULFbSiWwQGmacwsVJSeEVFpsTAHn4oLi1Q5vC4WS6rzbml",
-   "posted": "2026-12-13",
-   "date_inferred": false,
-   "date_text": "17th December",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-17",
-   "venue": "Evanshine Kitchen Detailing",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "2pm",
-   "price": null,
-   "detail": "**Availability 2pm Tues 15th & Wed 16th and then 11am & 2pm Thurs 17th Dec** Booking your oven clean detailing couldn't be any easier. Book via the website, facebook, WhatsApp, text or phone✨️",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/groups/1547730155456541/permalink/4718490025047189/",
-   "posted": "2026-12-14",
-   "date_inferred": false,
-   "date_text": "17th Dec",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-17",
-   "venue": "The Bryncoch Inn",
-   "towns": [
-    "Bryncoch"
-   ],
-   "time": "8pm",
-   "price": "£50",
-   "detail": "It’s Quiz Day! 🧠🍻 ​Our KwizzBit Online Quiz kicks off tonight at 8pm! Come down, grab a drink, and play along on your phone for a shot at the £50 Sizzling overall prize AND a £20 gift card for our top in-house team! 🏆 ​G",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/thebryncochinn/posts/pfbid02pwPnspF8RYkYbkwrcCkdoSnRAD66WPnVrsPaqbKk5XecBe92uCmz92CPh6TaUZwel",
-   "posted": "2026-12-10",
-   "date_inferred": false,
-   "date_text": "17th December",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-17",
-   "venue": "The Bryncoch Inn",
-   "towns": [
-    "Bryncoch"
-   ],
-   "time": "8pm",
-   "price": "£50",
-   "detail": "Gather the dream team—the road to New Year's Day starts this Thursday! 🎅🍻 ​Head down this Thursday, 3rd December at 8pm for our KwizzBit Smartphone Quiz. Compete against players across Sizzling for the £50 overall prize,",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/thebryncochinn/posts/pfbid0Bnu2NojSysTvqZVx9aSjwozu3sACW3ctp7GR67UZNxooCgQJwqqV4g3d4EMmg4o8l",
-   "posted": "2026-12-02",
-   "date_inferred": false,
-   "date_text": "17th Dec",
-   "recurring": false,
-   "needs_check": false
-  },
   {
    "date": "2026-12-18",
    "venue": "Bar 98",
@@ -1230,8 +1162,8 @@
    ]
   },
   {
-   "venue": "The Crown Skewen",
-   "total_mentions": 18,
+   "venue": "Le Bistro",
+   "total_mentions": 12,
    "independent_mentions": 5,
    "platforms": [
     "Facebook",
@@ -1240,8 +1172,8 @@
    ]
   },
   {
-   "venue": "Le Bistro",
-   "total_mentions": 12,
+   "venue": "The Crown Skewen",
+   "total_mentions": 18,
    "independent_mentions": 5,
    "platforms": [
     "Facebook",
@@ -1595,7 +1527,7 @@
    ]
   },
   {
-   "venue": "The Bryncoch Inn",
+   "venue": "Bryncoch Inn",
    "total_mentions": 5,
    "independent_mentions": 3,
    "platforms": [
@@ -1604,7 +1536,7 @@
    ]
   },
   {
-   "venue": "Bryncoch Inn",
+   "venue": "The Bryncoch Inn",
    "total_mentions": 5,
    "independent_mentions": 3,
    "platforms": [
