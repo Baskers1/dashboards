@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,15 +27,15 @@
  },
  "posts_fetched": {
   "oldest": "2026-12-04",
-  "newest": "2026-12-18"
+  "newest": "2026-12-19"
  },
  "counts": {
   "api_responses": 740,
   "posts_kept": 2829,
   "comments_read": 676,
-  "food_and_drink_posts": 1825,
-  "listing_rows": 244,
-  "listing_rows_forward": 42,
+  "food_and_drink_posts": 1826,
+  "listing_rows": 245,
+  "listing_rows_forward": 38,
   "recurring_fixtures": 8,
   "venues_ranked": 73,
   "closed_venues": 2,
@@ -43,74 +43,6 @@
   "facebook_pages": 109
  },
  "listings": [
-  {
-   "date": "2026-12-18",
-   "venue": "Bar 98",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "❤️ A little appreciation post for everyone who helped us survive the events this weekend! Friday, we hosted a private Christmas Party, a few things didn’t quite go to plan, not that anyone else would be able to tell but ",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid024pvouv4wWVTKBYgC5U48WWYAeCTC3jQmzDfYsEtij5gq22tNA4eHeouwHyz8QZwRl&id=61558407041109",
-   "posted": "2026-12-13",
-   "date_inferred": true,
-   "date_text": "Friday",
-   "recurring": false,
-   "needs_check": true
-  },
-  {
-   "date": "2026-12-18",
-   "venue": "Le Bistro The Crown Skewen",
-   "towns": [
-    "Skewen"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "🎄 🎄Christmas @ Le Bistro The Crown Skewen 🎄🎄 Live Music 🎵 :- Friday 18th Dec , Xmas Eve, Boxing Day and New Year’s eve 🎵🎵 Limited Spaces for Christmas Parties and Breakfast with Santa on the 22nd December 🎅🎅",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/groups/978470938890507/permalink/40671113832532725/",
-   "posted": "2026-12-14",
-   "date_inferred": false,
-   "date_text": "18th Dec",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-18",
-   "venue": "The Brit Public House & Restaurant",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "8pm",
-   "price": null,
-   "detail": "🎶 Live music this December! 🎄 We've got some brilliant live music lined up for you over the festive period, kicking things off with Tusker this Friday from 8pm, followed by Jude Landeg on Friday 18th December and Sandboy",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/thebritpubcwmavon/posts/pfbid0ear8sLDWukunHqw6AxtEGJ6sbQhRUjBK9K4jn7D6tvhGdt99F3Htu3vV7HMEPEYel",
-   "posted": "2026-12-09",
-   "date_inferred": false,
-   "date_text": "18th December",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-18",
-   "venue": "The Rock & Fountain Skewen",
-   "towns": [
-    "Skewen"
-   ],
-   "time": "1pm",
-   "price": "£5",
-   "detail": "THIS WEEK AT THE ROCK & FOUNTAIN 💚 We've got another busy week ahead! Get your diaries out. 🎄 🎤 LIVE ENTERTAINMENT - Friday 18th December – Alexandra Vocalist - Saturday 19th December – Shawsax 🎅 SANTA IS COMING! A littl",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02DijAu7gWCT8N1eHvQzrAaPhAeGTiHTazogmWeUKRR93Pgkf7peFJPEK8K8vJA82Zl&id=61596195569034",
-   "posted": "2026-12-14",
-   "date_inferred": false,
-   "date_text": "18th December",
-   "recurring": false,
-   "needs_check": false
-  },
   {
    "date": "2026-12-19",
    "venue": "Bar 98",
@@ -1162,8 +1094,8 @@
    ]
   },
   {
-   "venue": "Le Bistro",
-   "total_mentions": 12,
+   "venue": "The Crown Skewen",
+   "total_mentions": 18,
    "independent_mentions": 5,
    "platforms": [
     "Facebook",
@@ -1172,8 +1104,8 @@
    ]
   },
   {
-   "venue": "The Crown Skewen",
-   "total_mentions": 18,
+   "venue": "Le Bistro",
+   "total_mentions": 12,
    "independent_mentions": 5,
    "platforms": [
     "Facebook",
@@ -1210,7 +1142,7 @@
   },
   {
    "venue": "Neath Food and Drink Festival",
-   "total_mentions": 7,
+   "total_mentions": 8,
    "independent_mentions": 5,
    "platforms": [
     "Facebook",
@@ -1281,7 +1213,7 @@
    ]
   },
   {
-   "venue": "The Grand Sultan",
+   "venue": "Grand Sultan",
    "total_mentions": 12,
    "independent_mentions": 4,
    "platforms": [
@@ -1291,7 +1223,7 @@
    ]
   },
   {
-   "venue": "Grand Sultan",
+   "venue": "The Grand Sultan",
    "total_mentions": 12,
    "independent_mentions": 4,
    "platforms": [
@@ -1396,7 +1328,7 @@
   },
   {
    "venue": "Old Skool",
-   "total_mentions": 5,
+   "total_mentions": 7,
    "independent_mentions": 3,
    "platforms": [
     "Facebook",
@@ -1673,11 +1605,6 @@
    "dated": 8
   },
   {
-   "source": "https://www.facebook.com/NeathFoodFest",
-   "posts": 12,
-   "dated": 8
-  },
-  {
    "source": "https://www.facebook.com/The-Lamb-and-Flag-Glyn-Neath-61575689846004",
    "posts": 12,
    "dated": 8
@@ -1709,6 +1636,11 @@
   },
   {
    "source": "https://www.facebook.com/Thai-Food-Cafe-100049167354912",
+   "posts": 12,
+   "dated": 7
+  },
+  {
+   "source": "https://www.facebook.com/NeathFoodFest",
    "posts": 12,
    "dated": 7
   },
