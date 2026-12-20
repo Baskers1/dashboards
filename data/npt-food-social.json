@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,7 +27,7 @@
  },
  "posts_fetched": {
   "oldest": "2026-12-04",
-  "newest": "2026-12-19"
+  "newest": "2026-12-20"
  },
  "counts": {
   "api_responses": 740,
@@ -35,7 +35,7 @@
   "comments_read": 676,
   "food_and_drink_posts": 1826,
   "listing_rows": 245,
-  "listing_rows_forward": 38,
+  "listing_rows_forward": 30,
   "recurring_fixtures": 8,
   "venues_ranked": 73,
   "closed_venues": 2,
@@ -43,142 +43,6 @@
   "facebook_pages": 109
  },
  "listings": [
-  {
-   "date": "2026-12-19",
-   "venue": "Bar 98",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "❤️ A little appreciation post for everyone who helped us survive the events this weekend! Friday, we hosted a private Christmas Party, a few things didn’t quite go to plan, not that anyone else would be able to tell but ",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid024pvouv4wWVTKBYgC5U48WWYAeCTC3jQmzDfYsEtij5gq22tNA4eHeouwHyz8QZwRl&id=61558407041109",
-   "posted": "2026-12-13",
-   "date_inferred": true,
-   "date_text": "Saturday",
-   "recurring": false,
-   "needs_check": true
-  },
-  {
-   "date": "2026-12-19",
-   "venue": "Castell-Nedd Arms",
-   "towns": [
-    "Neath"
-   ],
-   "time": "9PM",
-   "price": null,
-   "detail": "BAT OUT OF HELL IS COMING TO THE CASTELL! Neath, have we got a Saturday night lined up for you! This Saturday we’re welcoming MEAT – The Meat Loaf Experience to the Castell-Nedd Arms! If you love Meat Loaf, this is one y",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/CastellNeddArms/posts/pfbid0LAzToeRDK7Q4hfSdX7iDCxELY8ndNxa94jCa1XiGu8o1qppb37fGEHBfq6qBbZmwl",
-   "posted": "2026-12-14",
-   "date_inferred": false,
-   "date_text": "19TH DECEMBER",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-19",
-   "venue": "Castell-Nedd Arms",
-   "towns": [
-    "Neath"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "WOW! WHAT A SATURDAY NIGHT! What an absolutely incredible night! Honestly, we couldn’t have asked for a better atmosphere. Queues at the door, hitting capacity several times throughout the night and a pub full of people ",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/reel/1889950455760935/",
-   "posted": "2026-12-13",
-   "date_inferred": true,
-   "date_text": "SATURDAY",
-   "recurring": false,
-   "needs_check": true
-  },
-  {
-   "date": "2026-12-19",
-   "venue": "Castell-Nedd Arms",
-   "towns": [
-    "Neath"
-   ],
-   "time": "2PM",
-   "price": null,
-   "detail": "FOOTBALL AT THE CASTELL-NEDD ARMS! We’ve got a full afternoon and evening of football lined up, with five games to enjoy! 2PM KICK-OFFS ⚽ Arsenal v Bournemouth ⚽ Brighton v Everton ⚽ Sunderland v Nottingham Forest 4:30PM",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/CastellNeddArms/posts/pfbid02LLPAh64mZTP6u8hQ6oQGbw2y1BTGVU5wRsGgyB82aSzBnymnxmXH8zbKC9cum7u7l",
-   "posted": "2026-12-13",
-   "date_inferred": true,
-   "date_text": "Saturday",
-   "recurring": false,
-   "needs_check": true
-  },
-  {
-   "date": "2026-12-19",
-   "venue": "Neath Deli",
-   "towns": [
-    "Neath"
-   ],
-   "time": "11:55pm",
-   "price": null,
-   "detail": "🎄 Pre-order Mince Pies for Christmas 🎄 You can pre-order packs of our Mince Pies for Christmas in-store or online. Link in comments. Ideal as a gift, enjoyed with your loved ones or just eaten by yourself! 🤭 Many of you ",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/neathdeli/posts/pfbid02LrxjsqPfWMhsWjtfxaMio9Py5b7TCRbCExgehijXwAym4UFqYSLFHFyrqFwKH2Sol",
-   "posted": "2026-12-08",
-   "date_inferred": false,
-   "date_text": "19th December",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-19",
-   "venue": "The Colliers Arms Pontrhydyfen",
-   "towns": [
-    "Pontrhydyfen"
-   ],
-   "time": null,
-   "price": "£20",
-   "detail": "🎄🎉 CHRISTMAS JOIN THE PARTY AT THE COLLIERS ARMS! 🎉🎄💃🕺🪩🍾 Christmas is coming, and we’re getting ready for two fantastic nights of live music and festive fun!🎅🍻 📅 Saturday 12th December** 🎶 Leroy Brown 🎤 Soul • Motown • R",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/thecolliersarms/posts/pfbid02ukKJZRqXUnMCvbhaa2FFKGVKAANmdFnwerWxstBtZuQnYmFdSbYuj9WnrRJe6igfl",
-   "posted": "2026-10-07",
-   "date_inferred": false,
-   "date_text": "19th December",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-19",
-   "venue": "The Old White Horse Inn, Pontneathvaughan",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "9:30am",
-   "price": "£10",
-   "detail": "BREAKFAST WITH SANTA IS COMING TO THE OLD WHITE HORSE!🎅🏻🎄 Santa’s making a very special stop at The Old White Horse this Christmas, and you’re all invited! Bring the little ones along for a magical morning filled with fe",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/OldWhiteHorseInn/posts/pfbid0ofTakbYmWUkAAzE2cPBMh2JBoSdqMSc8b4aZK7hSZp2bqeK1ezzAA7Ua9xR5iz2kl",
-   "posted": "2026-11-17",
-   "date_inferred": false,
-   "date_text": "19th December",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-19",
-   "venue": "The Rock & Fountain Skewen",
-   "towns": [
-    "Skewen"
-   ],
-   "time": "1pm",
-   "price": "£5",
-   "detail": "THIS WEEK AT THE ROCK & FOUNTAIN 💚 We've got another busy week ahead! Get your diaries out. 🎄 🎤 LIVE ENTERTAINMENT - Friday 18th December – Alexandra Vocalist - Saturday 19th December – Shawsax 🎅 SANTA IS COMING! A littl",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02DijAu7gWCT8N1eHvQzrAaPhAeGTiHTazogmWeUKRR93Pgkf7peFJPEK8K8vJA82Zl&id=61596195569034",
-   "posted": "2026-12-14",
-   "date_inferred": false,
-   "date_text": "19th December",
-   "recurring": false,
-   "needs_check": false
-  },
   {
    "date": "2026-12-20",
    "venue": "The Dillwyn Arms",
@@ -1094,8 +958,8 @@
    ]
   },
   {
-   "venue": "The Crown Skewen",
-   "total_mentions": 18,
+   "venue": "Le Bistro",
+   "total_mentions": 12,
    "independent_mentions": 5,
    "platforms": [
     "Facebook",
@@ -1104,8 +968,8 @@
    ]
   },
   {
-   "venue": "Le Bistro",
-   "total_mentions": 12,
+   "venue": "The Crown Skewen",
+   "total_mentions": 18,
    "independent_mentions": 5,
    "platforms": [
     "Facebook",
@@ -1459,7 +1323,7 @@
    ]
   },
   {
-   "venue": "Bryncoch Inn",
+   "venue": "The Bryncoch Inn",
    "total_mentions": 5,
    "independent_mentions": 3,
    "platforms": [
@@ -1468,7 +1332,7 @@
    ]
   },
   {
-   "venue": "The Bryncoch Inn",
+   "venue": "Bryncoch Inn",
    "total_mentions": 5,
    "independent_mentions": 3,
    "platforms": [
