@@ -1,18 +1,19 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-20",
  "runs": [
   "2026-11-17",
   "2026-11-18",
   "2026-11-22",
   "2026-11-29",
   "2026-12-06",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-20"
  ],
  "counts": {
-  "checked": 655,
-  "dead": 347,
-  "works": 304,
-  "cant_check": 4
+  "checked": 662,
+  "dead": 340,
+  "works": 319,
+  "cant_check": 3
  },
  "urls": {
   "http://40stearoom.co.uk/menu": {
@@ -23,9 +24,9 @@
     "east-kent/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "http://egonightclub.co.uk/": {
    "state": "dead",
@@ -36,9 +37,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "http://royaloakhooe.co.uk/": {
    "state": "dead",
@@ -48,9 +49,9 @@
     "plymouth/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "http://vertigoreleasing.com/movie/marama": {
    "state": "dead",
@@ -60,9 +61,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "http://www.cwmamantc.org.uk/": {
    "state": "dead",
@@ -73,9 +74,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "http://www.faborje.com/index.php": {
    "state": "dead",
@@ -85,9 +86,9 @@
     "west-herts/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "http://www.mentercge.org/": {
    "state": "dead",
@@ -98,9 +99,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://abbotslangley-pc.gov.uk/2026/10/jacketts-field-allotment-representative-vacancy": {
    "state": "dead",
@@ -111,9 +112,9 @@
     "west-herts/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://abertay.org.uk/events/category/events/": {
    "state": "dead",
@@ -123,33 +124,21 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://actif.wales/actif-sport-awards-2026/": {
    "state": "dead",
-   "reason": "redirected_to_homepage",
-   "status": 200,
+   "reason": "http_404",
+   "status": 404,
    "pages": [
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
-  },
-  "https://actif.wales/locations/amman-valley/": {
-   "state": "dead",
-   "reason": "redirected_to_homepage",
-   "status": 200,
-   "pages": [
-    "ammanford/community-watch"
-   ],
-   "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
-   "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 7
   },
   "https://amersham-tc.gov.uk/join-us-at-the-community-carol-concert-at-the-kings-church": {
    "state": "dead",
@@ -160,9 +149,9 @@
     "west-herts/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://amersham-tc.gov.uk/old-amersham-market-every-saturday": {
    "state": "dead",
@@ -173,9 +162,9 @@
     "west-herts/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://amershammuseum.org/event/christmas-shopping-weekend-3/": {
    "state": "dead",
@@ -186,9 +175,9 @@
     "west-herts/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://angusalive.scot/events/absolute-weller-ocean-colour-scheme/": {
    "state": "dead",
@@ -199,9 +188,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://angusalive.scot/events/an-evening-with-johan-mjallby-and-alan-thompson/": {
    "state": "dead",
@@ -212,9 +201,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://angusalive.scot/events/dirt-divas-2/": {
    "state": "dead",
@@ -225,9 +214,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://angusalive.scot/events/learn-to-sail-tasters-juniors/": {
    "state": "dead",
@@ -238,9 +227,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://angusalive.scot/events/operation-m16/": {
    "state": "dead",
@@ -251,9 +240,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://angusalive.scot/events/uk-foo-fighters/": {
    "state": "dead",
@@ -264,9 +253,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://angusalive.scot/locations/signal-tower-museum/": {
    "state": "dead",
@@ -276,9 +265,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://api.open-meteo.com": {
    "state": "dead",
@@ -297,10 +286,12 @@
     "east-kent/whats-on-big",
     "harrogate/community-watch",
     "harrogate/consultation-watch",
+    "harrogate/menu-watch",
     "harrogate/whats-on",
     "harrogate/whats-on-big",
     "leeds/community-watch",
     "leeds/consultation-watch",
+    "leeds/menu-watch",
     "leeds/whats-on",
     "leeds/whats-on-big",
     "neath-port-talbot/community-watch",
@@ -325,9 +316,9 @@
     "west-herts/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-12-13",
-   "dead_runs": 1
+   "dead_runs": 2
   },
   "https://barrelhousetotnes.co.uk/funky-munks-celebrating-35th-anniversary-of-blood-sugar-sex-majik/": {
    "state": "dead",
@@ -338,9 +329,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://barrelhousetotnes.co.uk/mr-bs-probably-accurate-hip-hop-history-show/": {
    "state": "dead",
@@ -351,9 +342,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://bigshotcoffee.co.uk/bottomlessbrunchmargate": {
    "state": "dead",
@@ -363,9 +354,9 @@
     "east-kent/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://blackhorseswansea.co.uk/news/": {
    "state": "dead",
@@ -375,9 +366,9 @@
     "ammanford/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://blackhorseswansea.co.uk/wp-content/uploads/2026/05/Black-Horse-Valiant-mid-market-buffet-menu-template-band-1-A5-v1.pdf": {
    "state": "dead",
@@ -387,9 +378,9 @@
     "ammanford/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://blackhorseswansea.co.uk/wp-content/uploads/2026/05/Black-Horse-Valiant-mid-market-childrens-menu-template-band-1-A5-v1.pdf": {
    "state": "dead",
@@ -399,9 +390,9 @@
     "ammanford/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://blackhorseswansea.co.uk/wp-content/uploads/2026/05/Black-Horse-Valiant-mid-market-sunday-menu-template-band-1-A4-v1.pdf": {
    "state": "dead",
@@ -411,9 +402,9 @@
     "ammanford/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://blackhorseswansea.co.uk/wp-content/uploads/2026/05/Black-Horse-welsh-Valiant-mid-market-main-menu-template-band-1-A4-v3.pdf": {
    "state": "dead",
@@ -423,9 +414,9 @@
     "ammanford/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://botanicgarden.wales/visit/whats-on/event/armistice-day-display/": {
    "state": "dead",
@@ -435,9 +426,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://botanicgarden.wales/visit/whats-on/event/bbc-radio-4-gardeners-question-time/": {
    "state": "dead",
@@ -449,9 +440,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://brynammanchristmasvillage.com/": {
    "state": "dead",
@@ -462,9 +453,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://canterburyfestival.co.uk/whats-on/canterbury-cathedral-presents-handels-messiah-by-candlelight-3/": {
    "state": "dead",
@@ -475,9 +466,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://canterburymuseums.co.uk/events/the-making-of-marlowe-poet-playwright-provocateur/talks-events-the-making-of-marlowe/": {
    "state": "dead",
@@ -488,9 +479,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://carnoustiewalkers.co.uk/": {
    "state": "dead",
@@ -500,9 +491,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://churchilltavern.co.uk/christmas": {
    "state": "dead",
@@ -512,9 +503,9 @@
     "east-kent/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://churchilltavern.co.uk/restaurant": {
    "state": "dead",
@@ -524,9 +515,9 @@
     "east-kent/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://cinnamonkitchenpt.co.uk/wp-content/uploads/2023/09/CK_InsideMenu.pdf": {
    "state": "dead",
@@ -536,9 +527,9 @@
     "neath-port-talbot/menu-watch"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://consult.defra.gov.uk/fly-tipping-and-litter-policy/conditional-caution-powers-to-local-authorities/": {
    "state": "dead",
@@ -549,9 +540,9 @@
     "west-herts/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://copperoven.pizza/menu/": {
    "state": "dead",
@@ -561,9 +552,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://datamap.gov.wales/survey/Swansea_AT_Survey_2/": {
    "state": "dead",
@@ -573,21 +564,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
-  },
-  "https://dilse-dundee.co.uk/": {
-   "state": "dead",
-   "reason": "nxdomain",
-   "status": null,
-   "pages": [
-    "tayside/menu-watch"
-   ],
-   "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
-   "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://dundeeandangus.ac.uk/events/": {
    "state": "dead",
@@ -597,9 +576,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://dvva.scot/news/dundee-social-enterprise-breakfast-exchange-19th-november-2026/": {
    "state": "dead",
@@ -609,9 +588,9 @@
     "tayside/community-watch"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://dvva.scot/news/hard-of-hearing-group-deaflinks/": {
    "state": "dead",
@@ -621,9 +600,9 @@
     "tayside/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://dvva.scot/news/womens-interfaith-event-19th-october-2026/": {
    "state": "dead",
@@ -633,9 +612,9 @@
     "tayside/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://eastkent.birdwise.org.uk/bird-wise-events/": {
    "state": "dead",
@@ -645,9 +624,9 @@
     "east-kent/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://eliteontheice.substack.com/": {
    "state": "dead",
@@ -657,9 +636,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://eventslist.co.uk/canterbury/events/1920s-nye-murder-mystery-murder-at-the-grand-the-stag-canterbury-2026-12-31": {
    "state": "dead",
@@ -670,9 +649,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://eventslist.co.uk/canterbury/events/long-game-for-beginners-network-in-comfort-2027-01-13": {
    "state": "dead",
@@ -683,9 +662,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://eventslist.co.uk/canterbury/events/movember-charity-quiz-night-2026-11-26": {
    "state": "dead",
@@ -695,9 +674,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://eventslist.co.uk/dundee/events/oasis-vs-fontaines-dc-beat-generator-dundee-2026-11-21": {
    "state": "dead",
@@ -708,9 +687,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://eventslist.co.uk/dundee/events/scoasis-dundee-music-hall-2026-12-04": {
    "state": "dead",
@@ -721,9 +700,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://eventslist.co.uk/perth/events/your-business-mot-2026-11-18": {
    "state": "dead",
@@ -734,9 +713,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://everestinnperth.co.uk/menu/dineinanddrink.pdf": {
    "state": "dead",
@@ -746,9 +725,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://ivybridge.info/social.html": {
    "state": "dead",
@@ -758,9 +737,9 @@
     "plymouth/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://kentmomi.com/": {
    "state": "dead",
@@ -770,9 +749,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://kingslangley-pc.gov.uk/event/december-planning-licensing-meeting/": {
    "state": "dead",
@@ -783,9 +762,9 @@
     "west-herts/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://leapsports.org/Valkyries": {
    "state": "dead",
@@ -795,9 +774,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://liveactive.co.uk/Venues/live-active-rodney": {
    "state": "dead",
@@ -807,9 +786,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://llanelly-house.org.uk/media/1438/lunch-q2-2025.pdf": {
    "state": "dead",
@@ -819,9 +798,9 @@
     "ammanford/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://margatefilmfestival.co.uk/event/mff26-faust-100th-anniversary-immersive-live-score/": {
    "state": "dead",
@@ -832,9 +811,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://marinaview-restaurant.com": {
    "state": "dead",
@@ -844,9 +823,9 @@
     "east-kent/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://menterdinefwr.cymru/en/gwyl-helo-hanes-llandeilo-2026/": {
    "state": "dead",
@@ -856,9 +835,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://nats-uk.ead-it.com/cms-nats/opencms/en/Publications/briefing-sheets/EG_2026_130.pdf": {
    "state": "dead",
@@ -868,9 +847,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://nhm.ac.uk/events/polar-bear-trail.html": {
    "state": "dead",
@@ -881,9 +860,9 @@
     "west-herts/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://oldtownhall.co.uk/events/live-at-the-old-town-hall-november-2026": {
    "state": "dead",
@@ -894,9 +873,9 @@
     "west-herts/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://perth-and-kinross.cmis.uk.com/perth-and-kinross/Calendar.aspx": {
    "state": "dead",
@@ -906,9 +885,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://pitchforkandprovision.wales/products/festive-afternoon-tea": {
    "state": "dead",
@@ -918,20 +897,9 @@
     "ammanford/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
-  },
-  "https://plymouthherald.co.uk/news/plymouth-news/plymouth-set-devon-mayor-vote-11244693": {
-   "state": "cant_check",
-   "reason": "blocked",
-   "status": 403,
-   "pages": [
-    "plymouth/community-watch"
-   ],
-   "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
-   "cant_check_runs": 3
+   "dead_runs": 4
   },
   "https://pontardaweartscentre.com/shows/afternoon-in-paris/": {
    "state": "dead",
@@ -944,9 +912,9 @@
     "neath-port-talbot/whats-on-big"
    ],
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-18",
-   "dead_runs": 5
+   "dead_runs": 6
   },
   "https://pontardaweartscentre.com/shows/danny-harts-wont-sit-down/": {
    "state": "dead",
@@ -957,9 +925,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-18",
-   "dead_runs": 5
+   "dead_runs": 6
   },
   "https://pontardaweartscentre.com/shows/future-blood-live/": {
    "state": "dead",
@@ -970,9 +938,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://pontardaweartscentre.com/shows/my-fathers-shadow-film-club/": {
    "state": "dead",
@@ -983,9 +951,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://pontardaweartscentre.com/shows/the-peoples-emergency-briefing/": {
    "state": "dead",
@@ -997,9 +965,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-18",
-   "dead_runs": 5
+   "dead_runs": 6
   },
   "https://pontardaweartscentre.com/shows/two-prosecutors-film-club/": {
    "state": "dead",
@@ -1010,9 +978,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-18",
-   "dead_runs": 5
+   "dead_runs": 6
   },
   "https://ramsgatetown.org/upload/docs/PDF": {
    "state": "dead",
@@ -1022,9 +990,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://resdiary-prod.azureedge.net/uploads/uk/25716/menus/alacarte/Menu": {
    "state": "dead",
@@ -1034,9 +1002,9 @@
     "neath-port-talbot/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://resdiary-prod.azureedge.net/uploads/uk/25716/menus/setmenu/MEAL": {
    "state": "dead",
@@ -1046,9 +1014,9 @@
     "neath-port-talbot/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://scottishwildlifetrust.org.uk/our-events/cobwebs-and-concoctions-2/": {
    "state": "dead",
@@ -1058,9 +1026,9 @@
     "tayside/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://secretgb.co.uk/2026/10/08/big-hoolie-st-andrews-2026/": {
    "state": "dead",
@@ -1070,9 +1038,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://secure.toolkitfiles.co.uk/clients/36483/sitedata/menus/Christmas%20Menu.pdf": {
    "state": "dead",
@@ -1082,9 +1050,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://secure.toolkitfiles.co.uk/clients/36483/sitedata/menus/Pre-Theatre-Menu.pdf": {
    "state": "dead",
@@ -1094,9 +1062,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://secure.toolkitfiles.co.uk/clients/36483/sitedata/menus/drinks-menu-july-2023.pdf": {
    "state": "dead",
@@ -1106,9 +1074,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://shirecoffee.co.uk/s/A3-Menu-Main-copy.jpg": {
    "state": "dead",
@@ -1118,9 +1086,9 @@
     "ammanford/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://standrewsmuseum.com/events/festive-craft-sessions/": {
    "state": "dead",
@@ -1131,9 +1099,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://tablarestaurant.co.uk/restaurant-order/": {
    "state": "dead",
@@ -1143,9 +1111,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://taysideorienteers.org.uk/events/tayside-urban-event/": {
    "state": "dead",
@@ -1156,9 +1124,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://thebankchorleywood.co.uk/chaiatthebank/": {
    "state": "dead",
@@ -1168,9 +1136,9 @@
     "west-herts/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-18",
-   "dead_runs": 5
+   "dead_runs": 6
   },
   "https://thebankchorleywood.co.uk/diwaliatthebank/": {
    "state": "dead",
@@ -1180,9 +1148,9 @@
     "west-herts/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-18",
-   "dead_runs": 5
+   "dead_runs": 6
   },
   "https://theblackwatch.co.uk/shop/events-lectures/": {
    "state": "dead",
@@ -1192,9 +1160,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://theblackwatch.co.uk/shop/events-lectures/an-evening-of-remembrance/": {
    "state": "dead",
@@ -1204,9 +1172,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://theblackwatch.co.uk/shop/events-lectures/october-crafts/": {
    "state": "dead",
@@ -1216,9 +1184,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://theflorist.uk.com/assets/files/uploads/16315": {
    "state": "dead",
@@ -1228,9 +1196,9 @@
     "west-herts/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://theflorist.uk.com/assets/files/uploads/Florist": {
    "state": "dead",
@@ -1240,9 +1208,9 @@
     "west-herts/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://thegulbenkian.co.uk/events/angela-allen-the-woman-who-saw-everything-qa-with-angela-allen-and-ian-christie/": {
    "state": "dead",
@@ -1252,9 +1220,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://thegulbenkian.co.uk/events/clayface/": {
    "state": "dead",
@@ -1264,9 +1232,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://thegulbenkian.co.uk/events/evita-too/": {
    "state": "dead",
@@ -1277,9 +1245,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://thegulbenkian.co.uk/events/family-film-tad-and-the-magic-lamp/": {
    "state": "dead",
@@ -1290,9 +1258,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://thegulbenkian.co.uk/events/folk-in-the-barn-the-visit-showcase-with-heron-valley-hannah-rarity/": {
    "state": "dead",
@@ -1303,9 +1271,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://thegulbenkian.co.uk/events/mts-from-the-top/": {
    "state": "dead",
@@ -1315,9 +1283,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://thegulbenkian.co.uk/events/pussy-riot-riot-days-2/": {
    "state": "dead",
@@ -1328,9 +1296,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://thehorsebridge.org.uk/whats_on/exhibitions/horsebridge-christmas-makers-market-1": {
    "state": "dead",
@@ -1341,9 +1309,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://therexberkhamsted.com/programmes/the-ice-tower": {
    "state": "dead",
@@ -1354,9 +1322,9 @@
     "west-herts/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://thesocialspace.co.uk/menus/social-space-food.pdf": {
    "state": "dead",
@@ -1366,9 +1334,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://thewelfare.co.uk/Shows/giant-the-play/": {
    "state": "dead",
@@ -1379,9 +1347,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://thewelfare.co.uk/Shows/peoples-emergency-briefing-12a-screening-clothes-swap/": {
    "state": "dead",
@@ -1392,9 +1360,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-18",
-   "dead_runs": 5
+   "dead_runs": 6
   },
   "https://thewelfare.co.uk/Shows/poems-and-pints-with-the-red-poets/": {
    "state": "dead",
@@ -1405,9 +1373,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://thewelfare.co.uk/Shows/sherman-theatre-pinocchio-in-english/": {
    "state": "dead",
@@ -1418,9 +1386,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://thewelfare.co.uk/Shows/theatr-sherman-pinocchio-iaith-gymraeg/": {
    "state": "dead",
@@ -1431,9 +1399,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://thingshappenhere.co.uk/event/the-beatles-dub-club/": {
    "state": "dead",
@@ -1444,9 +1412,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://thingshappenhere.co.uk/event/vinyl-sale-and-vinyl-djs-at-clash/": {
    "state": "dead",
@@ -1457,21 +1425,20 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-18",
-   "dead_runs": 5
+   "dead_runs": 6
   },
   "https://toastedcoffeeshop.co.uk/": {
-   "state": "dead",
-   "reason": "http_404",
-   "status": 404,
+   "state": "cant_check",
+   "reason": "dns_one_resolver",
+   "status": null,
    "pages": [
     "ammanford/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
-   "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "last_checked": "2026-12-20",
+   "cant_check_runs": 1
   },
   "https://turnercontemporary.org/whats-on/events/show-letters-youll-never-send-this-christmas": {
    "state": "dead",
@@ -1482,9 +1449,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://turnercontemporary.org/whats-on/events/turner-festive-after-hours": {
    "state": "dead",
@@ -1495,9 +1462,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://uk.news.yahoo.com/brilliant-food-praised-pub-thriving-090100640.html": {
    "state": "dead",
@@ -1507,9 +1474,9 @@
     "west-herts/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://uk.news.yahoo.com/three-car-crash-shuts-m1-163000485.html": {
    "state": "dead",
@@ -1519,9 +1486,9 @@
     "west-herts/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://uk.news.yahoo.com/watford-town-centre-eatery-confirms-140206361.html": {
    "state": "dead",
@@ -1531,9 +1498,9 @@
     "west-herts/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://vertigoreleasing.com/movie/buddy": {
    "state": "dead",
@@ -1543,9 +1510,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://walkingscotland.org.uk/health-walk/silent-book-walks/": {
    "state": "dead",
@@ -1555,9 +1522,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://watfordpalacetheatre.co.uk/events/watford-palace-young-company-11-14s-autumn-term-2026/": {
    "state": "dead",
@@ -1568,9 +1535,9 @@
     "west-herts/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://watfordpalacetheatre.co.uk/events/watford-palace-young-company-14-18s-autumn-term-2026/": {
    "state": "dead",
@@ -1581,9 +1548,9 @@
     "west-herts/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://watfordpalacetheatre.co.uk/events/watford-palace-young-company-7-11s-autumn-term-2026/": {
    "state": "dead",
@@ -1594,9 +1561,9 @@
     "west-herts/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://whereelse.live/events/chumpsmas-jack-shep-and-friends-665910": {
    "state": "dead",
@@ -1606,9 +1573,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://whereelse.live/events/larry-dean-hellbent-572836": {
    "state": "dead",
@@ -1618,9 +1585,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://whereelse.live/events/marty-gleeson-dog-ear-666952": {
    "state": "dead",
@@ -1631,9 +1598,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.63taystreet.com/wp-content/uploads/2026/04/Just-Feed-Us-17-4-26.pdf": {
    "state": "dead",
@@ -1643,9 +1610,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.abertayhistoricalsociety.org.uk/": {
    "state": "dead",
@@ -1655,9 +1622,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.angus.gov.uk/directories/village_halls": {
    "state": "dead",
@@ -1668,9 +1635,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.beatgenerator.co.uk/live-gigs-tayside/oasis-tribute-biblical": {
    "state": "dead",
@@ -1681,9 +1648,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.belhaven.co.uk/pubs/angus/picture-house/christmas/hogmanany": {
    "state": "dead",
@@ -1693,9 +1660,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-18",
-   "dead_runs": 5
+   "dead_runs": 6
   },
   "https://www.belhaven.co.uk/pubs/angus/trades-house/christmas/festive-fayre": {
    "state": "dead",
@@ -1705,9 +1672,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.bruach-bar.com/_files/ugd/c5941c_09c7c6752e4542e7bba4e496ce01db9c.pdf": {
    "state": "dead",
@@ -1717,9 +1684,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.bruach-bar.com/_files/ugd/c5941c_0c17d490a54f43dcb9ccadb9986a1754.pdf": {
    "state": "dead",
@@ -1729,9 +1696,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.bruach-bar.com/_files/ugd/c5941c_3a99b481896e4459b989fb3202e2f457.pdf": {
    "state": "dead",
@@ -1741,9 +1708,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.bruach-bar.com/_files/ugd/c5941c_83497fa857d040b0b476a5bb4e8febb3.pdf": {
    "state": "dead",
@@ -1753,9 +1720,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.bruach-bar.com/_files/ugd/c5941c_ac48786058f8445a8df3f424a843c1f5.pdf": {
    "state": "dead",
@@ -1765,9 +1732,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.bruach-bar.com/_files/ugd/c5941c_b5cf176a613040dfbeb4efdcbe95da10.pdf": {
    "state": "dead",
@@ -1777,9 +1744,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.bruach-bar.com/_files/ugd/c5941c_c452c963f6cc4446a22510b6d5890701.pdf": {
    "state": "dead",
@@ -1789,9 +1756,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.bruach-bar.com/_files/ugd/c5941c_e018381aa647461bb23c7fe728e18ce4.pdf": {
    "state": "dead",
@@ -1801,9 +1768,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.bruach-bar.com/_files/ugd/c5941c_e78018ff53384c4bb6f17088a038cf17.pdf": {
    "state": "dead",
@@ -1813,9 +1780,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.bruach-bar.com/festive": {
    "state": "dead",
@@ -1825,9 +1792,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.bruach-bar.com/food": {
    "state": "dead",
@@ -1837,9 +1804,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.canterbury-cathedral.org/get-involved/become-a-friend/friends-events/28nov26-rsn-day-class-robin-design/": {
    "state": "dead",
@@ -1849,9 +1816,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.canterbury.co.uk/events/classical-guitar-by-candlelight-beach-creative": {
    "state": "dead",
@@ -1861,9 +1828,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.canterbury.co.uk/events/country-roads-art-decades-talks-the-horsebridge-arts-centre": {
    "state": "dead",
@@ -1873,9 +1840,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.canterbury.co.uk/events/curated-wine-tasting-2026-beaujolais-nouveau-le-petit-cafe": {
    "state": "dead",
@@ -1886,9 +1853,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.canterbury.co.uk/events/sewage-definitely-not-a-musical-the-horsebridge-arts-centre": {
    "state": "dead",
@@ -1899,9 +1866,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.canterbury.co.uk/events/supper-club-at-le-petit-cafe-le-petit-cafe": {
    "state": "dead",
@@ -1912,9 +1879,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.canterbury.co.uk/events/truffulus-guided-chocolate-tasting-lilys-social-kitchen": {
    "state": "dead",
@@ -1925,9 +1892,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.canterburycathedrallodge.org/events/christmas-eve-lunch-with-cathedral-carol-service/": {
    "state": "dead",
@@ -1938,9 +1905,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.canterburycathedrallodge.org/events/new-years-eve-gala-dinner-dance/": {
    "state": "dead",
@@ -1950,9 +1917,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.canterburycathedrallodge.org/events/sparkle-and-splendour-archives-library-tour-and-lunch/": {
    "state": "dead",
@@ -1963,9 +1930,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.carmarthenshire.gov.wales/council-democracy/public-notices/carmarthenshire-county-council-order-under-section-21-of-the-town-police-clauses-act-1847-for-the-prevention-of-obstruction-6/": {
    "state": "dead",
@@ -1975,9 +1942,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.carmarthenshire.gov.wales/council-democracy/public-notices/the-county-of-carmarthenshire-c2140-trapp-to-ffairfach-llandeilo-sa19-6ud-temporary-prohibition-of-through-traffic-order-2026/": {
    "state": "dead",
@@ -1987,9 +1954,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.carmarthenshire.gov.wales/council-services/community-information/warm-hubs/warm-hubs-directory/menter-cwm-gwendraeth-elli-pafiliwn-penygroes/": {
    "state": "dead",
@@ -1999,9 +1966,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.carmarthenshire.gov.wales/home/council-democracy/public-notices/construction-of-a-new-road-hump-in-brynamman/": {
    "state": "dead",
@@ -2011,9 +1978,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.carnoustieconnect.co.uk/events/bible-study-72/": {
    "state": "dead",
@@ -2023,9 +1990,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.carnoustieconnect.co.uk/events/ceilidh-dancing-practice-session-192/": {
    "state": "dead",
@@ -2036,9 +2003,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.carnoustieconnect.co.uk/events/christmas-afternoon-tea-with-santa-289/": {
    "state": "dead",
@@ -2049,9 +2016,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.carnoustieconnect.co.uk/events/christmas-afternoon-tea-with-santa-291/": {
    "state": "dead",
@@ -2062,9 +2029,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.carnoustieconnect.co.uk/events/curry-night-346/": {
    "state": "dead",
@@ -2075,9 +2042,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.carnoustieconnect.co.uk/events/fizz-cheese-fridays-353/": {
    "state": "dead",
@@ -2088,9 +2055,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.carnoustieconnect.co.uk/events/kettlebell-class-403/": {
    "state": "dead",
@@ -2100,9 +2067,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.carnoustieconnect.co.uk/events/redtooth-quiz-night-366/": {
    "state": "dead",
@@ -2113,9 +2080,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.carnoustieconnect.co.uk/events/thursday-activities-46/": {
    "state": "dead",
@@ -2125,9 +2092,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.carnoustiegolflinks.com/fireworks-evening/": {
    "state": "dead",
@@ -2137,9 +2104,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.carnoustiewalkers.co.uk/": {
    "state": "dead",
@@ -2149,9 +2116,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.champneys.com/tring-festive-fayre.html": {
    "state": "dead",
@@ -2162,9 +2129,9 @@
     "west-herts/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.cineworld.co.uk/cinemas/dundee/073": {
    "state": "dead",
@@ -2174,9 +2141,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.cineworld.co.uk/cinemas/dundee/074": {
    "state": "dead",
@@ -2187,9 +2154,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.crosshandshallandcinema.co.uk/store/p/rear-window": {
    "state": "dead",
@@ -2199,9 +2166,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.crosshandshallandcinema.co.uk/store/p/the-history-of-music-variety-show-part-2": {
    "state": "dead",
@@ -2211,9 +2178,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.crosshandshallandcinema.co.uk/store/p/the-social-reckoning": {
    "state": "dead",
@@ -2224,9 +2191,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.crosshandshallandcinema.co.uk/store/p/wicker": {
    "state": "dead",
@@ -2237,9 +2204,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-18",
-   "dead_runs": 5
+   "dead_runs": 6
   },
   "https://www.crosshandshallandcinema.co.uk/upcoming-events/comedy-night": {
    "state": "dead",
@@ -2250,9 +2217,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.dacorum.gov.uk/home/planning-development/local-plan": {
    "state": "dead",
@@ -2262,9 +2229,9 @@
     "west-herts/whats-on"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.dca.org.uk/dundead-halloween-2026/": {
    "state": "dead",
@@ -2274,9 +2241,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.dca.org.uk/news/family-activity-at-dca-october-2026/": {
    "state": "dead",
@@ -2286,9 +2253,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.dca.org.uk/news/new-films-from-fri-16-october/": {
    "state": "dead",
@@ -2298,9 +2265,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.dca.org.uk/news/new-films-from-fri-25-september/": {
    "state": "dead",
@@ -2310,9 +2277,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.dca.org.uk/whats-on": {
    "state": "dead",
@@ -2322,9 +2289,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.dreamland.co.uk/?post_type=event&p=101015": {
    "state": "dead",
@@ -2334,9 +2301,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.dundeefolkclub.co.uk/": {
    "state": "dead",
@@ -2346,9 +2313,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.dundeefolkclub.org.uk/": {
    "state": "dead",
@@ -2358,9 +2325,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.dundeefrontrunners.org/sunday-club-run": {
    "state": "dead",
@@ -2370,9 +2337,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.dundeeheritagetrust.co.uk/event/for-kids-bobbin-the-mouse-find-seek/": {
    "state": "dead",
@@ -2383,9 +2350,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.dundeeheritagetrust.co.uk/event/wee-weavers/": {
    "state": "dead",
@@ -2396,9 +2363,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.dundeeheritagetrust.co.uk/event/wreath-making/": {
    "state": "dead",
@@ -2409,9 +2376,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.dundeeramblers.org.uk/": {
    "state": "dead",
@@ -2421,9 +2388,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.dundeerollerderby.co.uk/": {
    "state": "dead",
@@ -2433,9 +2400,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.dundeerugby.com/": {
    "state": "dead",
@@ -2445,9 +2412,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.dusa.co.uk/whatson/": {
    "state": "dead",
@@ -2457,9 +2424,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.elgiva.com/whats-on": {
    "state": "dead",
@@ -2470,9 +2437,9 @@
     "west-herts/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.eventbrite.co.uk/e/coastal-christmas-celebration-tickets-1990820703315": {
    "state": "dead",
@@ -2483,9 +2450,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.eventbrite.co.uk/e/getting-to-grips-with-ai-tickets-1990820349256": {
    "state": "dead",
@@ -2496,9 +2463,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.fatsoma.com/tokyo-tea-rooms/promotions/fbxtyhnj/party-girl-theme-tba": {
    "state": "dead",
@@ -2508,9 +2475,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.fife.gov.uk/__data/assets/pdf_file/0016/622501/Meetings-Calendar-July-25-June-27-V1.6-12.06.25.pdf": {
    "state": "dead",
@@ -2520,9 +2487,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.fife.gov.uk/__data/assets/pdf_file/0030/634890/North-East-Fife-Area-Meetings-Timetable-Aug-2025-Mar-2027.pdf": {
    "state": "dead",
@@ -2532,9 +2499,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.fife.gov.uk/kb/docs/articles/council-and-democracy/committees-and-meetings": {
    "state": "dead",
@@ -2544,9 +2511,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.find-government-grants.service.gov.uk/grants/common-ground-award-2026-27-1": {
    "state": "dead",
@@ -2556,9 +2523,9 @@
     "west-herts/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.forfarramblers.org.uk/": {
    "state": "dead",
@@ -2568,9 +2535,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.forganartscentre.co.uk/whats-on/drawing-tuesday-morning-aw26/": {
    "state": "dead",
@@ -2581,9 +2548,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.forganartscentre.co.uk/whats-on/relief-printing-wednesday-aw26/": {
    "state": "dead",
@@ -2594,9 +2561,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.francomanca.co.uk/restaurants/plymouth/": {
    "state": "dead",
@@ -2606,9 +2573,9 @@
     "plymouth/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.friendsofcraigtoun.org.uk/events/armed-forces-and-veterans-breakfast-club": {
    "state": "dead",
@@ -2619,9 +2586,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.georgeandheart.com/sample-drinks-1-1": {
    "state": "dead",
@@ -2631,9 +2598,9 @@
     "east-kent/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.himalayanspice.net/welcome/": {
    "state": "dead",
@@ -2643,9 +2610,9 @@
     "plymouth/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.history.org.uk/events/calendar/10348/decoding-the-bayeux-tapestry": {
    "state": "dead",
@@ -2656,9 +2623,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.history.org.uk/events/calendar/10350/the-kent-uprising-sir-william-courtenay-and-the-b": {
    "state": "dead",
@@ -2669,9 +2636,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.hungryhorse.co.uk/pubs/carmarthenshire/new-stepney/christmas/christmas-day": {
    "state": "dead",
@@ -2681,9 +2648,9 @@
     "ammanford/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.hungryhorse.co.uk/pubs/hertfordshire/pommel-horse/christmas/christmas-day": {
    "state": "dead",
@@ -2693,9 +2660,9 @@
     "west-herts/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.iguanas.co.uk/5-pound-fajitas": {
    "state": "dead",
@@ -2705,9 +2672,9 @@
     "west-herts/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.imperialoyster.co.uk/": {
    "state": "dead",
@@ -2717,9 +2684,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.just-eat.co.uk/restaurants-zeti-restaurant-broadstairs/menu": {
    "state": "dead",
@@ -2729,9 +2696,9 @@
     "east-kent/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.laverarestaurant.co.uk/s/Lavera-Brunch-Menu-v2.pdf": {
    "state": "dead",
@@ -2741,9 +2708,9 @@
     "west-herts/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.laverarestaurant.co.uk/s/Lavera-Main-Menu.pdf": {
    "state": "dead",
@@ -2753,9 +2720,9 @@
     "west-herts/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.legionscotland.org.uk/local-remembrance-services": {
    "state": "dead",
@@ -2765,9 +2732,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.leisureandculturedundee.com/node/3289": {
    "state": "dead",
@@ -2777,9 +2744,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.leisureandculturedundee.com/node/8776": {
    "state": "dead",
@@ -2789,9 +2756,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.leisureandculturedundee.com/node/9264": {
    "state": "dead",
@@ -2801,9 +2768,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.lemonrock.com/gig.php?id=931225": {
    "state": "dead",
@@ -2814,9 +2781,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.lemonrock.com/gig.php?id=933097": {
    "state": "dead",
@@ -2827,9 +2794,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.lemonrock.com/gig.php?id=933833": {
    "state": "dead",
@@ -2840,9 +2807,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.lemonrock.com/gig.php?id=939647": {
    "state": "dead",
@@ -2853,22 +2820,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
-  },
-  "https://www.lemonrock.com/gig.php?id=945816": {
-   "state": "dead",
-   "reason": "http_410",
-   "status": 410,
-   "pages": [
-    "plymouth/whats-on",
-    "plymouth/whats-on-big"
-   ],
-   "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
-   "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.lemonrock.com/gig.php?id=950591": {
    "state": "dead",
@@ -2879,9 +2833,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.lemonrock.com/gig.php?id=953085": {
    "state": "dead",
@@ -2892,22 +2846,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
-  },
-  "https://www.lemonrock.com/gig.php?id=954868": {
-   "state": "dead",
-   "reason": "http_410",
-   "status": 410,
-   "pages": [
-    "plymouth/whats-on",
-    "plymouth/whats-on-big"
-   ],
-   "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
-   "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 7
   },
   "https://www.lemonrock.com/gig.php?id=965132": {
    "state": "dead",
@@ -2918,9 +2859,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.lemonrock.com/gig.php?id=967203": {
    "state": "dead",
@@ -2931,9 +2872,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.lemonrock.com/gig.php?id=969114": {
    "state": "dead",
@@ -2944,22 +2885,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
-  },
-  "https://www.lemonrock.com/gig.php?id=972706": {
-   "state": "dead",
-   "reason": "http_410",
-   "status": 410,
-   "pages": [
-    "plymouth/whats-on",
-    "plymouth/whats-on-big"
-   ],
-   "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
-   "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 7
   },
   "https://www.lemonrock.com/gig.php?id=976111": {
    "state": "dead",
@@ -2970,9 +2898,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.lemonrock.com/gig.php?id=976243": {
    "state": "dead",
@@ -2983,9 +2911,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.lemonrock.com/gig.php?id=977076": {
    "state": "dead",
@@ -2996,9 +2924,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.llanelly-house.org.uk/media/1590/buffet-menus-2026.pdf": {
    "state": "dead",
@@ -3008,9 +2936,9 @@
     "ammanford/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.malmaison.com/media/sl2ndk0i/32039_mal_autumn_prixfixe_uk.pdf": {
    "state": "dead",
@@ -3020,9 +2948,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.mcsuk.org/beach-cleans/winter-beach-clean-pegwell-bay-04-12-2026/": {
    "state": "dead",
@@ -3034,9 +2962,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.mitchellsstandrews.co.uk/menus/mitchells-chippy-tuesdays-menu.pdf": {
    "state": "dead",
@@ -3046,9 +2974,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-18",
-   "dead_runs": 5
+   "dead_runs": 6
   },
   "https://www.nationaltrust.org.uk/visit/wales/dinefwr/events/5370df90-c9b8-4870-a5b1-28d02149ac31": {
    "state": "dead",
@@ -3058,9 +2986,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.nationaltrust.org.uk/visit/wales/dinefwr/events/744fcce5-3d38-428b-b157-6d5a37e63d38": {
    "state": "dead",
@@ -3070,9 +2998,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.nationaltrust.org.uk/visit/wales/dinefwr/events/96163db9-1587-43e8-a9f6-1cbc8047371d": {
    "state": "dead",
@@ -3082,9 +3010,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.perthfolkclub.co.uk/": {
    "state": "dead",
@@ -3094,9 +3022,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.perththeatreandconcerthall.com/whats-on/an-evening-with-james-cosmo": {
    "state": "dead",
@@ -3107,9 +3035,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.pkc.gov.uk/article/24910/Remembrance-Commemorations-in-Perth-and-Kinross": {
    "state": "dead",
@@ -3119,9 +3047,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.pkc.gov.uk/article/24922/Perth-Christmas-Lights-Switch-on-weekend-Event-information": {
    "state": "dead",
@@ -3131,9 +3059,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.pkc.gov.uk/committees": {
    "state": "dead",
@@ -3143,9 +3071,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.plymouth.gov.uk/young-futures": {
    "state": "cant_check",
@@ -3155,19 +3083,8 @@
     "plymouth/community-watch"
    ],
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-13",
-   "cant_check_runs": 1
-  },
-  "https://www.plymouthherald.co.uk/news/plymouth-news/": {
-   "state": "cant_check",
-   "reason": "blocked",
-   "status": 403,
-   "pages": [
-    "plymouth/consultation-watch"
-   ],
-   "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
-   "cant_check_runs": 6
+   "last_checked": "2026-12-20",
+   "cant_check_runs": 2
   },
   "https://www.prestigevenuesandevents.sodexo.com/venues/perth-racecourse/events/hogmanay-hoof": {
    "state": "dead",
@@ -3177,9 +3094,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.producersofangus.co.uk/": {
    "state": "dead",
@@ -3189,9 +3106,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.ramsgatemusichall.com/tc-events/dave-mccabe-james-jay-lewis/": {
    "state": "dead",
@@ -3201,9 +3118,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.riversidecafetotnes.com/about-us/": {
    "state": "dead",
@@ -3213,9 +3130,9 @@
     "plymouth/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.riversidecafetotnes.com/our-menus/": {
    "state": "dead",
@@ -3225,9 +3142,9 @@
     "plymouth/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.sandwichkent.co.uk/events/kellet-gut/": {
    "state": "dead",
@@ -3238,9 +3155,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-18",
-   "dead_runs": 5
+   "dead_runs": 6
   },
   "https://www.serencafe.co.uk": {
    "state": "dead",
@@ -3250,9 +3167,9 @@
     "neath-port-talbot/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.smallcitybigpersonality.co.uk/whats-on": {
    "state": "dead",
@@ -3262,9 +3179,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.songkick.com/metro-areas/24557-uk-dundee": {
    "state": "dead",
@@ -3274,9 +3191,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.spacehive.com/happy-mondays-weekly-lounge": {
    "state": "dead",
@@ -3286,9 +3203,9 @@
     "east-kent/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.standrewsmuseum.com/events/festive-craft-sessions/": {
    "state": "dead",
@@ -3298,9 +3215,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.stationhotelcarnoustie.com/wp-content/uploads/2026/05/Station-Hotel-Lunch.pdf": {
    "state": "dead",
@@ -3310,9 +3227,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.stationhotelcarnoustie.com/wp-content/uploads/2026/06/Station-Hotel-Dinner.pdf": {
    "state": "dead",
@@ -3322,9 +3239,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.stellisbay.co.uk/wp-content/uploads/2026/01/January-2026-NEW-SEB-Bistro-Drinks-QRweb.pdf": {
    "state": "dead",
@@ -3334,9 +3251,9 @@
     "ammanford/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.stellisbay.co.uk/wp-content/uploads/2026/01/January-2026-NEW-SEB-Bistro-QRweb.pdf": {
    "state": "dead",
@@ -3346,9 +3263,9 @@
     "ammanford/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.tavistock-today.co.uk/news/under-fire-devon-county-councillor-boosted-by-petition-975612": {
    "state": "dead",
@@ -3358,9 +3275,9 @@
     "plymouth/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.tavistock.gov.uk/events/suthering-folk": {
    "state": "dead",
@@ -3371,9 +3288,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.tavistock.gov.uk/events/wheelhouse-folk-choir-christmas-concert": {
    "state": "dead",
@@ -3384,9 +3301,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.the-drovers.com/images/menus/Drovers%20-%20All%20Day%20Menu%20Winter%202026.pdf": {
    "state": "dead",
@@ -3396,9 +3313,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.the-drovers.com/images/menus/Drovers%20Children%27s%20Menu.pdf": {
    "state": "dead",
@@ -3408,9 +3325,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.the-drovers.com/images/menus/Light%20Dishes%20Menu.pdf": {
    "state": "dead",
@@ -3420,9 +3337,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.theatrausirgar.co.uk/en/shows/comedy-club-glowyr-hydref-october": {
    "state": "dead",
@@ -3432,9 +3349,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.theatrausirgar.co.uk/en/shows/comedy-club-glowyr-tachwedd-november": {
    "state": "dead",
@@ -3445,9 +3362,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.theatrausirgar.co.uk/en/shows/festival-of-remembrance-llanelli": {
    "state": "dead",
@@ -3457,9 +3374,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.theatrausirgar.co.uk/en/shows/glass-decorating-workshop": {
    "state": "dead",
@@ -3470,9 +3387,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.theatrausirgar.co.uk/en/shows/hauntings": {
    "state": "dead",
@@ -3482,9 +3399,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.theatrausirgar.co.uk/en/shows/starquest-summer-variety-show-2026": {
    "state": "dead",
@@ -3494,9 +3411,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.theatrausirgar.co.uk/en/shows/the-chimes-dickens-on-air-ffwrnes": {
    "state": "dead",
@@ -3507,9 +3424,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.theatrausirgar.co.uk/en/shows/the-chimes-dickens-on-air-glowyr": {
    "state": "dead",
@@ -3519,9 +3436,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.theatrausirgar.co.uk/en/shows/tims-carol-a-sequel-to-the-dickens-classic": {
    "state": "dead",
@@ -3532,9 +3449,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.thebroadstairssociety.org.uk/events": {
    "state": "dead",
@@ -3544,9 +3461,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.thecaterer.com/news/restaurant/new-bar-and-grill-group-faborje-to-open-in-watford": {
    "state": "dead",
@@ -3556,9 +3473,9 @@
     "west-herts/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.thefork.co.uk/restaurant/cliftonville-dining-room-r864962/menu": {
    "state": "dead",
@@ -3568,9 +3485,9 @@
     "east-kent/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.thegrove.co.uk/dining/afternoon-tea/": {
    "state": "dead",
@@ -3580,9 +3497,9 @@
     "west-herts/menu-watch"
    ],
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-18",
-   "dead_runs": 5
+   "dead_runs": 6
   },
   "https://www.thelarickcentre.co.uk/": {
    "state": "dead",
@@ -3592,9 +3509,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.thenestbythegiddygoose.co.uk/": {
    "state": "dead",
@@ -3604,9 +3521,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.thetailend.co.uk/uploads/5/4/4/2/54420811/main-menu-2019-final.pdf": {
    "state": "dead",
@@ -3616,32 +3533,19 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.thetowersswanseabay.com/christmas2026/assets/menus/2026/Restaurant": {
-   "state": "dead",
-   "reason": "http_404",
-   "status": 404,
+   "state": "cant_check",
+   "reason": "http_500",
+   "status": 500,
    "pages": [
     "neath-port-talbot/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
-   "first_dead": "2026-11-17",
-   "dead_runs": 6
-  },
-  "https://www.ticketsource.com/whats-on/dundee/gardyne-theatre/buckets-curriculum-show/2026-11-25/19%3A00": {
-   "state": "cant_check",
-   "reason": "blocked",
-   "status": 403,
-   "pages": [
-    "tayside/whats-on",
-    "tayside/whats-on-big"
-   ],
-   "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "cant_check_runs": 1
   },
   "https://www.tickettailor.com/events/charletonfarm/2338077": {
@@ -3653,9 +3557,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.tickettailor.com/events/charletonfarm/2487668": {
    "state": "dead",
@@ -3666,9 +3570,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.tickettailor.com/events/solasuk/2411156": {
    "state": "dead",
@@ -3679,9 +3583,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.tickettailor.com/events/solasuk/2469668": {
    "state": "dead",
@@ -3692,9 +3596,9 @@
     "tayside/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.toze.co.uk/our-locations/terra-nova": {
    "state": "dead",
@@ -3704,9 +3608,9 @@
     "plymouth/menu-watch"
    ],
    "first_seen": "2026-11-18",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-18",
-   "dead_runs": 5
+   "dead_runs": 6
   },
   "https://www.tsquaredsocial.co.uk/": {
    "state": "dead",
@@ -3716,9 +3620,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.twatams.co.uk/": {
    "state": "dead",
@@ -3728,9 +3632,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.view-restaurant.co.uk/uploads/1/1/9/4/11949146/dinner_menu_current__04-26.pdf": {
    "state": "dead",
@@ -3740,9 +3644,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.view-restaurant.co.uk/uploads/1/1/9/4/11949146/lunch_menu_current_04-26.pdf": {
    "state": "dead",
@@ -3752,9 +3656,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.view-restaurant.co.uk/uploads/1/1/9/4/11949146/vegetarian_vegan_06-25.pdf": {
    "state": "dead",
@@ -3764,9 +3668,9 @@
     "tayside/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.visitllandeilo.co.uk/christmas-wreath-making-workshops/": {
    "state": "dead",
@@ -3777,9 +3681,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitllandeilo.co.uk/curry-and-quiz-night/": {
    "state": "dead",
@@ -3789,9 +3693,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.visitllandeilo.co.uk/festival-senses-25/": {
    "state": "dead",
@@ -3801,9 +3705,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.visitllandeilo.co.uk/firework-display/": {
    "state": "dead",
@@ -3813,9 +3717,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.visitllandeilo.co.uk/llandeilo-swing-bridge/": {
    "state": "dead",
@@ -3825,9 +3729,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.visitplymouth.co.uk/whats-on/plymouth-philharmonic-choir-the-lodestone-of-love-p4028393": {
    "state": "dead",
@@ -3838,9 +3742,9 @@
     "plymouth/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.visitthanet.co.uk/attractions/foliage-147529": {
    "state": "dead",
@@ -3850,9 +3754,9 @@
     "east-kent/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.visitthanet.co.uk/events/birchington-christmas-2026-168250/": {
    "state": "dead",
@@ -3862,9 +3766,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/christmas-crafting-with-ann-lloyd-169174/": {
    "state": "dead",
@@ -3874,9 +3778,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/christmas-fair-at-yoakley-house/": {
    "state": "dead",
@@ -3886,9 +3790,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/christmas-wreath-workshop-albion-rooms-169263/": {
    "state": "dead",
@@ -3898,9 +3802,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/festive-market-at-ramsgate-tunnels-168302/": {
    "state": "dead",
@@ -3911,9 +3815,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.visitthanet.co.uk/events/festive-wreath-workshop-28-nov-2026-168240/": {
    "state": "dead",
@@ -3923,9 +3827,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/festive-wreath-workshop-december-167116/": {
    "state": "dead",
@@ -3935,9 +3839,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/home-education-day-at-powell-cotton-museum-festive-craft-261126-156609/": {
    "state": "dead",
@@ -3947,9 +3851,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/independent-broadstairs-festive-night-out-169001/": {
    "state": "dead",
@@ -3959,9 +3863,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/kent-whisky-explorers-present-splendid-scotch-168141/": {
    "state": "dead",
@@ -3971,9 +3875,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/margate-zine-fair-nov-2026-164321/": {
    "state": "dead",
@@ -3983,9 +3887,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/metal-embossing-christmas-decorations-workshop-169105/": {
    "state": "dead",
@@ -3995,9 +3899,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/national-tree-week-walk-at-mocketts-wood-168844/": {
    "state": "dead",
@@ -4008,9 +3912,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.visitthanet.co.uk/events/ramsgates-attics-168075/": {
    "state": "dead",
@@ -4020,9 +3924,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/saturday-kids-clay-club-28-nov/": {
    "state": "dead",
@@ -4032,9 +3936,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/semi-edible-nov-2026-169474/": {
    "state": "dead",
@@ -4044,9 +3948,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.visitthanet.co.uk/events/signals-from-the-cosmos-agency-167829/": {
    "state": "dead",
@@ -4056,9 +3960,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.visitthanet.co.uk/events/signals-from-the-cosmos-identity-167813/": {
    "state": "dead",
@@ -4068,9 +3972,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.visitthanet.co.uk/events/somatic-yoga-with-holly-sutcliffe-nov-2026/": {
    "state": "dead",
@@ -4080,9 +3984,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/st-laurence-quiz-night-nov-2026-169521/": {
    "state": "dead",
@@ -4093,9 +3997,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.visitthanet.co.uk/events/st-saviours-parish-church-christmas-fayre/": {
    "state": "dead",
@@ -4106,9 +4010,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.visitthanet.co.uk/events/sunken-garden-christmas-wreath-making-169402/": {
    "state": "dead",
@@ -4118,9 +4022,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/thanet-light-orchestra-present-an-evening-of-seasonal-cheer-168930/": {
    "state": "dead",
@@ -4130,9 +4034,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/the-festive-teenage-market-2026-168142/": {
    "state": "dead",
@@ -4143,9 +4047,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.visitthanet.co.uk/events/the-meadow-market-nov-162707/": {
    "state": "dead",
@@ -4155,9 +4059,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/ultimate-cheese-party-pop-bottomless-brunch-168179/": {
    "state": "dead",
@@ -4167,9 +4071,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.visitthanet.co.uk/events/workshop-decorate-a-christmas-bauble-26-nov-169385/": {
    "state": "dead",
@@ -4179,9 +4083,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/events/wreath-making-at-the-old-curiosity-shop-168275/": {
    "state": "dead",
@@ -4191,9 +4095,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.visitthanet.co.uk/heritageopendays": {
    "state": "dead",
@@ -4203,9 +4107,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.visitwales.com/event/fair-sale-or-market/dinefwr-christmas-fair-2026-591371": {
    "state": "dead",
@@ -4215,9 +4119,9 @@
     "ammanford/whats-on"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.visitwales.com/event/fireworks/parc-y-scarlets-fireworks-night-2026-621911": {
    "state": "dead",
@@ -4227,9 +4131,9 @@
     "ammanford/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.watfordcolosseum.co.uk/events/irina-rimes": {
    "state": "dead",
@@ -4240,9 +4144,9 @@
     "west-herts/whats-on-big"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.watfordcolosseum.co.uk/events/sky-full-of-stars": {
    "state": "dead",
@@ -4253,9 +4157,9 @@
     "west-herts/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   },
   "https://www.westgatehall.org/event/westgate-hall-market-3/2026-11-21/": {
    "state": "dead",
@@ -4266,9 +4170,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.westgatehall.org/event/westgate-hall-market-3/2026-12-19/": {
    "state": "dead",
@@ -4279,9 +4183,9 @@
     "east-kent/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.whitstablecastle.co.uk/whats-on": {
    "state": "dead",
@@ -4291,9 +4195,9 @@
     "east-kent/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.wormitboatingclub.co.uk/": {
    "state": "dead",
@@ -4303,9 +4207,9 @@
     "tayside/whats-on"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.wwt.org.uk/wetland-centres/llanelli/whats-on/events/christmas-fair-2026": {
    "state": "dead",
@@ -4317,9 +4221,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.wwt.org.uk/wetland-centres/llanelli/whats-on/events/super-natural-october-half-term-2026": {
    "state": "dead",
@@ -4329,9 +4233,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.wwt.org.uk/wetland-centres/llanelli/whats-on/events/walk-with-a-warden-november-2026": {
    "state": "dead",
@@ -4341,9 +4245,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-22",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-22",
-   "dead_runs": 4
+   "dead_runs": 5
   },
   "https://www.wwt.org.uk/wetland-centres/llanelli/whats-on/events/wildlife-photography-workshop-with-paul-way-december-2026": {
    "state": "dead",
@@ -4354,9 +4258,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.wwt.org.uk/wetland-centres/llanelli/whats-on/events/wildlife-photography-workshop-with-paul-way-november-2026": {
    "state": "dead",
@@ -4366,9 +4270,9 @@
     "ammanford/community-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://www.zaruuk.com/hemel-hempstead": {
    "state": "dead",
@@ -4378,9 +4282,9 @@
     "west-herts/menu-watch"
    ],
    "first_seen": "2026-11-17",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-17",
-   "dead_runs": 6
+   "dead_runs": 7
   },
   "https://ymlaenllanelli.com/events/llanelli-christmas-festival-2026/": {
    "state": "dead",
@@ -4392,9 +4296,9 @@
     "ammanford/whats-on-big"
    ],
    "first_seen": "2026-11-29",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-20",
    "first_dead": "2026-11-29",
-   "dead_runs": 3
+   "dead_runs": 4
   }
  }
 }
