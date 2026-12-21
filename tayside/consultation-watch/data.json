@@ -859,7 +859,7 @@
    "sector": "central",
    "status": "open",
    "deadline": "2027-01-18",
-   "time": "closing time not checked; confirm on the consultation page",
+   "time": "consultation page checked 21 December 2026: closes 18 January 2027; no closing time stated",
    "topics": [
     "services"
    ],
@@ -989,7 +989,7 @@
    "sector": "local",
    "status": "open",
    "deadline": "2027-01-24",
-   "time": "opens at 5pm on Monday 14 December 2026 and closes on Sunday 24 January 2027 (Angus Council report 345/26 and The Scotsman, 14 December 2026); closing time not stated. One Angus Council social media post gave 11 January 2027; the council report and its other posts say 24 January",
+   "time": "opened at 5pm on Monday 14 December 2026; the Engage Angus phase two page says it closes at midnight on Sunday 24 January 2027 (checked 21 December 2026). Drop-in sessions at the Carnoustie Golf Hotel on Monday 11 January 2027, 12 noon to 2pm and 5.30pm to 7pm. Councillors will decide in a report due no later than 11 March 2027",
    "topics": [
     "services"
    ],
@@ -1627,7 +1627,7 @@
    "sector": "central",
    "status": "open",
    "deadline": "2027-01-21",
-   "time": "closing time not stated on the consultation page (checked 2 November 2026)",
+   "time": "consultation page checked 21 December 2026: closes 21 January 2027; no closing time stated",
    "topics": [
     "services"
    ],
@@ -1783,18 +1783,18 @@
    "title": "Dundee City Council budget consultation 2027/28",
    "body": "Dundee City Council",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-12-18",
    "closes": "12:00",
-   "time": "the council says the survey closes at midday on Friday 18 December 2026 (news release of 11 December 2026)",
+   "time": "closed at midday on Friday 18 December 2026 (council news release of 11 December 2026); councillors will set the budget in early 2027",
    "topics": [
     "services"
    ],
    "plain": "Dundee City Council faces a gap of at least £12.7 million next year and wants your views on specific savings options put forward by officers, and on the level of Council Tax for 2027/28.",
    "detail": "Launched 17 November 2026. The council said on 11 December 2026 that nearly 2,000 people had responded so far and that the funding gap for next year is at least £12.7 million. The council says each 1% on Council Tax raises just over £700,000 a year, so closing the whole gap with Council Tax alone would mean a rise of about 16.1%. It is also looking at reducing, changing or stopping some services and raising fees and charges. News reports of the officers' options (BBC, STV and The National, 10 to 19 November 2026) include less frequent bin collections, cuts to Christmas lights and the City Square tree, closing all 20 council-run public toilets from April 2027 (£81,000 a year, including Castle Green, the Esplanade and the Windmill car park in Broughty Ferry), ending council funding for the RNLI lifeguard service at Broughty Ferry beach (£32,000 a year), reviewing grounds maintenance and reducing grants to third-party organisations. No decisions have been taken; councillors will set the budget in early 2027. The council especially wants to hear from people with protected characteristics, such as older and disabled people. News reports (STV, 30 November 2026) list seven organisations whose council funding could be cut or reduced, including Boomerang Community Centre, Dundee International Women’s Centre, Lead Scotland, Discovery Credit Union and Creative Dundee. The Courier (6 December 2026) reports Broughty Ferry businesses warning about the proposed cuts.",
-   "how": "Complete the online survey (you can answer as many or as few options as you like) before midday on 18 December. Paper forms are in libraries and community centres, and libraries offer free internet access with help from staff. Council staff can help at drop-in sessions including Broughty Ferry Library on Monday 14 December (10am to noon), Ardler Complex (14 December, 4pm to 6pm), Fleming Gardens, Charleston Community Centre and Blackness Library (15 December) and Menzieshill Community Hub (17 December, 5pm to 7pm).",
+   "how": "This consultation has closed. Councillors will set the 2027/28 budget and Council Tax in early 2027; watch the council news page for the results and the budget meeting papers.",
    "url": "https://bit.ly/BudgetConsultation27-28",
-   "urlLabel": "Have your say",
+   "urlLabel": "Read the consultation page",
    "src": "https://www.dundeecity.gov.uk/news/article?article_ref=5181",
    "a": {
     "people": [
@@ -1896,13 +1896,13 @@
    "sector": "local",
    "status": "open",
    "deadline": "2026-12-23",
-   "time": "open 2 November to 23 December 2026; closing time not stated (checked 14 December 2026)",
+   "time": "open 2 November to 23 December 2026 (council consultations page, checked 21 December 2026); closing time not stated",
    "topics": [
     "homes"
    ],
    "plain": "Dundee City Council tenants, including in Broughty Ferry, are asked to choose next year's rent rise from three options: 7%, 8% or 9%. The council also asks about the sheltered housing service charge and other housing charges.",
    "detail": "The council's news release of 22 October 2026 says the three options would mean average increases of between £6.89 and £8.85 a week. It says a 7% rise would keep existing service levels, while 8% or 9% would let the council borrow more to improve energy efficiency and modernise kitchens and bathrooms. The consultation runs for about two months, from 2 November to 23 December 2026, and a report is due to councillors in January 2027. Staff at the budget consultation drop-in sessions in December, including at Broughty Ferry Library on 14 December (10am to noon) and at Ardler, Fleming Gardens, Charleston, Blackness and Menzieshill up to 17 December, can also help with this survey. The consultation page does not set out the sheltered service charge proposal; read the council's rent consultation information before you respond.",
-   "how": "Complete the online survey linked from the council's consultation page, or get help at one of the council's budget consultation drop-in sessions between 2 and 17 December 2026.",
+   "how": "Complete the online survey linked from the council consultation page by 23 December 2026.",
    "url": "https://www.surveymonkey.com/r/MC-RENTC-2026",
    "urlLabel": "Have your say",
    "src": "https://www.dundeecity.gov.uk/consultations-and-surveys/rent-%26-sheltered-service-charge-consultation-20272028",
@@ -1944,17 +1944,17 @@
    "title": "Angus school term and holiday dates 2028-29 to 2030-31",
    "body": "Angus Council (Family, Education and Justice Committee)",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-12-14",
-   "time": "open 23 November to 14 December 2026, so today is the last day (Engage Angus checked 14 December 2026); closing time not stated",
+   "time": "closed on 14 December 2026 (Engage Angus); feedback is due at the Family, Education and Justice Committee on 16 February 2027",
    "topics": [
     "schools"
    ],
    "plain": "Angus Council is asking parents, carers, school staff and young people, including in Carnoustie and Monifieth, for views on proposed school term and holiday dates for the three school years from August 2028 to summer 2031.",
    "detail": "The Family, Education and Justice Committee approved the consultation. The proposed dates are in Committee Report 292/26 and its Appendix 1, linked from the Engage Angus page. Feedback will go to the Family, Education and Justice Committee on 16 February 2027. The page does not say what changes, if any, the proposed dates make to the current pattern of holidays.",
-   "how": "Read the proposed dates and complete the survey on Engage Angus by 14 December 2026.",
+   "how": "This consultation has closed. Feedback goes to the Family, Education and Justice Committee on 16 February 2027.",
    "url": "https://engage.angus.gov.uk/school-term-and-holiday-dates",
-   "urlLabel": "Have your say",
+   "urlLabel": "Read the consultation page",
    "src": "https://engage.angus.gov.uk/school-term-and-holiday-dates",
    "a": {
     "people": [
@@ -1992,13 +1992,13 @@
    "sector": "local",
    "status": "open",
    "deadline": "2026-12-21",
-   "time": "Engage Angus says the consultation closes on 21 December 2026; closing time and opening date not stated",
+   "time": "Engage Angus says it runs from 30 November to 21 December 2026, so today is the last day (checked 21 December 2026); closing time not stated",
    "topics": [
     "services"
    ],
    "plain": "Angus Council, which faces significant financial pressures, wants residents, including in Carnoustie and Monifieth, to fill in a short survey to help it make difficult decisions about how it uses its money in future years.",
    "detail": "Phase 1 drew 120 survey submissions and 133 detailed comments. Its key themes were maintaining roads, pavements and infrastructure; improving public transport and rural connectivity; keeping communities clean, safe and well maintained; supporting vulnerable residents and carers; protecting community facilities; value for money; and sharing resources fairly across Angus. The council says the strongest message was to focus on the services that have the greatest impact on everyday life. The Engage Angus page does not list the specific options in the phase 2 survey, and I did not open the survey itself. The Courier (26 November 2026) reports a forecast Angus funding gap of about £36 million.",
-   "how": "Fill in the short survey on Engage Angus. Paper copies are available in local libraries.",
+   "how": "Fill in the short survey on Engage Angus today, 21 December 2026. Paper copies are available in local libraries, and the information is available in other formats on request.",
    "url": "https://engage.angus.gov.uk/angus-council-budget-consultation-2027-28-phase-2",
    "urlLabel": "Have your say",
    "src": "https://engage.angus.gov.uk/angus-council-budget-consultation-2027-28-phase-2",
@@ -2044,17 +2044,17 @@
    "title": "Dundee FC Camperdown stadium: fresh consultation on revised plans",
    "body": "Dundee City Council (planning application 24/00096/PPPM by Dark Blue Property Holdings)",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-12-20",
-   "time": "the council's planning portal (checked 14 December 2026) shows the consultation date as Sunday 20 December 2026, matching The Courier; no closing time is stated",
+   "time": "the consultation date on the planning portal was Sunday 20 December 2026, so that comment period has ended; the application was still undecided when checked on 21 December 2026",
    "topics": [
     "travel"
    ],
    "plain": "You can comment on revised plans for a new Dundee FC stadium at Camperdown, with a crematorium, hotel and housing, and a new left-in only junction from the Kingsway. A fresh consultation is needed because the developer submitted revised information.",
    "detail": "The planning-in-principle application was lodged in February 2024 and has not yet been decided. The revised masterplan removes the training facilities, pavilion and car parking within Camperdown, removes the standalone restaurant, reduces the crematorium and internal car parking, and changes coach parking. All vehicles leaving the stadium, crematorium and hotel would use Dayton Drive onto Coupar Angus Road. Transport Scotland told The Courier (2 December 2026) that significant matters remain to be determined and it has not yet given its formal response. Earlier comments closed on 24 March 2024. This is a planning application consultation, which this page does not usually list; it is shown because the earlier footer said it would be added once dated.",
-   "how": "Search for application 24/00096/PPPM on Dundee City Council's planning portal and comment there. Comments on planning applications are published.",
+   "how": "The fresh comment period has ended. You can still follow application 24/00096/PPPM on the council planning portal; comments on planning applications are published.",
    "url": "https://idoxwam.dundeecity.gov.uk/idoxpa-web/applicationDetails.do?activeTab=summary&keyVal=S8JGAEGCIAL00",
-   "urlLabel": "Comment on the application",
+   "urlLabel": "Follow the application",
    "src": "https://www.thecourier.co.uk/fp/sport/football/dundee-fc/5627684/transport-chiefs-dundee-fc-stadium-plan-new-consultation/",
    "a": {
     "people": [
@@ -2105,14 +2105,13 @@
    "body": "Angus Integration Joint Board (Angus Health and Social Care Partnership)",
    "sector": "health",
    "status": "open",
-   "deadline": "2099-12-31",
-   "nodate": 1,
-   "time": "open when checked on 14 December 2026; Engage Angus gives no opening or closing date, so check the page before you rely on it",
+   "deadline": "2027-01-27",
+   "time": "Engage Angus now gives a close date of 27 January 2027 (checked 21 December 2026); closing time not stated",
    "topics": [
     "health"
    ],
    "plain": "The board that plans health and social care in Angus, including Carnoustie and Monifieth, wants to know which priorities and principles should guide how it spends a limited budget in 2027/28 and beyond.",
-   "detail": "The Angus Integration Joint Board says demand is growing, people are living longer with more complex needs and the cost of care is rising, while resources are limited. It says it may not be able to keep providing every service in exactly the same way, and that some savings may mean difficult choices about where resources go. The survey asks how important each broad priority is to you and which should come first where choices have to be made. It builds on the Strategic Framework 2026 to 2036 (independence, care closer to home, wellbeing, reducing inequalities and prevention). Duties set in law, such as assessing needs, protecting adults at risk, supporting unpaid carers and supporting people with significant care needs, must continue. Responses are anonymous and will inform, not decide, the board's choices. When checked, the page still showed the funding gap as '£X million', a placeholder, so no figure is published.",
+   "detail": "The Angus Integration Joint Board says demand is growing, people are living longer with more complex needs and the cost of care is rising, while resources are limited. It says it may not be able to keep providing every service in exactly the same way, and that some savings may mean difficult choices about where resources go. The survey asks how important each broad priority is to you and which should come first where choices have to be made. It builds on the Strategic Framework 2026 to 2036 (independence, care closer to home, wellbeing, reducing inequalities and prevention). Duties set in law, such as assessing needs, protecting adults at risk, supporting unpaid carers and supporting people with significant care needs, must continue. Responses are anonymous and will inform, not decide, the board's choices. The page now says the board is forecasting a significant funding gap for 2027/28 but gives no figure.",
    "how": "Complete the anonymous survey on Engage Angus. For another format, email Tay.angushscp@nhs.scot or phone 01307 492560 (office hours).",
    "url": "https://engage.angus.gov.uk/angus-ijb-budget-consultation",
    "urlLabel": "Have your say",
@@ -2157,6 +2156,66 @@
      ]
     ]
    }
+  },
+  {
+   "id": "sg-env-body",
+   "title": "A new combined environmental body to replace NatureScot, SEPA and Zero Waste Scotland",
+   "body": "Scottish Government",
+   "sector": "central",
+   "status": "open",
+   "deadline": "2027-03-19",
+   "time": "opened 17 December 2026 and closes 19 March 2027 (consultation hub, checked 21 December 2026); closing time not stated",
+   "topics": [
+    "services"
+   ],
+   "plain": "The Scottish Government wants views on bringing NatureScot, the Scottish Environment Protection Agency (SEPA) and Zero Waste Scotland together into one new environmental organisation. These bodies look after nature, river and coastal pollution, flood warnings and recycling across Scotland, including the Tay estuary, Dundee and Angus.",
+   "detail": "The proposal is part of the Scottish Government's public service reform programme and was announced in the Programme for Government on 1 September 2026. The consultation says the new body would have three missions: protect, restore and enhance nature across land, freshwater, coasts and seas; build resilience to flooding, wildfire, drought and other climate risks; and drive a sustainable, circular, low-carbon economy. The government says the aim is more scale and expertise and easier access to advice for communities, businesses and land managers. The consultation page does not set out detailed changes to regulation or local offices; a draft partial business and regulatory impact assessment is published alongside it. NatureScot says its work continues while the proposals are developed. I have not found anything specific to Dundee or Angus in it.",
+   "how": "Read the consultation paper and respond online through the Scottish Government consultation hub by 19 March 2027. Questions can go to psrenvironment@gov.scot.",
+   "url": "https://consult.gov.scot/environment-forestry/psrenvironment/",
+   "urlLabel": "Have your say",
+   "src": "https://www.gov.scot/publications/consultation-proposed-creation-new-consolidated-environmental-organisation",
+   "a": {
+    "people": [
+     [
+      "Communities, businesses and land managers who need environmental advice",
+      1
+     ]
+    ],
+    "groups": [
+     [
+      "NatureScot, SEPA and Zero Waste Scotland staff",
+      0
+     ],
+     [
+      "Environmental groups and NGOs",
+      0
+     ],
+     [
+      "Businesses regulated by SEPA",
+      0
+     ]
+    ],
+    "wildlife": [
+     [
+      "Nature across land, freshwater, coasts and seas",
+      1
+     ],
+     [
+      "Habitats and wildlife in the Tay estuary and Angus coast",
+      0
+     ]
+    ],
+    "systems": [
+     [
+      "Environmental regulation and flood resilience",
+      1
+     ],
+     [
+      "Recycling and the circular economy",
+      1
+     ]
+    ]
+   }
   }
  ],
  "watch": [
@@ -2193,6 +2252,6 @@
    "https://www.nhstayside.scot.nhs.uk/YourHealthBoard/TheBoardanditsCommittees/TaysideNHSBoard/index.htm"
   ]
  ],
- "collected": "14 December 2026",
- "generated_at": "2026-12-14T09:25:21Z"
+ "collected": "21 December 2026",
+ "generated_at": "2026-12-21T09:26:28Z"
 }
