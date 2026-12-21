@@ -18,6 +18,11 @@ assert.deepEqual(names("2026-12-05T08:05:00Z"), ["sky-data.yml"]);
 assert.deepEqual(names("2026-12-05T09:05:00Z"), []);
 assert.deepEqual(names("2026-12-04T15:05:00Z"), []);
 assert.deepEqual(names("2026-07-01T11:05:00Z"), ["sky-data.yml"]); // 12:05 BST
+// Weather trial at :55 London time, 08:55 to 18:55.
+assert.deepEqual(names("2026-12-04T08:55:00Z"), ["weather-trial.yml"]);
+assert.deepEqual(names("2026-12-04T18:55:00Z"), ["weather-trial.yml"]);
+assert.deepEqual(names("2026-12-04T19:55:00Z"), []);
+assert.deepEqual(names("2026-07-01T07:55:00Z"), ["weather-trial.yml"]); // 08:55 BST
 // A tick that arrives a few seconds late still counts.
 assert.deepEqual(names("2026-12-04T10:00:07Z"), ["iss.yml"]);
 assert.deepEqual(names("2026-12-04T09:59:56Z"), ["iss.yml"]);

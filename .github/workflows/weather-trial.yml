@@ -1,0 +1,46 @@
+# TRIAL: builds the eight hourly weather pages with scripts only (no AI) and publishes nothing.
+# It runs beside the hourly Claude tasks so the results can be compared before anything is switched.
+# Started by the Cloudflare timer (tools/timer/), like the other jobs here: no schedule: of its own.
+# Data: the public snapshot repo Baskers1/dashboards-data, pushed by the iMac.
+name: Weather pages (trial, publishes nothing)
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: weather-trial
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Get the data snapshot
+        run: git clone -q --depth 1 https://github.com/Baskers1/dashboards-data "$RUNNER_TEMP/snapshot"
+      - name: Self-tests for the weather template
+        run: |
+          cd "$RUNNER_TEMP/snapshot/src/weather-template"
+          python3 "$GITHUB_WORKSPACE/tools/log_guard.py" -- python3 test_build.py
+          python3 "$GITHUB_WORKSPACE/tools/log_guard.py" -- python3 test_refresh_data.py
+      - name: Build every area
+        run: |
+          failed=0
+          echo "| Area | Result |" >> "$GITHUB_STEP_SUMMARY"; echo "|---|---|" >> "$GITHUB_STEP_SUMMARY"
+          for area in east-kent west-herts tayside ammanford plymouth neath-port-talbot leeds harrogate; do
+            code=0
+            python3 -I tools/log_guard.py -- tools/weather_build.sh "$area" "$RUNNER_TEMP/snapshot" "$area/weather" "$RUNNER_TEMP/built/$area" || code=$?
+            case $code in
+              0) echo "| $area | built |" >> "$GITHUB_STEP_SUMMARY" ;;
+              4) echo "::warning::$area not built: its data is too old"
+                 echo "| $area | not built (data too old) |" >> "$GITHUB_STEP_SUMMARY"; rm -rf "$RUNNER_TEMP/built/$area" ;;
+              *) echo "::error::$area failed with code $code"; echo "| $area | FAILED ($code) |" >> "$GITHUB_STEP_SUMMARY"; failed=1; rm -rf "$RUNNER_TEMP/built/$area" ;;
+            esac
+          done
+          exit $failed
+      - name: Open every built page in a browser
+        if: always()
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv" && "$RUNNER_TEMP/venv/bin/pip" install --quiet playwright==1.56.0
+          "$RUNNER_TEMP/venv/bin/playwright" install --with-deps chromium-headless-shell > /dev/null
+          "$RUNNER_TEMP/venv/bin/python" tools/weather_check.py "$RUNNER_TEMP/built"
