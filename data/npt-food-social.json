@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,7 +27,7 @@
  },
  "posts_fetched": {
   "oldest": "2026-12-04",
-  "newest": "2026-12-20"
+  "newest": "2026-12-21"
  },
  "counts": {
   "api_responses": 740,
@@ -35,7 +35,7 @@
   "comments_read": 676,
   "food_and_drink_posts": 1826,
   "listing_rows": 245,
-  "listing_rows_forward": 30,
+  "listing_rows_forward": 27,
   "recurring_fixtures": 8,
   "venues_ranked": 73,
   "closed_venues": 2,
@@ -43,57 +43,6 @@
   "facebook_pages": 109
  },
  "listings": [
-  {
-   "date": "2026-12-20",
-   "venue": "The Dillwyn Arms",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "6pm",
-   "price": "£5",
-   "detail": "🎄 What’s occurring at The Dillwyn Arms this Christmas? We’ve got a cracking festive line-up for you! 🎁 20th Dec - Our Big Christmas Raffle at 6pm 🎅🏽22nd Dec – Get your festive knits out for our Christmas Jumper Party, wi",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/thedillwynarms/posts/pfbid02u32yrpYiZJAJvJrs8mMwaC8Guk8UWo64BUJrxnYZkvwmvUEqZUaAfuvfThDEwscyl",
-   "posted": "2026-12-09",
-   "date_inferred": false,
-   "date_text": "20th Dec",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-20",
-   "venue": "The Dillwyn Arms",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "6PM",
-   "price": "£2",
-   "detail": "🎄🎅🏽THE DILLWYN ARMS CHRISTMAS RAFFLE! 🎅🏽🎄 🚨 DRAWN ON SUNDAY 20TH DECEMBER AT 6PM! 🚨 Our Christmas raffle is back with 24 fantastic prizes up for grabs! 🎁 📺 40” Smart TV 🍟 Air Fryer 🏇 Chepstow Races Tickets ⚽ Swans Match ",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/thedillwynarms/posts/pfbid0ieXLPvaGB79ThWEswzJmidzzH6WyFHkinSqmb36BEWfSvJNrZyDrQ95V83LNhtpgl",
-   "posted": "2026-12-05",
-   "date_inferred": false,
-   "date_text": "20TH DECEMBER",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-20",
-   "venue": "The Rock & Fountain Skewen",
-   "towns": [
-    "Skewen"
-   ],
-   "time": "1pm",
-   "price": "£5",
-   "detail": "THIS WEEK AT THE ROCK & FOUNTAIN 💚 We've got another busy week ahead! Get your diaries out. 🎄 🎤 LIVE ENTERTAINMENT - Friday 18th December – Alexandra Vocalist - Saturday 19th December – Shawsax 🎅 SANTA IS COMING! A littl",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02DijAu7gWCT8N1eHvQzrAaPhAeGTiHTazogmWeUKRR93Pgkf7peFJPEK8K8vJA82Zl&id=61596195569034",
-   "posted": "2026-12-14",
-   "date_inferred": false,
-   "date_text": "20th December",
-   "recurring": false,
-   "needs_check": false
-  },
   {
    "date": "2026-12-21",
    "venue": "Rosa’s Bakery",
@@ -1077,7 +1026,7 @@
    ]
   },
   {
-   "venue": "Grand Sultan",
+   "venue": "The Grand Sultan",
    "total_mentions": 12,
    "independent_mentions": 4,
    "platforms": [
@@ -1087,7 +1036,7 @@
    ]
   },
   {
-   "venue": "The Grand Sultan",
+   "venue": "Grand Sultan",
    "total_mentions": 12,
    "independent_mentions": 4,
    "platforms": [
@@ -1323,7 +1272,7 @@
    ]
   },
   {
-   "venue": "The Bryncoch Inn",
+   "venue": "Bryncoch Inn",
    "total_mentions": 5,
    "independent_mentions": 3,
    "platforms": [
@@ -1332,7 +1281,7 @@
    ]
   },
   {
-   "venue": "Bryncoch Inn",
+   "venue": "The Bryncoch Inn",
    "total_mentions": 5,
    "independent_mentions": 3,
    "platforms": [
