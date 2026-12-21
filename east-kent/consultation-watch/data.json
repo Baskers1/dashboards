@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T08:29:27Z",
+ "generated_at": "2026-12-21T08:28:16Z",
  "items": [
   {
    "id": "local-plan",
@@ -296,7 +296,7 @@
   },
   {
    "id": "hhrs-strategy",
-   "title": "Housing, Homelessness and Rough Sleeper Strategy (draft)",
+   "title": "Housing, Homelessness and Rough Sleeper Strategy: backed by Cabinet",
    "body": "Thanet District Council",
    "sector": "local",
    "status": "closed",
@@ -307,11 +307,11 @@
     "homes",
     "services"
    ],
-   "plain": "Closed. Was the council's plan for tackling housing costs, homelessness and rough sleeping, and for making sure homes are safe, whoever owns or rents them.",
-   "detail": "Follows a review between September 2025 and March 2026. Public consultation ran 11 September to 25 October 2026 and has now closed. Feedback goes to officers, then Cabinet and Full Council for adoption later in 2026; the final strategy, with the public consultation results as an annex, is on the agenda for Cabinet on Thursday 17 December 2026 (item 26/067, read 14 December 2026). The council says it covers affordability, an ageing population, preventing homelessness and safe, sustainable homes across all tenancy types.",
-   "how": "The consultation has closed. The final strategy and the consultation results are in the papers for Cabinet on 17 December 2026.",
-   "url": "https://democracy.thanet.gov.uk/ieListDocuments.aspx?CId=151&MId=7106",
-   "urlLabel": "See the Cabinet papers",
+   "plain": "Closed. The council's plan for tackling housing costs, homelessness and rough sleeping. Cabinet backed the final version on 17 December 2026; Full Council makes the final decision in February 2027.",
+   "detail": "Follows a review between September 2025 and March 2026. Public consultation ran 11 September to 25 October 2026 and has now closed. Feedback goes to officers, then Cabinet and Full Council for adoption later in 2026; the final strategy, with the public consultation results as an annex, is on the agenda for Cabinet on Thursday 17 December 2026 (item 26/067, read 14 December 2026). The council says it covers affordability, an ageing population, preventing homelessness and safe, sustainable homes across all tenancy types. Cabinet decision 26/067 (17 December 2026): recommendations approved, subject to call-in (call-in deadline 4 January 2027; effective 5 January 2027 if not called in). The decision record says the post-consultation strategy goes to Full Council on 12 February 2027 (the council's meetings calendar lists Full Council on 11 February 2027) and that officers amended some sections in response to consultation feedback. Cabinet was also asked to approve publication of the Action Plan.",
+   "how": "The consultation has closed. Read the Cabinet decision; the strategy goes to Full Council in February 2027.",
+   "url": "https://democracy.thanet.gov.uk/ieDecisionDetails.aspx?ID=5656",
+   "urlLabel": "Read the Cabinet decision",
    "src": "https://www.thanet.gov.uk/info-pages/consultations/",
    "a": {
     "people": [
@@ -577,16 +577,16 @@
    "title": "Canterbury parish and town council review (Herne Bay, Whitstable), stage two",
    "body": "Canterbury City Council (neighbouring council)",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-12-17",
    "closes": "09:00",
-   "time": "9am",
+   "time": "closed 9am, Thursday 17 December 2026",
    "topics": [
     "services"
    ],
-   "plain": "Proposals on whether Herne Bay, Whitstable and nearby areas should get their own town or parish councils. Not Thanet, but it shows how local representation could look if councils merge. A linked consultation on delaying parish elections from May 2027 to May 2028 closes 9am on 19 November 2026.",
-   "detail": "Stage one ran 7 May to 5 July 2026. Stage two ran from 24 September. Canterbury says ministers have paused the merger of councils and that it could restart. Public meetings, 6pm to 7.30pm: 14 October (online, via Teams), 11 November (Whitstable School), 12 November (Herne Bay Baptist Church).",
-   "how": "Complete the stage two survey (paper copies on request: 01227 862000). Parish election timing has its own survey.",
+   "plain": "Closed. Proposals on whether Herne Bay, Whitstable and nearby areas should get their own town or parish councils. Not Thanet, but it shows how local representation could look if councils merge. A linked consultation on delaying parish elections from May 2027 to May 2028 closes 9am on 19 November 2026.",
+   "detail": "Stage one ran 7 May to 5 July 2026. Stage two ran from 24 September. Canterbury says ministers have paused the merger of councils and that it could restart. Public meetings, 6pm to 7.30pm: 14 October (online, via Teams), 11 November (Whitstable School), 12 November (Herne Bay Baptist Church). The stage two consultation closed at 9am on 17 December 2026. No outcome had been published by 21 December 2026 (Canterbury's news site could not be read automatically this cycle).",
+   "how": "The consultation has closed. Watch Canterbury City Council's consultation pages for the results.",
    "url": "https://news.canterbury.gov.uk/consultations/community-governance-review-stage-two-have-your-say-on-local-representation/",
    "urlLabel": "Have your say",
    "src": "https://news.canterbury.gov.uk/consultations/parish-election-timing/",
@@ -1162,7 +1162,7 @@
     "nature"
    ],
    "plain": "The council's first plan to protect and restore local wildlife. Cabinet approved amendments and formally adopted the final strategy on 17 September 2026.",
-   "detail": "Consultation closed 26 June 2026. Themes are Renewed Woodlands, Dynamic Marinescapes, Robust Wetlands, Biodiverse Agriculture and Urban Connection. The strategy commits the council to integrating it into the Local Plan and planning guidance, resourcing delivery, and partnering with Kent Wildlife Trust, Natural England, farmers, community groups and schools. The council's own project page shows it has moved into an implementation phase from 14 September 2026. Checked again on 14 October 2026: the Your Voice Thanet project page for the strategy now shows little beyond a title, and no page text found this cycle uses the word 'adopted'. The primary record remains Cabinet decision 26/051 (17 September 2026, published via the council's own open-data decision log): its formal resolution is 'to approve the Strategy document and its overarching vision and objectives', effective 22 September 2026; the word 'adopting' appears once, in the officer report's purpose section, not in the resolution itself. 'Approved by Cabinet' is the precise primary-source description; this item's 'adopted' title reflects the practical effect of that approval.",
+   "detail": "Consultation closed 26 June 2026. Themes are Renewed Woodlands, Dynamic Marinescapes, Robust Wetlands, Biodiverse Agriculture and Urban Connection. The strategy commits the council to integrating it into the Local Plan and planning guidance, resourcing delivery, and partnering with Kent Wildlife Trust, Natural England, farmers, community groups and schools. The council's own project page shows it has moved into an implementation phase from 14 September 2026. Checked again on 14 October 2026: the Your Voice Thanet project page for the strategy now shows little beyond a title, and no page text found this cycle uses the word 'adopted'. The primary record remains Cabinet decision 26/051 (17 September 2026, published via the council's own open-data decision log): its formal resolution is 'to approve the Strategy document and its overarching vision and objectives', effective 22 September 2026; the word 'adopting' appears once, in the officer report's purpose section, not in the resolution itself. 'Approved by Cabinet' is the precise primary-source description; this item's 'adopted' title reflects the practical effect of that approval. Related decision, 17 December 2026: Cabinet approved a local Biodiversity Net Gain Habitat Bank on six council-owned sites (Tivoli Park, Palm Bay, Palm Bay Recreation Ground, North Foreland, Foreness Land East and Sunken Gardens), with 30-year habitat management plans and sales of biodiversity units to developers (decision 26/086, subject to call-in; effective 5 January 2027). This was a Cabinet decision, not a public consultation.",
    "how": "The consultation has closed and the strategy has been adopted. Watch the council's project page for implementation updates.",
    "url": "https://yourvoice.thanet.gov.uk/en-GB/projects/thanet-biodiversity-strategy",
    "urlLabel": "See the project page",
@@ -1329,7 +1329,7 @@
     "services"
    ],
    "plain": "Closed. Asked residents how to shape around £2.8bn of county spending on roads, care, schools and libraries.",
-   "detail": "County services covering Thanet, including social care, highways, schools and libraries. Outcomes normally go to KCC Cabinet before the budget is set. Checked 30 November 2026: Let's Talk Kent says the consultation report is now available on the project page.",
+   "detail": "County services covering Thanet, including social care, highways, schools and libraries. Outcomes normally go to KCC Cabinet before the budget is set. Checked 30 November 2026: Let's Talk Kent says the consultation report is now available on the project page. Let's Talk Kent showed on 21 December 2026 that the consultation report for the 2027-28 budget is now available on the project page.",
    "how": "The consultation has closed.",
    "url": "https://letstalk.kent.gov.uk/budget-consultation-2027-28",
    "urlLabel": "See Let's Talk Kent",
@@ -1537,7 +1537,7 @@
   },
   {
    "id": "tro-stpeters-margate",
-   "title": "St Peters Footpath, Margate: traffic movement exemptions (new order proposed)",
+   "title": "St Peters Footpath, Margate: traffic movement exemptions (order made permanent)",
    "body": "Kent County Council (Highways)",
    "sector": "local",
    "status": "closed",
@@ -1547,9 +1547,9 @@
    "topics": [
     "services"
    ],
-   "plain": "Kent County Council proposes changing which vehicles are allowed to use St Peters Footpath in Margate, between the College Road junction and the Fern Cottage boundary. Object or comment by the deadline.",
-   "detail": "Published as Order (Various Roads, Thanet) Amendment No.6 (Prohibition of Traffic Movements). Confirmed directly on the Let's Talk Kent project page on 19 October 2026: opened Friday 16 October 2026, closes 12 noon on Monday 9 November 2026. The order would change the list of vehicles exempted from the existing traffic prohibition on the footpath. No order has been made yet. Checked 9 November 2026: still open until 12 noon today. Checked 16 November 2026: the consultation closed at 12 noon on 9 November 2026. No made order or decision has been published yet.",
-   "how": "Respond via the Let's Talk Kent consultation page, or object in writing to Kent County Council, by 12 noon on 9 November 2026.",
+   "plain": "Closed. Kent County Council has made permanent the change to which vehicles may use St Peters Footpath in Margate, between the College Road junction and the Fern Cottage boundary.",
+   "detail": "Published as Order (Various Roads, Thanet) Amendment No.6 (Prohibition of Traffic Movements). Confirmed directly on the Let's Talk Kent project page on 19 October 2026: opened Friday 16 October 2026, closes 12 noon on Monday 9 November 2026. The order would change the list of vehicles exempted from the existing traffic prohibition on the footpath. No order has been made yet. Checked 9 November 2026: still open until 12 noon today. Checked 16 November 2026: the consultation closed at 12 noon on 9 November 2026. No made order or decision has been published yet. Update read on Let's Talk Kent on 21 December 2026: on Friday 11 December 2026 Kent County Council decided to make the order permanent. Anyone may apply to the High Court by Monday 25 January 2027 to challenge the order's validity on legal grounds only.",
+   "how": "The consultation has closed and the order has been made. A legal challenge in the High Court is possible until 25 January 2027.",
    "url": "https://letstalk.kent.gov.uk/st-peters-footpath-margate-in-the-district-of-thanet-amendment-6-prohibiton-of-traffic-movements",
    "urlLabel": "See the order page",
    "src": "https://letstalk.kent.gov.uk/st-peters-footpath-margate-in-the-district-of-thanet-amendment-6-prohibiton-of-traffic-movements",
@@ -2450,6 +2450,126 @@
      ]
     ]
    }
+  },
+  {
+   "id": "tudor-house",
+   "title": "Tudor House, Margate: use £1.36m to restore it, or another empty building?",
+   "body": "Thanet District Council",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2027-01-31",
+   "closes": "23:59",
+   "time": "11:59pm, Sunday 31 January 2027 (Your Voice Thanet phase two dates)",
+   "topics": [
+    "services",
+    "homes"
+   ],
+   "plain": "The council has £1.36 million from the government's Derelict Buildings Fund. It plans to spend it on restoring Margate's Tudor House on King Street, closed since late 2021, unless people suggest another empty building that matters more. It also wants ideas for how the house and garden should be used.",
+   "detail": "Phase two on Your Voice Thanet runs from 4 December 2026 00:00 to 31 January 2027 23:59; 60 people had taken part by 21 December 2026. The Tudor House dates from 1525 and is one of Margate's oldest surviving buildings. The fund runs from October 2026 to March 2030 and aims to bring long-term empty or derelict buildings back into community or commercial use. A formal report and final decision go to Cabinet in January 2027 (as stated on the project page, before the survey closes). The council will work with specialists on a business plan and talk to heritage organisations.",
+   "how": "Take the survey on Your Voice Thanet. You can back the Tudor House or suggest another empty building and how it could be used.",
+   "url": "https://yourvoice.thanet.gov.uk/en-GB/projects/margate-tudor-house",
+   "urlLabel": "Have your say",
+   "src": "https://yourvoice.thanet.gov.uk/en-GB/projects/margate-tudor-house",
+   "a": {
+    "people": [
+     [
+      "Margate residents who value local heritage",
+      1
+     ],
+     [
+      "Schools that could visit for Tudor history",
+      1
+     ],
+     [
+      "Owners and neighbours of other empty buildings",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Specialist heritage organisations",
+      1
+     ],
+     [
+      "Community and cultural groups wanting space",
+      0
+     ]
+    ],
+    "wildlife": [
+     [
+      "No effect named",
+      0
+     ]
+    ],
+    "systems": [
+     [
+      "A historic building closed to the public since 2021",
+      1
+     ],
+     [
+      "High street footfall and empty buildings",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ramsgate-port-policy",
+   "title": "Ramsgate Port: interim planning policy, public consultation agreed",
+   "body": "Thanet District Council",
+   "sector": "local",
+   "status": "decision",
+   "deadline": "2099-12-31",
+   "nodate": 1,
+   "time": "Cabinet agreed on 17 December 2026 to run a 6-week public consultation; dates not yet published (decision effective 5 January 2027 if not called in)",
+   "topics": [
+    "coast",
+    "services"
+   ],
+   "plain": "The Local Plan says Ramsgate Port land may be used only for port business. The council wants interim guidance that lets other businesses use the land without blocking a future return of port operations. Residents will be asked for their views for six weeks.",
+   "detail": "Cabinet decision (17 December 2026, published 18 December): approve the proposed Interim Local Plan Policy Guidance for a 6-week public consultation. Reasons given: to diversify commercial uses and make effective use of port land, recognising 'the limited potential for full Port operations to resume'. The alternative was to keep the current policy, which restricts the port to port-related uses. The guidance would apply until a new policy is adopted in the new Thanet Local Plan. Call-in deadline 4 January 2027.",
+   "how": "Wait for the consultation to open; it is expected on the council's consultations page or Your Voice Thanet.",
+   "url": "https://democracy.thanet.gov.uk/ieDecisionDetails.aspx?ID=5657",
+   "urlLabel": "Read the Cabinet decision",
+   "src": "https://democracy.thanet.gov.uk/ieDecisionDetails.aspx?ID=5657",
+   "a": {
+    "people": [
+     [
+      "Ramsgate residents near the port",
+      0
+     ],
+     [
+      "People hoping for ferry or freight services to return",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Businesses seeking space at the port",
+      1
+     ],
+     [
+      "Port users and operators",
+      1
+     ]
+    ],
+    "wildlife": [
+     [
+      "Harbour and coastal wildlife near new uses",
+      0
+     ]
+    ],
+    "systems": [
+     [
+      "Port land use and development control",
+      1
+     ],
+     [
+      "The emerging Thanet Local Plan",
+      1
+     ]
+    ]
+   }
   }
  ],
  "petitions": [
@@ -2703,6 +2823,23 @@
    "outcome": "Submitted during the dog control order consultation. Thanet's Cabinet noted a petition from GRASS Cliftonville CIC when it approved the new dog control order on 26 November 2026. BBC News reported that a petition with 1,200 signatures calling for stronger enforcement was submitted; the council said enforcement policy is not part of the order itself and that its enforcement team will set out a new dog control policy. The council papers were not read in full, so that the 1,200-signature petition and the GRASS petition are the same is likely but not confirmed.",
    "url": "https://www.bbc.co.uk/news/articles/c539grem89kxo",
    "nature": 1
+  },
+  {
+   "date": "2026-10-26",
+   "to": "parl",
+   "title": "Reopen a 24-hour A&E at Kent and Canterbury Hospital",
+   "sig": 21,
+   "outcome": "Rejected by Parliament's petitions committee on 26 October 2026: local matter. It suggested asking the MP to present a paper petition or raising it with local councillors. The petition said much of East Kent relies on QEQM Hospital in Margate and William Harvey Hospital in Ashford. A separate petition on the same subject was still open for signing on 21 December 2026 and is not listed.",
+   "url": "https://petition.parliament.uk/petitions/784741"
+  },
+  {
+   "date": "2025-08-21",
+   "to": "parl",
+   "title": "Stop the auction of green spaces at Palm Bay, Botany Bay and the Palm Bay estate",
+   "sig": 21,
+   "outcome": "Rejected by Parliament's petitions committee on 21 August 2025: local matter. The petition said residents look after the green spaces, which are used for Margate parkrun, and that building on them would destroy biodiversity.",
+   "url": "https://petition.parliament.uk/petitions/737385",
+   "nature": 1
   }
  ],
  "watch": [
@@ -2767,7 +2904,7 @@
   "lgr": "Withdrawn, under review",
   "pierremont": "Depot sale in force; park transfer pending"
  },
- "collected": "14 December 2026",
- "watch_note": "Checked 14 December 2026. Closing this week: Canterbury's parish and town council review (9am, Thursday 17 December). New: Thanet's Residents' Survey 2026, which includes the 2027/28 budget and council tax, is now open to 5pm on Monday 11 January 2027; Kent County Council is consulting on an enforcement camera for the St Peter's Footpath school street in Margate (to 2 February 2027); and the Environment Agency is consulting on its national flood and coastal erosion strategy (to 12 January 2027). Now closed: the two Margate residents' parking zone consultations and the Pierremont Park drop-in (10 December). Coming up: Cabinet on 17 December will consider the final Housing, Homelessness and Rough Sleeper Strategy, a Thanet Habitat Bank report and £300,000 for Ramsgate's East Cliff lift. Still waiting: a consultation on renewing the beach and coast rules, Kent's reorganisation outcome (not among the 10 December decisions), and the Manston flight-path decision. No charity or non-profit consultation was found open; this gap has now lasted twenty-three refresh cycles (25 September to 14 December 2026).",
- "empty_charity": "No charity or non-profit consultation was found open on 14 December 2026. Try the places to watch."
+ "collected": "21 December 2026",
+ "watch_note": "Checked 21 December 2026. Closing this week: the Athelstan and Ethelbert Roads alleyway gates survey (11:59pm, Thursday 24 December) and the Pier Yard survey in Ramsgate (11:59pm, Friday 25 December). New: the council asks whether £1.36m from the Derelict Buildings Fund should restore Margate's Tudor House, or another empty building (to 31 January 2027). Decided at Cabinet on 17 December: the housing and homelessness strategy goes to Full Council in February 2027; a Habitat Bank on six council sites (including Tivoli Park, Palm Bay and North Foreland) was approved; and a 6-week consultation on new planning guidance for Ramsgate Port was agreed (dates to come). Kent County Council made the St Peters Footpath order in Margate permanent on 11 December. Now closed: Canterbury's parish and town council review (17 December). Still waiting: Full Council minutes for 10 December, the beach and coast rules consultation, Kent's reorganisation outcome (expected early 2027) and the Manston flight-path decision. No charity or non-profit consultation was found open; this gap has now lasted twenty-four refresh cycles (25 September to 21 December 2026).",
+ "empty_charity": "No charity or non-profit consultation was found open on 21 December 2026. Try the places to watch."
 }

@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T08:18:30Z",
- "collected": "14 December 2026",
- "watch_note": "Checked 14 December 2026. The council published its initial 2027/28 budget proposals on 8 December; the public consultation is due after the Executive Board on 16 December. The Mayor's 2027/28 police budget survey was not yet listed on Your Voice.",
- "empty_charity": "No charity or non-profit consultation was found open on 14 December 2026.",
+ "generated_at": "2026-12-21T08:29:11Z",
+ "collected": "21 December 2026",
+ "watch_note": "Checked 21 December 2026. New this week: Roseville Road transport proposals (to 24 January) and the West Yorkshire police budget survey (to midnight on 19 January). The council's 2027/28 budget consultation had still not opened after the Executive Board on 16 December.",
+ "empty_charity": "No charity or non-profit consultation was found open on 21 December 2026.",
  "status": {
   "little-woodhouse-np": "Waiting for a referendum date",
   "leeds-budget-2027": "Consultation to follow"
@@ -123,18 +123,95 @@
    }
   },
   {
+   "id": "wy-police-precept-2027",
+   "title": "Funding our police: West Yorkshire police budget survey 2027/28",
+   "body": "Mayor of West Yorkshire",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2027-01-19",
+   "time": "The page says the survey runs until midnight on Tuesday 19 January 2027",
+   "topics": [
+    "services"
+   ],
+   "plain": "The Mayor wants your views on raising the police part of council tax next year to pay for West Yorkshire Police.",
+   "detail": "This covers all of West Yorkshire, including Leeds, so it applies to every Leeds council tax payer. The page says the Government allows an increase equal to £15 a year for a Band D home, and that the money would fund 26 more neighbourhood police officers across the region. In-person sessions are being held during the consultation: email Consultation.PC@westyorks-ca.gov.uk for details. The page was last updated on 18 December 2026.",
+   "how": "Fill in the online survey linked from the Your Voice page.",
+   "url": "https://www.yourvoice.westyorks-ca.gov.uk/funding-our-police-2027-28-budget",
+   "urlLabel": "See the survey page",
+   "src": "https://www.yourvoice.westyorks-ca.gov.uk/funding-our-police-2027-28-budget",
+   "a": {
+    "people": [
+     [
+      "Every council tax payer in West Yorkshire, including Leeds",
+      1
+     ]
+    ],
+    "groups": [
+     [
+      "West Yorkshire Police neighbourhood policing teams",
+      1
+     ]
+    ],
+    "wildlife": [],
+    "systems": []
+   }
+  },
+  {
+   "id": "roseville-road",
+   "title": "Roseville Road: walking, cycling and road safety proposals",
+   "body": "Leeds City Council, with the West Yorkshire Combined Authority",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2027-01-24",
+   "time": "Share your feedback by Sunday 24 January 2027; closing time not stated",
+   "topics": [
+    "travel"
+   ],
+   "plain": "Plans to make Roseville Road, Cross Stamford Street and nearby streets easier and safer to walk, cycle and drive. The council wants your views on the proposals.",
+   "detail": "Public engagement runs from 15 December 2026 to 24 January 2027. A drop-in event is on Tuesday 12 January 2027, 4pm to 8pm, in the Sports Hall at Leeds Islamic Centre (entrance on Francis Street, LS7 4BT). The council will review feedback in spring 2027 and submit a business case in summer or autumn 2027; construction is estimated for summer 2028 to summer 2029 if the plans go ahead. Active Travel England is funding the development of the scheme.",
+   "how": "Answer the survey on the Connecting Leeds project page, go to the drop-in on 12 January, call 0113 336 8868 or email connectingleeds@leeds.gov.uk.",
+   "url": "https://engage.zencity.io/leeds-city-council/en-GB/projects/rosevilleroad",
+   "urlLabel": "See the proposals",
+   "src": "https://engage.zencity.io/leeds-city-council/en-GB/projects/rosevilleroad",
+   "a": {
+    "people": [
+     [
+      "People who walk, cycle or drive on Roseville Road, Cross Stamford Street and nearby streets",
+      1
+     ]
+    ],
+    "groups": [
+     [
+      "Active Travel England (funding the scheme design)",
+      1
+     ],
+     [
+      "Leeds Islamic Centre (drop-in venue) and its users",
+      0
+     ]
+    ],
+    "wildlife": [],
+    "systems": [
+     [
+      "Roads, traffic and road safety",
+      1
+     ]
+    ]
+   }
+  },
+  {
    "id": "leeds-budget-2027",
    "title": "Leeds City Council budget 2027/28: initial proposals, consultation to follow",
    "body": "Leeds City Council",
    "sector": "local",
    "status": "decision",
-   "deadline": "2026-12-16",
-   "time": "The Executive Board considers the initial proposals on Wednesday 16 December 2026. The public consultation is due to follow; no opening or closing date has been published.",
+   "deadline": "2099-12-31",
+   "time": "The Executive Board met on Wednesday 16 December 2026. No public consultation opening or closing date had been published by 21 December 2026.",
    "topics": [
     "services"
    ],
    "plain": "The council has published its first budget plans for April 2027 onwards. After the Executive Board on 16 December, the plans are due to go out for public consultation before the final budget is set in the new year.",
-   "detail": "The council's news release of 8 December 2026 says the proposals will go out for consultation with the public and stakeholders in the coming weeks. The Yorkshire Post (9 December 2026) reports a proposed council tax rise of 4.99 per cent (£95.14 a year for a Band D home) and £23.6 million of savings. No consultation page or closing date had been published by 14 December 2026.",
+   "detail": "The council's news release of 8 December 2026 says the proposals will go out for consultation with the public and stakeholders in the coming weeks. The Yorkshire Post (9 December 2026) reports a proposed council tax rise of 4.99 per cent (£95.14 a year for a Band D home) and £23.6 million of savings. The council's meetings calendar shows the Executive Board met at 1pm on 16 December 2026. On 21 December 2026 the council's budget news page had no newer item and its consultations page listed no budget survey.",
    "how": "Nothing to respond to yet. Watch the council's budget news page and consultations page for the survey.",
    "url": "https://news.leeds.gov.uk/news/supporting-vulnerable-residents-and-community-focus-at-the-heart-of-leeds-city-council-budget-plans-for-next-year",
    "urlLabel": "Read the council's announcement",
@@ -153,7 +230,8 @@
     "groups": [],
     "wildlife": [],
     "systems": []
-   }
+   },
+   "nodate": 1
   },
   {
    "id": "city-centre-east-transport",
@@ -359,22 +437,6 @@
    "https://www.leeds.gov.uk/consultations-and-feedback"
   ],
   [
-   "Leeds open space notices",
-   "https://www.leeds.gov.uk/open-space-notices"
-  ],
-  [
-   "Leeds City Council budget news (2027/28 consultation due after 16 December)",
-   "https://news.leeds.gov.uk/news/t/council-budget"
-  ],
-  [
-   "Leeds council meetings calendar",
-   "https://democracy.leeds.gov.uk/mgCalendarMonthView.aspx"
-  ],
-  [
-   "West Yorkshire police budget survey (2027/28 not yet open)",
-   "https://www.yourvoice.westyorks-ca.gov.uk/police-and-crime-hub"
-  ],
-  [
    "Connecting Leeds transport consultations",
    "https://engage.zencity.io/leeds-city-council/en-GB/projects/leedstransport"
   ],
@@ -383,20 +445,36 @@
    "https://www.yourvoice.westyorks-ca.gov.uk/"
   ],
   [
+   "West Yorkshire police budget survey 2027/28",
+   "https://www.yourvoice.westyorks-ca.gov.uk/funding-our-police-2027-28-budget"
+  ],
+  [
+   "Leeds City Council budget news (2027/28 consultation not yet open)",
+   "https://news.leeds.gov.uk/news/t/council-budget"
+  ],
+  [
+   "Leeds council meetings calendar",
+   "https://democracy.leeds.gov.uk/mgCalendarMonthView.aspx"
+  ],
+  [
+   "Leeds open space notices",
+   "https://www.leeds.gov.uk/open-space-notices"
+  ],
+  [
    "Leeds planning policy",
    "https://www.leeds.gov.uk/planning/planning-policy"
   ],
   [
-   "Little Woodhouse Neighbourhood Plan",
-   "https://www.leeds.gov.uk/planning/planning-policy/neighbourhood-planning/little-woodhouse-neighbourhood-plan"
-  ],
-  [
    "GOV.UK open consultations",
    "https://www.gov.uk/search/policy-papers-and-consultations?content_store_document_type=open_consultations"
+  ],
+  [
+   "UK Parliament petitions about Leeds",
+   "https://petition.parliament.uk/petitions?q=Leeds&state=closed"
   ]
  ],
  "projects": {
-  "checked": "14 December 2026",
+  "checked": "21 December 2026",
   "source": [
    "Connecting Leeds",
    "https://engage.zencity.io/leeds-city-council/en-GB/projects/leedstransport"
@@ -438,7 +516,7 @@
     "name": "Lawnswood Roundabout",
     "area": "North-west Leeds",
     "what": "Rebuilding the roundabout to make it safer for everyone.",
-    "due": "Construction in its final stages; the project page gives August 2025 to autumn 2026",
+    "due": "Finished: the Connecting Leeds home page says it was completed in November 2026",
     "key": "lawnswoodroundabout",
     "url": "https://engage.zencity.io/leeds-city-council/en-GB/projects/lawnswoodroundabout",
     "thumb": "thumbs/lawnswoodroundabout.jpg",
@@ -481,6 +559,14 @@
      "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
      "page": "https://commons.wikimedia.org/wiki/File:Horsforth_roundabout_on_Leeds_outer_ring_road_(geograph_3443617).jpg"
     }
+   },
+   {
+    "name": "A64 York Road",
+    "area": "York Road (A64)",
+    "what": "Bus priority construction works on the A64 York Road.",
+    "due": "Works started in January 2026; no finish date published",
+    "key": "a64",
+    "url": "https://engage.zencity.io/leeds-city-council/en-GB/projects/a64"
    }
   ]
  }

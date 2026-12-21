@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-14T08:18:30Z",
- "collected": "14 December 2026",
- "watch_note": "Checked 14 December 2026. North Yorkshire Council's list is county-wide: only items naming Harrogate, Knaresborough, Ripon, Pateley Bridge or another place in the former Harrogate district, or covering the whole county, are kept. Watch for the Kettlesing Felliscliffe school decision on 15 December.",
- "empty_charity": "No charity or non-profit consultation was found open on 14 December 2026.",
+ "generated_at": "2026-12-21T08:29:11Z",
+ "collected": "21 December 2026",
+ "watch_note": "Checked 21 December 2026. North Yorkshire Council's list is county-wide: only items naming Harrogate, Knaresborough, Ripon, Pateley Bridge or another place in the former Harrogate district, or covering the whole county, are kept. The Kettlesing Felliscliffe school decision of 15 December had not been published yet. Harrogate Town Council's website could not be read this week.",
+ "empty_charity": "No charity or non-profit consultation was found open on 21 December 2026.",
  "status": {
-  "kettlesing-felliscliffe-school": "Decision on consulting: 15 December"
+  "kettlesing-felliscliffe-school": "Decision on consulting: result not yet published"
  },
  "items": [
   {
@@ -344,12 +344,12 @@
    "sector": "local",
    "status": "decision",
    "deadline": "2026-12-15",
-   "time": "An executive member decides on Tuesday 15 December 2026 whether a public consultation should be held. If approved, it would begin in January 2027 and last five weeks; no exact dates are published.",
+   "time": "An executive member meeting on Tuesday 15 December 2026 considered whether to consult on closing the school. No decision had been published by 21 December 2026. If approved, the consultation would begin in January 2027 and last five weeks; no exact dates are published.",
    "topics": [
     "services"
    ],
    "plain": "The council is deciding whether to ask the public about the future of the small primary school at Kettlesing, near Harrogate, which has six pupils on roll.",
-   "detail": "The council's news release of 7 December 2026 says the school is near Harrogate in the Nidderdale National Landscape and has six pupils on roll. If a consultation is approved it would include a public meeting. The council's meetings calendar lists a Children and Young People's Service executive members meeting at 1pm on 15 December 2026.",
+   "detail": "The council's news release of 7 December 2026 says the school is near Harrogate in the Nidderdale National Landscape and has six pupils on roll. The agenda for the Children and Young People's Service executive members meeting at 1pm on 15 December 2026 lists 'Proposed closure of Kettlesing Felliscliffe Community Primary School as requested from the Federation of Beckwithshaw, Kettlesing Felliscliffe and Ripley CE Primary Schools', with a draft consultation paper. The meeting was not shown as cancelled, but no decision notice was on the agenda page on 21 December 2026. If a consultation is approved it would include a public meeting.",
    "how": "Nothing to respond to yet. If the consultation is approved, it is due to open in January 2027.",
    "url": "https://www.northyorks.gov.uk/news/2026/council-set-consider-future-kettlesing-felliscliffe-school",
    "urlLabel": "Read the council's news release",
@@ -692,24 +692,24 @@
    "https://www.northyorks.gov.uk/your-council/consultations/petitions/petitions-received"
   ],
   [
-   "Harrogate Town Council news",
-   "https://harrogatetowncouncil.gov.uk/news-and-notices/"
-  ],
-  [
-   "York and North Yorkshire Mayor: police, fire and bus budget",
-   "https://yorknorthyorks-ca.gov.uk/precept/"
-  ],
-  [
-   "North Yorkshire Local Plan",
-   "https://www.northyorks.gov.uk/localplan"
+   "North Yorkshire Council news",
+   "https://www.northyorks.gov.uk/news"
   ],
   [
    "North Yorkshire Council meetings calendar",
    "https://edemocracy.northyorks.gov.uk/mgCalendarMonthView.aspx"
   ],
   [
-   "North Yorkshire Council news",
-   "https://www.northyorks.gov.uk/news"
+   "York and North Yorkshire Mayor: police, fire and bus budget",
+   "https://yorknorthyorks-ca.gov.uk/precept/"
+  ],
+  [
+   "Harrogate Town Council news",
+   "https://harrogatetowncouncil.gov.uk/news-and-notices/"
+  ],
+  [
+   "North Yorkshire Local Plan",
+   "https://www.northyorks.gov.uk/localplan"
   ],
   [
    "GOV.UK open consultations",
@@ -717,7 +717,7 @@
   ]
  ],
  "projects": {
-  "checked": "14 December 2026",
+  "checked": "21 December 2026",
   "items": [
    {
     "name": "A59 Kex Gill realignment",
