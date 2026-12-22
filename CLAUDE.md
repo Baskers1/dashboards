@@ -353,7 +353,7 @@ The agent is a one-off install per machine, since this repo cannot enable a laun
 
 Three things about it are load-bearing:
 
-- **A cold run costs about 700 API credits**, so every response is cached and the fetcher is
+- **A cold run costs about 560 API credits** (paging stops at Facebook posts over 14 days old), so every response is cached and the fetcher is
   throttled. A re-run against a warm cache is free, which is what makes changing the parsers cheap —
   iterate against the cache, not the API.
 - **The cache holds the raw corpus** (posts, usernames, comment text) and defaults to

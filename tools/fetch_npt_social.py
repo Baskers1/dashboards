@@ -46,6 +46,7 @@ MIN_AGE_HOURS = 20
 CACHE = os.environ.get("NPT_SOCIAL_CACHE") or os.path.join(os.path.expanduser("~"), ".cache", "npt-social")
 WEEK_DAYS, MAX_DAYS = 7, 28     # how often a source is re-checked, and the cap once it goes quiet
 EARLY_HOURS = 12                # due this much early, so one late run does not shift the weekly check
+FB_STOP_DAYS = 14               # stop paging a Facebook source once a whole response is older than this
 # Leaf names that carry content, used only when a response is one no parser recognises: see
 # content_hash(), which prefers what normalise() reads out of a response it does know.
 CONTENT_KEYS = re.compile(
@@ -637,10 +638,13 @@ def facebook_targets(responses):
     return groups, pages
 
 
-def pull(fetch, workers=8, depth_group=6, depth_page=4):
+def pull(fetch, today, workers=8, depth_group=6, depth_page=4):
     """Run the searches, discover the Facebook sources, then page through them.
     One Facebook call returns about three posts, so the paging depth is what decides whether any
-    forward listings are seen at all: the first unpaged pass found 17 rows, paging found 34."""
+    forward listings are seen at all: the first unpaged pass found 17 rows, paging found 34.
+    Each response costs a credit, so paging stops after the first one whose newest dated post is more
+    than FB_STOP_DAYS old: the weekly round-up reads 14 days, and later responses are older still."""
+    oldest = (today - dt.timedelta(days=FB_STOP_DAYS)).isoformat()
     responses, errors = [], []
     def run(job):
         return job, fetch(job[0], **job[1])
@@ -665,6 +669,9 @@ def pull(fetch, workers=8, depth_group=6, depth_page=4):
             d = fetch(path, **({"url": url} if cursor is None else {"url": url, "cursor": cursor}))
             got.append(d)
             if d.get("_error") or not d.get("posts"):
+                break
+            dates = [r["date"] for r in normalise([d]) if r["date"]]
+            if dates and max(dates) < oldest:
                 break
             cursor = d.get("cursor")
             if not cursor:
@@ -734,7 +741,7 @@ def carry_closures(found, known, recs):
 
 def build(fetch, today=None, redact=lambda s: s, known_closed=(), **kw):
     today = today or dt.date.today()
-    responses, errors, groups, pages = pull(fetch, **kw)
+    responses, errors, groups, pages = pull(fetch, today, **kw)
     # When the posts behind this file were actually fetched: a quiet source is only re-read monthly,
     # so the newest row can be older than "generated".
     got = sorted(x for x in ((d.get("_q") or {}).get("fetched") for d in responses) if x)
