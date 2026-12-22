@@ -85,8 +85,10 @@ supplies a bare `PATH`. A pyenv upgrade silently breaks them all.
 
 ### One job at a time: `tools/repo-lock.sh`
 
-The `~/dashboards` jobs (now two: NPT social and the link check; ISS and DONKI ran here until 4 Dec) share one working tree, so each takes a lock straight after its `cd`
-(`. tools/repo-lock.sh; repo_lock 2700`, or `repo_lock 120 skip` for ISS). Observed failure that
+The jobs that write in `~/dashboards` share one working tree, so each takes a lock straight after its `cd`
+(`. tools/repo-lock.sh; repo_lock 2700`, or `repo_lock 120 skip` for ISS). Since 22 Dec 2026 there are three: NPT
+social, the link check, and the sky refresh, which takes it inside `tools/sky_publish.sh` and waits up to 20
+minutes (ISS and DONKI ran here until 4 Dec). Observed failure that
 caused it, 2 Dec 2026: the ISS job committed at 06:23:06 while `com.dashboards.nptsocial` was mid-pull,
 and the pull died with exit 128, `/tmp/dashboards-nptsocial.err` reading "warning: fetch updated the
 current branch head ... error: Your local changes to the following files would be overwritten by
@@ -122,15 +124,39 @@ unhardened, and `tools/sync.py --harden-only`, run in the publishing repo after
 the copy, is what adds them. Copy a built page in and skip that step and the
 page is published without its CSP or its DOM sanitiser.
 
-The two scheduled tasks do this correctly. `Sky dashboards morning refresh
-(Mac)` (`trig_01NTcr39czUs5KcrChm42w6V`, 07:52) and `Sky dashboards evening
-refresh (Mac)` (`trig_01575SzYtwaVj7PWhwE2t5bM`, 16:52) both run
-`--harden-only` after the six `cp` commands, both require it to exit 0, both
-require `git diff --quiet` afterwards so hardening touched only the staged
-pages, and both make a missing `dash-guard` or CSP a per-town FAILED in their
-step 4 verification. Their prompts say why: "without it CI on main goes red
-(this happened 21 October 2026)." Do not "fix" these two tasks; they are the
-pattern to copy.
+`Sky dashboards morning refresh (Mac)` (`trig_01NTcr39czUs5KcrChm42w6V`, 07:52) and `Sky dashboards
+evening refresh (Mac)` (`trig_01575SzYtwaVj7PWhwE2t5bM`, 16:52) build ten towns, then publish them with
+one command, `tools/sky_publish.sh morning` or `evening` (since 22 Dec 2026; before that, each prompt
+listed the `cp`, harden and git commands itself). The script publishes all ten pages or none. It runs
+`--harden-only`, stops if hardening touched any file but the ten pages, and stops if a page lacks its
+CSP or `dash-guard`. **Any publish of sky pages, by a task or by hand, goes through this script.** Never
+copy the pages in and commit them yourself.
+
+### Why publishing is a script: the lost race of 21 Dec 2026
+
+The 07:56 push on 21 Dec was rejected because another job had pushed first. The task rebased once, as its
+prompt allowed, and was rejected again, so it stopped and left its commit in `~/dashboards`. The 16:52
+run then failed with "Not possible to fast-forward, aborting". On 22 Dec at 06:24 the NPT job tried to
+rebase that commit, signing failed with "1Password: failed to fill whole buffer" (cause unknown), and the
+checkout was left mid-rebase, so the 07:52 run failed too. The live pages went from 16:55 on 20 Dec to
+09:31 on 22 Dec without a refresh. So the script:
+
+- holds the shared lock for the whole publish. The lock belongs to one process, so commands sent in
+  separate shell calls cannot hold it;
+- after a failed push, takes its own commit out, gets GitHub's latest and publishes again, five tries at
+  most. It never rebases, merges or force-pushes, so it cannot leave a half-finished rebase;
+- on any failure, puts the checkout back as it found it;
+- refuses to start if the checkout is not on `main`, has edited tracked files or holds unsent commits,
+  because those belong to someone else;
+- refuses a page that is not dated today or was built more than 90 minutes ago.
+
+Its last line is `RESULT: PUBLISHED ...` or `RESULT: FAILED (...)`. The exception is a lock that stays busy,
+which exits 75 with no RESULT line. The tasks run it in the background and log to
+`/tmp/sky-publish-morning.log` or `/tmp/sky-publish-evening.log`. A run that does not publish says FAILED in
+the email subject. `bash tools/test_sky_publish.sh` covers it and runs in CI. The prompts are copied in
+`dashboards-source/task-prompts/`.
+
+### The drift of 1 Nov 2026
 
 The 2026-11-01 drift came from outside the schedule. `d524b4c` (22:26) stripped
 the hardening from four pages, and the evidence says no scheduled run made it:
@@ -138,7 +164,7 @@ the hardening from four pages, and the evidence says no scheduled run made it:
 - the morning task's `last_fired_at` was 07:52:29Z, the evening task's
   16:53:03Z; neither fired near 22:26
 - it touched four pages (ammanford, carnoustie, dundee, ramsgate), not the six
-  both tasks publish — exactly the four that existed before plymouth and
+  both tasks published at the time — exactly the four that existed before plymouth and
   rickmansworth were added that morning at 11:24 and 11:28
 - it was a net deletion (49 insertions, 101 deletions), i.e. it replaced
   hardened pages with unhardened builds rather than failing to add anything
@@ -148,7 +174,7 @@ So it was an ad-hoc publish that ran part of the task's step 3 by hand, copying
 four stale `work/<town>/dashboard.html` files left over from the morning build
 and omitting the `--harden-only` line.
 
-That was possible because the harden step existed only inside those two task
+That was possible because, at the time, the harden step existed only inside those two task
 prompts. Nothing in the repository enforced it, so any ad-hoc publish bypassed it
 silently, and `sync-rules` only caught the result once it was already on `main` —
 where a red run on a push nobody reads is invisible.
