@@ -40,7 +40,8 @@ jobs:
           exit $failed
       - name: Open every built page in a browser
         if: always()
+        env:
+          BROWSER_CHANNEL: chrome  # the runner's own Chrome: no download, and no list of supported Ubuntu versions to outgrow
         run: |
-          python3 -m venv "$RUNNER_TEMP/venv" && "$RUNNER_TEMP/venv/bin/pip" install --quiet playwright==1.56.0
-          "$RUNNER_TEMP/venv/bin/playwright" install --with-deps chromium-headless-shell > /dev/null
+          python3 -m venv "$RUNNER_TEMP/venv" && "$RUNNER_TEMP/venv/bin/pip" install --quiet playwright==1.66.1
           "$RUNNER_TEMP/venv/bin/python" tools/weather_check.py "$RUNNER_TEMP/built"

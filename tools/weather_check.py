@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Load built weather pages in a browser: python3 tools/weather_check.py <folder of pages>
 Each page must open at 390px wide with no script error, no sideways scroll, and today's date in #today (London)."""
-import datetime as dt, functools, http.server, sys, threading
+import datetime as dt, functools, http.server, os, sys, threading
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from playwright.sync_api import sync_playwright
@@ -14,11 +14,14 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
         pass
 
 
+if not list(root.glob('*/index.html')):
+    sys.exit(f'no pages to check in {root}')
+
 srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=str(root)))
 threading.Thread(target=srv.serve_forever, daemon=True).start()
 now, bad = dt.datetime.now(ZoneInfo('Europe/London')), 0
 with sync_playwright() as p:
-    b = p.chromium.launch()
+    b = p.chromium.launch(channel=os.environ.get('BROWSER_CHANNEL') or None)  # 'chrome' uses the Chrome already installed
     for page in sorted(root.glob('*/index.html')):
         area, errors = page.parent.name, []
         ctx = b.new_context(viewport={'width': 390, 'height': 800}, timezone_id='Europe/London', locale='en-GB')
