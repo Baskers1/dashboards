@@ -28,8 +28,25 @@ _repo_lock_owner() {
   if [ -n "$pid" ]; then echo "pid $pid ($(ps -o comm= -p "$pid" 2>/dev/null || echo 'not running'))"; else echo "unknown job"; fi
 }
 
+_repo_rebase_in_progress() {
+  local d
+  d=$(git rev-parse --git-dir 2>/dev/null) || return 1
+  [ -d "$d/rebase-merge" ] || [ -d "$d/rebase-apply" ]
+}
+
 _repo_lock_exit() {
   local rc=$?
+  # A pull that stops halfway (22 Dec 2026: 1Password could not sign a commit mid-rebase) used to
+  # leave ~/dashboards stuck in "rebase in progress", and every later job failed until it was fixed
+  # by hand. If this job failed and left a rebase that was not there when it took the lock, undo it.
+  # --autostash work is put back by the abort. The job still fails and is still logged below.
+  if [ "$rc" -ne 0 ] && [ "${REPO_REBASE_BEFORE:-1}" = 0 ] && _repo_rebase_in_progress; then
+    if git rebase --abort >/dev/null 2>&1; then
+      echo "$(date '+%F %T') $(basename "$0"): a pull stopped halfway; git rebase --abort put the repo back" >> "$REPO_FAIL_LOG" || true
+    else
+      echo "$(date '+%F %T') $(basename "$0"): a pull stopped halfway and git rebase --abort failed; fix by hand" >> "$REPO_FAIL_LOG" || true
+    fi
+  fi
   if [ "$(head -1 "$REPO_LOCK_FILE" 2>/dev/null || true)" = "$$" ]; then rm -f "$REPO_LOCK_FILE"; fi
   if [ "$rc" -ne 0 ]; then
     mkdir -p "$(dirname "$REPO_FAIL_LOG")" || true
@@ -68,4 +85,6 @@ repo_lock() {
     waited=$(( waited + 5 ))
   done
   rm -f "$skip_file"
+  # Remember whether a rebase was already under way, so the exit trap never aborts someone else's.
+  if _repo_rebase_in_progress; then REPO_REBASE_BEFORE=1; else REPO_REBASE_BEFORE=0; fi
 }

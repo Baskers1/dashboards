@@ -82,4 +82,19 @@ ok "$(ls "$T" | grep -c skips)" "0" "successful run resets the skip count"
 : > "$REPO_FAIL_LOG"; bash "$T/job.sh" E 0 10
 ok "$(wc -c < "$REPO_FAIL_LOG" | tr -d ' ')" "0" "success leaves no failure entry"
 
+# 10. A job that fails mid-rebase puts the repo back; a rebase that was already there is left alone
+mkrepo() {  # mkrepo DIR: a repo whose "rebase side" conflicts with main
+  git init -q -b main "$1" && cd "$1" && git config commit.gpgsign false && git config user.email t@t && git config user.name t
+  echo base > f && git add f && git commit -qm base && git checkout -qb side && echo side > f && git commit -qam side
+  git checkout -q main && echo main > f && git commit -qam main && cd - >/dev/null
+}
+mkrepo "$T/r1"; : > "$REPO_FAIL_LOG"
+(cd "$T/r1" && bash -c "set -euo pipefail; . '$LIB'; repo_lock 10; git rebase -q side" >/dev/null 2>&1); rc=$?
+ok "$([ "$rc" -ne 0 ] && echo failed)" "failed" "conflicting pull fails the job"
+ok "$([ -d "$T/r1/.git/rebase-merge" ] && echo stuck || echo clean)" "clean" "failed job's own rebase is aborted"
+ok "$(grep -c 'git rebase --abort put the repo back' "$REPO_FAIL_LOG")" "1" "abort written to the failure log"
+mkrepo "$T/r2"; (cd "$T/r2" && git rebase -q side >/dev/null 2>&1)
+(cd "$T/r2" && bash -c "set -euo pipefail; . '$LIB'; repo_lock 10; false" 2>/dev/null)
+ok "$([ -d "$T/r2/.git/rebase-merge" ] && echo kept || echo gone)" "kept" "rebase from before the job is left alone"
+
 echo "---"; echo "$pass passed, $fail failed"; rm -rf "$T"; [ "$fail" -eq 0 ]
