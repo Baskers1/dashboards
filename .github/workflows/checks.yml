@@ -32,6 +32,8 @@ jobs:
         run: python3 tools/test_fetch_npt_social.py
       - name: Self-tests for tools/gha_commit.sh (offline, local bare repo)
         run: bash tools/test_gha_commit.sh
+      - name: Sky publish script (lock, retries, clean-up)
+        run: bash tools/test_sky_publish.sh
       - name: Self-tests for tools/compare_linkcheck.py
         run: python3 tools/test_compare_linkcheck.py
       - name: Self-tests for tools/timer/worker.js (Cloudflare timer, no network)
