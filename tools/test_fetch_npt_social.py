@@ -165,6 +165,34 @@ kept = json.load(open(out))
 assert f.main(["x", out, "--force"], TODAY + dt.timedelta(days=2), empty) == 1, "empty pull must not win"
 assert json.load(open(out))["counts"] == kept["counts"], "the previous file is kept intact"
 
+# --- paging stops once a source's posts are too old for the round-up ----------------------------
+# On 22 Dec 2026 Facebook was 474 of the 665 credits, and most deep pages held posts months old that
+# the 14-day round-up never reads.
+def pages_read(*ages):
+    """How many responses one Facebook page costs, given each response's post ages in days."""
+    asked = []
+    def paged(path, **q):
+        if path != "/v1/facebook/profile/posts" or "thedillwynarms" not in q["url"]:
+            return empty(path, **q) if path != "/v1/google/search" else fake(path, **q)
+        n = int(q.get("cursor") or 0)
+        asked.append(n)
+        when = dt.datetime.combine(TODAY, dt.time(12), dt.timezone.utc)
+        return {"_q": dict(path=path, **q), "cursor": str(n + 1), "posts": [
+            {"id": f"{n}-{i}", "text": "Carvery", "url": f"u{n}-{i}", "author": {"name": "The Dillwyn Arms"},
+             "publishTime": None if a is None else int((when - dt.timedelta(days=a)).timestamp())}
+            for i, a in enumerate(ages[n])]}
+    responses = f.pull(paged, TODAY, workers=1, depth_group=1, depth_page=len(ages))[0]
+    kept = sum(1 for r in f.normalise(responses) if r["platform"] == "Facebook")
+    assert kept == sum(len(ages[n]) for n in asked), "every response paid for is kept"
+    return len(asked)
+
+assert pages_read([40, 50], [60, 70], [80]) == 1, "a quiet page costs one call"
+assert pages_read([1, 5], [9, 20], [30, 40], [50]) == 3, "stops after the first wholly old response"
+assert pages_read([1, 2], [3, 4], [5, 6]) == 3, "a busy page is still read to its full depth"
+assert pages_read([200, 3], [30, 40], [50]) == 2, "an old pinned post does not hide a recent one"
+assert pages_read([14], [15], [16]) == 2, "a post exactly 14 days old is still in the window"
+assert pages_read([None, None], [2], [3]) == 3, "undated posts say nothing about age"
+
 # --- a carried closure still suppresses listings end to end -------------------------------------
 doc2 = f.build(fake, TODAY, workers=4, depth_group=1, depth_page=1,
                known_closed=[{"venue": "The Dillwyn Arms", "announced": "2026-01-01", "url": "u",
