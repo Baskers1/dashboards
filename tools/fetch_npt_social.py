@@ -45,6 +45,7 @@ API = "https://api.scrapecreators.com"
 MIN_AGE_HOURS = 20
 CACHE = os.environ.get("NPT_SOCIAL_CACHE") or os.path.join(os.path.expanduser("~"), ".cache", "npt-social")
 WEEK_DAYS, MAX_DAYS = 7, 28     # how often a source is re-checked, and the cap once it goes quiet
+EARLY_HOURS = 12                # due this much early, so one late run does not shift the weekly check
 # Leaf names that carry content, used only when a response is one no parser recognises: see
 # content_hash(), which prefers what normalise() reads out of a response it does know.
 CONTENT_KEYS = re.compile(
@@ -178,6 +179,12 @@ def interval_days(sched, name):
         return WEEK_DAYS
 
 
+def due(name, age):
+    """Whether a source last read `age` seconds ago should be read again. The job runs at a fixed time
+    of day, so counting full days would skip a source read slightly later in the day a week ago."""
+    return age >= interval_days(schedule(), name) * 86400 - EARLY_HOURS * 3600
+
+
 def reschedule(name, h):
     """Record a successful check and say whether the content changed. Same posts as last time means
     wait twice as long, up to MAX_DAYS; anything new resets to weekly."""
@@ -220,7 +227,7 @@ def api(path, _key=None, **q):
                 "fetched", dt.date.fromtimestamp(os.path.getmtime(cached)).isoformat())
             # Due is measured from the file's own mtime, so a cache copied or restored by hand is
             # dated by the file, not by a schedule entry it may not have.
-            if time.time() - os.path.getmtime(cached) < interval_days(schedule(), name) * 86400:
+            if not due(name, time.time() - os.path.getmtime(cached)):
                 with LOCK:
                     CHECKS["skipped"] += 1
                 return old
