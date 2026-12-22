@@ -79,8 +79,8 @@ supplies a bare `PATH`. A pyenv upgrade silently breaks them all.
 
 | Job | Script | Interval | Repo | Logs |
 |---|---|---|---|---|
-| `com.dashboards.nptsocial` | `tools/npt-social-update.sh` (in this repo; runs `tools/fetch_npt_social.py`) | daily 06:23 | `~/dashboards`, SSH remote | `/tmp/dashboards-nptsocial.{log,err}` |
-| `com.dashboards.linkcheck` | `tools/linkcheck-update.sh` (in this repo; runs `tools/check_links.py`, ~20 min incl. lychee) | weekly, Sun 05:41 | `~/dashboards`, SSH remote | `/tmp/dashboards-linkcheck.{log,err}`, report `~/.cache/linkcheck/report-<date>.md` |
+| `com.dashboards.nptsocial` | `tools/npt-social-update.sh` (in this repo; runs `tools/fetch_npt_social.py`) | daily 06:23 | `~/dashboards`, HTTPS + keychain | `/tmp/dashboards-nptsocial.{log,err}` |
+| `com.dashboards.linkcheck` | `tools/linkcheck-update.sh` (in this repo; runs `tools/check_links.py`, ~20 min incl. lychee) | weekly, Sun 05:41 | `~/dashboards`, HTTPS + keychain | `/tmp/dashboards-linkcheck.{log,err}`, report `~/.cache/linkcheck/report-<date>.md` |
 | hourly sync | `~/bin/sync-dashboards.sh` (not in this repo) | hourly at :10 | `~/dashboards-source`, HTTPS + keychain | `~/dashboards-source/.last-sync-status.txt` |
 
 ### One job at a time: `tools/repo-lock.sh`
@@ -107,8 +107,10 @@ Credentials: the keychain works fine under launchd — do not "fix" it. `com.das
 the one job that needs more than the keychain, because ScrapeCreators is a paid API: it reads
 `SCRAPECREATORS_API_KEY` from `~/.config/npt-social/env`, which is outside the repo and outside the
 plist so it cannot be committed by accident. If that file is missing the job exits 1 and logs why. This
-repo's remote was switched to SSH on 2026-11-01, which is one less moving part
-but was not a repair.
+repo's remote is HTTPS with the keychain, like `~/dashboards-source`, and `commit.gpgsign` is `false` in
+its `.git/config`. Keep both. From 2026-11-01 to 2026-12-22 the remote was SSH with a key held in
+1Password; on 22 Dec that failed in the scheduled jobs with "communication with agent failed", and a
+signed commit failed too (see the lost race below).
 
 `~/dashboards-source` is a separate repository from this one. Something other
 than `sync-dashboards.sh` also commits to it (commits titled `Hourly sync
