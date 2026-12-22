@@ -281,6 +281,16 @@ assert time.time() - os.path.getmtime(p) > 86400, "reusing an entry must not tou
 age(8)
 assert pull_one() and S["calls"] == quiet + 1, "over 7 days with no schedule entry: refetched"
 
+# The job starts at a fixed time, so a late run one week must not push the next check a day later: on
+# 22 Dec 2026 posts read at 09:31 would have been about 3 hours short of a week at 06:23 on the 29th.
+f.reschedule("early", "h")
+assert f.due("early", 6 * 86400 + 21 * 3600), "a few hours short of a week still counts as due"
+assert not f.due("early", 6 * 86400 + 11 * 3600), "more than 12 hours short is not due"
+assert not f.due("early", 6 * 86400), "a daily run must not re-read a weekly source on day six"
+f.reschedule("early", "h")
+assert not f.due("early", 7 * 86400) and f.due("early", 13 * 86400 + 21 * 3600), \
+    "a quiet source keeps its longer wait"
+
 # a corrupt schedule must not take the run down: everything simply becomes due
 new_cache()
 open(os.path.join(f.CACHE, "schedule.json"), "w").write("{not json")
