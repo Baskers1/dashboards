@@ -1,4 +1,4 @@
-<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-3ikZhWc4VO7dgcHvSJyB9aA0//N/cqYnp602s2u52Vg=' 'sha256-Sez65qLAn02EkxM3xYwEvI7bNokzTE70bU/KVFjgQAs=' 'sha256-WvDw4mgITXrBCOkUGSNzxbmoSQFu8W0R9/8CT2LgvXE=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-bJ2JvtYAtcIrk4DK2XPvGmHZCeDxvKfmXg6w4cu650k=' 'sha256-u0R0IeBdlCcpbayBAICOp7bFVHw4Dyd9w8d78QYP5Qg=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
+<!doctype html><html lang="en-GB"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-3ikZhWc4VO7dgcHvSJyB9aA0//N/cqYnp602s2u52Vg=' 'sha256-WvDw4mgITXrBCOkUGSNzxbmoSQFu8W0R9/8CT2LgvXE=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-doFtxCw6HzcddcawKLdBcchmR9W3F673hWheBor2A3I=' 'sha256-fuagpyxw8OT2VrS3uNWXIGIcMqg2htTCAJe6gj1tlec=' 'sha256-u0R0IeBdlCcpbayBAICOp7bFVHw4Dyd9w8d78QYP5Qg=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
 var SCHEME=/^\s*([a-z][a-z0-9+.\-]*):/i,HREF={http:1,https:1,mailto:1,tel:1},SRC={http:1,https:1,blob:1};
 function okUrl(v,isSrc){var c=String(v).replace(/[\u0000- ]/g,""),m=SCHEME.exec(c);if(!m)return true;var s=m[1].toLowerCase();
 if(isSrc&&s==="data")return /^data:image\//i.test(c);return !!(isSrc?SRC:HREF)[s];}
@@ -216,8 +216,8 @@ set(s,false);b.addEventListener("click",function(){set(!h.classList.contains("bi
 <div class="small" id="tnote"></div>
 <h3 class="sans" id="th3" style="margin:0 0 2px;font-size:1rem">Today's Tide</h3><div class="tg" id="tidechart" role="img" aria-label="Today's tide height curve with high and low water" hidden></div>
 <div id="tides" class="sans"></div>
-<p class="small" id="tidecredit" style="margin:8px 0 0">Tide times: <a href="https://www.tidetimes.org.uk/" target="_blank" rel="noopener">TideTimes (tidetimes.org.uk)</a>, derived in part from UK Hydrographic Office data. For personal use only. Not for navigation.</p>
-<details class="about"><summary>About this data</summary><p class="small">High (H) and low (L) water at Devonport, Plymouth, height in metres, times already adjusted for BST. Plymstock and Saltash use the same table; Totnes has its own (<a href="https://www.tidetimes.org.uk/totnes-tide-times" target="_blank" rel="noopener">Totnes tide times</a>). Sunrise and sunset shown for planning daylight. Tables: <a href="https://www.tidetimes.org.uk/plymouth-devonport-tide-times" target="_blank" rel="noopener">tidetimes.org.uk</a> (derived in part from UK Hydrographic Office data; personal use). The curve is a smooth estimate drawn between the listed high and low waters, and shaded areas are night. Weather and wind can shift tide times and heights a little.</p></details>
+<p class="small" id="tidecredit" style="margin:8px 0 0">Tide times are our own predictions, not official ones. Not for navigation. Heights read about 0.2 m higher than official tables. Official times: <a href="https://easytide.admiralty.co.uk/" target="_blank" rel="noopener">ADMIRALTY EasyTide</a>. Uses Environment Agency tide gauge data from the real-time data API (Beta), <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener">Open Government Licence v3.0</a>.</p>
+<details class="about"><summary>About this data</summary><p class="small">High (H) and low (L) water at Devonport, Plymouth, height in metres, in UK clock time (BST in summer). We work the times out from about a year of readings at the Devonport tide gauge. Checked against official times over 10 weeks in autumn 2026, they were typically 4 minutes out, and 23 minutes out at worst. Plymstock and Saltash use the same times. Totnes has none here, because this method does not work on a tidal river. Sunrise and sunset are for Plymouth. The curve is a smooth estimate drawn between the listed high and low waters, and shaded areas are night. Weather and wind can shift tide times and heights.</p></details>
 </section>
 
 <section class="card" aria-labelledby="bw">
@@ -365,7 +365,7 @@ var TABS=[["plymouth","Plymouth","plymouth"],["ivybridge","Ivybridge","ivybridge
 var LOCK,LOC,LAT,LON,DAILY,HOURLY,BAKED_NOW;
 var AIR=window.__PD.AIR;
 var RIVERS=null;
-var FLOODS={"asofMs":1798029532881,"items":[],"g":{"46130":[1798016400000,0.581],"46118":[1798027200000,0.492],"47121":[1798026300000,0.609],"E72139":[1798026300000,-1.59],"46122":[1798027200000,0.849],"46155":[1798027200000,-0.061]}};
+var FLOODS={"asofMs":1798033124992,"items":[],"g":{"46130":[1798016400000,0.581],"46118":[1798030800000,0.49],"47121":[1798029900000,0.607],"E72139":[1798029900000,-0.664],"46122":[1798030800000,0.844],"46155":[1798030800000,-0.061]}};
 var SPILLS=window.__PD.SPILLS;
 var OUTLOOK=null;
 var SITE={"tablabel":"Plymouth & Ivybridge"};
@@ -572,15 +572,16 @@ function renderAge(){var el=$("age");if(!el)return;var a=null;try{a=ageMins(BAKE
  if(a==null){el.hidden=true;el.textContent="";return}
  var t=ageText(a),c="age"+(a>=180?" old":"");if(el.className!==c)el.className=c;if(el.getAttribute("data-en")!==t){el.setAttribute("data-en",t);el.textContent=t}el.hidden=false}
 /* Plymouth & Ivybridge: seven towns, each with its own flood areas, gauges and beaches
-   (TOWNS); Totnes has its own tide table (TIDEX), the others use Devonport's (TIDES).
+   (TOWNS); the tide times are our own predictions for Devonport (TIDES,
+   from tides/plymouth.json). Totnes is "lo" (link only): it gets a link to the official times instead.
    Made from areas/east-kent/code/coast.js by plymouth/weather/make_template_area.py; the functions
    Plymouth's page did differently are Plymouth's own. Declared after the shared code, so
    these replace the shared versions. */
 var TOWNS=window.__PD.TOWNS;
 var TOWN="plymouth",HRS=null;  /* HRS: the shown town's hourly block, as the chart code expects */
 function TN(){for(var i=0;i<TOWNS.length;i++)if(TOWNS[i].id===TOWN)return TOWNS[i];return TOWNS[0]}
-var TIDES={"2026-12-22":[["H","03:38",5.06],["L","10:00",1.51],["H","16:07",5.09],["L","22:27",1.34]],"2026-12-23":[["H","04:35",5.31],["L","10:57",1.21],["H","17:05",5.26],["L","23:21",1.12],["R","08:15"],["S","16:16"]],"2026-12-24":[["H","05:28",5.53],["L","11:51",0.97],["H","17:59",5.37],["R","08:15"],["S","16:16"]],"2026-12-25":[["L","00:13",0.97],["H","06:20",5.67],["L","12:43",0.8],["H","18:52",5.41],["R","08:15"],["S","16:17"]],"2026-12-26":[["L","01:03",0.88],["H","07:10",5.74],["L","13:32",0.72],["H","19:44",5.4],["R","08:16"],["S","16:18"]],"2026-12-27":[["L","01:50",0.89],["H","08:00",5.72],["L","14:20",0.76],["H","20:33",5.32],["R","08:16"],["S","16:18"]],"2026-12-28":[["L","02:36",0.98],["H","08:48",5.62],["L","15:06",0.9],["H","21:20",5.18],["R","08:16"],["S","16:19"]],"2026-12-29":[["L","03:20",1.16],["H","09:34",5.44],["L","15:50",1.14],["H","22:06",4.99],["R","08:16"],["S","16:20"]]};
-var TIDEX={"totnes":{"2026-12-22":[["H","04:21",2.54],["L","09:56",0.5],["H","16:48",2.64],["L","22:37",0.32]],"2026-12-23":[["H","05:12",2.92],["L","11:34",0.51],["H","17:43",2.93],["L","23:52",0.32],["R","08:13"],["S","16:14"]],"2026-12-24":[["H","05:59",3.27],["L","13:03",0.43],["H","18:35",3.18],["R","08:14"],["S","16:14"]],"2026-12-25":[["L","00:53",0.32],["H","06:44",3.55],["L","13:55",0.36],["H","19:25",3.35],["R","08:14"],["S","16:15"]],"2026-12-26":[["L","01:44",0.35],["H","07:27",3.73],["L","14:42",0.33],["H","20:13",3.41],["R","08:14"],["S","16:16"]],"2026-12-27":[["L","02:30",0.4],["H","08:12",3.77],["L","15:27",0.32],["H","21:01",3.37],["R","08:14"],["S","16:16"]],"2026-12-28":[["L","03:15",0.47],["H","08:57",3.68],["L","16:11",0.34],["H","21:48",3.24],["R","08:15"],["S","16:17"]],"2026-12-29":[["L","03:58",0.53],["H","09:45",3.47],["L","16:53",0.37],["H","22:38",3.04],["R","08:15"],["S","16:18"]]}};
+var TIDES=window.__PD.TIDES;
+var TIDEX={};
 function TD(){return TIDEX[TN().id]||TIDES}
 var RELEASES=null;
 var FLOOD=FLOODS;
@@ -625,10 +626,12 @@ function renderTideChart(){
  el.innerHTML=o+'</svg>';el.hidden=false}
 function renderTides(){
  var n=nowLondon(),o="",i,k,d,r,row,T=TN();
- $("th3").hidden=!T.c;$("tnote").innerHTML=T.id==="plymouth"||!T.c?"":TIDEX[T.id]?"Times and heights for "+T.n+" from the tidetimes.org.uk tables (UK Hydrographic Office data), already adjusted for BST.":"These are the tide times and heights for Devonport, Plymouth, the nearest official station. Times at "+T.n+" are close but can differ by a few minutes."+(T.tl?' Local table: <a href="https://www.tidetimes.org.uk/'+T.tl+'" target="_blank" rel="noopener">'+T.n+' tide times</a>.':"")+(T.id==="sandwich"?" The Sandwich Quay river gauge in the Flood Warnings section is tidal, so it rises and falls with the tide.":"");
+ var none=!T.c||T.lo;$("th3").hidden=none;$("tidecredit").hidden=none;
+ $("tnote").textContent=none||T.id==="plymouth"?"":"These are our predicted tide times and heights for Devonport, Plymouth. Times at "+T.n+" are close but can differ by a few minutes.";
+ if(T.lo){$("tidechart").hidden=true;$("tides").innerHTML=T.n+' is on a tidal river, and we have no reliable way to work out its tide times. See the official times on <a href="https://easytide.admiralty.co.uk/" target="_blank" rel="noopener">ADMIRALTY EasyTide</a>.';return}
  if(!T.c){$("tidechart").hidden=true;$("tides").textContent=T.n+" is inland, so it has no tide table of its own. For the nearest tides, choose Plymouth or Plymstock above (Devonport times).";return}
  for(i=0;i<5;i++){d=new Date(n.getFullYear(),n.getMonth(),n.getDate()+i);k=iso(d);r=TD()[k];
-  if(!r){if(i===0)o="Tide tables cover 2026–2027 only.";continue}
+  if(!r){if(i===0)o="Tide times for today are missing from this page.";continue}
   row=r.filter(function(x){return x[0]==="H"||x[0]==="L"}).map(function(x){return '<span style="white-space:nowrap"><b>'+(x[0]==="H"?"High":"Low")+'</b> '+x[1]+' <span class="small">'+x[2].toFixed(1)+'m</span></span>'}).join(" &nbsp; ");
   var rs=r.filter(function(x){return x[0]==="R"||x[0]==="S"}).map(function(x){return x[1]});
   if(i===2)o+='<details class="more"><summary>Show the next 3 days</summary>';o+='<div style="padding:6px 0;border-top:'+(i?'1px solid var(--line)':'0')+'"><b>'+(i===0?"Today":fmt(k))+'</b> &nbsp;'+row+'<div class="small">Sunrise '+rs[0]+' · Sunset '+rs[1]+'</div></div>'}
@@ -659,7 +662,7 @@ function renderGlance(){var n=nowLondon(),h=n.getHours(),t=iso(n),nm=h*60+n.getM
  T.push(["Strongest gusts",(gr?gr[3]:d0.gust)+" km/h",gr?"highest left today, at "+gr[0]:"forecast for today",""]);
  var nt=null,tm=function(x){return +x.slice(0,2)*60+ +x.slice(3,5)};
  [0,1].forEach(function(dd){var r=TD()[iso(new Date(n.getFullYear(),n.getMonth(),n.getDate()+dd))];if(!r)return;r.forEach(function(x){if(!nt&&(x[0]==="H"||x[0]==="L")&&dd*1440+tm(x[1])>nm)nt=[x,dd]})});
- if(TN().c)T.push(["Next tide"+(TN().id==="plymouth"||TIDEX[TN().id]?"":" (Devonport)"),nt?(nt[0][0]==="H"?"High ":"Low ")+nt[0][1]:"n/a",nt?(nt[0][2]==null?(nt[1]?"tomorrow":""):nt[0][2].toFixed(2)+" m"+(nt[1]?", tomorrow":"")):"",""]);
+ if(TN().c&&!TN().lo)T.push(["Next tide"+(TN().id==="plymouth"?"":" (Devonport)"),nt?(nt[0][0]==="H"?"High ":"Low ")+nt[0][1]:"n/a",nt?(nt[0][2]==null?(nt[1]?"tomorrow":""):nt[0][2].toFixed(1)+" m"+(nt[1]?", tomorrow":"")):"",""]);
  var st=airSt()[0];
  if(st){var ov=airOv(airCalc(st));T.push(["Air quality",ov?AQLAB[ov]+" "+ov:"n/a","index at "+st.n.replace(/ \(.*\)/,""),ov?"dq"+aqBand(ov):""])}
  var F=window.FLOOD;if(F){var tn=TN(),fa=F.items.filter(function(r){return tn.fa.indexOf(r[0])>=0&&r[2]<4}),tp=fa.reduce(function(a,r){return Math.min(a,r[2])},9),fage=(Date.now()-F.asofMs)/36e5;T.push(["Flood warnings",fage>3?"Check":fa.length?fa.length+" in force":"None",fage>3?"data is "+Math.round(fage)+" hours old":fa.length?SEV[tp][0]:"for "+tn.n,fage>3?"dq2":fa.length?SEV[tp][1]:"dq1"])}
@@ -1016,8 +1019,9 @@ function untilTxt(m){return m<60?"in "+m+" min":"in "+Math.floor(m/60)+" h "+(m%
 function vizTides(){
   var h2=$("t"),T=TN();if(!h2)return;
   if(!T.c){story("t",h2,esc(T.n)+" is inland, so there is no tide table of its own. Choose Plymouth or Plymstock above to follow the tide at Devonport.");return}
+  if(T.lo){story("t",h2,"This page has no tide times for "+esc(T.n)+". Devonport's times do not apply there, so use the official times linked below.");return}
   var n=nowLondon(),nm=n.getHours()*60+n.getMinutes(),pts=tidePts();
-  if(pts.length<3||!TD()[iso(n)]){story("t",h2,"Tide times for today are not available in this page's tables (they cover 2026 and 2027 only).");return}
+  if(pts.length<3||!TD()[iso(n)]){story("t",h2,"Tide times for today are missing from this page.");return}
   var nx=pts.filter(function(p){return p[0]>nm}),nH=nx.filter(function(p){return p[2]==="H"})[0],nL=nx.filter(function(p){return p[2]==="L"})[0],nxt=nx[0];
   var rising=nxt&&nxt[2]==="H",dayTxt=function(p){return p[0]>=1440?" tomorrow":""};
   var html="The tide is <strong>"+(nxt?(rising?"rising":"falling"):"changing")+"</strong> in "+esc(T.n)+" right now"+(nxt?", heading for "+(rising?"high":"low")+" water at "+nxt[3]+dayTxt(nxt)+" ("+nxt[1].toFixed(1)+" m), "+untilTxt(nxt[0]-nm)+".":".");
@@ -1036,7 +1040,8 @@ function vizTides(){
   var nxp=X(nm),taken=[],K=[],nz=[nxp-9,nxp+9];
   pts.forEach(function(p){if(p[0]<0||p[0]>1440)return;var hi=p[2]==="H",px=X(p[0]),py=Y(p[1]),w=((hi?"High ":"Low ").length+p[3].length)*8.8+4,best=null,cs=[["middle",px,px-w/2,px+w/2],["end",px-8,px-8-w,px-8],["start",px+8,px+8,px+8+w],["end",px-30,px-30-w,px-30],["start",px+30,px+30,px+30+w]];
     [1,0].forEach(function(strict){cs.forEach(function(c){if(best||c[2]<M+4||c[3]>W-R)return;if(taken.some(function(t){return c[2]<t[1]&&c[3]>t[0]}))return;if(strict&&c[2]<nz[1]&&c[3]>nz[0])return;best=c})});
-    if(!best)best=cs[0];taken.push([best[2]-3,best[3]+3]);var ty=hi?py-24:py+24;K.push([best[2],best[3],ty-15,(hi?py-9:py+40)+4]);
+    if(!best)best=px+w/2>W-R?["end",W-R,W-R-w,W-R]:px-w/2<M+4?["start",M+4,M+4,M+4+w]:cs[0];  /* never cut off at the chart edge */
+    taken.push([best[2]-3,best[3]+3]);var ty=hi?py-24:py+24;K.push([best[2],best[3],ty-15,(hi?py-9:py+40)+4]);
     o+='<circle cx="'+px+'" cy="'+py+'" r="4" fill="var(--card)" stroke="var(--rain)" stroke-width="2.4"/><text x="'+best[1]+'" y="'+ty+'" text-anchor="'+best[0]+'" style="font-weight:700">'+(hi?"High ":"Low ")+p[3]+'</text><text class="m" x="'+best[1]+'" y="'+(hi?py-9:py+40)+'" text-anchor="'+best[0]+'">'+p[1].toFixed(1)+' m</text>'});
   var nv=ht(nm),segs=[[TT,B]];K.forEach(function(k){if(nxp<k[0]-3||nxp>k[1]+3)return;var ns=[];segs.forEach(function(g){if(k[3]+2<=g[0]||k[2]-2>=g[1]){ns.push(g);return}if(k[2]-2>g[0])ns.push([g[0],k[2]-2]);if(k[3]+2<g[1])ns.push([k[3]+2,g[1]])});segs=ns});
   segs.forEach(function(g){o+='<line x1="'+nxp+'" x2="'+nxp+'" y1="'+g[0]+'" y2="'+g[1]+'" stroke="var(--fg)" stroke-width="1.2" stroke-dasharray="2 3"/>'});o+='<text x="'+X(nm)+'" y="246" text-anchor="middle" style="font-weight:700">now</text>';
