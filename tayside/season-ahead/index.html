@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-5vy1sKW2CFLAEy+xZcOPw4uSLHUk0ue4107Ajd7kkQ4=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-sHS2+DDmbDhVA5fvIB3HD6TyzEe5A428uWrt+XfGzqk=' 'sha256-u0R0IeBdlCcpbayBAICOp7bFVHw4Dyd9w8d78QYP5Qg=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
+<!doctype html><html lang="en"><head><meta charset=utf8><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-5vy1sKW2CFLAEy+xZcOPw4uSLHUk0ue4107Ajd7kkQ4=' 'sha256-Mk2IMKjPLQiaQCfAySQAUgzg/Ob0lbMxLLGvC88yfQA=' 'sha256-YXdV+6J1Dcaj73PvCyxyF+6C9E6KC3NsQszyY7Q40Us=' 'sha256-u0R0IeBdlCcpbayBAICOp7bFVHw4Dyd9w8d78QYP5Qg=' 'unsafe-hashes' 'sha256-9f8ZK5epjuMsYtXFjPqrgJI0L4QOAUYmJdHtT+RSH/c='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://api.open-meteo.com; media-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'none'"><script id="dash-guard">(function(){
 var SCHEME=/^\s*([a-z][a-z0-9+.\-]*):/i,HREF={http:1,https:1,mailto:1,tel:1},SRC={http:1,https:1,blob:1};
 function okUrl(v,isSrc){var c=String(v).replace(/[\u0000- ]/g,""),m=SCHEME.exec(c);if(!m)return true;var s=m[1].toLowerCase();
 if(isSrc&&s==="data")return /^data:image\//i.test(c);return !!(isSrc?SRC:HREF)[s];}
@@ -599,6 +599,14 @@ function panelNotes(){
   return `<section class="panel"><h3>Coverage notes</h3><ul class="list notes">${m.gaps.map(g=>`<li>${esc(g)}</li>`).join("")}</ul></section>`}
 
 /*SOCIAL-SIGNALS*/
+// The wording follows the figures: a refreshed survey can turn either comparison round.
+function socCompare(s,o){
+  const pc=x=>Math.round(100*(x||0))+"%",a=Math.round(100*(s.listing_share||0)),b=Math.round(100*(o.listing_share||0));
+  const share=`they post listings ${a<b?"less often":a>b?"more often":"about as often"} (${pc(s.listing_share)} of posts vs ${pc(o.listing_share)})`;
+  const m=s.median_lead_days,n=o.median_lead_days;
+  if(m==null||n==null)return`Compared with venues that do have a site, ${share}.`;
+  const lead=m>n?"further ahead":m<n?"closer to the date":"about as far ahead";
+  return`Compared with venues that do have a site, ${share}, and ${lead} (median <b>${esc(m)} day${m===1?"":"s"}</b> vs ${esc(n)}).`}
 function panelSocial(){
   if(!SOC)return"";const S=SOC.summary,s=S.groups.social_only,o=S.groups.own_site;
   // main template filters with placeOk(); the older near/season template keeps a st.towns set
@@ -608,7 +616,7 @@ function panelSocial(){
   const peak=Object.entries(s.by_day).sort((a,b)=>b[1]-a[1])[0][0];
   const pc=x=>Math.round(100*(x||0))+"%";
   return `<section class="panel soc-panel"><h3>Facebook-only venues <small>${esc(s.venues)} of ${esc(S.venues_checked)} checked</small></h3>
-    <p class="s">No website of their own, so listings here come second-hand. Compared with venues that do have a site, they post listings less often (${pc(s.listing_share)} of posts vs ${pc(o.listing_share)}) but further ahead (median <b>${esc(s.median_lead_days)} days</b> vs ${esc(o.median_lead_days)}). Prices appear in only ${pc(s.field_coverage.price)} of their listings, times in ${pc(s.field_coverage.time)}. Busiest posting day: <b>${esc(SDAY[peak]||peak)}</b>.</p>
+    <p class="s">No website of their own, so listings here come second-hand. ${socCompare(s,o)} Prices appear in ${pc(s.field_coverage.price)} of their listings, times in ${pc(s.field_coverage.time)}.${s.listing_posts?` Busiest posting day: <b>${esc(SDAY[peak]||peak)}</b>.`:""}</p>
     <div class="socbars" role="img" aria-label="Listing posts by weekday: ${esc(Object.entries(s.by_day).map(([d,n])=>d+" "+n).join(", "))}">${Object.entries(s.by_day).map(([d,n])=>`<div class="sb${d===peak?" pk":""}"><b>${esc(n)}</b><span style="height:${Math.round(100*n/max)||0}%"></span><i>${esc(d)}</i></div>`).join("")}</div>
     <ul class="list">${vs.map(v=>`<li><a href="${esc(socUrl(v.facebook))}" target="_blank" rel="noopener">${esc(v.venue)}</a> <span class="k">${esc(v.town)}${v.last_listing_post?" · last listing "+fmtShort(v.last_listing_post):""}</span><div class="s">${esc(v.check_tip)}</div></li>`).join("")||"<li class='s'>None in the towns you picked.</li>"}</ul>
     <div class="k">Checked ${fmtShort(SOC.generated)} · ${esc(SOC.method)}</div></section>`}
@@ -758,7 +766,7 @@ function socialFor(e){
   if(!SOC)return null;const v=snrm(String(e.venue||"").split(",")[0]);if(v.length<4)return null;
   return SOC.venues.find(s=>{const k=snrm(s.venue);return s.social_only&&(v===k||v.startsWith(k)||(k.startsWith(v)&&v.length>5))})||null}
 function socialPlain(s){
-  if(!s.listing_posts)return "Check their Facebook page for the latest details.";
+  if(!(s.listing_posts>2))return "Check their Facebook page for the latest details.";
   let t=`They usually post event details on ${SDAY[s.peak_day]||s.peak_day} ${s.peak_band}s`;
   if(s.median_lead_days!=null)t+=s.median_lead_days<1?", often on the day itself":`, about ${Math.round(s.median_lead_days)} day${Math.round(s.median_lead_days)===1?"":"s"} before`;
   return t+"."}
