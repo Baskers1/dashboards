@@ -81,6 +81,14 @@ take the eight weather pages out of the Mirror task, or it will put the older co
 Dry run: Actions, "Weather pages", Run workflow, untick "publish". `bash tools/test_weather_publish.sh` covers
 the script and runs in CI.
 
+**Parts that stop updating: `tools/weather_stale.py`.** A part that cannot be refreshed keeps its last good copy and
+the run stays green. Tayside's storm overflow list sat at 21 Dec 17:37 for three days that way. So after each build the
+`stale` job reads the published `data.json` files and, if any part is over 24 hours old (or a tide table ends today),
+opens one GitHub issue, "Weather pages: some information has stopped updating", assigned to Sarah. It comments when
+another part joins and closes itself on recovery. The limit is 24 hours because nothing is collected overnight. It does
+not see single river gauges or air stations that go quiet, or the timer itself stopping. Test: `python3
+tools/test_weather_stale.py` (in CI).
+
 ## Scheduled jobs on the iMac (`baskersimac@iMac`)
 
 These still run on the iMac: the NPT social pull (its cache holds people's posts and usernames,

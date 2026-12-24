@@ -34,6 +34,8 @@ jobs:
         run: bash tools/test_gha_commit.sh
       - name: Self-tests for tools/weather_publish.sh (offline, local bare repo)
         run: bash tools/test_weather_publish.sh
+      - name: Self-tests for tools/weather_stale.py (no network)
+        run: python3 tools/test_weather_stale.py
       - name: Sky publish script (lock, retries, clean-up)
         run: bash tools/test_sky_publish.sh
       - name: Self-tests for tools/compare_linkcheck.py
