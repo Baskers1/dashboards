@@ -60,13 +60,26 @@ refused dispatch makes the Cloudflare run fail, so it shows in the Worker's dash
 | `.github/workflows/donki.yml` | every 3 h at :15 UTC (timer only) | `data/donki.json` | was `com.dashboards.donki` |
 | `.github/workflows/linkcheck-shadow.yml` | Sundays 06:11 | nothing (report only) | compares a GitHub-side run with the iMac's ledger; the iMac job below still owns the ledger |
 | `.github/workflows/sky-data.yml` | 12:05, then hourly 17:05-08:05 Europe/London (timer only) | `data/sky/<town>.json` | `tools/fetch_sky.py`; the 12:05 run starts a new night |
+| `.github/workflows/weather-trial.yml` | hourly 08:55-18:55 Europe/London (timer only) | `<area>/weather/index.html` and `data.json`, eight areas | no AI: builds from `dashboards-data`, checks each page in Chrome, publishes those that pass with `tools/weather_publish.sh` (see below) |
 
-Each workflow pushes through `tools/gha_commit.sh`: it commits only its own files and, if another
+Each workflow except the weather one pushes through `tools/gha_commit.sh`: it commits only its own files and, if another
 writer pushed first, rebases and retries three times (test: `bash tools/test_gha_commit.sh`).
 Each workflow has its own concurrency group, so a slow run waits instead of overlapping itself.
 GitHub may start a scheduled run some minutes late; that is expected, not a failure.
 The iMac's `com.dashboards.iss` and `com.dashboards.donki` agents were unloaded on 3 Dec, restored
 for a few hours on 4 Dec, and removed again once the timer took over (see above).
+
+### Weather pages: two writers until the switch is finished
+
+`tools/weather_publish.sh` and the hourly Claude "Mirror" task (:53) both write the eight weather pages.
+Both build from the same iMac data, so whichever lands last is right. Because they share files, the script
+never rebases: each try starts again from GitHub's latest `main`, up to 5 times. Commits made with a run's own
+token start no other workflow, so `checks.yml` does not see them; the script applies the same page rules itself
+before it pushes. Its commits read "Weather pages <time>", the Mirror's read "Mirror <time>".
+A page whose data is too old is left as it was. Before the claude.ai weather pages become once-a-day copies,
+take the eight weather pages out of the Mirror task, or it will put the older copy on this site.
+Dry run: Actions, "Weather pages", Run workflow, untick "publish". `bash tools/test_weather_publish.sh` covers
+the script and runs in CI.
 
 ## Scheduled jobs on the iMac (`baskersimac@iMac`)
 

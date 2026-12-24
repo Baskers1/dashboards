@@ -1,12 +1,18 @@
-# TRIAL: builds the eight hourly weather pages with scripts only (no AI) and publishes nothing.
-# It runs beside the hourly Claude tasks so the results can be compared before anything is switched.
-# Started by the Cloudflare timer (tools/timer/), like the other jobs here: no schedule: of its own.
+# Builds the eight weather pages with scripts only (no AI), checks each in a browser and publishes those that pass.
+# Began on 22 Dec 2026 as a trial that published nothing. The file keeps its name because the Cloudflare timer
+# (tools/timer/) starts it by that name, 08:55 to 18:55 London. No schedule: of its own, like the other jobs here.
+# To build and check without publishing: Run workflow, and untick "publish". Runs from any other branch never publish.
 # Data: the public snapshot repo Baskers1/dashboards-data, pushed by the iMac.
-name: Weather pages (trial, publishes nothing)
+name: Weather pages
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publish the pages that pass (untick for a dry run)"
+        type: boolean
+        default: true
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: weather-trial
   cancel-in-progress: false
@@ -16,6 +22,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false  # only the publish step gets the token
       - name: Get the data snapshot
         run: git clone -q --depth 1 https://github.com/Baskers1/dashboards-data "$RUNNER_TEMP/snapshot"
       - name: Self-tests for the weather template
@@ -24,6 +32,7 @@ jobs:
           python3 "$GITHUB_WORKSPACE/tools/log_guard.py" -- python3 test_build.py
           python3 "$GITHUB_WORKSPACE/tools/log_guard.py" -- python3 test_refresh_data.py
       - name: Build every area
+        id: build
         run: |
           failed=0
           echo "| Area | Result |" >> "$GITHUB_STEP_SUMMARY"; echo "|---|---|" >> "$GITHUB_STEP_SUMMARY"
@@ -39,9 +48,17 @@ jobs:
           done
           exit $failed
       - name: Open every built page in a browser
-        if: always()
+        if: ${{ !cancelled() && steps.build.outcome != 'skipped' }}  # one bad area must not hold back the rest
         env:
           BROWSER_CHANNEL: chrome  # the runner's own Chrome: no download, and no list of supported Ubuntu versions to outgrow
         run: |
           python3 -m venv "$RUNNER_TEMP/venv" && "$RUNNER_TEMP/venv/bin/pip" install --quiet playwright==1.66.1
-          "$RUNNER_TEMP/venv/bin/python" tools/weather_check.py "$RUNNER_TEMP/built"
+          "$RUNNER_TEMP/venv/bin/python" tools/weather_check.py "$RUNNER_TEMP/built" "$RUNNER_TEMP/ok"
+      - name: Publish the pages that passed
+        if: ${{ !cancelled() && steps.build.outcome != 'skipped' && inputs.publish && github.ref == 'refs/heads/main' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f "$RUNNER_TEMP/ok" ] || { echo "::error::the browser check did not finish: nothing published"; exit 1; }
+          git config credential.helper '!f() { echo username=x-access-token; echo "password=$GH_TOKEN"; }; f'
+          python3 -I tools/log_guard.py -- bash tools/weather_publish.sh "$RUNNER_TEMP/built" "$RUNNER_TEMP/ok"

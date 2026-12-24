@@ -19,7 +19,7 @@ export const SCHEDULE = [
   // Night-sky data: 12:05 London builds the new night's computed part, then hourly through the night.
   { repo: "Baskers1/dashboards", workflow: "sky-data.yml", tz: "Europe/London",
     hours: [12, 17, 18, 19, 20, 21, 22, 23, 0, 1, 2, 3, 4, 5, 6, 7, 8], minutes: [5] },
-  // Trial of the no-AI weather build (publishes nothing): 08:55 to 18:55 London, after the hourly Claude tasks.
+  // Weather pages, built with scripts only (began as a trial, hence the name): 08:55 to 18:55 London.
   { repo: "Baskers1/dashboards", workflow: "weather-trial.yml", tz: "Europe/London",
     hours: [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18], minutes: [55] },
 ];
