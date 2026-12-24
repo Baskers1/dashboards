@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,15 +27,15 @@
  },
  "posts_fetched": {
   "oldest": "2026-12-04",
-  "newest": "2026-12-23"
+  "newest": "2026-12-24"
  },
  "counts": {
-  "api_responses": 561,
-  "posts_kept": 2286,
+  "api_responses": 558,
+  "posts_kept": 2280,
   "comments_read": 757,
-  "food_and_drink_posts": 1439,
-  "listing_rows": 150,
-  "listing_rows_forward": 23,
+  "food_and_drink_posts": 1435,
+  "listing_rows": 148,
+  "listing_rows_forward": 22,
   "recurring_fixtures": 7,
   "venues_ranked": 59,
   "closed_venues": 2,
@@ -43,23 +43,6 @@
   "facebook_pages": 113
  },
  "listings": [
-  {
-   "date": "2026-12-23",
-   "venue": "The Docks Cafe",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "10am",
-   "price": null,
-   "detail": "🎅🎄 **A little Christmas magic from The Docks Cafe!** 🎄🎅 Join us on Wednesday 23rd December from 10am until around 12pm for breakfast with Santa and The Grinch! ❤️ FREE breakfast for EVERY child. 🎁 A small Christmas prese",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid023oCFsQdE5wCkXFADZ2WpXEM3LMMpLDb6RbpdDXjrgcv9D7wDX3Rd4pznAHKef5i1l&id=100057589383766",
-   "posted": "2026-12-21",
-   "date_inferred": false,
-   "date_text": "23rd December",
-   "recurring": false,
-   "needs_check": false
-  },
   {
    "date": "2026-12-24",
    "venue": "The Rock & Fountain Skewen",
@@ -680,7 +663,7 @@
    ]
   },
   {
-   "venue": "Le Bistro",
+   "venue": "The Crown Skewen",
    "total_mentions": 11,
    "independent_mentions": 7,
    "platforms": [
@@ -690,7 +673,7 @@
    ]
   },
   {
-   "venue": "The Crown Skewen",
+   "venue": "Le Bistro",
    "total_mentions": 11,
    "independent_mentions": 7,
    "platforms": [
@@ -742,7 +725,7 @@
   },
   {
    "venue": "Lamb and Flag",
-   "total_mentions": 8,
+   "total_mentions": 7,
    "independent_mentions": 6,
    "platforms": [
     "Facebook",
@@ -1190,18 +1173,8 @@
    "dated": 6
   },
   {
-   "source": "https://www.facebook.com/61575689846004",
-   "posts": 9,
-   "dated": 6
-  },
-  {
    "source": "https://www.facebook.com/100095270979508",
    "posts": 12,
-   "dated": 6
-  },
-  {
-   "source": "https://www.facebook.com/cadnolounge",
-   "posts": 9,
    "dated": 6
   },
   {
@@ -1240,6 +1213,11 @@
    "dated": 5
   },
   {
+   "source": "https://www.facebook.com/61575689846004",
+   "posts": 6,
+   "dated": 5
+  },
+  {
    "source": "https://www.facebook.com/thebryncochinn",
    "posts": 6,
    "dated": 5
@@ -1252,6 +1230,11 @@
   {
    "source": "https://www.facebook.com/groups/1547730155456541",
    "posts": 19,
+   "dated": 4
+  },
+  {
+   "source": "https://www.facebook.com/aberavonrugby",
+   "posts": 12,
    "dated": 4
   }
  ],
