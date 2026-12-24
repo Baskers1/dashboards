@@ -62,3 +62,22 @@ jobs:
           [ -f "$RUNNER_TEMP/ok" ] || { echo "::error::the browser check did not finish: nothing published"; exit 1; }
           git config credential.helper '!f() { echo username=x-access-token; echo "password=$GH_TOKEN"; }; f'
           python3 -I tools/log_guard.py -- bash tools/weather_publish.sh "$RUNNER_TEMP/built" "$RUNNER_TEMP/ok"
+  # Looks at the pages as published, so it also catches an area that failed to build above, or was left as it was.
+  stale:
+    needs: build
+    if: ${{ !cancelled() && inputs.publish && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main  # the latest, including what the build job just published
+          persist-credentials: false
+      - name: Open an issue if any part of a page has stopped updating
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 tools/log_guard.py -- python3 tools/weather_stale.py --issue
