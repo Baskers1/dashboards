@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Load built weather pages in a browser: python3 tools/weather_check.py <folder of pages>
+"""Load built weather pages in a browser: python3 tools/weather_check.py <folder of pages> [<file for areas that pass>]
 Each page must open at 390px wide with no script error, no sideways scroll, and today's date in #today (London)."""
 import datetime as dt, functools, http.server, os, sys, threading
 from pathlib import Path
@@ -19,7 +19,7 @@ if not list(root.glob('*/index.html')):
 
 srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=str(root)))
 threading.Thread(target=srv.serve_forever, daemon=True).start()
-now, bad = dt.datetime.now(ZoneInfo('Europe/London')), 0
+now, bad, good = dt.datetime.now(ZoneInfo('Europe/London')), 0, []
 with sync_playwright() as p:
     b = p.chromium.launch(channel=os.environ.get('BROWSER_CHANNEL') or None)  # 'chrome' uses the Chrome already installed
     for page in sorted(root.glob('*/index.html')):
@@ -36,6 +36,9 @@ with sync_playwright() as p:
             errors.append('scrolls sideways')
         print(area, 'ok' if not errors else 'FAIL: ' + '; '.join(errors))
         bad += bool(errors)
+        good += [] if errors else [area]
         ctx.close()
     b.close()
+if len(sys.argv) > 2:  # written last: a check that crashes leaves no list, so nothing is published
+    Path(sys.argv[2]).write_text(''.join(a + '\n' for a in good))
 sys.exit(bool(bad))
