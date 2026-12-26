@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,15 +27,15 @@
  },
  "posts_fetched": {
   "oldest": "2026-12-04",
-  "newest": "2026-12-25"
+  "newest": "2026-12-26"
  },
  "counts": {
-  "api_responses": 548,
-  "posts_kept": 2250,
+  "api_responses": 543,
+  "posts_kept": 2235,
   "comments_read": 757,
-  "food_and_drink_posts": 1411,
-  "listing_rows": 139,
-  "listing_rows_forward": 21,
+  "food_and_drink_posts": 1403,
+  "listing_rows": 136,
+  "listing_rows_forward": 19,
   "recurring_fixtures": 7,
   "venues_ranked": 59,
   "closed_venues": 2,
@@ -43,40 +43,6 @@
   "facebook_pages": 113
  },
  "listings": [
-  {
-   "date": "2026-12-25",
-   "venue": "The Green Kitchen",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "NEW GOURMET BURGER 🫰🏼 SEASONAL CATERING MENU Two big updates for your gatherings and cravings! The Gourmet Burger — Launches This Friday! All you’ve always wanted in a burger—officially arriving this Friday! Packed with ",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/groups/Eatoutveganwales/permalink/29720910374192794/",
-   "posted": "2026-12-15",
-   "date_inferred": false,
-   "date_text": "December 25",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-25",
-   "venue": "The Rock & Fountain Skewen",
-   "towns": [
-    "Skewen"
-   ],
-   "time": "12:00pm",
-   "price": null,
-   "detail": "🍽🍽 THE ROCK KITCHEN – CHRISTMAS OPENING HOURS 🎄 Please see our kitchen opening times over the Christmas period: 📅 Christmas Eve – Thursday 24th December ⏰ 12:00pm – 5:00pm 🎅 Christmas Day – Friday 25th December ❌ CLOSED ",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0UC81XAEMdtzvHzEfWXhLBw53raCXE8XFwEC1rJ4hrC88WCHQgcDwjWxWY5uWW4wsl&id=61596195569034",
-   "posted": "2026-12-21",
-   "date_inferred": false,
-   "date_text": "25th December",
-   "recurring": false,
-   "needs_check": false
-  },
   {
    "date": "2026-12-26",
    "venue": "The Rock & Fountain Skewen",
@@ -566,7 +532,7 @@
   },
   {
    "venue": "The Brit",
-   "total_mentions": 22,
+   "total_mentions": 19,
    "independent_mentions": 15,
    "platforms": [
     "Facebook",
@@ -907,7 +873,7 @@
   },
   {
    "venue": "Afan Tavern",
-   "total_mentions": 6,
+   "total_mentions": 4,
    "independent_mentions": 3,
    "platforms": [
     "Facebook",
@@ -965,7 +931,7 @@
    ]
   },
   {
-   "venue": "The Dillwyn Arms",
+   "venue": "Dillwyn Arms",
    "total_mentions": 3,
    "independent_mentions": 3,
    "platforms": [
@@ -974,7 +940,7 @@
    ]
   },
   {
-   "venue": "Dillwyn Arms",
+   "venue": "The Dillwyn Arms",
    "total_mentions": 3,
    "independent_mentions": 3,
    "platforms": [
@@ -1096,17 +1062,7 @@
    "dated": 8
   },
   {
-   "source": "https://www.facebook.com/groups/1016434321744080",
-   "posts": 19,
-   "dated": 7
-  },
-  {
    "source": "https://www.facebook.com/Murphys-Main-Stage-100087437112160",
-   "posts": 12,
-   "dated": 7
-  },
-  {
-   "source": "https://www.facebook.com/thebritpubcwmavon",
    "posts": 12,
    "dated": 7
   },
@@ -1176,6 +1132,11 @@
    "dated": 5
   },
   {
+   "source": "https://www.facebook.com/thebritpubcwmavon",
+   "posts": 9,
+   "dated": 5
+  },
+  {
    "source": "https://www.facebook.com/Sunny-Side-Up-61577496253464",
    "posts": 9,
    "dated": 5
@@ -1203,6 +1164,11 @@
   {
    "source": "https://www.facebook.com/groups/1547730155456541",
    "posts": 19,
+   "dated": 4
+  },
+  {
+   "source": "https://www.facebook.com/groups/1016434321744080",
+   "posts": 16,
    "dated": 4
   },
   {
