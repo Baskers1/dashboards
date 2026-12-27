@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,15 +27,15 @@
  },
  "posts_fetched": {
   "oldest": "2026-12-04",
-  "newest": "2026-12-26"
+  "newest": "2026-12-27"
  },
  "counts": {
-  "api_responses": 543,
-  "posts_kept": 2235,
+  "api_responses": 537,
+  "posts_kept": 2220,
   "comments_read": 757,
-  "food_and_drink_posts": 1403,
-  "listing_rows": 136,
-  "listing_rows_forward": 19,
+  "food_and_drink_posts": 1396,
+  "listing_rows": 129,
+  "listing_rows_forward": 18,
   "recurring_fixtures": 7,
   "venues_ranked": 59,
   "closed_venues": 2,
@@ -43,23 +43,6 @@
   "facebook_pages": 113
  },
  "listings": [
-  {
-   "date": "2026-12-26",
-   "venue": "The Rock & Fountain Skewen",
-   "towns": [
-    "Skewen"
-   ],
-   "time": "12:00pm",
-   "price": null,
-   "detail": "🍽🍽 THE ROCK KITCHEN – CHRISTMAS OPENING HOURS 🎄 Please see our kitchen opening times over the Christmas period: 📅 Christmas Eve – Thursday 24th December ⏰ 12:00pm – 5:00pm 🎅 Christmas Day – Friday 25th December ❌ CLOSED ",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0UC81XAEMdtzvHzEfWXhLBw53raCXE8XFwEC1rJ4hrC88WCHQgcDwjWxWY5uWW4wsl&id=61596195569034",
-   "posted": "2026-12-21",
-   "date_inferred": false,
-   "date_text": "26th December",
-   "recurring": false,
-   "needs_check": false
-  },
   {
    "date": "2026-12-27",
    "venue": "Boxing Day The Salutation Inn",
@@ -469,7 +452,7 @@
   },
   {
    "venue": "The Arch",
-   "total_mentions": 28,
+   "total_mentions": 26,
    "independent_mentions": 22,
    "platforms": [
     "Facebook",
@@ -828,14 +811,6 @@
    ]
   },
   {
-   "venue": "Bryncoch Inn",
-   "total_mentions": 4,
-   "independent_mentions": 4,
-   "platforms": [
-    "Google"
-   ]
-  },
-  {
    "venue": "The Bryncoch Inn",
    "total_mentions": 4,
    "independent_mentions": 4,
@@ -844,7 +819,15 @@
    ]
   },
   {
-   "venue": "Carnivore by the Mine",
+   "venue": "Bryncoch Inn",
+   "total_mentions": 4,
+   "independent_mentions": 4,
+   "platforms": [
+    "Google"
+   ]
+  },
+  {
+   "venue": "Carnivore By The Mine",
    "total_mentions": 4,
    "independent_mentions": 3,
    "platforms": [
@@ -853,7 +836,7 @@
    ]
   },
   {
-   "venue": "Carnivore By The Mine",
+   "venue": "Carnivore by the Mine",
    "total_mentions": 4,
    "independent_mentions": 3,
    "platforms": [
@@ -1057,17 +1040,7 @@
    "dated": 8
   },
   {
-   "source": "https://www.facebook.com/TheArchNeath",
-   "posts": 9,
-   "dated": 8
-  },
-  {
    "source": "https://www.facebook.com/Murphys-Main-Stage-100087437112160",
-   "posts": 12,
-   "dated": 7
-  },
-  {
-   "source": "https://www.facebook.com/Neath-Cafe-and-Car-Wash-100092523406388",
    "posts": 12,
    "dated": 7
   },
@@ -1137,6 +1110,11 @@
    "dated": 5
   },
   {
+   "source": "https://www.facebook.com/Neath-Cafe-and-Car-Wash-100092523406388",
+   "posts": 9,
+   "dated": 5
+  },
+  {
    "source": "https://www.facebook.com/Sunny-Side-Up-61577496253464",
    "posts": 9,
    "dated": 5
@@ -1148,6 +1126,11 @@
   },
   {
    "source": "https://www.facebook.com/rosasbakery.co.uk",
+   "posts": 6,
+   "dated": 5
+  },
+  {
+   "source": "https://www.facebook.com/TheArchNeath",
    "posts": 6,
    "dated": 5
   },
