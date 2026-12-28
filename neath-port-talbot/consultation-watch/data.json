@@ -307,7 +307,7 @@
    "status": "open",
    "deadline": "2099-12-31",
    "nodate": 1,
-   "time": "No closing date is published on the survey page (checked 21 December 2026), so the days count is a placeholder. Check the page.",
+   "time": "No closing date is published on the survey page (checked 28 December 2026), so the days count is a placeholder. Check the page.",
    "topics": [
     "services"
    ],
@@ -583,7 +583,7 @@
    "sector": "local",
    "status": "decision",
    "deadline": "2026-11-25",
-   "time": "Full council considered the Replacement Local Development Plan Delivery Agreement (item 9) at 1pm on 25 November 2026. No decision or minutes had been published by 21 December 2026.",
+   "time": "Full council considered the Replacement Local Development Plan Delivery Agreement (item 9) at 1pm on 25 November 2026. No decision or minutes had been published by 28 December 2026.",
    "topics": [
     "homes",
     "nature"
@@ -878,6 +878,115 @@
      ]
     ]
    }
+  },
+  {
+   "id": "nrw-port-of-neath-dredging",
+   "title": "Maintenance dredging of the Port of Neath entrance channel (marine licence DML2636)",
+   "body": "Natural Resources Wales (application by Neath Port Authority)",
+   "sector": "central",
+   "status": "open",
+   "deadline": "2027-01-13",
+   "time": "closing time not published. The NRW consultation hub says it closes 13 January 2027; the notice text itself says \"13 January 2026\", which appears to be a misprint because the notice opened on 16 December 2026.",
+   "topics": [
+    "coast",
+    "nature"
+   ],
+   "plain": "Neath Port Authority wants a marine licence from Natural Resources Wales to dredge the entrance channel to the Port of Neath, to keep it deep enough for boats. You can send comments or objections.",
+   "detail": "Names a Neath Port Talbot place: the Port of Neath entrance channel, run by Neath Port Authority. The notice opened on 16 December 2026 under the Marine and Coastal Access Act 2009. Application documents are on NRW's public register under reference DML2636. Representations are shared with the applicant and may be published with personal details removed. The notice does not say where dredged material would go or how often dredging would happen (not verified).",
+   "how": "Write to Natural Resources Wales, Marine Licensing Team, Welsh Government Offices, Cathays Park, King Edward VII Avenue, Cardiff CF10 3NQ, or email marinelicensing@naturalresourceswales.gov.uk, quoting DML2636, by 13 January 2027. Include an email or postal address for replies.",
+   "url": "https://ymgynghori.cyfoethnaturiol.cymru/marine-licensing-trwyddedu-morol/notice-of-application-for-port-of-neath-entrance-c/",
+   "urlLabel": "Read the notice",
+   "src": "https://ymgynghori.cyfoethnaturiol.cymru/marine-licensing-trwyddedu-morol/notice-of-application-for-port-of-neath-entrance-c/",
+   "a": {
+    "people": [
+     [
+      "Boat users of the Port of Neath",
+      0
+     ],
+     [
+      "Anglers and river users on the lower River Neath",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Neath Port Authority",
+      1
+     ],
+     [
+      "Conservation groups watching the Neath estuary",
+      0
+     ]
+    ],
+    "wildlife": [
+     [
+      "Estuary fish and wading birds",
+      0
+     ]
+    ],
+    "systems": [
+     [
+      "Port of Neath entrance channel",
+      1
+     ],
+     [
+      "River Neath estuary: sediment and water quality",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "npt-alma-lodge-hostel",
+   "title": "Alma Lodge, Taibach: change of use from care home to 18-bedroom homelessness hostel (planning application P2026/0776)",
+   "body": "Neath Port Talbot Council (council's own application, decided by the council as planning authority)",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2027-01-08",
+   "time": "closing time not published. Neighbours who were sent a letter have until Friday 8 January 2027; the site notice runs until Tuesday 12 January 2027 (Swansea Bay News, 23 December 2026; PlanIndex also gives 8 January 2027).",
+   "topics": [
+    "homes",
+    "services"
+   ],
+   "plain": "The council wants to turn the empty Alma Lodge care home on Alma Terrace, Taibach, into a short-stay hostel for up to 18 homeless adults referred by its homelessness team, with staff on site 24 hours a day. You can comment on the planning application.",
+   "detail": "Names a Neath Port Talbot place: Alma Lodge Care Home, Alma Terrace, Taibach, Port Talbot SA13 1TN (Margam and Taibach ward). Proposal as published: change of use from care home (C2) to homelessness hostel providing temporary support accommodation, with facade alterations and solar panels. Validated 16 December 2026. Swansea Bay News reports the council calls it a triage centre with stays of about 12 weeks, CCTV and controlled entry, seven parking spaces, and that door-knocking found 17 residents in favour and 5 with concerns; those details come from the news report, not the council's planning register, which I did not open. Decision target about 9 to 10 February 2027.",
+   "how": "Email planning@npt.gov.uk quoting P2026/0776, or comment through the council's planning portal, by 8 January 2027 (site notice to 12 January).",
+   "url": "https://planindex.co.uk/planning-applications/neath-port-talbot/p2026-0776",
+   "urlLabel": "See the application",
+   "src": "https://swanseabaynews.com/taibach-empty-care-home-could-become-an-18-bed-homeless-hostel",
+   "a": {
+    "people": [
+     [
+      "People who are homeless in the county borough",
+      1
+     ],
+     [
+      "Neighbours on Alma Terrace, Gallipoli Row, Scutari Row, Brook Street and Ffrwdwyllt Street",
+      1
+     ],
+     [
+      "Families using nearby schools, nurseries and parks",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Council homelessness team",
+      1
+     ]
+    ],
+    "wildlife": [],
+    "systems": [
+     [
+      "Temporary accommodation (moving people out of hotels and B&Bs)",
+      1
+     ],
+     [
+      "Local parking (seven spaces, mostly for staff)",
+      1
+     ]
+    ]
+   }
   }
  ],
  "petitions": [],
@@ -937,13 +1046,17 @@
   [
    "Asbri Planning pre-application consultations",
    "https://asbriplanning.co.uk/statutory-pre-application-consultation"
+  ],
+  [
+   "Neath Port Talbot planning applications (PlanIndex)",
+   "https://planindex.co.uk/planning-applications/neath-port-talbot/p2026-0776"
   ]
  ],
  "status": {
   "npt-ldp-timetable": "Council met 25 Nov, decision not yet published"
  },
- "collected": "21 December 2026",
- "watch_note": "Checked on 21 December 2026. The 25 November Council decision on the local development plan timetable was still not published, and Cabinet decisions from 16 December had no summary yet.",
- "empty_charity": "No charity or non-profit consultation was found open on 21 December 2026. Try the places to watch.",
- "generated_at": "2026-12-21T08:38:36Z"
+ "collected": "28 December 2026",
+ "watch_note": "Checked on 28 December 2026. The 25 November Council decision on the local development plan timetable was still not published. The council's budget consultation for 2027/28 has not opened yet: a special Cabinet budget meeting is listed for 15 January 2027, and NPT CVS says the consultation will appear on the council's consultation page once launched.",
+ "empty_charity": "No charity or non-profit consultation was found open on 28 December 2026. Try the places to watch.",
+ "generated_at": "2026-12-28T08:38:24Z"
 }

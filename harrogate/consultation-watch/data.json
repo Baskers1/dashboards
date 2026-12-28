@@ -1,10 +1,11 @@
 {
- "generated_at": "2026-12-21T08:29:11Z",
- "collected": "21 December 2026",
- "watch_note": "Checked 21 December 2026. North Yorkshire Council's list is county-wide: only items naming Harrogate, Knaresborough, Ripon, Pateley Bridge or another place in the former Harrogate district, or covering the whole county, are kept. The Kettlesing Felliscliffe school decision of 15 December had not been published yet. Harrogate Town Council's website could not be read this week.",
- "empty_charity": "No charity or non-profit consultation was found open on 21 December 2026.",
+ "generated_at": "2026-12-28T08:23:44Z",
+ "collected": "28 December 2026",
+ "watch_note": "Checked 28 December 2026. North Yorkshire Council's list is county-wide: only items naming Harrogate, Knaresborough, Ripon, Pateley Bridge or another place in the former Harrogate district, or covering the whole county, are kept. Camp Close in Ripon closes on 31 December and the police, fire and bus budget survey closes at 10am on 4 January. The council approved a consultation on closing Kettlesing Felliscliffe school, due in January 2027.",
+ "empty_charity": "No charity or non-profit consultation was found open on 28 December 2026.",
  "status": {
-  "kettlesing-felliscliffe-school": "Decision on consulting: result not yet published"
+  "kettlesing-felliscliffe-school": "Consultation due in January 2027",
+  "knaresborough-np": "Waiting for a referendum date"
  },
  "items": [
   {
@@ -263,17 +264,17 @@
    "title": "Stop smoking support for LGBTQ+ people",
    "body": "North Yorkshire Council",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-12-24",
-   "time": "Closes Thursday 24 December 2026; closing time not stated",
+   "time": "Closed on Thursday 24 December 2026; closing time not stated",
    "topics": [
     "services"
    ],
    "plain": "If you are LGBTQ+ and smoke or used to smoke, the council wants to hear what stop smoking support would work for you.",
-   "detail": "This survey covers the whole of North Yorkshire, including the Harrogate area. It will shape the council's stop smoking service offer.",
-   "how": "Fill in the council's online survey.",
+   "detail": "This survey covers the whole of North Yorkshire, including the Harrogate area. It will shape the council's stop smoking service offer. The survey's closing date has passed. The council's consultations list still showed it on 28 December 2026; no outcome has been published.",
+   "how": "Closed.",
    "url": "https://survey.northyorks.gov.uk/t/GH6FAY/",
-   "urlLabel": "Open the survey",
+   "urlLabel": "See the survey",
    "src": "https://www.northyorks.gov.uk/your-council/consultations-and-engagement/current-consultations/stop-smoking-support-lgbtq-people-north-yorkshire",
    "a": {
     "people": [
@@ -339,21 +340,21 @@
   },
   {
    "id": "kettlesing-felliscliffe-school",
-   "title": "Kettlesing Felliscliffe school: decision on whether to consult on its future",
+   "title": "Kettlesing Felliscliffe school: consultation on closure approved",
    "body": "North Yorkshire Council",
    "sector": "local",
    "status": "decision",
-   "deadline": "2026-12-15",
-   "time": "An executive member meeting on Tuesday 15 December 2026 considered whether to consult on closing the school. No decision had been published by 21 December 2026. If approved, the consultation would begin in January 2027 and last five weeks; no exact dates are published.",
+   "deadline": "2099-12-31",
+   "time": "On 15 December 2026 the council approved holding a consultation on closing the school. The council's news release said it would begin in January 2027 and last five weeks; no exact dates are published.",
    "topics": [
     "services"
    ],
-   "plain": "The council is deciding whether to ask the public about the future of the small primary school at Kettlesing, near Harrogate, which has six pupils on roll.",
-   "detail": "The council's news release of 7 December 2026 says the school is near Harrogate in the Nidderdale National Landscape and has six pupils on roll. The agenda for the Children and Young People's Service executive members meeting at 1pm on 15 December 2026 lists 'Proposed closure of Kettlesing Felliscliffe Community Primary School as requested from the Federation of Beckwithshaw, Kettlesing Felliscliffe and Ripley CE Primary Schools', with a draft consultation paper. The meeting was not shown as cancelled, but no decision notice was on the agenda page on 21 December 2026. If a consultation is approved it would include a public meeting.",
-   "how": "Nothing to respond to yet. If the consultation is approved, it is due to open in January 2027.",
+   "plain": "The council has agreed to ask the public about closing the small primary school at Kettlesing, near Harrogate, which has six pupils on roll. The consultation is due to start in January 2027.",
+   "detail": "The council's news release of 7 December 2026 says the school is near Harrogate in the Nidderdale National Landscape and has six pupils on roll. The closure was requested by the governing board of the Federation of Beckwithshaw, Kettlesing Felliscliffe and Ripley CE Primary Schools. The council's decision record shows the Executive Member for Education, Learning and Skills decided the item on 15 December 2026 with the status 'Recommendations Approved', giving consent to the first round of consultation. The record says there will be an online and paper survey and a public meeting, and that parents, staff, neighbouring schools, unions, the local councillor, the parish council and the MP will be consulted. The consultation had not appeared on the council's consultations list by 28 December 2026.",
+   "how": "Nothing to respond to yet. Watch the council's current consultations page for the survey in January 2027.",
    "url": "https://www.northyorks.gov.uk/news/2026/council-set-consider-future-kettlesing-felliscliffe-school",
    "urlLabel": "Read the council's news release",
-   "src": "https://www.northyorks.gov.uk/news/2026/council-set-consider-future-kettlesing-felliscliffe-school",
+   "src": "https://edemocracy.northyorks.gov.uk/mgIssueHistoryHome.aspx?IId=54639",
    "a": {
     "people": [
      [
@@ -373,7 +374,8 @@
     ],
     "wildlife": [],
     "systems": []
-   }
+   },
+   "nodate": 1
   },
   {
    "id": "htc-events-survey",
@@ -454,19 +456,19 @@
   },
   {
    "id": "knaresborough-np",
-   "title": "Knaresborough Neighbourhood Plan: at examination",
+   "title": "Knaresborough Neighbourhood Plan: going to a referendum",
    "body": "Knaresborough Town Council and North Yorkshire Council",
    "sector": "local",
    "status": "decision",
    "deadline": "2099-12-31",
    "nodate": 1,
-   "time": "No examiner's report or referendum date published yet",
+   "time": "The referendum is expected in February 2027; no exact date has been published",
    "topics": [
     "homes"
    ],
-   "plain": "The town's own plan for where homes, offices and shops should go is with an independent examiner. If it passes, local voters get a referendum.",
-   "detail": "On 12 October 2026 the consultation responses and the town council's reply to them were passed to the examiner. Both councils answered the examiner's questions in October 2026.",
-   "how": "Nothing to respond to now. Watch the council's plan page for the examiner's report.",
+   "plain": "The town's own plan for where homes, offices and shops should go has passed its examination. Voters in Knaresborough parish will be asked in a referendum whether it should be used for planning decisions.",
+   "detail": "On 25 October 2026 the independent examiner issued an updated report. On 9 December 2026 the Executive Member for Open to Business agreed all the examiner's recommended changes and decided the plan can go to a referendum in Knaresborough parish. The council's plan page says the referendum is expected in February 2027 and has the referendum version of the plan.",
+   "how": "Nothing to respond to now. Watch the council's plan page for the referendum date.",
    "url": "https://www.northyorks.gov.uk/knaresboroughneighbourhoodplan",
    "urlLabel": "See the plan page",
    "src": "https://www.northyorks.gov.uk/knaresboroughneighbourhoodplan",
@@ -705,11 +707,11 @@
   ],
   [
    "Harrogate Town Council news",
-   "https://harrogatetowncouncil.gov.uk/news-and-notices/"
+   "https://www.harrogatetowncouncil.gov.uk/news"
   ],
   [
-   "North Yorkshire Local Plan",
-   "https://www.northyorks.gov.uk/localplan"
+   "Knaresborough Neighbourhood Plan",
+   "https://www.northyorks.gov.uk/knaresboroughneighbourhoodplan"
   ],
   [
    "GOV.UK open consultations",
@@ -717,7 +719,7 @@
   ]
  ],
  "projects": {
-  "checked": "21 December 2026",
+  "checked": "28 December 2026",
   "items": [
    {
     "name": "A59 Kex Gill realignment",
@@ -739,8 +741,8 @@
     "name": "Harrogate Station Gateway",
     "area": "Harrogate",
     "what": "Station Parade bus lane and cycle lane, a new Station Square, an improved One Arch tunnel, new paving and better traffic signals.",
-    "due": "The council said in May 2026 that work would start that summer; completion was expected in autumn 2027 when the contract was approved",
-    "url": "https://www.northyorks.gov.uk/news/2025/final-approvals-secured-harrogate-station-gateway-project",
+    "due": "Construction is due to begin on Monday 11 January 2027 and take about 18 months, in two phases: January to November 2027, then November 2027 to summer 2028",
+    "url": "https://www.northyorks.gov.uk/news/2026/landmark-ps134m-investment-harrogate-set-get-underway",
     "key": "stationgateway",
     "thumb": "thumbs/stationgateway.jpg",
     "credit": {

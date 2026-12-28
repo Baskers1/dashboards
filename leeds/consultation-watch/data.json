@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T08:29:11Z",
- "collected": "21 December 2026",
- "watch_note": "Checked 21 December 2026. New this week: Roseville Road transport proposals (to 24 January) and the West Yorkshire police budget survey (to midnight on 19 January). The council's 2027/28 budget consultation had still not opened after the Executive Board on 16 December.",
- "empty_charity": "No charity or non-profit consultation was found open on 21 December 2026.",
+ "generated_at": "2026-12-28T08:23:29Z",
+ "collected": "28 December 2026",
+ "watch_note": "Checked 28 December 2026. No new Leeds consultation opened this week. Mistress Lane objections close before 11 January; the West Yorkshire police budget survey runs to midnight on 19 January; Roseville Road closes on 24 January. The council's 2027/28 budget consultation had still not opened.",
+ "empty_charity": "No charity or non-profit consultation was found open on 28 December 2026.",
  "status": {
   "little-woodhouse-np": "Waiting for a referendum date",
   "leeds-budget-2027": "Consultation to follow"
@@ -21,7 +21,7 @@
     "nature"
    ],
    "plain": "The council intends to sell land at Mistress Lane in Armley that is used as public open space, so that homes can be built on it. Anyone can object in writing.",
-   "detail": "This is a legal notice under Section 123(2A) of the Local Government Act 1972, dated 5 December 2026, on the council's open space notices page. The plan of the land can be seen at Merrion House reception, or a copy can be asked for by letter or email. The notice reference is PS-DN- 0598.",
+   "detail": "This is a legal notice under Section 123(2A) of the Local Government Act 1972, dated 5 December 2026, on the council's open space notices page. The plan of the land can be seen at Merrion House reception, or a copy can be asked for by letter or email. The notice reference is PS-DN- 0598. The notice was still listed as current on 28 December 2026.",
    "how": "Write to Peter Toothill, Asset Management and Regeneration, City Development, Merrion House, 110 Merrion Centre, Leeds, LS2 8BB, or email peter.toothill@leeds.gov.uk, quoting reference PS-DN- 0598, before 11 January 2027.",
    "url": "https://www.leeds.gov.uk/open-space-notices",
    "urlLabel": "See the notice",
@@ -61,7 +61,7 @@
     "nature"
    ],
    "plain": "A developer's masterplan for 8.5 acres between Vicar Lane, Bridge Street, Lady Lane and the A64(M): homes, student living, workspace, shops, a hotel and a new public park.",
-   "detail": "This is a developer's own consultation before any planning application, not a council one. Drop-in sessions ran from 1 to 3 December 2026. The consultation site asks for views on the park's play, accessibility, wildlife and evening use; the Yorkshire Evening Post reports around 2,000 new homes.",
+   "detail": "This is a developer's own consultation before any planning application, not a council one. Drop-in sessions ran from 1 to 3 December 2026. The consultation site asks for views on the park's play, accessibility, wildlife and evening use; the Yorkshire Evening Post reports around 2,000 new homes. On 28 December 2026 the consultation website still invited people to share their views and gave no closing date.",
    "how": "Use the 'Share your views' form on the consultation website.",
    "url": "https://www.eastgateconsultation.com/",
    "urlLabel": "See the consultation",
@@ -105,7 +105,7 @@
     "services"
    ],
    "plain": "If you have any Leeds City Council online account, the council wants to know how well it works for you.",
-   "detail": "The council says it is improving its online services and that the survey takes 5 to 10 minutes. Its consultations page gives no closing date.",
+   "detail": "The council says it is improving its online services and that the survey takes 5 to 10 minutes. It was still listed on the council's consultations page on 28 December 2026, with no closing date.",
    "how": "Fill in the online survey.",
    "url": "https://surveys.leeds.gov.uk/s/L2FACU/",
    "urlLabel": "Open the survey",
@@ -134,7 +134,7 @@
     "services"
    ],
    "plain": "The Mayor wants your views on raising the police part of council tax next year to pay for West Yorkshire Police.",
-   "detail": "This covers all of West Yorkshire, including Leeds, so it applies to every Leeds council tax payer. The page says the Government allows an increase equal to £15 a year for a Band D home, and that the money would fund 26 more neighbourhood police officers across the region. In-person sessions are being held during the consultation: email Consultation.PC@westyorks-ca.gov.uk for details. The page was last updated on 18 December 2026.",
+   "detail": "This covers all of West Yorkshire, including Leeds, so it applies to every Leeds council tax payer. The page says the Government allows an increase equal to £15 a year for a Band D home, and that the money would fund 26 more neighbourhood police officers across the region. In-person sessions are being held during the consultation: email Consultation.PC@westyorks-ca.gov.uk for details. The page was last updated on 21 December 2026 and still gave the same closing date when read on 28 December 2026.",
    "how": "Fill in the online survey linked from the Your Voice page.",
    "url": "https://www.yourvoice.westyorks-ca.gov.uk/funding-our-police-2027-28-budget",
    "urlLabel": "See the survey page",
@@ -168,7 +168,7 @@
     "travel"
    ],
    "plain": "Plans to make Roseville Road, Cross Stamford Street and nearby streets easier and safer to walk, cycle and drive. The council wants your views on the proposals.",
-   "detail": "Public engagement runs from 15 December 2026 to 24 January 2027. A drop-in event is on Tuesday 12 January 2027, 4pm to 8pm, in the Sports Hall at Leeds Islamic Centre (entrance on Francis Street, LS7 4BT). The council will review feedback in spring 2027 and submit a business case in summer or autumn 2027; construction is estimated for summer 2028 to summer 2029 if the plans go ahead. Active Travel England is funding the development of the scheme.",
+   "detail": "Public engagement runs from 15 December 2026 to 24 January 2027. A drop-in event is on Tuesday 12 January 2027, 4pm to 8pm, in the Sports Hall at Leeds Islamic Centre (entrance on Francis Street, LS7 4BT). The council will review feedback in spring 2027 and submit a business case in summer or autumn 2027; construction is estimated for summer 2028 to summer 2029 if the plans go ahead. Active Travel England is funding the development of the scheme. The project page still gave the same dates when read on 28 December 2026.",
    "how": "Answer the survey on the Connecting Leeds project page, go to the drop-in on 12 January, call 0113 336 8868 or email connectingleeds@leeds.gov.uk.",
    "url": "https://engage.zencity.io/leeds-city-council/en-GB/projects/rosevilleroad",
    "urlLabel": "See the proposals",
@@ -206,12 +206,12 @@
    "sector": "local",
    "status": "decision",
    "deadline": "2099-12-31",
-   "time": "The Executive Board met on Wednesday 16 December 2026. No public consultation opening or closing date had been published by 21 December 2026.",
+   "time": "The Executive Board met on Wednesday 16 December 2026. No public consultation opening or closing date had been published by 28 December 2026.",
    "topics": [
     "services"
    ],
    "plain": "The council has published its first budget plans for April 2027 onwards. After the Executive Board on 16 December, the plans are due to go out for public consultation before the final budget is set in the new year.",
-   "detail": "The council's news release of 8 December 2026 says the proposals will go out for consultation with the public and stakeholders in the coming weeks. The Yorkshire Post (9 December 2026) reports a proposed council tax rise of 4.99 per cent (£95.14 a year for a Band D home) and £23.6 million of savings. The council's meetings calendar shows the Executive Board met at 1pm on 16 December 2026. On 21 December 2026 the council's budget news page had no newer item and its consultations page listed no budget survey.",
+   "detail": "The council's news release of 8 December 2026 says the proposals will go out for consultation with the public and stakeholders in the coming weeks. The Yorkshire Post (9 December 2026) reports a proposed council tax rise of 4.99 per cent (£95.14 a year for a Band D home) and £23.6 million of savings. The council's meetings calendar shows the Executive Board met at 1pm on 16 December 2026. On 28 December 2026 the council's budget news page still had no newer item than 8 December, and its consultations page listed no budget survey.",
    "how": "Nothing to respond to yet. Watch the council's budget news page and consultations page for the survey.",
    "url": "https://news.leeds.gov.uk/news/supporting-vulnerable-residents-and-community-focus-at-the-heart-of-leeds-city-council-budget-plans-for-next-year",
    "urlLabel": "Read the council's announcement",
@@ -285,7 +285,7 @@
     "homes"
    ],
    "plain": "A local plan for new building in Little Woodhouse has passed its examination. Local voters will be asked in a referendum whether it should be used for planning decisions.",
-   "detail": "The examiner's report was published in May 2026. On 26 August 2026 the council decided that the plan, as modified, can go to a local referendum. The council also publicised the forum's re-designation application from 15 September to 27 October 2026. The earlier consultation on the submission draft closed at 5pm on Monday 2 March 2026. The plan page still gave no referendum date when checked on 14 December 2026 (the copy read was dated 29 November 2026).",
+   "detail": "The examiner's report was published in May 2026. On 26 August 2026 the council decided that the plan, as modified, can go to a local referendum. The council also publicised the forum's re-designation application from 15 September to 27 October 2026. The earlier consultation on the submission draft closed at 5pm on Monday 2 March 2026. The plan page still gave no referendum date when checked on 28 December 2026.",
    "how": "Nothing to respond to now. Watch the council's plan page for the referendum date.",
    "url": "https://www.leeds.gov.uk/planning/planning-policy/neighbourhood-planning/little-woodhouse-neighbourhood-plan",
    "urlLabel": "See the plan page",
@@ -461,8 +461,12 @@
    "https://www.leeds.gov.uk/open-space-notices"
   ],
   [
-   "Leeds planning policy",
-   "https://www.leeds.gov.uk/planning/planning-policy"
+   "Little Woodhouse Neighbourhood Plan",
+   "https://www.leeds.gov.uk/planning/planning-policy/neighbourhood-planning/little-woodhouse-neighbourhood-plan"
+  ],
+  [
+   "Leeds parks and countryside consultations",
+   "https://www.leeds.gov.uk/consultations-and-feedback/parks-and-countryside-consultations"
   ],
   [
    "GOV.UK open consultations",
@@ -474,7 +478,7 @@
   ]
  ],
  "projects": {
-  "checked": "21 December 2026",
+  "checked": "28 December 2026",
   "source": [
    "Connecting Leeds",
    "https://engage.zencity.io/leeds-city-council/en-GB/projects/leedstransport"
@@ -567,6 +571,14 @@
     "due": "Works started in January 2026; no finish date published",
     "key": "a64",
     "url": "https://engage.zencity.io/leeds-city-council/en-GB/projects/a64"
+   },
+   {
+    "name": "Westgate Connector",
+    "area": "City centre",
+    "what": "Construction has begun to improve safety and accessibility along Burley Street, Park Lane and Westgate, linking Burley Road to Westgate.",
+    "due": "The project timeline gave anticipated construction from early 2026 to autumn 2026; no finish date is published",
+    "key": "westgateconnector",
+    "url": "https://engage.zencity.io/leeds-city-council/en-GB/projects/westgateconnector"
    }
   ]
  }

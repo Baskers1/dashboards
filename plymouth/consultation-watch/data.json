@@ -388,59 +388,6 @@
    }
   },
   {
-   "id": "dartmoor-local-plan",
-   "title": "Dartmoor Local Plan 2026: scoping consultation",
-   "body": "Dartmoor National Park Authority",
-   "sector": "local",
-   "status": "closed",
-   "deadline": "2026-08-23",
-   "time": "closed Sunday 23 August 2026",
-   "topics": [
-    "homes",
-    "nature"
-   ],
-   "plain": "Closed. The first stage of the new planning rules for Dartmoor National Park, covering its vision, what the plan should cover and how the Authority involves people.",
-   "detail": "Moretonhampstead Parish Council's notice (24 July 2026) says the Authority published a six-week scoping consultation on 13 July 2026, open until Sunday 23 August 2026, with responses online, by email to forwardplanning@dartmoor.gov.uk or by post. The Authority's own page was blocked, so I have not seen outcomes or the next stage.",
-   "how": "Closed. Ask the Authority to notify you of future stages (forwardplanning@dartmoor.gov.uk).",
-   "url": "https://www.dartmoor.gov.uk/living-and-working/business/planning-policy/emerging-local-plan",
-   "urlLabel": "Emerging Dartmoor Local Plan",
-   "src": "https://moretonhampstead-pc.gov.uk/news/dartmoor-local-plan-2026-scoping-consultation-launched/",
-   "a": {
-    "people": [
-     [
-      "Residents of Dartmoor villages",
-      1
-     ],
-     [
-      "People seeking affordable homes in the Park",
-      0
-     ]
-    ],
-    "groups": [
-     [
-      "Parish councils",
-      0
-     ],
-     [
-      "Landowners and farmers",
-      0
-     ]
-    ],
-    "wildlife": [
-     [
-      "Dartmoor landscapes and habitats",
-      0
-     ]
-    ],
-    "systems": [
-     [
-      "Planning decisions inside the National Park",
-      1
-     ]
-    ]
-   }
-  },
-  {
    "id": "neighbourhood-health",
    "title": "Let's talk Neighbourhood Health (One Devon survey and events)",
    "body": "One Devon NHS partnership (events included Plymouth)",
@@ -1827,15 +1774,15 @@
    "title": "Plymouth planning applications open for comment (Herald notice of 1 December: St Dunstans Abbey chapel, Saltram House and city centre)",
    "body": "Plymouth City Council (Planning)",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-12-22",
-   "time": "Within 21 days of the 1 December 2026 notice: 22 December is my count, not a published date. Check each application on the planning portal.",
+   "time": "Closed: the 21-day comment window from the 1 December 2026 notice ended about 22 December (my count, not a published date). Late comments may still be read before a decision; check each application on the planning portal.",
    "topics": [
     "homes"
    ],
-   "plain": "Four planning applications, including turning the St Dunstans Abbey chapel into 3 homes and a listed-building detail at Saltram House. Comments are due within 21 days of 1 December.",
+   "plain": "Closed. Four planning applications, including turning the St Dunstans Abbey chapel into 3 homes and a listed-building detail at Saltram House. No decisions were found by 28 December.",
    "detail": "From The Herald (12 December 2026, read in full), reporting a statutory notice published 1 December: 1 St Andrew Street (26/01612/LBC), rear single-storey extension into the lightwell of a listed building; St Dunstans Abbey Chapel and Maintenance Building (26/01580/FUL and 26/01581/LBC), conversion to 3 homes with landscaping; Saltram House (26/01579/CDMLB), discharge of Condition 8 (screen, G.09 archway) of consent 26/00619/LBC; 33 to 37 New George Street (26/01615/FUL), a new residential entrance. Representations must be received within 21 days of the advertisement; the article says to check the portal for each closing date.",
-   "how": "Comment on the council's planning portal quoting the reference, or call 01752 304366. Computers are available at Plymouth libraries.",
+   "how": "The comment window has passed. You can still follow each application, and its decision, on the council planning portal by its reference.",
    "url": "https://www.plymouth.gov.uk/planning",
    "urlLabel": "Plymouth planning (council)",
    "src": "https://www.plymouthherald.co.uk/news/plymouth-news/plymouth-planning-your-say-new-11273882",
@@ -2019,6 +1966,179 @@
      ]
     ]
    }
+  },
+  {
+   "id": "dsfrs-crmp-2027",
+   "title": "Devon and Somerset Fire and Rescue Service: draft Community Risk Management Plan 2027 to 2032",
+   "body": "Devon and Somerset Fire and Rescue Service (Fire and Rescue Authority)",
+   "sector": "local",
+   "status": "open",
+   "deadline": "2027-01-04",
+   "closes": "09:00",
+   "time": "Closes at 9am on Monday 4 January 2027 (stated on the Service's page)",
+   "topics": [
+    "services"
+   ],
+   "plain": "The fire service's five-year plan: what fire and emergency risks it sees across Devon, Plymouth and Somerset and what it plans to do about them. Tell them if it has missed risks in your area.",
+   "detail": "From the Service's own consultation page (read 28 December 2026): the draft plan sets out fire and rescue related risks in the area and what the Service intends to do about them over 2027 to 2032. The page offers the draft plan, a risk analysis, an equality risks and benefits analysis, engagement reports and a link to the survey, plus online question and answer sessions. Responses are analysed by an independent third party and the Fire and Rescue Authority will approve the final plan by April 2027. South Hams Today (23 December 2026) reports the same closing date and quotes the Authority's chair on this summer's extreme weather.",
+   "how": "Read the draft plan and fill in the online survey on the Service's page. For another format call 01392 261287 or email CRMP@dsfire.gov.uk.",
+   "url": "https://www.dsfire.gov.uk/about-us/CRMP-2027",
+   "urlLabel": "Draft plan and survey (DSFRS)",
+   "src": "https://www.dsfire.gov.uk/about-us/CRMP-2027",
+   "a": {
+    "people": [
+     [
+      "Everyone living in or visiting Devon, Plymouth and Somerset",
+      1
+     ],
+     [
+      "People in rural villages far from a fire station",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Businesses and landowners",
+      0
+     ],
+     [
+      "Town and parish councils",
+      0
+     ]
+    ],
+    "wildlife": [
+     [
+      "Moorland and heath at risk from wildfire, such as Dartmoor",
+      0
+     ]
+    ],
+    "systems": [
+     [
+      "Fire and rescue cover and response",
+      1
+     ],
+     [
+      "Emergency response to extreme weather",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ea-rbmp-measures",
+   "title": "Water body programmes of measures 2026: local actions for rivers, estuaries and coastal waters",
+   "body": "Environment Agency (UK Government)",
+   "sector": "central",
+   "status": "open",
+   "deadline": "2027-03-21",
+   "closes": "23:59",
+   "time": "Closes at 11:59pm on 21 March 2027 (stated on GOV.UK)",
+   "topics": [
+    "nature",
+    "coast"
+   ],
+   "plain": "The Environment Agency's list of actions for each river, estuary, coastal water and groundwater body, in the South West too. If you know the Tamar, Plym, Yealm, Erme, Dart or Plymouth Sound, you can say whether the proposed actions are right.",
+   "detail": "From GOV.UK (published 21 December 2026, read in full): programmes of measures identify the actions needed to meet environmental objectives for individual water bodies. The Agency wants local knowledge and evidence on whether measures are appropriate, what needs changing or adding, gaps in evidence and how measures could be delivered. It is held on the Agency's Engage website. A separate, linked consultation on the draft river basin management plans (strategic picture) closes on 21 June 2027. The draft South West River Basin Management Plan covers Devon and Cornwall. The named rivers are my examples, not named by the Agency.",
+   "how": "Find the water bodies you know on the Agency's consultation site and comment on the measures, giving evidence where you can.",
+   "url": "https://www.gov.uk/government/consultations/water-body-programmes-of-measures-2026-give-your-views",
+   "urlLabel": "Consultation (GOV.UK)",
+   "src": "https://www.gov.uk/rbmp-2026",
+   "a": {
+    "people": [
+     [
+      "Swimmers, anglers and boat users",
+      0
+     ],
+     [
+      "Landowners and farmers near rivers",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "River and wildlife charities, such as Friends of the Dart",
+      0
+     ],
+     [
+      "Water companies (South West Water)",
+      0
+     ]
+    ],
+    "wildlife": [
+     [
+      "Rivers, lakes, estuaries, coastal waters and groundwater",
+      1
+     ],
+     [
+      "Fish, shellfish and estuary birds",
+      0
+     ]
+    ],
+    "systems": [
+     [
+      "Water quality and pollution control",
+      1
+     ],
+     [
+      "Investment and catchment planning",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ea-rbmp-plans",
+   "title": "Draft river basin management plans 2026 (including the South West plan)",
+   "body": "Environment Agency (UK Government)",
+   "sector": "central",
+   "status": "open",
+   "deadline": "2027-06-21",
+   "closes": "23:59",
+   "time": "Closes at 11:59pm on 21 June 2027 (stated on GOV.UK)",
+   "topics": [
+    "nature",
+    "coast"
+   ],
+   "plain": "The big-picture plan for cleaner rivers, estuaries and coastal waters until the next update. The South West plan covers Devon, Plymouth and Cornwall.",
+   "detail": "From GOV.UK (published 21 December 2026, read in full): the Agency is consulting on draft river basin management plans before updating them in December 2027. It wants views on proposed environmental objectives for water bodies and protected areas, the delivery mechanisms in the summary programmes of measures, priorities, gaps and opportunities, and how the plans are implemented and kept up to date. The South West river basin district is one of those covered. The linked local-actions consultation closes earlier, on 21 March 2027.",
+   "how": "Read the draft South West plan and respond on the Agency's consultation website.",
+   "url": "https://www.gov.uk/government/consultations/draft-river-basin-management-plans-2026-give-your-views",
+   "urlLabel": "Consultation (GOV.UK)",
+   "src": "https://www.gov.uk/rbmp-2026",
+   "a": {
+    "people": [
+     [
+      "Everyone who uses rivers, beaches and coastal waters",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Environmental groups",
+      0
+     ],
+     [
+      "Water companies and farmers",
+      0
+     ]
+    ],
+    "wildlife": [
+     [
+      "Protected areas and water habitats",
+      1
+     ]
+    ],
+    "systems": [
+     [
+      "Environmental objectives for water",
+      1
+     ],
+     [
+      "Water quality regulation",
+      1
+     ]
+    ]
+   }
   }
  ],
  "petitions": [
@@ -2177,8 +2297,8 @@
   "plymouth-dtcca": "Authority approved 15 December; now with the Government",
   "lgr-greater-plymouth": "Withdrawn for review"
  },
- "collected": "21 December 2026",
- "watch_note": "Plymouth e-petitions open now (not listed until they close): 'Remove parking charges for Disabled Blue badge holders on the Hoe', 0 respondents, signing until 25 January 2027; 'Plymouth Hoe Bowling Clubs' Parking on the Hoe', 127 respondents, signing until 4 February 2027; and 'Restore Post Office and Banking Services in Tamerton Foliot and Southway', 95 respondents, signing until 28 February 2027 (council e-petitions list, read through a home-computer scrape on 21 December). UK Parliament: one open petition about Dartmoor grazing rules (123 signatures, stored copy). Mayoral authority: the Authority's Board approved the proposal on 15 December; it now goes to the Government, with Plymouth a full member from summer 2027 if Parliament agrees and the first mayor election in May 2028. Reorganisation: Devon, Plymouth and Torbay is still under review; seven Devon councils wrote on 17 December urging the Government to back Reimagining Devon, and no new Government decision was found by 21 December. South Hams is studying a longer platform at Ivybridge station (3 December) and has new community and arts grants; these are not consultations. The Slapton monument is to be taken down and stored because of coastal erosion (South Hams, 14 December). National Highways A38 Lee Mill to Ivybridge drainage works start 5 January 2027 (Ermington Parish Council). The South Devon National Landscape management plan consultation has still not opened. The Dartmoor Partnership Plan goes to its board and the National Park Authority for adoption in early 2027.",
- "empty_charity": "No open charity consultation from Devon Wildlife Trust, RSPB, Plymouth Tree People, CPRE Devon, Friends of the Dart, Transition Town Totnes or Totnes Caring was found on 21 December 2026. The only open non-profit item is the Church Commissioners' consultation on closing Saint John the Evangelist church in Plymouth (labelling the Church of England as a charity is my reading).",
- "generated_at": "2026-12-21T08:50:00Z"
+ "collected": "28 December 2026",
+ "watch_note": "Plymouth e-petitions open now (not listed until they close): 'Remove parking charges for Disabled Blue badge holders on the Hoe', 0 respondents, signing until 25 January 2027; 'Plymouth Hoe Bowling Clubs' Parking on the Hoe', 127 respondents, signing until 4 February 2027; and 'Restore Post Office and Banking Services in Tamerton Foliot and Southway', 95 respondents, signing until 28 February 2027 (council e-petitions list, home-computer scrape of 28 December). UK Parliament: one open petition about Dartmoor grazing rules and native ponies, 125 signatures, closing 9 January 2027. Mayoral authority: the Authority's Board approved the proposal on 15 December; it now goes to the Government, with Plymouth a full member from summer 2027 if Parliament agrees and the first mayor election in May 2028. Reorganisation: the Government's decision for Devon, Plymouth and Torbay is still withdrawn for review; Ivybridge Town Council says updates are on hold, and no new Government decision was found by 28 December. Plymouth's City Living consultation closed on 9 December; early feedback is described as strongly supportive and an updated masterplan is expected in early 2027 (The Herald). Plymouth City Council has bought the former airport site; its future will be decided through a new Plymouth Local Plan, with a first consultation planned for June to August 2027. South Hams is studying a longer platform at Ivybridge station (3 December). The South Devon National Landscape management plan consultation has still not opened. The Dartmoor Partnership Plan goes to its board and the National Park Authority for adoption in early 2027.",
+ "empty_charity": "No open charity consultation from Devon Wildlife Trust, RSPB, Plymouth Tree People, CPRE Devon, Friends of the Dart, Transition Town Totnes or Totnes Caring was found on 28 December 2026; their recent posts are events, fundraising and campaigns (Friends of the Dart is running a petition to Parliament about storm overflows, not a consultation). The only open non-profit item is the Church Commissioners' consultation on closing Saint John the Evangelist church in Plymouth (labelling the Church of England as a charity is my reading).",
+ "generated_at": "2026-12-28T08:49:25Z"
 }
