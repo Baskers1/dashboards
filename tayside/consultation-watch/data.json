@@ -625,7 +625,7 @@
    "sector": "local",
    "status": "open",
    "deadline": "2027-01-01",
-   "time": "closing time not stated on the page; the council's page now shows the dates as 25 August 2026 to 1 January 2027 (previously 1 November 2026)",
+   "time": "closing time not stated on the page; the council's page shows the dates as 25 August 2026 to 1 January 2027 (checked 28 December 2026; previously 1 November 2026)",
    "topics": [
     "travel"
    ],
@@ -943,7 +943,7 @@
    "sector": "local",
    "status": "decision",
    "deadline": "2026-03-31",
-   "time": "call for sites and ideas closed 31 March 2026; no active planning consultation on 12 October 2026",
+   "time": "call for sites and ideas closed 31 March 2026; the council's planning consultations page still shows no active consultation (checked 28 December 2026)",
    "topics": [
     "homes"
    ],
@@ -1482,7 +1482,7 @@
    "sector": "community",
    "status": "decision",
    "deadline": "2026-10-16",
-   "time": "stage one survey closed 16 October 2026; Bield says a consultation on proposed rent options will follow later in the year, date not announced (checked 14 December 2026)",
+   "time": "stage one survey closed 16 October 2026; Bield's page still says a consultation on proposed rent options will follow later in the year, date not announced (checked 28 December 2026)",
    "topics": [
     "homes"
    ],
@@ -1627,7 +1627,7 @@
    "sector": "central",
    "status": "open",
    "deadline": "2027-01-21",
-   "time": "consultation page checked 21 December 2026: closes 21 January 2027; no closing time stated",
+   "time": "consultation page checked 28 December 2026: runs from 29 October 2026 to 21 January 2027; no closing time stated",
    "topics": [
     "services"
    ],
@@ -1894,17 +1894,17 @@
    "title": "Dundee council rent and sheltered service charge consultation 2027/28",
    "body": "Dundee City Council",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-12-23",
-   "time": "open 2 November to 23 December 2026 (council consultations page, checked 21 December 2026); closing time not stated",
+   "time": "closed on 23 December 2026 (council consultations page); the online survey now says it is closed. A report is due to councillors in January 2027",
    "topics": [
     "homes"
    ],
-   "plain": "Dundee City Council tenants, including in Broughty Ferry, are asked to choose next year's rent rise from three options: 7%, 8% or 9%. The council also asks about the sheltered housing service charge and other housing charges.",
+   "plain": "Dundee City Council asked its tenants, including in Broughty Ferry, to choose next year's rent rise from three options: 7%, 8% or 9%, and asked about the sheltered housing service charge and other housing charges.",
    "detail": "The council's news release of 22 October 2026 says the three options would mean average increases of between £6.89 and £8.85 a week. It says a 7% rise would keep existing service levels, while 8% or 9% would let the council borrow more to improve energy efficiency and modernise kitchens and bathrooms. The consultation runs for about two months, from 2 November to 23 December 2026, and a report is due to councillors in January 2027. Staff at the budget consultation drop-in sessions in December, including at Broughty Ferry Library on 14 December (10am to noon) and at Ardler, Fleming Gardens, Charleston, Blackness and Menzieshill up to 17 December, can also help with this survey. The consultation page does not set out the sheltered service charge proposal; read the council's rent consultation information before you respond.",
-   "how": "Complete the online survey linked from the council consultation page by 23 December 2026.",
-   "url": "https://www.surveymonkey.com/r/MC-RENTC-2026",
-   "urlLabel": "Have your say",
+   "how": "This consultation has closed. Councillors are due to consider a report and set rents in January 2027; watch the council's news page.",
+   "url": "https://www.dundeecity.gov.uk/consultations-and-surveys/rent-%26-sheltered-service-charge-consultation-20272028",
+   "urlLabel": "Read the consultation page",
    "src": "https://www.dundeecity.gov.uk/consultations-and-surveys/rent-%26-sheltered-service-charge-consultation-20272028",
    "a": {
     "people": [
@@ -1990,17 +1990,17 @@
    "title": "Angus Council budget consultation 2027/28: phase 2",
    "body": "Angus Council",
    "sector": "local",
-   "status": "open",
+   "status": "closed",
    "deadline": "2026-12-21",
-   "time": "Engage Angus says it runs from 30 November to 21 December 2026, so today is the last day (checked 21 December 2026); closing time not stated",
+   "time": "closed on 21 December 2026; Engage Angus now shows the consultation as concluded (checked 28 December 2026). Councillors set the 2027/28 budget in early 2027",
    "topics": [
     "services"
    ],
-   "plain": "Angus Council, which faces significant financial pressures, wants residents, including in Carnoustie and Monifieth, to fill in a short survey to help it make difficult decisions about how it uses its money in future years.",
+   "plain": "Angus Council, which faces significant financial pressures, asked residents, including in Carnoustie and Monifieth, to fill in a short survey to help it make difficult decisions about how it uses its money in future years.",
    "detail": "Phase 1 drew 120 survey submissions and 133 detailed comments. Its key themes were maintaining roads, pavements and infrastructure; improving public transport and rural connectivity; keeping communities clean, safe and well maintained; supporting vulnerable residents and carers; protecting community facilities; value for money; and sharing resources fairly across Angus. The council says the strongest message was to focus on the services that have the greatest impact on everyday life. The Engage Angus page does not list the specific options in the phase 2 survey, and I did not open the survey itself. The Courier (26 November 2026) reports a forecast Angus funding gap of about £36 million.",
-   "how": "Fill in the short survey on Engage Angus today, 21 December 2026. Paper copies are available in local libraries, and the information is available in other formats on request.",
+   "how": "This consultation has closed. Watch Angus Council's news page and committee papers for the budget decision in early 2027.",
    "url": "https://engage.angus.gov.uk/angus-council-budget-consultation-2027-28-phase-2",
-   "urlLabel": "Have your say",
+   "urlLabel": "Read the consultation page",
    "src": "https://engage.angus.gov.uk/angus-council-budget-consultation-2027-28-phase-2",
    "a": {
     "people": [
@@ -2046,16 +2046,16 @@
    "sector": "local",
    "status": "closed",
    "deadline": "2026-12-20",
-   "time": "the consultation date on the planning portal was Sunday 20 December 2026, so that comment period has ended; the application was still undecided when checked on 21 December 2026",
+   "time": "the fresh comment period ended on Sunday 20 December 2026; The Courier (26 December 2026) says the planning committee could decide the application on 18 January 2027, or on 15 February if the report is not ready",
    "topics": [
     "travel"
    ],
    "plain": "You can comment on revised plans for a new Dundee FC stadium at Camperdown, with a crematorium, hotel and housing, and a new left-in only junction from the Kingsway. A fresh consultation is needed because the developer submitted revised information.",
-   "detail": "The planning-in-principle application was lodged in February 2024 and has not yet been decided. The revised masterplan removes the training facilities, pavilion and car parking within Camperdown, removes the standalone restaurant, reduces the crematorium and internal car parking, and changes coach parking. All vehicles leaving the stadium, crematorium and hotel would use Dayton Drive onto Coupar Angus Road. Transport Scotland told The Courier (2 December 2026) that significant matters remain to be determined and it has not yet given its formal response. Earlier comments closed on 24 March 2024. This is a planning application consultation, which this page does not usually list; it is shown because the earlier footer said it would be added once dated.",
-   "how": "The fresh comment period has ended. You can still follow application 24/00096/PPPM on the council planning portal; comments on planning applications are published.",
+   "detail": "The planning-in-principle application was lodged in February 2024 and has not yet been decided. The revised masterplan removes the training facilities, pavilion and car parking within Camperdown, removes the standalone restaurant, reduces the crematorium and internal car parking, and changes coach parking. All vehicles leaving the stadium, crematorium and hotel would use Dayton Drive onto Coupar Angus Road. Transport Scotland told The Courier (2 December 2026) that significant matters remain to be determined and it has not yet given its formal response. Earlier comments closed on 24 March 2024. This is a planning application consultation, which this page does not usually list; it is shown because the earlier footer said it would be added once dated. Update: in a formal response to the council dated 18 December 2026, Transport Scotland advised that planning permission be refused, saying significant uncertainty remains over the Kingsway junction, queueing on the trunk and local roads, matchday traffic management and reliance on the Linton Road Underpass for pedestrians (The Courier, 21 December 2026). The Courier (26 December 2026) reports that Police Scotland says a number of areas require further consideration, and that Angus Council, Scottish Water and NatureScot do not object. The final decision rests with the council's planning committee.",
+   "how": "The fresh comment period has ended. You can follow application 24/00096/PPPM on the council planning portal and watch the planning committee agenda for 18 January or 15 February 2027; comments on planning applications are published.",
    "url": "https://idoxwam.dundeecity.gov.uk/idoxpa-web/applicationDetails.do?activeTab=summary&keyVal=S8JGAEGCIAL00",
    "urlLabel": "Follow the application",
-   "src": "https://www.thecourier.co.uk/fp/sport/football/dundee-fc/5627684/transport-chiefs-dundee-fc-stadium-plan-new-consultation/",
+   "src": "https://www.thecourier.co.uk/fp/sport/football/dundee-fc/5643895/dundee-stadium-plans-survive-transport-scotland/",
    "a": {
     "people": [
      [
@@ -2216,6 +2216,59 @@
      ]
     ]
    }
+  },
+  {
+   "id": "sepa-frmp",
+   "title": "Draft Flood Risk Management Plans 2028 to 2034, including the Tay Estuary and Montrose district",
+   "body": "SEPA and Scotland's lead local authorities (Angus Council leads for the Tay Estuary and Montrose district)",
+   "sector": "central",
+   "status": "open",
+   "deadline": "2027-03-21",
+   "time": "opened 22 December 2026 and closes 21 March 2027 (SEPA consultation hub, checked 28 December 2026); closing time not stated",
+   "topics": [
+    "homes",
+    "services"
+   ],
+   "plain": "SEPA and the councils want views on the draft plans for how flooding from rivers, the sea and surface water will be managed across Scotland from 2028 to 2034. The Tay Estuary and Montrose district includes Dundee and Broughty Ferry, and the plans focus on the communities most at risk of flooding.",
+   "detail": "This is phase 2 of the third cycle of Flood Risk Management Plans. SEPA says the draft plans set national aims and actions and focus on Potentially Vulnerable Areas, with around 1,500 actions across Scotland. SEPA's page says the Tay Estuary and Montrose local plan district covers the low-lying coasts around the Firth of Tay and urban centres including Dundee, Arbroath, Montrose, Brechin, Broughty Ferry and St Andrews, with river, coastal and surface water flood risk; flood risk management there is led by Angus Council with Scottish Water, Dundee, Perth and Kinross, Fife and Aberdeenshire councils and the Cairngorms National Park Authority. Carnoustie and Monifieth are not named on that page; I did not check the Potentially Vulnerable Areas spreadsheet to see which local areas and actions are listed, so check it before you respond. A Strategic Environmental Assessment is consulted on alongside. SEPA says final plans are due in December 2027 and Local Flood Risk Management Plans in summer 2028. SEPA is also consulting, to the same date, on Scotland's next River Basin Management Plan, which is not listed here as a separate card.",
+   "how": "Read the supporting documents, including the Potentially Vulnerable Areas information, and answer the online survey (about 20 minutes), or return the response form by email or post. For a paper copy or large print, phone the SEPA Customer Hub on 03000 99 66 99 (Monday to Friday, 8am to 6pm) or email FRMplanning@sepa.org.uk.",
+   "url": "https://consultation.sepa.org.uk/water-unit/frmp3/",
+   "urlLabel": "Have your say",
+   "src": "https://consultation.sepa.org.uk/flood-risk-management-plans/",
+   "a": {
+    "people": [
+     [
+      "Residents of Dundee and Broughty Ferry in areas at risk of flooding",
+      1
+     ],
+     [
+      "Households and businesses in flood-prone parts of Angus, including Carnoustie and Monifieth",
+      0
+     ]
+    ],
+    "groups": [
+     [
+      "Local authorities such as Angus and Dundee councils, and Scottish Water",
+      1
+     ],
+     [
+      "Community councils and community groups",
+      0
+     ]
+    ],
+    "wildlife": [
+     [
+      "Rivers, coasts and habitats around the Firth of Tay",
+      0
+     ]
+    ],
+    "systems": [
+     [
+      "Flood risk management, flood defences and surface water drainage",
+      1
+     ]
+    ]
+   }
   }
  ],
  "watch": [
@@ -2250,8 +2303,12 @@
   [
    "NHS Tayside Board",
    "https://www.nhstayside.scot.nhs.uk/YourHealthBoard/TheBoardanditsCommittees/TaysideNHSBoard/index.htm"
+  ],
+  [
+   "SEPA consultation hub",
+   "https://consultation.sepa.org.uk/"
   ]
  ],
- "collected": "21 December 2026",
- "generated_at": "2026-12-21T09:26:28Z"
+ "collected": "28 December 2026",
+ "generated_at": "2026-12-28T09:26:40Z"
 }
