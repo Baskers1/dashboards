@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,56 +27,22 @@
  },
  "posts_fetched": {
   "oldest": "2026-12-04",
-  "newest": "2026-12-29"
+  "newest": "2026-12-30"
  },
  "counts": {
-  "api_responses": 541,
-  "posts_kept": 2277,
+  "api_responses": 536,
+  "posts_kept": 2262,
   "comments_read": 816,
-  "food_and_drink_posts": 1444,
+  "food_and_drink_posts": 1436,
   "listing_rows": 130,
-  "listing_rows_forward": 21,
+  "listing_rows_forward": 19,
   "recurring_fixtures": 8,
-  "venues_ranked": 62,
+  "venues_ranked": 61,
   "closed_venues": 2,
   "facebook_groups": 18,
   "facebook_pages": 106
  },
  "listings": [
-  {
-   "date": "2026-12-29",
-   "venue": "Neath Hotel",
-   "towns": [
-    "Neath"
-   ],
-   "time": "11.00am",
-   "price": null,
-   "detail": "To all our wonderful customers that have supported us throughout the year we wish you the very best for Christmas and a fabulous New Year. Our Bistro will be closed over the Christmas period from 25/12/2026 and reopen on",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/grandneathhotel/posts/pfbid0o9YV8XuS65nW3MSFmPrD4CTGFfSYUREYLH67SzSxCCpDJzAUF7BUcjxsy7CCdvaJl",
-   "posted": "2026-12-24",
-   "date_inferred": false,
-   "date_text": "29/12/2026",
-   "recurring": false,
-   "needs_check": false
-  },
-  {
-   "date": "2026-12-29",
-   "venue": "The Pig Iron Tavern",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "7:30pm",
-   "price": null,
-   "detail": "Two nights. Ten Premier League fixtures. All live on our screens! 🔵 TUESDAY 29TH DECEMBER 7:30pm – Hull v Leeds 7:30pm – Spurs v Brighton 8:15pm – Everton v Man City 🔴 WEDNESDAY 30TH DECEMBER 7:30pm – Coventry v Brentfor",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/ThePigIronTavern/posts/pfbid02QafEBa9TzG34cPw6PNoUK1jTH1VLrY5KdH7ToKFVgwGNyohxsDRugY7PfKejo17Vl",
-   "posted": "2026-12-28",
-   "date_inferred": false,
-   "date_text": "29TH DECEMBER",
-   "recurring": false,
-   "needs_check": false
-  },
   {
    "date": "2026-12-30",
    "venue": "The Pig Iron Tavern",
@@ -914,14 +880,6 @@
    ]
   },
   {
-   "venue": "Total Plumbing",
-   "total_mentions": 6,
-   "independent_mentions": 4,
-   "platforms": [
-    "Facebook"
-   ]
-  },
-  {
    "venue": "The Arch Bar & Nightclub",
    "total_mentions": 3,
    "independent_mentions": 3,
@@ -1143,11 +1101,6 @@
    "dated": 6
   },
   {
-   "source": "https://www.facebook.com/Sunny-Side-Up-61577496253464",
-   "posts": 12,
-   "dated": 6
-  },
-  {
    "source": "https://www.facebook.com/tynytwrtavern",
    "posts": 12,
    "dated": 6
@@ -1188,6 +1141,11 @@
    "dated": 5
   },
   {
+   "source": "https://www.facebook.com/Sunny-Side-Up-61577496253464",
+   "posts": 9,
+   "dated": 5
+  },
+  {
    "source": "https://www.facebook.com/darrenandemmascafe",
    "posts": 9,
    "dated": 5
@@ -1195,11 +1153,6 @@
   {
    "source": "https://www.facebook.com/TheLoftneath",
    "posts": 9,
-   "dated": 5
-  },
-  {
-   "source": "https://www.facebook.com/LBSBuildersMerchants",
-   "posts": 12,
    "dated": 5
   },
   {
@@ -1248,8 +1201,8 @@
    "dated": 4
   },
   {
-   "source": "https://www.facebook.com/therollingmillcwmafan",
-   "posts": 6,
+   "source": "https://www.facebook.com/LBSBuildersMerchants",
+   "posts": 9,
    "dated": 4
   },
   {
@@ -1265,6 +1218,11 @@
   {
    "source": "https://www.facebook.com/groups/1016434321744080",
    "posts": 19,
+   "dated": 3
+  },
+  {
+   "source": "https://www.facebook.com/AfanTavern",
+   "posts": 12,
    "dated": 3
   }
  ],
