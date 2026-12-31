@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,15 +27,15 @@
  },
  "posts_fetched": {
   "oldest": "2026-12-04",
-  "newest": "2026-12-30"
+  "newest": "2026-12-31"
  },
  "counts": {
-  "api_responses": 536,
-  "posts_kept": 2262,
+  "api_responses": 527,
+  "posts_kept": 2235,
   "comments_read": 816,
-  "food_and_drink_posts": 1436,
-  "listing_rows": 130,
-  "listing_rows_forward": 19,
+  "food_and_drink_posts": 1425,
+  "listing_rows": 127,
+  "listing_rows_forward": 18,
   "recurring_fixtures": 8,
   "venues_ranked": 61,
   "closed_venues": 2,
@@ -43,23 +43,6 @@
   "facebook_pages": 106
  },
  "listings": [
-  {
-   "date": "2026-12-30",
-   "venue": "The Pig Iron Tavern",
-   "towns": [
-    "Neath Port Talbot"
-   ],
-   "time": "7:30pm",
-   "price": null,
-   "detail": "Two nights. Ten Premier League fixtures. All live on our screens! 🔵 TUESDAY 29TH DECEMBER 7:30pm – Hull v Leeds 7:30pm – Spurs v Brighton 8:15pm – Everton v Man City 🔴 WEDNESDAY 30TH DECEMBER 7:30pm – Coventry v Brentfor",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/ThePigIronTavern/posts/pfbid02QafEBa9TzG34cPw6PNoUK1jTH1VLrY5KdH7ToKFVgwGNyohxsDRugY7PfKejo17Vl",
-   "posted": "2026-12-28",
-   "date_inferred": false,
-   "date_text": "30TH DECEMBER",
-   "recurring": false,
-   "needs_check": false
-  },
   {
    "date": "2027-01-02",
    "venue": "Blancos Hotel, Bar & Restaurant",
@@ -1126,23 +1109,8 @@
    "dated": 5
   },
   {
-   "source": "https://www.facebook.com/Murphys-Main-Stage-100087437112160",
-   "posts": 12,
-   "dated": 5
-  },
-  {
-   "source": "https://www.facebook.com/ThePigIronTavern",
-   "posts": 12,
-   "dated": 5
-  },
-  {
    "source": "https://www.facebook.com/Neath-Cafe-and-Car-Wash-100092523406388",
    "posts": 12,
-   "dated": 5
-  },
-  {
-   "source": "https://www.facebook.com/Sunny-Side-Up-61577496253464",
-   "posts": 9,
    "dated": 5
   },
   {
@@ -1152,16 +1120,6 @@
   },
   {
    "source": "https://www.facebook.com/TheLoftneath",
-   "posts": 9,
-   "dated": 5
-  },
-  {
-   "source": "https://www.facebook.com/rosasbakery.co.uk",
-   "posts": 6,
-   "dated": 5
-  },
-  {
-   "source": "https://www.facebook.com/aberavonlfc",
    "posts": 9,
    "dated": 5
   },
@@ -1177,6 +1135,11 @@
   },
   {
    "source": "https://www.facebook.com/greendragon.cadoxton",
+   "posts": 9,
+   "dated": 4
+  },
+  {
+   "source": "https://www.facebook.com/Murphys-Main-Stage-100087437112160",
    "posts": 9,
    "dated": 4
   },
@@ -1221,8 +1184,28 @@
    "dated": 3
   },
   {
+   "source": "https://www.facebook.com/ThePigIronTavern",
+   "posts": 9,
+   "dated": 3
+  },
+  {
+   "source": "https://www.facebook.com/Sunny-Side-Up-61577496253464",
+   "posts": 6,
+   "dated": 3
+  },
+  {
    "source": "https://www.facebook.com/AfanTavern",
    "posts": 12,
+   "dated": 3
+  },
+  {
+   "source": "https://www.facebook.com/G2-Sports-Bar-Restaurant-100063707675651",
+   "posts": 3,
+   "dated": 3
+  },
+  {
+   "source": "https://www.facebook.com/thedillwynarms",
+   "posts": 9,
    "dated": 3
   }
  ],
