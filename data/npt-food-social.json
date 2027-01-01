@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -26,16 +26,16 @@
   "note": "Those five networks have no ScrapeCreators endpoint and return HTTP 404. Facebook has no keyword search, so its pages and groups are found via Google and read directly."
  },
  "posts_fetched": {
-  "oldest": "2026-12-04",
-  "newest": "2026-12-31"
+  "oldest": "2026-12-07",
+  "newest": "2027-01-01"
  },
  "counts": {
-  "api_responses": 527,
-  "posts_kept": 2235,
+  "api_responses": 521,
+  "posts_kept": 2217,
   "comments_read": 816,
-  "food_and_drink_posts": 1425,
-  "listing_rows": 127,
-  "listing_rows_forward": 18,
+  "food_and_drink_posts": 1411,
+  "listing_rows": 116,
+  "listing_rows_forward": 14,
   "recurring_fixtures": 8,
   "venues_ranked": 61,
   "closed_venues": 2,
@@ -280,74 +280,6 @@
    "date_text": "29th January",
    "recurring": false,
    "needs_check": false
-  },
-  {
-   "date": "2027-02-05",
-   "venue": "Colliers Arms",
-   "towns": [
-    "Skewen"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "What are the stories behind old Colliers Arms photos? - Facebook - Feb 5, 2026 ... What is the history of the Colliers Arms Skewen pub? ... The Colliers in Skewen is named for the area's coal mines and served as a social",
-   "platform": "Google",
-   "url": "https://www.facebook.com/groups/1254610991785012/posts/2004619230117514/",
-   "posted": null,
-   "date_inferred": false,
-   "date_text": "Feb 5",
-   "recurring": false,
-   "needs_check": true
-  },
-  {
-   "date": "2027-03-24",
-   "venue": "Welcome To Le Bistro",
-   "towns": [
-    "Skewen"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "Welcome To Le Bistro@ TheCrown Skewen - Facebook - Mar 24, 2026 ... Welcome To Le Bistro@ TheCrown Skewen - at Le Bistro The Crown Skewen. ... Fantastic night at the wonderful gastro pub the Kings Head in Winchmore ...",
-   "platform": "Google",
-   "url": "https://www.facebook.com/LeBistroTheCrownSkewen/videos/welcome-to-le-bistro-thecrown-skewen/26353317670965990/",
-   "posted": null,
-   "date_inferred": false,
-   "date_text": "Mar 24",
-   "recurring": false,
-   "needs_check": true
-  },
-  {
-   "date": "2027-04-29",
-   "venue": "The Dillwyn Arms",
-   "towns": [
-    "Pontardawe"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "I can highly recommend this Pontardawe pub for a good breakfast ... - Apr 29, 2026 ... A creator shares a discovery of a good-value breakfast at The Dillwyn Arms in Pontardawe. The video opens on the brick building's ent",
-   "platform": "Google",
-   "url": "https://www.facebook.com/61581913513878/videos/dillwyn-arma-pontardawe-for-breakfast/3915309105445355/",
-   "posted": null,
-   "date_inferred": false,
-   "date_text": "Apr 29",
-   "recurring": false,
-   "needs_check": true
-  },
-  {
-   "date": "2027-06-26",
-   "venue": "Resolven Market",
-   "towns": [
-    "Resolven"
-   ],
-   "time": null,
-   "price": null,
-   "detail": "Resolven Market - Facebook - Jun 26, 2026 ... No photo description available. Christine Thomas.",
-   "platform": "Google",
-   "url": "https://www.facebook.com/resolvenmarket/posts/1648442300621624/",
-   "posted": null,
-   "date_inferred": false,
-   "date_text": "Jun 26",
-   "recurring": false,
-   "needs_check": true
   }
  ],
  "recurring": [
@@ -463,10 +395,9 @@
   },
   {
    "venue": "Resolven Market",
-   "total_mentions": 33,
+   "total_mentions": 31,
    "independent_mentions": 31,
    "platforms": [
-    "Facebook",
     "Google",
     "TikTok"
    ]
@@ -494,7 +425,7 @@
   },
   {
    "venue": "The Arch",
-   "total_mentions": 25,
+   "total_mentions": 23,
    "independent_mentions": 20,
    "platforms": [
     "Facebook",
@@ -506,7 +437,7 @@
   },
   {
    "venue": "Mulligans",
-   "total_mentions": 18,
+   "total_mentions": 17,
    "independent_mentions": 17,
    "platforms": [
     "Facebook",
@@ -517,7 +448,7 @@
   },
   {
    "venue": "The Brit",
-   "total_mentions": 17,
+   "total_mentions": 15,
    "independent_mentions": 14,
    "platforms": [
     "Facebook",
@@ -570,10 +501,9 @@
   },
   {
    "venue": "Neath Food and Drink Festival",
-   "total_mentions": 11,
+   "total_mentions": 9,
    "independent_mentions": 9,
    "platforms": [
-    "Facebook",
     "Google",
     "Reddit",
     "TikTok",
@@ -921,7 +851,7 @@
    ]
   },
   {
-   "venue": "The Dillwyn Arms",
+   "venue": "Dillwyn Arms",
    "total_mentions": 7,
    "independent_mentions": 3,
    "platforms": [
@@ -931,7 +861,7 @@
    ]
   },
   {
-   "venue": "Dillwyn Arms",
+   "venue": "The Dillwyn Arms",
    "total_mentions": 7,
    "independent_mentions": 3,
    "platforms": [
@@ -1099,11 +1029,6 @@
    "dated": 5
   },
   {
-   "source": "https://www.facebook.com/TheArchNeath",
-   "posts": 6,
-   "dated": 5
-  },
-  {
    "source": "https://www.facebook.com/CastellNeddArms",
    "posts": 9,
    "dated": 5
@@ -1144,22 +1069,12 @@
    "dated": 4
   },
   {
-   "source": "https://www.facebook.com/thebritpubcwmavon",
-   "posts": 6,
-   "dated": 4
-  },
-  {
    "source": "https://www.facebook.com/61576650613872",
    "posts": 9,
    "dated": 4
   },
   {
    "source": "https://www.facebook.com/themineneathtown",
-   "posts": 12,
-   "dated": 4
-  },
-  {
-   "source": "https://www.facebook.com/Specialistcleaning",
    "posts": 12,
    "dated": 4
   },
@@ -1184,6 +1099,11 @@
    "dated": 3
   },
   {
+   "source": "https://www.facebook.com/TheArchNeath",
+   "posts": 3,
+   "dated": 3
+  },
+  {
    "source": "https://www.facebook.com/ThePigIronTavern",
    "posts": 9,
    "dated": 3
@@ -1194,8 +1114,13 @@
    "dated": 3
   },
   {
+   "source": "https://www.facebook.com/Specialistcleaning",
+   "posts": 9,
+   "dated": 3
+  },
+  {
    "source": "https://www.facebook.com/AfanTavern",
-   "posts": 12,
+   "posts": 9,
    "dated": 3
   },
   {
@@ -1206,6 +1131,11 @@
   {
    "source": "https://www.facebook.com/thedillwynarms",
    "posts": 9,
+   "dated": 3
+  },
+  {
+   "source": "https://www.facebook.com/The-Castle-Pontardawe-61558163883239",
+   "posts": 12,
    "dated": 3
   }
  ],
