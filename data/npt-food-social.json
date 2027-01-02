@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "area": "Neath Port Talbot",
  "scope": "restaurants, pubs, cafes, pop-ups and markets",
  "timezone": "Europe/London",
@@ -27,16 +27,16 @@
  },
  "posts_fetched": {
   "oldest": "2026-12-07",
-  "newest": "2027-01-01"
+  "newest": "2027-01-02"
  },
  "counts": {
-  "api_responses": 521,
-  "posts_kept": 2217,
+  "api_responses": 512,
+  "posts_kept": 2190,
   "comments_read": 816,
-  "food_and_drink_posts": 1411,
-  "listing_rows": 116,
+  "food_and_drink_posts": 1397,
+  "listing_rows": 106,
   "listing_rows_forward": 14,
-  "recurring_fixtures": 8,
+  "recurring_fixtures": 7,
   "venues_ranked": 61,
   "closed_venues": 2,
   "facebook_groups": 18,
@@ -366,18 +366,6 @@
    "platform": "Facebook",
    "url": "https://www.facebook.com/reel/1826700541785292/",
    "posted": "2026-12-01"
-  },
-  {
-   "venue": "The Bryncoch Inn",
-   "pattern": "every Sunday",
-   "time": null,
-   "towns": [
-    "Bryncoch"
-   ],
-   "detail": "🎄🍽️ SUNDAY ROASTS WITH A FESTIVE TWIST! 🍽️🎄 Our Turkey Sunday Dinners have arrived and are here to stay! 🦃❤️ Join us every Sunday for a delicious choice of Turkey, Beef or Pork Tomahawk roasts, all served with the trimmi",
-   "platform": "Facebook",
-   "url": "https://www.facebook.com/thebryncochinn/posts/pfbid034iYLugxwPqwacFvyBkZkZigaqbTqFxmx6rqTWvBsdr8WQT6peQVBbHH8mAtkKK5l",
-   "posted": "2026-11-29"
   }
  ],
  "venues": [
@@ -415,8 +403,8 @@
   },
   {
    "venue": "The Mine",
-   "total_mentions": 29,
-   "independent_mentions": 24,
+   "total_mentions": 28,
+   "independent_mentions": 23,
    "platforms": [
     "Facebook",
     "Google",
@@ -490,7 +478,7 @@
   },
   {
    "venue": "The Ranch",
-   "total_mentions": 14,
+   "total_mentions": 12,
    "independent_mentions": 9,
    "platforms": [
     "Facebook",
@@ -542,16 +530,6 @@
    ]
   },
   {
-   "venue": "Welsh House",
-   "total_mentions": 7,
-   "independent_mentions": 7,
-   "platforms": [
-    "Facebook",
-    "Instagram",
-    "TikTok"
-   ]
-  },
-  {
    "venue": "Sgwd Gwladys",
    "total_mentions": 13,
    "independent_mentions": 7,
@@ -571,10 +549,20 @@
    ]
   },
   {
-   "venue": "Neath Pub Rock Festival",
+   "venue": "Welsh House",
    "total_mentions": 6,
    "independent_mentions": 6,
    "platforms": [
+    "Instagram",
+    "TikTok"
+   ]
+  },
+  {
+   "venue": "Neath Pub Rock Festival",
+   "total_mentions": 8,
+   "independent_mentions": 6,
+   "platforms": [
+    "Facebook",
     "Google",
     "TikTok",
     "YouTube"
@@ -590,7 +578,7 @@
    ]
   },
   {
-   "venue": "Le Bistro",
+   "venue": "The Crown Skewen",
    "total_mentions": 9,
    "independent_mentions": 6,
    "platforms": [
@@ -600,7 +588,7 @@
    ]
   },
   {
-   "venue": "The Crown Skewen",
+   "venue": "Le Bistro",
    "total_mentions": 9,
    "independent_mentions": 6,
    "platforms": [
@@ -630,7 +618,7 @@
   },
   {
    "venue": "The Loft",
-   "total_mentions": 11,
+   "total_mentions": 8,
    "independent_mentions": 5,
    "platforms": [
     "Facebook",
@@ -999,11 +987,6 @@
    "dated": 7
   },
   {
-   "source": "https://www.facebook.com/thebryncochinn",
-   "posts": 9,
-   "dated": 7
-  },
-  {
    "source": "https://www.facebook.com/groups/1048348985663965",
    "posts": 19,
    "dated": 6
@@ -1015,11 +998,6 @@
   },
   {
    "source": "https://www.facebook.com/tynytwrtavern",
-   "posts": 12,
-   "dated": 6
-  },
-  {
-   "source": "https://www.facebook.com/neathdeli",
    "posts": 12,
    "dated": 6
   },
@@ -1039,18 +1017,13 @@
    "dated": 5
   },
   {
-   "source": "https://www.facebook.com/darrenandemmascafe",
-   "posts": 9,
-   "dated": 5
-  },
-  {
-   "source": "https://www.facebook.com/TheLoftneath",
-   "posts": 9,
-   "dated": 5
-  },
-  {
    "source": "https://www.facebook.com/francosaberavon",
    "posts": 12,
+   "dated": 5
+  },
+  {
+   "source": "https://www.facebook.com/thebryncochinn",
+   "posts": 6,
    "dated": 5
   },
   {
@@ -1076,11 +1049,6 @@
   {
    "source": "https://www.facebook.com/themineneathtown",
    "posts": 12,
-   "dated": 4
-  },
-  {
-   "source": "https://www.facebook.com/LBSBuildersMerchants",
-   "posts": 9,
    "dated": 4
   },
   {
@@ -1134,7 +1102,27 @@
    "dated": 3
   },
   {
-   "source": "https://www.facebook.com/The-Castle-Pontardawe-61558163883239",
+   "source": "https://www.facebook.com/neathdeli",
+   "posts": 9,
+   "dated": 3
+  },
+  {
+   "source": "https://www.facebook.com/aberavonrugby",
+   "posts": 12,
+   "dated": 3
+  },
+  {
+   "source": "https://www.facebook.com/The-Rock-Fountain-Skewen-61596195569034",
+   "posts": 12,
+   "dated": 3
+  },
+  {
+   "source": "https://www.facebook.com/thequbebritonferry",
+   "posts": 6,
+   "dated": 3
+  },
+  {
+   "source": "https://www.facebook.com/JoshTuckForBaglan",
    "posts": 12,
    "dated": 3
   }
